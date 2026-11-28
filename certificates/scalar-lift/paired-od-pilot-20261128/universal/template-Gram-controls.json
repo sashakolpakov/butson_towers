@@ -1,0 +1,28 @@
+[
+  {
+    "t": 3,
+    "order": 12,
+    "formal_OD_Gram_verified": true,
+    "primary_pairing_verified": true
+  },
+  {
+    "t": 5,
+    "order": 20,
+    "formal_OD_Gram_verified": true
+  },
+  {
+    "t": 7,
+    "order": 28,
+    "formal_OD_Gram_verified": true
+  },
+  {
+    "t": 9,
+    "order": 36,
+    "formal_OD_Gram_verified": true
+  },
+  {
+    "t": 13,
+    "order": 52,
+    "formal_OD_Gram_verified": true
+  }
+]

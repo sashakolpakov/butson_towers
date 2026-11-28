@@ -592,18 +592,24 @@ int pool_main(int argc,char**argv){
 }
 #include <functional>
 #include <set>
+#include <cmath>
 struct ConditionalSampler {
+    struct ConstraintStats {int rank=0,nullity=0;bool inconsistent=false;};
+    bool onehead;
+    int firstColor;
     int degree,n; uint32_t polynomial,size,mask;
     std::vector<ColorWord>columns;
     std::vector<std::array<ColorWord,256>>lookup;
-    explicit ConditionalSampler(const std::string&path){
+    explicit ConditionalSampler(const std::string&path,bool singleHead=false):onehead(singleHead),firstColor(singleHead?0:1){
         std::ifstream input(path,std::ios::binary);int32_t h[7];input.read((char*)h,sizeof(h));
-        if(!input||h[0]!=0x46503135||h[1]!=3||h[3]<1||h[3]>25||h[5]!=0||h[6]<=0||h[4])
-            throw std::runtime_error("headless sampler requires positive-tail DC and first sign positive");
+        if(!input||h[0]!=0x46503135||h[1]!=3||h[3]<1||h[3]>25||h[6]<=0)
+            throw std::runtime_error("bad conditional field map");
+        if(onehead?(h[5]!=-1||h[4]!=1):(h[5]!=0||h[4]!=0))
+            throw std::runtime_error(onehead?"onehead sampler requires head net -1 and first sign negative":"headless sampler requires positive-tail DC and first sign positive");
         degree=h[3];polynomial=h[2];size=1u<<degree;mask=size-1;n=2*degree+1;
         columns.resize(4*degree);
         for(auto&value:columns){uint64_t words[2];input.read((char*)words,16);value=ColorWord(words[0])|(ColorWord(words[1])<<64);}
-        if(!input)throw std::runtime_error("truncated headless map");
+        if(!input)throw std::runtime_error("truncated conditional map");
         lookup.resize((4*degree+7)/8);
         for(int i=0;i<int(lookup.size());i++)for(int v=1;v<256;v++){
             int b=__builtin_ctz(v);lookup[i][v]=lookup[i][v^(1<<b)]^((8*i+b<4*degree)?columns[8*i+b]:0);
@@ -622,7 +628,8 @@ struct ConditionalSampler {
         ColorWord out=0;for(int i=0;i<int(lookup.size());i++)out^=lookup[i][(value>>(8*i))&255];return out;
     }
     // Calls visit for EVERY allowed w. False from visit stops at an exact zero.
-    bool each(uint32_t p,uint32_t q,const std::function<bool(uint32_t,ColorWord)>&visit,uint64_t&space)const{
+    bool each(uint32_t p,uint32_t q,const std::function<bool(uint32_t,ColorWord)>&visit,uint64_t&space,ConstraintStats*stats=nullptr)const{
+        if(p>=size||q>=size)throw std::runtime_error("SL2 row coordinate out of range");
         if(!(p|q))throw std::runtime_error("zero SL2 row");
         std::vector<ColorWord>delta(degree);ColorWord constant;
         if(p){
@@ -633,17 +640,21 @@ struct ConditionalSampler {
             constant=map((ColorWord(q)<<degree)|(ColorWord(inverse(q))<<(2*degree)));
             for(int j=0;j<degree;j++)delta[j]=map(ColorWord(1)<<(3*degree+j));
         }
-        // First orbit is positive axis1: solve its two affine color equations.
+        // Solve the first orbit's two affine color equations (head0 or tail1).
         std::vector<uint64_t>rows(2);std::vector<int>pivot;
         for(int bit=0;bit<2;bit++){
             for(int j=0;j<degree;j++)rows[bit]|=uint64_t((delta[j]>>bit)&1)<<j;
-            rows[bit]|=uint64_t(int((constant>>bit)&1)^(bit==0))<<degree;
+            rows[bit]|=uint64_t(int((constant>>bit)&1)^((firstColor>>bit)&1))<<degree;
         }
         for(int col=0;col<degree;col++){
             int at=pivot.size(),found=-1;for(int i=at;i<2;i++)if(rows[i]>>col&1){found=i;break;}
             if(found<0)continue;std::swap(rows[at],rows[found]);for(int i=0;i<2;i++)if(i!=at&&(rows[i]>>col&1))rows[i]^=rows[at];pivot.push_back(col);
         }
-        for(uint64_t row:rows)if(!(row&mask)&&(row>>degree&1))return true;
+        if(stats){stats->rank=int(pivot.size());stats->nullity=degree-int(pivot.size());stats->inconsistent=false;}
+        for(uint64_t row:rows)if(!(row&mask)&&(row>>degree&1)){
+            if(stats)stats->inconsistent=true;
+            return true;
+        }
         uint32_t particular=0;for(int i=0;i<int(pivot.size());i++)if(rows[i]>>degree&1)particular|=1u<<pivot[i];
         std::vector<uint32_t>basis;
         for(int col=0;col<degree;col++)if(std::find(pivot.begin(),pivot.end(),col)==pivot.end()){
@@ -663,11 +674,11 @@ struct ConditionalSampler {
         for(uint64_t counter=0;counter<(1ULL<<high);counter++){
             if(counter)highColors^=changes[low+__builtin_ctzll(counter)];
             uint64_t good=valid;ColorWord colors=highColors;
-            for(int i=0;i<n-1&&good;i++,colors>>=2){unsigned bits=colors&3;good&=(left[i]^(-uint64_t(bits&1)))|(right[i]^(-uint64_t((bits>>1)&1)));}
+            for(int i=0;i<n-1&&good;i++,colors>>=2){if(onehead&&i==0)continue;unsigned bits=colors&3;good&=(left[i]^(-uint64_t(bits&1)))|(right[i]^(-uint64_t((bits>>1)&1)));}
             while(good){int a=__builtin_ctzll(good);good&=good-1;uint64_t z=uint64_t(a)|((counter^(counter>>1))<<low);uint32_t w=particular;ColorWord result=highColors;
                 for(uint64_t b=z;b;b&=b-1)w^=basis[__builtin_ctzll(b)];for(unsigned b=a;b;b&=b-1)result^=changes[__builtin_ctz(b)];
-                if((result&3)!=1)throw std::runtime_error("first-tail gauge failed");
-                for(int i=0;i<n-1;i++)if(((result>>(2*i))&3)==0)throw std::runtime_error("zero color escaped filter");
+                if((result&3)!=unsigned(firstColor))throw std::runtime_error("conditional first-axis gauge failed");
+                for(int i=onehead?1:0;i<n-1;i++)if(((result>>(2*i))&3)==0)throw std::runtime_error("zero color escaped filter");
                 if(!visit(w,result))return false;
             }
         }
@@ -718,6 +729,102 @@ int headless_main(int argc,char**argv){try{
     return 0;
 }catch(const std::exception&error){std::cerr<<error.what()<<std::endl;return 1;}}
 
+
+// The H=1 chart has one negative nonorigin head, normalized to the orbit of1.
+// For each nonzero SL2 first row enumerate every w whose first color is0 and
+// whose other colors are nonzero. No rejection sampling over rare H counts.
+int onehead_main(int argc,char**argv){try{
+    if(argc<7)throw std::runtime_error("onehead TABLE COLUMNS OUTPUT SECONDS SEED MODE(search|exhaustive|checkpair) [P Q]");
+    twisted_sign_lift::Engine engine(argv[1]);
+    ConditionalSampler sampler(argv[2],true);
+    if(engine.n!=sampler.n)throw std::runtime_error("chart size mismatch");
+    std::ifstream input(argv[2],std::ios::binary);int32_t h[7];input.read((char*)h,sizeof(h));
+    twisted_sign_lift::Config cfg;cfg.headNet=-1;cfg.firstAxis=0;cfg.firstNegative=1;cfg.tailNet=h[6];
+    const std::string mode=argv[6],output=argv[3];
+    if(mode!="search"&&mode!="exhaustive"&&mode!="checkpair")throw std::runtime_error("invalid onehead mode");
+    auto unsignedArg=[](const char*value){std::string s(value);size_t used=0;uint64_t result=std::stoull(s,&used);if(used!=s.size()||s.empty()||s[0]=='-')throw std::runtime_error("invalid unsigned integer");return result;};
+    size_t used=0;double limit=std::stod(argv[4],&used);
+    if(used!=std::string(argv[4]).size()||!std::isfinite(limit)||limit<0||(mode=="search"&&limit<=0))throw std::runtime_error("invalid onehead time budget");
+    uint64_t seed=unsignedArg(argv[5]);std::mt19937_64 rng(seed);
+    const bool exhaustive=mode=="exhaustive";
+    if(exhaustive&&sampler.degree>5)throw std::runtime_error("exhaustive control too large");
+    cfg.stopFirst=!exhaustive;
+    uint64_t pairs=0,space=0,axis=0,affine=0,mod8=0,dc=0,inconsistent=0,rankLimit=0;
+    uint64_t firstInconsistent=0,firstRanks[3]={0,0,0};
+    std::vector<int>found;std::vector<std::string>records,examples;
+    auto start=std::chrono::steady_clock::now();double lastReport=0;
+    auto allowed=[&](ColorWord colors){
+        if((colors&3)!=0)return false;
+        for(int i=1;i<sampler.n-1;i++)if(((colors>>(2*i))&3)==0)return false;
+        return true;
+    };
+    if(mode=="checkpair"){
+        if(argc!=7&&argc!=9)throw std::runtime_error("checkpair requires both P and Q or neither");
+        uint64_t pp=argc==9?unsignedArg(argv[7]):uint64_t(rng()&sampler.mask);
+        uint64_t qq=argc==9?unsignedArg(argv[8]):uint64_t(rng()&sampler.mask);
+        if(argc==7&&!(pp|qq))qq=1;
+        if(pp>=sampler.size||qq>=sampler.size)throw std::runtime_error("SL2 row coordinate out of range");
+        if(!(pp|qq))throw std::runtime_error("zero SL2 row");
+        uint32_t p=uint32_t(pp),q=uint32_t(qq),base=p?sampler.inverse(p):sampler.inverse(q),slope=p?sampler.mul(q,base):0;
+        auto at=[&](uint32_t w){uint32_t u=p?w:base,v=p?(base^sampler.mul(slope,w)):w;
+            return sampler.map(ColorWord(p)|(ColorWord(q)<<sampler.degree)|(ColorWord(u)<<(2*sampler.degree))|(ColorWord(v)<<(3*sampler.degree)));};
+        std::set<uint32_t>expected,actual;std::vector<std::pair<uint32_t,ColorWord>>points;
+        auto timing=std::chrono::steady_clock::now();
+        for(uint32_t w=0;w<sampler.size;w++)if(allowed(at(w)))expected.insert(w);
+        double slow=std::chrono::duration<double>(std::chrono::steady_clock::now()-timing).count();
+        timing=std::chrono::steady_clock::now();ConditionalSampler::ConstraintStats stats;
+        sampler.each(p,q,[&](uint32_t w,ColorWord colors){if(colors!=at(w)||!allowed(colors))throw std::runtime_error("conditional color mismatch");if(!actual.insert(w).second)throw std::runtime_error("duplicate conditional w");points.push_back({w,colors});return true;},space,&stats);
+        double fast=std::chrono::duration<double>(std::chrono::steady_clock::now()-timing).count();
+        if(expected!=actual)throw std::runtime_error("conditional w set differs from exhaustive enumeration");
+        std::ofstream out(output);if(!out)throw std::runtime_error("cannot open onehead output");
+        out<<"{\"schema\":\"onehead-complete-pair-check-v1\",\"p_field\":"<<p<<",\"q_field\":"<<q<<",\"all_w_checked\":"<<sampler.size<<",\"first_axis_rank\":"<<stats.rank<<",\"first_axis_nullity\":"<<stats.nullity<<",\"first_axis_inconsistent\":"<<(stats.inconsistent?"true":"false")<<",\"first_axis_affine_space_size\":"<<space<<",\"onehead_w_count\":"<<actual.size()<<",\"complete_w_sets_equal\":true,\"naive_seconds\":"<<slow<<",\"conditional_seconds\":"<<fast<<",\"points\":[";
+        for(size_t i=0;i<points.size();i++){if(i)out<<",";out<<"{\"w\":"<<points[i].first<<",\"color_bits\":"<<color_decimal(points[i].second)<<"}";}
+        out<<"],\"new_order_claimed\":false}\n";
+        if(!out)throw std::runtime_error("onehead report write failed");
+        std::cout<<"{\"onehead_complete_pair_check\":true,\"points\":"<<sampler.size<<",\"survivors\":"<<actual.size()<<"}"<<std::endl;return 0;
+    }
+    auto report=[&](){
+        const std::string temporary=output+".tmp";std::ofstream out(temporary);
+        if(!out)throw std::runtime_error("cannot open onehead output");
+        out<<"{\"schema\":\"conditional-onehead-sign-search-v1\",\"p\":"<<engine.p<<",\"m\":"<<engine.m<<",\"mu\":"<<engine.mu<<",\"field_degree\":"<<sampler.degree<<",\"pid\":"<<getpid()<<",\"seed\":"<<seed<<",\"pairs\":"<<pairs<<",\"conditional_w_cardinality_sum\":"<<space<<",\"onehead_axes\":"<<axis<<",\"sign_kernel_cardinality_sum\":"<<affine<<",\"mod8\":"<<mod8<<",\"DC\":"<<dc<<",\"mod4_inconsistent\":"<<inconsistent<<",\"rank_limit_skipped\":"<<rankLimit<<",\"first_axis_inconsistent_pairs\":"<<firstInconsistent<<",\"first_axis_rank_histogram\":["<<firstRanks[0]<<","<<firstRanks[1]<<","<<firstRanks[2]<<"],\"seconds\":"<<std::chrono::duration<double>(std::chrono::steady_clock::now()-start).count()<<",\"onehead_first_axis\":0,\"first_sign_negative\":true,\"head_count\":1,\"head_net\":-1,\"tail_net\":"<<cfg.tailNet<<",\"search_complete\":"<<(exhaustive?"true":"false")<<",\"records\":[";
+        for(size_t i=0;i<records.size();i++){if(i)out<<",";out<<records[i];}out<<"],\"parameter_examples\":[";
+        for(size_t i=0;i<examples.size();i++){if(i)out<<",";out<<examples[i];}out<<"]";
+        if(!found.empty()){out<<",\"states\":[";for(size_t i=0;i<found.size();i++){if(i)out<<",";out<<found[i];}out<<"],\"full_expanded_integer_correlations_verified\":true";}
+        out<<",\"T_sequence_verified\":"<<(!found.empty()?"true":"false")<<",\"new_order_claimed\":false}\n";
+        out.close();if(!out)throw std::runtime_error("onehead report write failed");
+        if(std::rename(temporary.c_str(),output.c_str()))throw std::runtime_error("atomic onehead report failed");
+    };
+    uint32_t currentP=0,currentQ=0;
+    auto visit=[&](uint32_t w,ColorWord colors){
+        if(!allowed(colors))throw std::runtime_error("onehead axis escaped conditional filter");
+        std::vector<int>a(engine.n);for(int i=1;i<engine.n;i++)a[i]=(colors>>(2*(i-1)))&3;
+        axis++;cfg.validateMod8=axis<=32;auto lift=engine.lift(a,cfg);
+        affine+=lift.affineAssignments;mod8+=lift.mod8Passed;dc+=lift.DCpassed;
+        if(lift.status=="odd unsigned correlation")throw std::runtime_error("field axis failed correlation parity");
+        if(lift.status=="inconsistent mod4")inconsistent++;
+        if(lift.status=="nullity limit")rankLimit++;
+        if(examples.size()<64)examples.push_back("{\"p_field\":"+std::to_string(currentP)+",\"q_field\":"+std::to_string(currentQ)+",\"w_field\":"+std::to_string(w)+",\"color_bits\":"+color_decimal(colors)+",\"lift_status\":\""+lift.status+"\",\"rank\":"+std::to_string(lift.rank)+",\"nullity\":"+std::to_string(lift.nullity)+"}");
+        if(exhaustive){std::string s="{\"p_field\":"+std::to_string(currentP)+",\"q_field\":"+std::to_string(currentQ)+",\"colors\":"+color_decimal(colors)+",\"w\":"+std::to_string(w)+",\"negative_masks\":[";for(size_t i=0;i<lift.solutions.size();i++){if(i)s+=",";s+=std::to_string(lift.solutions[i]);}records.push_back(s+"]}");}
+        if(!lift.solutions.empty()&&found.empty())for(int i=0;i<engine.n;i++)found.push_back(2*a[i]+int(lift.solutions[0]>>i&1));
+        return found.empty()||exhaustive;
+    };
+    auto pair=[&](uint32_t p,uint32_t q){
+        currentP=p;currentQ=q;pairs++;ConditionalSampler::ConstraintStats stats;
+        sampler.each(p,q,visit,space,&stats);firstRanks[stats.rank]++;firstInconsistent+=stats.inconsistent;
+    };
+    std::cout<<"{\"stage\":\"onehead_started\",\"pid\":"<<getpid()<<",\"seed\":"<<seed<<"}"<<std::endl;
+    if(exhaustive){
+        for(uint32_t p=0;p<sampler.size;p++)for(uint32_t q=0;q<sampler.size;q++)if(p|q)pair(p,q);
+    }else while(found.empty()){
+        double elapsed=std::chrono::duration<double>(std::chrono::steady_clock::now()-start).count();
+        if(elapsed>=limit)break;
+        if(elapsed-lastReport>=5){report();lastReport=elapsed;}
+        uint32_t p=rng()&sampler.mask,q=rng()&sampler.mask;if(p|q)pair(p,q);
+    }
+    report();std::cout<<"{\"pairs\":"<<pairs<<",\"axes\":"<<axis<<",\"output\":\""<<output<<"\"}"<<std::endl;
+    return 0;
+}catch(const std::exception&error){std::cerr<<error.what()<<std::endl;return 1;}}
+
 int main(int argc,char**argv){
     try{
         if(argc<2)throw std::runtime_error("usage: hadamard_frame_search search|lift ...");
@@ -725,6 +832,7 @@ int main(int argc,char**argv){
         if(mode=="search")return search_main(argc-1,argv+1);
         if(mode=="lift")return pool_main(argc-1,argv+1);
         if(mode=="headless")return headless_main(argc-1,argv+1);
+        if(mode=="onehead")return onehead_main(argc-1,argv+1);
         throw std::runtime_error("unknown mode: "+mode);
     }catch(const std::exception&error){
         std::cerr<<error.what()<<std::endl;

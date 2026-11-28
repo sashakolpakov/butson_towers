@@ -1,0 +1,242 @@
+{
+  "schema": "paired-orders-Hexagon-primary-priority-check-v1",
+  "checked_utc": "2026-11-28T02:26:28.249155+00:00",
+  "orders": [
+    26968,
+    42808
+  ],
+  "source_scope": "Current public Hexagon API keyword index (18 works), exact target metadata queries, 13 matrix-related source archives, and relevant real-Hadamard construction statements. No exhaustive global priority guarantee.",
+  "keyword_query": "https://hexagonmath.org/api/v1/works?q=Hadamard&limit=100",
+  "metadata_results": {
+    "Hadamard": 18,
+    "26968": 0,
+    "42808": 0,
+    "pagination_complete": true
+  },
+  "fullsource_literal_checks": [
+    {
+      "identifier": "2611.01151",
+      "source_archive_sha256": "1c626929a164718d2060b3c3078e451c9c6f82117df42165c4dbd21499058fbf",
+      "tex_files_checked": [
+        "022.tex"
+      ],
+      "literal_or_grouped_target_hits": {
+        "26968": [],
+        "42808": []
+      }
+    },
+    {
+      "identifier": "2611.01100",
+      "source_archive_sha256": "62a38f8f8c429776d5956c401780353e78865b9610e992cbc722bfe070e96286",
+      "tex_files_checked": [
+        "021.tex"
+      ],
+      "literal_or_grouped_target_hits": {
+        "26968": [],
+        "42808": []
+      }
+    },
+    {
+      "identifier": "2611.01070",
+      "source_archive_sha256": "58e596efc057c06362fdcecc2ecaa26d561c2f079d5ce53e24d20be9bae70db1",
+      "tex_files_checked": [
+        "main.tex"
+      ],
+      "literal_or_grouped_target_hits": {
+        "26968": [],
+        "42808": []
+      }
+    },
+    {
+      "identifier": "2611.00906",
+      "source_archive_sha256": "ae08abe0dbe8e555c99391915a1cd9df89b2cba8e3efadc7c0782e25196ddd90",
+      "tex_files_checked": [
+        "018.tex"
+      ],
+      "literal_or_grouped_target_hits": {
+        "26968": [],
+        "42808": []
+      }
+    },
+    {
+      "identifier": "2611.00745",
+      "source_archive_sha256": "9cf87572758129ced64525bc5919eeb7ad08d16a180e0eb07318ff48c5cb82ee",
+      "tex_files_checked": [
+        "013.tex"
+      ],
+      "literal_or_grouped_target_hits": {
+        "26968": [],
+        "42808": []
+      }
+    },
+    {
+      "identifier": "2611.00637",
+      "source_archive_sha256": "5fb27b5ad63a29c0c32c4dba65d2340d716f309f7872b581c0103c9ec3e7bb4e",
+      "tex_files_checked": [
+        "hadamard-revised.tex"
+      ],
+      "literal_or_grouped_target_hits": {
+        "26968": [],
+        "42808": []
+      }
+    },
+    {
+      "identifier": "2611.00632",
+      "source_archive_sha256": "fed9a9c46c139e4442515b456f2096cc9251ee5c236b0e1cc9b9c85cedf6f003",
+      "tex_files_checked": [
+        "011.tex"
+      ],
+      "literal_or_grouped_target_hits": {
+        "26968": [],
+        "42808": []
+      }
+    },
+    {
+      "identifier": "2611.00616",
+      "source_archive_sha256": "21153babf830ce4ed0cc5e6f8ce0b68223518310208a67ca21b79e5e59b0ca87",
+      "tex_files_checked": [
+        "010.tex"
+      ],
+      "literal_or_grouped_target_hits": {
+        "26968": [],
+        "42808": []
+      }
+    },
+    {
+      "identifier": "2611.00418",
+      "source_archive_sha256": "c305ad1e35d705fc615b2d73829be28e67f46d0a993c2d181665b7e074dddc1c",
+      "tex_files_checked": [
+        "005.tex"
+      ],
+      "literal_or_grouped_target_hits": {
+        "26968": [],
+        "42808": []
+      }
+    },
+    {
+      "identifier": "2611.00221",
+      "source_archive_sha256": "02802e4b6d5e0cc11caabddcd98475a006ff828812f387d984f4a020ef562ecd",
+      "tex_files_checked": [
+        "003.tex"
+      ],
+      "literal_or_grouped_target_hits": {
+        "26968": [],
+        "42808": []
+      }
+    },
+    {
+      "identifier": "2611.00079",
+      "source_archive_sha256": "d58e9127339b06bae0f9ecef13a7d1e59f87c2486d071e69480cd9873ee2fe72",
+      "tex_files_checked": [
+        "002.tex"
+      ],
+      "literal_or_grouped_target_hits": {
+        "26968": [],
+        "42808": []
+      }
+    },
+    {
+      "identifier": "2611.00102",
+      "source_archive_sha256": "80aeb9fd44d162e7c7ab042c26c096f9e9ee3899f3d642d24a45b27aa4a92b83",
+      "tex_files_checked": [
+        "hds_cyclic.tex"
+      ],
+      "literal_or_grouped_target_hits": {
+        "26968": [],
+        "42808": []
+      }
+    },
+    {
+      "identifier": "2610.00194",
+      "source_archive_sha256": "6180c3b79c3f94ee523815df89464c62b0ae384d964fa771fb5f961f3e85719f",
+      "tex_files_checked": [
+        "new_srgs_multiorbit.tex"
+      ],
+      "literal_or_grouped_target_hits": {
+        "26968": [],
+        "42808": []
+      }
+    }
+  ],
+  "applicable_claim_review": {
+    "2611.00637": {
+      "url": "https://hexagonmath.org/2611.00637v1",
+      "explicit_real_orders": [
+        668,
+        716,
+        892,
+        1132,
+        1244,
+        1388,
+        1436,
+        1676,
+        1772,
+        1916,
+        1948,
+        1964
+      ],
+      "other_reported_applications": [
+        2148,
+        2636,
+        3356,
+        3964,
+        5788,
+        8476
+      ],
+      "target_intersection": [],
+      "general_border_theorem": "Requires actual four core functions, exact correlations, quotient frames and a flat corner; the paper does not supply such inputs for either target."
+    },
+    "2611.01070": {
+      "url": "https://hexagonmath.org/2611.01070v2",
+      "scope": "Own current 34-order publication; not independent prior art.",
+      "nine_families": [
+        [
+          7572,
+          5
+        ],
+        [
+          17668,
+          13
+        ],
+        [
+          22716,
+          17
+        ],
+        [
+          32812,
+          3
+        ],
+        [
+          78244,
+          61
+        ],
+        [
+          128724,
+          101
+        ],
+        [
+          153964,
+          121
+        ],
+        [
+          174156,
+          137
+        ],
+        [
+          15131380,
+          109
+        ]
+      ],
+      "all_family_orders_are_4_mod8": true,
+      "all_family_orders_retain_factor631": true,
+      "neither_target_has_factor631": true
+    },
+    "2611.00102": {
+      "url": "https://hexagonmath.org/2611.00102v1",
+      "scope": "Nonexistence results for Hadamard difference sets of order 4u\u00b2; neither target is of that shape."
+    },
+    "other_keywords": "Abstracts concern complex/regular Hadamard classifications, invariants, subfactors, spin couplings, or Hadamard inequalities/interpolation; no supplied new real-Hadamard construction at either target was located."
+  },
+  "conclusion": "No prior Hexagon claim or applicable completed construction for either 26968 or 42808 was located in the stated dated check. The qualifier new to the best of the author\u2019s knowledge is consistent with this audit; it is not an exhaustive priority proof.",
+  "new_Lean_claim": false
+}

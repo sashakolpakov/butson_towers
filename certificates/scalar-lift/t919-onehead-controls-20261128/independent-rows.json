@@ -1,0 +1,430 @@
+{
+  "config_sha256": "b5c5e44c55331f1194194a23a00350dc716bc9cde4465b3403b257a8fb5f1fb6",
+  "rows": [
+    {
+      "p_field": 0,
+      "q_field": 1,
+      "first_color_rank": 2,
+      "first_color_consistent": true,
+      "first_color_affine_cardinality": 32768,
+      "onehead_axes": [
+        {
+          "w": 2500,
+          "color_bits": 200281119830975078076
+        },
+        {
+          "w": 56665,
+          "color_bits": 118604946007050268280
+        },
+        {
+          "w": 104780,
+          "color_bits": 123055189059791399668
+        },
+        {
+          "w": 103833,
+          "color_bits": 201431222615003590268
+        }
+      ],
+      "all_w_checked": 131072
+    },
+    {
+      "p_field": 1,
+      "q_field": 0,
+      "first_color_rank": 2,
+      "first_color_consistent": true,
+      "first_color_affine_cardinality": 32768,
+      "onehead_axes": [
+        {
+          "w": 2501,
+          "color_bits": 105415730053837093224
+        },
+        {
+          "w": 56664,
+          "color_bits": 255635529502903982564
+        },
+        {
+          "w": 104781,
+          "color_bits": 246033536498662200748
+        },
+        {
+          "w": 103832,
+          "color_bits": 103102858365760887272
+        }
+      ],
+      "all_w_checked": 131072
+    },
+    {
+      "p_field": 1,
+      "q_field": 1,
+      "first_color_rank": 2,
+      "first_color_consistent": true,
+      "first_color_affine_cardinality": 32768,
+      "onehead_axes": [
+        {
+          "w": 2500,
+          "color_bits": 284598960473893480404
+        },
+        {
+          "w": 56665,
+          "color_bits": 216055334848751400860
+        },
+        {
+          "w": 104780,
+          "color_bits": 221207084800252051288
+        },
+        {
+          "w": 103833,
+          "color_bits": 285761729377941174164
+        }
+      ],
+      "all_w_checked": 131072
+    },
+    {
+      "p_field": 1,
+      "q_field": 2,
+      "first_color_rank": 2,
+      "first_color_consistent": true,
+      "first_color_affine_cardinality": 32768,
+      "onehead_axes": [
+        {
+          "w": 28966,
+          "color_bits": 142950350595623049076
+        },
+        {
+          "w": 41067,
+          "color_bits": 193362043049595993852
+        },
+        {
+          "w": 37234,
+          "color_bits": 200490117550298782324
+        },
+        {
+          "w": 120836,
+          "color_bits": 248429090308734958236
+        },
+        {
+          "w": 73316,
+          "color_bits": 288778405274236925684
+        }
+      ],
+      "all_w_checked": 131072
+    },
+    {
+      "p_field": 2,
+      "q_field": 1,
+      "first_color_rank": 2,
+      "first_color_consistent": true,
+      "first_color_affine_cardinality": 32768,
+      "onehead_axes": [
+        {
+          "w": 18893,
+          "color_bits": 252983619278230970036
+        },
+        {
+          "w": 40784,
+          "color_bits": 137679191654526607032
+        },
+        {
+          "w": 40607,
+          "color_bits": 271485524161982987768
+        },
+        {
+          "w": 115953,
+          "color_bits": 293814487138827999076
+        },
+        {
+          "w": 83560,
+          "color_bits": 275457559022758372728
+        },
+        {
+          "w": 65663,
+          "color_bits": 146902873903169170076
+        }
+      ],
+      "all_w_checked": 131072
+    },
+    {
+      "p_field": 127,
+      "q_field": 271,
+      "first_color_rank": 2,
+      "first_color_consistent": true,
+      "first_color_affine_cardinality": 32768,
+      "onehead_axes": [
+        {
+          "w": 105808,
+          "color_bits": 199947856209275147860
+        },
+        {
+          "w": 114980,
+          "color_bits": 127824505965500936060
+        }
+      ],
+      "all_w_checked": 131072
+    },
+    {
+      "p_field": 631,
+      "q_field": 919,
+      "first_color_rank": 2,
+      "first_color_consistent": true,
+      "first_color_affine_cardinality": 32768,
+      "onehead_axes": [
+        {
+          "w": 25193,
+          "color_bits": 105743293697673248092
+        },
+        {
+          "w": 50823,
+          "color_bits": 288112621033062316712
+        },
+        {
+          "w": 110420,
+          "color_bits": 172530010489442752492
+        }
+      ],
+      "all_w_checked": 131072
+    },
+    {
+      "p_field": 12345,
+      "q_field": 54321,
+      "first_color_rank": 2,
+      "first_color_consistent": true,
+      "first_color_affine_cardinality": 32768,
+      "onehead_axes": [
+        {
+          "w": 19857,
+          "color_bits": 293542924942777936360
+        },
+        {
+          "w": 58630,
+          "color_bits": 137979524978151193524
+        }
+      ],
+      "all_w_checked": 131072
+    }
+  ],
+  "seconds": 0.16147866600658745,
+  "deficient_slopes": [
+    44642,
+    122090,
+    128134
+  ],
+  "deficient_rows": [
+    {
+      "p_field": 1,
+      "q_field": 44642,
+      "first_color_rank": 1,
+      "first_color_consistent": false,
+      "first_color_affine_cardinality": 0,
+      "onehead_axes": [],
+      "all_w_checked": 131072
+    },
+    {
+      "p_field": 2,
+      "q_field": 89284,
+      "first_color_rank": 1,
+      "first_color_consistent": false,
+      "first_color_affine_cardinality": 0,
+      "onehead_axes": [],
+      "all_w_checked": 131072
+    },
+    {
+      "p_field": 3,
+      "q_field": 127654,
+      "first_color_rank": 1,
+      "first_color_consistent": false,
+      "first_color_affine_cardinality": 0,
+      "onehead_axes": [],
+      "all_w_checked": 131072
+    },
+    {
+      "p_field": 1,
+      "q_field": 122090,
+      "first_color_rank": 1,
+      "first_color_consistent": false,
+      "first_color_affine_cardinality": 0,
+      "onehead_axes": [],
+      "all_w_checked": 131072
+    },
+    {
+      "p_field": 2,
+      "q_field": 72539,
+      "first_color_rank": 1,
+      "first_color_consistent": true,
+      "first_color_affine_cardinality": 65536,
+      "onehead_axes": [
+        {
+          "w": 14060,
+          "color_bits": 172756955147124006572
+        },
+        {
+          "w": 29729,
+          "color_bits": 183866730908365778616
+        },
+        {
+          "w": 49586,
+          "color_bits": 200132540743950985688
+        },
+        {
+          "w": 62819,
+          "color_bits": 275397050942710848924
+        },
+        {
+          "w": 46370,
+          "color_bits": 122171950536515346284
+        },
+        {
+          "w": 99362,
+          "color_bits": 174000704013330939628
+        },
+        {
+          "w": 102299,
+          "color_bits": 283501014511955408632
+        },
+        {
+          "w": 112273,
+          "color_bits": 269629940691113995772
+        },
+        {
+          "w": 119601,
+          "color_bits": 142883980629168323028
+        },
+        {
+          "w": 82446,
+          "color_bits": 136467782985901332972
+        },
+        {
+          "w": 76990,
+          "color_bits": 105661976574646001372
+        },
+        {
+          "w": 81237,
+          "color_bits": 284031712286246524248
+        },
+        {
+          "w": 67525,
+          "color_bits": 179567095111498055596
+        }
+      ],
+      "all_w_checked": 131072
+    },
+    {
+      "p_field": 3,
+      "q_field": 51121,
+      "first_color_rank": 1,
+      "first_color_consistent": false,
+      "first_color_affine_cardinality": 0,
+      "onehead_axes": [],
+      "all_w_checked": 131072
+    },
+    {
+      "p_field": 1,
+      "q_field": 128134,
+      "first_color_rank": 1,
+      "first_color_consistent": true,
+      "first_color_affine_cardinality": 65536,
+      "onehead_axes": [
+        {
+          "w": 43212,
+          "color_bits": 103594427008744668908
+        },
+        {
+          "w": 46848,
+          "color_bits": 126707061789669686872
+        },
+        {
+          "w": 112841,
+          "color_bits": 284188916544694089208
+        },
+        {
+          "w": 130738,
+          "color_bits": 293993692532799041428
+        },
+        {
+          "w": 119391,
+          "color_bits": 195634774987222251892
+        },
+        {
+          "w": 119966,
+          "color_bits": 269736790573772880472
+        },
+        {
+          "w": 115123,
+          "color_bits": 193075930000087953272
+        },
+        {
+          "w": 83663,
+          "color_bits": 202750465244467715484
+        },
+        {
+          "w": 92470,
+          "color_bits": 292722363121228770004
+        },
+        {
+          "w": 71739,
+          "color_bits": 246612321009912370520
+        }
+      ],
+      "all_w_checked": 131072
+    },
+    {
+      "p_field": 2,
+      "q_field": 84867,
+      "first_color_rank": 1,
+      "first_color_consistent": true,
+      "first_color_affine_cardinality": 65536,
+      "onehead_axes": [
+        {
+          "w": 23095,
+          "color_bits": 209236036644329052648
+        },
+        {
+          "w": 18281,
+          "color_bits": 276079382604684353188
+        },
+        {
+          "w": 45810,
+          "color_bits": 209658797894179642872
+        },
+        {
+          "w": 36485,
+          "color_bits": 264557581750478993384
+        },
+        {
+          "w": 127025,
+          "color_bits": 178675456920172343140
+        },
+        {
+          "w": 89912,
+          "color_bits": 123902375096261502424
+        },
+        {
+          "w": 87730,
+          "color_bits": 144542567948521954024
+        },
+        {
+          "w": 92719,
+          "color_bits": 110515641051625924564
+        },
+        {
+          "w": 72259,
+          "color_bits": 124364064065894835884
+        }
+      ],
+      "all_w_checked": 131072
+    },
+    {
+      "p_field": 3,
+      "q_field": 48901,
+      "first_color_rank": 1,
+      "first_color_consistent": false,
+      "first_color_affine_cardinality": 0,
+      "onehead_axes": [],
+      "all_w_checked": 131072
+    }
+  ],
+  "seconds_including_deficient_rows": 0.3487064160872251,
+  "literal_unsigned_all_nonzero_shift_checks": 56916,
+  "literal_axis_words_checked": 62,
+  "sampler_script_sha256": "ab314a0a125b65451b3fd1330cb76011984fe9339f50e1ae290d2c6b392d712c",
+  "independence_scope": "Finite all-w enumeration and literal support parity; no native/search modules imported. Config inverse map is retained exact input. First-color rank-deficient slopes recovered by independent binary linear solves."
+}

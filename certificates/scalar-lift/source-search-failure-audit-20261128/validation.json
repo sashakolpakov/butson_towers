@@ -1,0 +1,17 @@
+{
+  "repository_suite": {
+    "command": "./scripts/run_tests.sh",
+    "cwd": "/Users/sasha/butson_towers",
+    "passed": 487,
+    "subtests_passed": 4,
+    "seconds": 260.85
+  },
+  "independent_literal_residual_records": 2561,
+  "complete_degree25_affine_signs_per_control": 8388608,
+  "complete_degree25_controls": 2,
+  "independent_literal_extreme_axis_words": 155685,
+  "seeded_generator_rerun_byte_identical": true,
+  "production_search_source_changed": false,
+  "new_order_claimed": false,
+  "new_Lean_theorem_claimed": false
+}

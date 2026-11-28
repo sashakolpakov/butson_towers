@@ -1,8 +1,8 @@
 (known-orders)=
 # Recovered known orders and matrix comparisons
 
-The finite inventory contains **34 new orders and 31 recovered known orders**,
-for **65 distinct completed orders**. The nine infinite families are counted
+The finite inventory contains **49 new orders and 37 recovered known orders**,
+for **86 distinct completed orders**. The seventeen selected infinite families are counted
 separately; this finite count does not enumerate their members.
 
 A known order means that an earlier construction provides a Hadamard matrix
@@ -11,7 +11,7 @@ further question. Two real Hadamard matrices are equivalent if independent
 row and column permutations and sign changes transform one into the other.
 Changing a recipe alone does not prove inequivalence.
 
-## Positive prior constructions at all 31 orders
+## Positive prior constructions at all 37 orders
 
 In the table, Paley I has order $q+1$ for $q\equiv3\pmod4$, and Paley II
 has order $2(q+1)$ for $q\equiv1\pmod4$. All displayed $q$ are primes.
@@ -28,7 +28,14 @@ for the Paley-block product,
 [Turyn](https://doi.org/10.1016/0097-3165(72)90095-7) and
 [Whiteman](https://doi.org/10.1016/0097-3165(73)90010-1), and
 [Đoković–Golubitsky–Kotsireas, §3.3](https://arxiv.org/abs/1301.3671v2)
-for the cyclic supplementary difference sets.
+for the cyclic supplementary difference sets. The three paired-design control
+rows use the Seberry–Yamada construction of order $8q$ from
+$\mathrm{WT}((q-1)/2)$; Turyn supplies that input because $p=q-2$ is prime
+and congruent to 1 modulo 4. Here $w=(p+1)/2=(q-1)/2$.
+[Seberry–Yamada, Lemma 8.12](https://documents.uow.edu.au/~jennie/WEBPDF/175_1992.pdf)
+and [Egan et al., Table 4](https://arxiv.org/html/2610.27175v2#S4.T4)
+state the construction scope. All three displayed $p$ and $q$ are checked
+prime by the manuscript's exact integer verifier.
 
 | Order | Prior construction | Parameters |
 |---:|---|---|
@@ -42,10 +49,13 @@ for the cyclic supplementary difference sets.
 | 37860 | Paley-block product | $q=12619, t=3$ |
 | 47956 | Paley II | $q=23977$ |
 | 53004 | Paley I | $q=53003$ |
+| 54968 | Seberry–Yamada/Turyn | $q=6871,\ w=3435,\ p=6869$ |
 | 63100 | Paley-block product | $q=12619, t=5$ |
 | 68148 | Paley I | $q=68147$ |
 | 83292 | Paley-block product | $q=27763, t=3$ |
 | 88340 | Paley I | $q=88339$ |
+| 88568 | Seberry–Yamada/Turyn | $q=11071,\ w=5535,\ p=11069$ |
+| 91928 | Seberry–Yamada/Turyn | $q=11491,\ w=5745,\ p=11489$ |
 | 103484 | Paley I | $q=103483$ |
 | 113580 | Paley-block product | $q=12619, t=9$ |
 | 123676 | Paley II | $q=61837$ |
@@ -56,13 +66,16 @@ for the cyclic supplementary difference sets.
 | 239780 | Paley I | $q=239779$ |
 | 335692 | CW/TW | $t=7, w=11989, q=23977$ |
 | 456844 | Paley II | $q=228421$ |
+| 820300 | Paley II | $q=410149$ |
 | 885924 | Paley I | $q=885923$ |
 | 3611844 | CW/TW | $t=9, w=100329, q=200657$ |
 | 6564924 | CW/TW | $t=9, w=182359, q=364717$ |
+| 6817324 | Paley II | $q=3408661$ |
 | 11996572 | CW/TW | $t=7, w=428449, q=856897$ |
 | 16257084 | CW/TW | $t=113, w=35967, q=71933$ |
 | 18629644 | Paley II | $q=9314821$ |
 | 23859372 | Paley I | $q=23859371$ |
+| 41572804 | CW/TW | $t=13, w=799477, q=1598953$ |
 
 The T-inputs of odd lengths through 19 in this table are classical.
 For $t=113$, the published Turyn-type sequences of length 38 give base
@@ -75,10 +88,17 @@ and have block sizes 315,330,330,330 and
 common difference multiplicity 674; Section 3.3 of the cited paper gives
 the correct parameter.
 
-The {repo-file}`provenance checker <scripts/audit_known_order_provenance.py>`
-replays the integer hypotheses and binds the known orders to the positive
+The {repo-file}`original provenance checker <scripts/audit_known_order_provenance.py>`
+replays its frozen original record and binds those known orders to positive
 endpoint certificates. Its {repo-file}`record <certificates/scalar-lift/known-order-provenance.json>`
-contains all reference links and selectors. These checks verify the
+contains its reference links and selectors. The later paired-design certificate
+and {repo-file}`extended-family status overlay <certificates/scalar-lift/extended-spence-order-status-20261128.json>`
+supply the six additional known-order records. The current
+{repo-file}`admission replay <experiments/scalar_lift/extended_family_inventory.py>`
+checks the new Paley II parameters 410149/3408661 and CW/Turyn
+parameters 13/799477/1598953 and binds the 86-order inventory to its actual
+construction/status certificates; these are positive prior constructions,
+not matrix-equivalence proofs. These checks verify the
 parameters of cited constructions; they do not reconstruct every earlier
 published matrix or establish equivalence to it.
 
@@ -97,7 +117,7 @@ Signed permutation matrices are invertible modulo 3, so equivalent
 Hadamard matrices must have the same rank over this field. The proof also
 excludes equivalence to any skew Hadamard matrix of this order. It does not
 classify all previously known classes at order 885924. Equivalence for the
-other thirty recovered orders remains unsettled.
+other thirty-six recovered orders remains unsettled.
 
 ### Why the large matrix is unnecessary
 
@@ -167,12 +187,47 @@ dependencies:
 
 ```sh
 python scripts/audit_known_order_provenance.py --check
+python -m experiments.scalar_lift.paired_completed_orders
+python -m experiments.scalar_lift.extended_family_inventory
 python -m experiments.scalar_lift.known_order_comparisons \
   --check certificates/scalar-lift/known-order-paley-comparison.json
 ```
 
-The first command needs only the Python standard library. The second uses
-NumPy for exact arithmetic modulo 3 and checks a separate finite-field rank
-calculation with FLINT when that optional package is installed. Its
+The first command checks the historical 31-order record using only the Python
+standard library. The next two replay the later paired 3 and extended-family 3
+positive controls and the current 86-order inventory, bringing the positive
+known-order count to 37. The final command uses NumPy for exact arithmetic
+modulo 3 and checks a separate finite-field rank calculation with FLINT when
+that optional package is installed. Its
 {repo-file}`retained certificate <certificates/scalar-lift/known-order-paley-comparison.json>`
 has the same content with or without FLINT.
+
+## Explicit comparisons for the three added known orders
+
+The [classical controls](https://github.com/sashakolpakov/butson_towers/tree/main/certificates/scalar-lift/paired-od-extension-20261128/prior-controls)
+instantiate the quaternion coefficient design of order4 with the classical
+Turyn inputs in the table. Exact compact input/transfer identities verify
+all three earlier-recipe representatives. After normalizing each representative
+to positive first row and column, the following labelled entries differ:
+
+| Order | Row | Column | Classical representative | Paired20 representative |
+|---:|---:|---:|---:|---:|
+| 54968 | 53471 | 42200 | -1 | 1 |
+| 88568 | 56989 | 814 | 1 | -1 |
+| 91928 | 59151 | 845 | -1 | 1 |
+
+Indices start at0. These exact entry witnesses prove only that the specified
+normalized labelled arrays differ. They do not prove Hadamard monomial
+inequivalence; row/column permutations and sign changes remain allowed.
+
+## Separate historical claim at order 41368
+
+Thomas Pender's university-hosted *Balanced Group Matrices: Theory and
+Applications*, printed page 79/PDF page 94, explicitly lists 5171(3), namely
+real Hadamard order 41368. The
+{repo-file}`retained claim and audit <certificates/scalar-lift/paired-od-pilot-20261128/PENDER_H41368_ADDENDUM.md>`
+give its literal context and limitations. Our paired-design representative is
+exactly verified. The older construction and representative have not been
+recovered, so its equality or equivalence with ours remains unresolved.
+This record is separate from the 37 known orders with positive prior recipes
+above and does not increase that counted inventory.

@@ -1,0 +1,93 @@
+{
+  "schema": "williamson-C3-gray-search-v1",
+  "phase": "exhausted",
+  "p": 919,
+  "m": 54,
+  "mu": 148,
+  "nonzero_orbits": 17,
+  "mode": "enumerate",
+  "word_order": "binary-reflected-Gray",
+  "pid": 16421,
+  "seed": 20261127,
+  "seconds": 95.40234825,
+  "budget_seconds": 300,
+  "first_axis": 1,
+  "first_sign": -1,
+  "effective_symmetry_operations": 51,
+  "axis_words_visited": 4294967296,
+  "first_sign_passed": 2147516416,
+  "row_count_passed": 193537079,
+  "canonical_row_survivors": 27583568,
+  "verified_sources": 0,
+  "legacy_oracle_comparisons": 383,
+  "exact_shift_evaluations": 29991673,
+  "gauge_box_size": 4294967296,
+  "quadratic_random_controls": 256,
+  "derivative_table_bytes": 262144,
+  "chart_exhausted": true,
+  "fingerprint": "0fe24e8a3cc21262f9c9d6d04a44af4ae58db6157122af1d4a0f4f97b7e2cc0c",
+  "resume_implemented": false,
+  "new_order_claimed": false,
+  "independent_source_checks": [],
+  "symmetry": {
+    "raw_axis_words": 17179869184,
+    "symmetry_operations": 51,
+    "axis_orbits": 336860182,
+    "scope": "Axis words modulo residue scaling and C3; no existence or full-equivalence claim."
+  },
+  "source_sha256": {
+    "coefficients.json": "d6240196c81d057df6fbf135f594cd1a8c589896f8bd6f527ca8671df2d9211c",
+    "input.txt": "05860d7770b055e198488e86b930583099f818cf66d152e62ab634b5d8ab2d9e",
+    "williamson_axis_native.cpp": "59d23c2ac17593ad0e367cd3619cc942bc627cc088c5631401a9f70db6bc0f93",
+    "williamson_axis_native.py": "607869265903083781a07d2552df6892566d1d77b270c4180769781432741567",
+    "williamson_gray.cpp": "8338ad3fbf798d305ac9a14036ffb5e246c837bf3245f82c11ef5cae9b992681",
+    "williamson_quotient.cpp": "4ca416efebcadad47908a1dd629a648e6bc8ae7172360733ceba3710f2f50bde",
+    "williamson_quotient.py": "82ca77751d51ef8d4af51ce39325b669213c12c32a153fe6860d9f0853ff3197",
+    "williamson_symmetry.py": "9414bcf761e72d2bd2d06e431f17df5d7f0b822f797168dad1d6636f9cab1b8b"
+  },
+  "engine_sha256": "bc7e3dbcfc7d770395941e5259f5ec96bc84acc8029500811f2742c5f0ea9002",
+  "endpoint_constructed": false,
+  "scope": {
+    "object": "four normalized even sign functions on C919 with Williamson summed norm4p",
+    "p": 919,
+    "m": 54,
+    "mu": 148,
+    "coordinate_action": "fix0 cycle123",
+    "origin": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "allowed_row_sums": [
+      [
+        -53,
+        -17,
+        -17,
+        -17
+      ]
+    ],
+    "equivalence_used_for_search": "residue scaling and C3 coordinate rotation",
+    "fixed_axis_at_first_nonzero_orbit": 1,
+    "fixed_sign_at_first_nonzero_orbit": -1,
+    "source_count_in_this_chart": 0,
+    "all_Williamson919_nonexistence_claimed": false,
+    "Hadamard_endpoint_nonexistence_claimed": false
+  },
+  "literal_polynomial_audit": {
+    "path": "certificates/scalar-lift/w919-literal-sign-polynomial.json",
+    "all_native_coefficients_match": true,
+    "coefficient_probes": 529,
+    "spread_sample_and_derivative_checks": 1024,
+    "script": "scripts/check_w919_sign_polynomial.py"
+  },
+  "row_targets_from_frozen_input": "-53 -17 -17 -17",
+  "nominal_word_rate": 45019513.40595015,
+  "archive": {
+    "path": ".local/search-archives/symmetry-continuation-20261127-v1.tar.gz",
+    "sha256": "d0587c804d9d2a7cdffc8a2b4d8eda4aafe55a9f9a0bfae57d9535fa59d6c672",
+    "bytes": 772049,
+    "payload_files": 118,
+    "all_payload_hashes_verified": true
+  }
+}

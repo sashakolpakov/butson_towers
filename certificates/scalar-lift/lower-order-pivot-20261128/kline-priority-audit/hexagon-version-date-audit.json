@@ -1,0 +1,35 @@
+{
+  "retrieved_utc": "2026-11-28T01:37:05.646294+00:00",
+  "versions": [
+    {
+      "url": "https://hexagonmath.org/api/v1/works/2611.01070v1",
+      "sha256": "7113ec83795f62008a982fb611b5655d82dfbd9cf13da5a5951553308cdacc44",
+      "status": "published",
+      "versionId": "2611.01070v1",
+      "versionNumber": 1,
+      "createdAt": "2026-11-25 14:20:46",
+      "publishedAt": "2026-11-26T00:45:10.780Z",
+      "versionCreatedAt": "2026-11-25 14:20:46",
+      "abstract": "We construct real Hadamard matrices of thirty-four new orders and give nine new infinite families. The constructions preserve orthogonality and ensure that every final entry is 1 or -1. Explicit recipes and reproducible formal proofs establish every new order and every member of the nine families.",
+      "withdrawnAt": null,
+      "withdrawalNote": null
+    },
+    {
+      "url": "https://hexagonmath.org/api/v1/works/2611.01070v2",
+      "sha256": "8c0e523019154dab4736280fb6ba8bcc89f6a1d12f47490ab19d626405dc60d4",
+      "status": "published",
+      "versionId": "2611.01070v3",
+      "versionNumber": 2,
+      "createdAt": "2026-11-25 14:20:46",
+      "publishedAt": "2026-11-26T00:45:10.780Z",
+      "versionCreatedAt": "2026-11-27 00:49:08",
+      "abstract": "We construct real Hadamard matrices of thirty-four new orders and give nine new infinite families. The constructions preserve orthogonality and ensure that every final entry is 1 or -1. Explicit recipes and reproducible formal proofs establish every new order and every member of the nine families.",
+      "withdrawnAt": null,
+      "withdrawalNote": null
+    },
+    {
+      "url": "https://hexagonmath.org/api/v1/works/2611.01070v3",
+      "error": "HTTP Error 404: Not Found"
+    }
+  ]
+}

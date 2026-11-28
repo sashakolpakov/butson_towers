@@ -1,0 +1,86 @@
+{
+  "schema": "Pender-H41368-historical-positive-claim-addendum-v1",
+  "checked_utc": "2026-11-28T02:14:22.424695+00:00",
+  "citation": {
+    "author": "Thomas Pender",
+    "title": "Balanced Group Matrices: Theory and Applications",
+    "institution": "University of Lethbridge",
+    "degree_type": "not asserted",
+    "document_date_scope": "PDF creation/modification metadata December2020; no degree or precise issue date inferred",
+    "url": "https://www.ulethbridge.ca/sites/default/files/2020/12/pender_thesis.pdf#page=94"
+  },
+  "evidence": {
+    "printed_page": 79,
+    "pdf_page_one_based": 94,
+    "pdf_page_zero_based": 93,
+    "visually_inspected": true,
+    "literal_table_entry": "5171(3)",
+    "notation": "The preceding paragraph defines n(t) as order2^t*n for oddn",
+    "interpreted_real_Hadamard_order": 41368,
+    "claim_context": "Real Hadamard orders; the separate complex candidate list begins on the next page",
+    "metadata": {
+      "/CreationDate": "D:20201208163154-07'00'",
+      "/Creator": "TeX",
+      "/ModDate": "D:20201209074035-07'00'",
+      "/PTEX.Fullbanner": "This is MiKTeX-pdfTeX 4.0.1 (1.40.21)",
+      "/Producer": "MiKTeX pdfTeX-1.40.21",
+      "/Trapped": "/False"
+    }
+  },
+  "construction_status": {
+    "primary_positive_claim_located": true,
+    "individual_parameters_recovered": false,
+    "independent_recipe_verified": false,
+    "complete_matrix_verified": false,
+    "priority_treatment": "Conservatively exclude from novelty allocation pending historical route validation; do not label verified known."
+  },
+  "readable_dependency": "The table cites this chapter and the preceding one collectively: suitable-family recursion Proposition5.1, QUH morphisms Propositions5.10-5.11, BGW-to-OD/COD constructions Theorems6.1-6.2, recursive variants6.10-6.14. No entry-to-parameter map was found.",
+  "diagnostics": {
+    "table_n3_entry_count": 93,
+    "prime_entries": [
+      5171
+    ],
+    "even_entries": [
+      6692
+    ],
+    "possible_typo_inference": "5177=31*167 fits a nearby factor pattern, but no correction source establishes this; literal5171 is preserved.",
+    "exact_text_occurrences": {
+      "5171": 1,
+      "3371": 0,
+      "5351": 0
+    }
+  },
+  "remaining_target_scope": {
+    "26968": "unassessed;3371 absence from this PDF is not status evidence",
+    "42808": "unassessed;5351 absence from this PDF is not status evidence"
+  },
+  "files": [
+    {
+      "path": "/tmp/paired-OD-primary-audit-20261128/pender_thesis.pdf",
+      "bytes": 557518,
+      "sha256": "b9a564173be74150904d97bb5f9d148cc28d12a1bfa520af26bf0dd4e8b7230c"
+    },
+    {
+      "path": "/tmp/paired-OD-primary-audit-20261128/pender-printed-p79.png",
+      "bytes": 50532,
+      "sha256": "16d7312c92954f32a6fdbec30c76f7366ad7f58416bd4b88b348a2c5e307fffe"
+    },
+    {
+      "path": "/tmp/paired-OD-primary-audit-20261128/pender-thesis-extracted.txt",
+      "bytes": 199641,
+      "sha256": "06c02dca5cfd27133250ac6fb824c58228b62856392807ef130f1b032f6e7849"
+    },
+    {
+      "path": "/tmp/paired-OD-primary-audit-20261128/pender-fetch-record.json",
+      "bytes": 370,
+      "sha256": "6fa67d5adc9c8698b083b3b452c77adeed0d97e191a2546006439244f2bfd09f"
+    },
+    {
+      "path": "/tmp/paired-OD-primary-audit-20261128/PENDER_H41368_ADDENDUM.md",
+      "bytes": 1411,
+      "sha256": "eb9ab85c6b9391586cac9f11fcd8c7dbc5479c65e049dde4c5636386216cebc4"
+    }
+  ],
+  "new_order_claimed": false,
+  "production_records_modified": false
+}

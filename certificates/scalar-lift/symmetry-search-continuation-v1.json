@@ -1,0 +1,701 @@
+{
+  "schema": "symmetry-search-continuation-v1",
+  "date": "2026-11-27",
+  "scope": "Exact finite-chart exhaustion and bounded T-input construction search.",
+  "archive": {
+    "path": ".local/search-archives/symmetry-continuation-20261127-v1.tar.gz",
+    "sha256": "d0587c804d9d2a7cdffc8a2b4d8eda4aafe55a9f9a0bfae57d9535fa59d6c672",
+    "bytes": 772049,
+    "payload_files": 118,
+    "all_payload_hashes_verified": true
+  },
+  "closed_charts": [
+    {
+      "chart_id": "Williamson:919:m54:C3",
+      "status": "exhausted_empty",
+      "certificate": "certificates/scalar-lift/williamson-919-m54-C3-exhaustion.json"
+    }
+  ],
+  "W919_source_alternatives": [
+    {
+      "chart_id": "Williamson:919:m18:C3",
+      "status": "unresolved"
+    },
+    {
+      "chart_id": "Williamson:919:m18:identity",
+      "status": "unresolved"
+    }
+  ],
+  "reference_run": {
+    "status": "stopped_incomplete",
+    "words": 279086563,
+    "seconds": 62.539193917
+  },
+  "completed_gray_search": {
+    "words": 4294967296,
+    "seconds": 95.40234825,
+    "sources": 0,
+    "chart_complete": true
+  },
+  "speed_ratio_full_gray_to_stopped_reference": 10.088210799828788,
+  "T919_bounded_search": {
+    "search": {
+      "schema": "field-parity-mod8-sign-search-v1",
+      "p": 919,
+      "m": 27,
+      "mu": 207,
+      "field_degree": 17,
+      "pid": 16689,
+      "seed": 2026112702,
+      "field_parameters_sampled": 8509952,
+      "head_gauge_passed": 2129277,
+      "axis_patterns_sign_lifted": 2129277,
+      "affine_sign_assignments_covered": 69783060480,
+      "mod8_passed": 534282,
+      "DC_passed_after_mod8": 185286,
+      "mod4_inconsistent": 27,
+      "rank_limit_skipped": 0,
+      "head_filter_rejected": 0,
+      "seconds": 120.001,
+      "head_count_histogram": [
+        0,
+        10840,
+        0,
+        213217,
+        0,
+        1102094,
+        0,
+        2366326,
+        0,
+        2561694,
+        0,
+        1552810,
+        0,
+        559172,
+        0,
+        124823,
+        0,
+        17307,
+        0,
+        1580,
+        0,
+        86,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "head_filter": [],
+      "parameter_examples": [
+        {
+          "p_field": 112444,
+          "q_field": 34620,
+          "w_field": 115232,
+          "b0": 115232,
+          "b1": 55652,
+          "spectral": 125319142906435057468,
+          "color_bits": 259521319100360708993
+        },
+        {
+          "p_field": 125708,
+          "q_field": 47612,
+          "w_field": 114894,
+          "b0": 114894,
+          "b1": 8841,
+          "spectral": 19910136022922029836,
+          "color_bits": 83419918973313855268
+        },
+        {
+          "p_field": 121243,
+          "q_field": 8617,
+          "w_field": 118138,
+          "b0": 118138,
+          "b1": 43769,
+          "spectral": 98561055641704847771,
+          "color_bits": 16042443446061037663
+        },
+        {
+          "p_field": 104835,
+          "q_field": 27645,
+          "w_field": 65432,
+          "b0": 65432,
+          "b1": 74510,
+          "spectral": 167782728234511866243,
+          "color_bits": 188476764772534029233
+        },
+        {
+          "p_field": 32132,
+          "q_field": 41945,
+          "w_field": 80050,
+          "b0": 80050,
+          "b1": 89897,
+          "spectral": 202431423104888765828,
+          "color_bits": 95923576103521019746
+        },
+        {
+          "p_field": 79589,
+          "q_field": 92759,
+          "w_field": 54,
+          "b0": 54,
+          "b1": 37496,
+          "spectral": 84433486753813182181,
+          "color_bits": 2925374745396905263
+        },
+        {
+          "p_field": 111323,
+          "q_field": 22645,
+          "w_field": 115754,
+          "b0": 115754,
+          "b1": 72424,
+          "spectral": 163086338347886162651,
+          "color_bits": 246060258379205288906
+        },
+        {
+          "p_field": 56666,
+          "q_field": 45438,
+          "w_field": 19015,
+          "b0": 19015,
+          "b1": 29243,
+          "spectral": 65849708632765947226,
+          "color_bits": 67466445589807913091
+        },
+        {
+          "p_field": 39091,
+          "q_field": 33570,
+          "w_field": 29053,
+          "b0": 29053,
+          "b1": 82476,
+          "spectral": 185719940564644042931,
+          "color_bits": 171738355046840165310
+        },
+        {
+          "p_field": 113938,
+          "q_field": 124515,
+          "w_field": 87780,
+          "b0": 87780,
+          "b1": 32818,
+          "spectral": 73901074350759984402,
+          "color_bits": 261160440764044289894
+        },
+        {
+          "p_field": 3783,
+          "q_field": 128382,
+          "w_field": 83151,
+          "b0": 83151,
+          "b1": 118673,
+          "spectral": 267229267829599243975,
+          "color_bits": 48241409227993942501
+        },
+        {
+          "p_field": 9701,
+          "q_field": 43353,
+          "w_field": 98008,
+          "b0": 98008,
+          "b1": 23829,
+          "spectral": 53659821530607134181,
+          "color_bits": 150030529458435115077
+        },
+        {
+          "p_field": 128966,
+          "q_field": 62340,
+          "w_field": 121989,
+          "b0": 121989,
+          "b1": 30999,
+          "spectral": 69805638187662047174,
+          "color_bits": 293637129786158303756
+        },
+        {
+          "p_field": 125041,
+          "q_field": 59890,
+          "w_field": 120576,
+          "b0": 120576,
+          "b1": 3367,
+          "spectral": 7583881460434987121,
+          "color_bits": 60106787710556490805
+        },
+        {
+          "p_field": 70806,
+          "q_field": 43650,
+          "w_field": 14883,
+          "b0": 14883,
+          "b1": 65049,
+          "spectral": 146477581774126126230,
+          "color_bits": 178117410671659006461
+        },
+        {
+          "p_field": 101429,
+          "q_field": 75361,
+          "w_field": 18212,
+          "b0": 18212,
+          "b1": 38892,
+          "spectral": 87577311243502062645,
+          "color_bits": 178991949591097751502
+        },
+        {
+          "p_field": 25731,
+          "q_field": 7736,
+          "w_field": 34868,
+          "b0": 34868,
+          "b1": 60070,
+          "spectral": 135266213836765553795,
+          "color_bits": 248602875434933878876
+        },
+        {
+          "p_field": 40043,
+          "q_field": 82182,
+          "w_field": 38241,
+          "b0": 38241,
+          "b1": 63338,
+          "spectral": 142625153585345502315,
+          "color_bits": 133050866596426235595
+        },
+        {
+          "p_field": 91618,
+          "q_field": 64752,
+          "w_field": 106617,
+          "b0": 106617,
+          "b1": 92421,
+          "spectral": 208115422255204361698,
+          "color_bits": 85553545172219084951
+        },
+        {
+          "p_field": 101453,
+          "q_field": 51206,
+          "w_field": 61285,
+          "b0": 61285,
+          "b1": 2454,
+          "spectral": 5526969617778314317,
+          "color_bits": 12604378794698013427
+        },
+        {
+          "p_field": 6009,
+          "q_field": 67233,
+          "w_field": 119598,
+          "b0": 119598,
+          "b1": 9820,
+          "spectral": 22114728857196173177,
+          "color_bits": 256027311445738038774
+        },
+        {
+          "p_field": 89928,
+          "q_field": 129560,
+          "w_field": 89473,
+          "b0": 89473,
+          "b1": 127011,
+          "spectral": 286004883287394312008,
+          "color_bits": 118434099430925773360
+        },
+        {
+          "p_field": 91202,
+          "q_field": 21396,
+          "w_field": 74941,
+          "b0": 74941,
+          "b1": 98676,
+          "spectral": 222199885894586557506,
+          "color_bits": 115591373453877310752
+        },
+        {
+          "p_field": 57113,
+          "q_field": 38459,
+          "w_field": 9412,
+          "b0": 9412,
+          "b1": 80718,
+          "spectral": 181760939063015563033,
+          "color_bits": 235622729799552459423
+        },
+        {
+          "p_field": 93897,
+          "q_field": 113142,
+          "w_field": 57877,
+          "b0": 57877,
+          "b1": 18175,
+          "spectral": 40927455947847986889,
+          "color_bits": 206888838042828751951
+        },
+        {
+          "p_field": 125187,
+          "q_field": 20895,
+          "w_field": 54741,
+          "b0": 54741,
+          "b1": 125181,
+          "spectral": 281883492922890905859,
+          "color_bits": 52528228419122303869
+        },
+        {
+          "p_field": 128282,
+          "q_field": 25266,
+          "w_field": 43514,
+          "b0": 43514,
+          "b1": 88108,
+          "spectral": 198402325552319296794,
+          "color_bits": 143919697059391652806
+        },
+        {
+          "p_field": 120897,
+          "q_field": 10366,
+          "w_field": 82913,
+          "b0": 82913,
+          "b1": 73108,
+          "spectral": 164626005214753577025,
+          "color_bits": 152144611317092570995
+        },
+        {
+          "p_field": 100825,
+          "q_field": 4458,
+          "w_field": 62240,
+          "b0": 62240,
+          "b1": 47199,
+          "spectral": 106283768681772452313,
+          "color_bits": 145475218772495226577
+        },
+        {
+          "p_field": 90346,
+          "q_field": 6987,
+          "w_field": 100291,
+          "b0": 100291,
+          "b1": 118559,
+          "spectral": 266972857097885540586,
+          "color_bits": 32944369519235518338
+        },
+        {
+          "p_field": 79715,
+          "q_field": 11990,
+          "w_field": 85175,
+          "b0": 85175,
+          "b1": 93024,
+          "spectral": 209472889165185890147,
+          "color_bits": 191029730247463880760
+        },
+        {
+          "p_field": 78947,
+          "q_field": 126626,
+          "w_field": 68776,
+          "b0": 68776,
+          "b1": 82893,
+          "spectral": 186659623535091463267,
+          "color_bits": 171856262066871661016
+        },
+        {
+          "p_field": 18515,
+          "q_field": 94148,
+          "w_field": 2534,
+          "b0": 2534,
+          "b1": 89448,
+          "spectral": 201419033280646760531,
+          "color_bits": 294874557004488404415
+        },
+        {
+          "p_field": 113974,
+          "q_field": 40692,
+          "w_field": 34711,
+          "b0": 34711,
+          "b1": 70777,
+          "spectral": 159376231748973739318,
+          "color_bits": 277969593397813065528
+        },
+        {
+          "p_field": 58331,
+          "q_field": 100962,
+          "w_field": 72410,
+          "b0": 72410,
+          "b1": 55799,
+          "spectral": 125649421811384116187,
+          "color_bits": 201291849055283461679
+        },
+        {
+          "p_field": 118031,
+          "q_field": 39835,
+          "w_field": 124333,
+          "b0": 124333,
+          "b1": 121867,
+          "spectral": 274422223924276743439,
+          "color_bits": 197539002043648813378
+        },
+        {
+          "p_field": 74464,
+          "q_field": 94777,
+          "w_field": 25248,
+          "b0": 25248,
+          "b1": 88247,
+          "spectral": 198715011928041923296,
+          "color_bits": 216872322501432803033
+        },
+        {
+          "p_field": 121259,
+          "q_field": 18535,
+          "w_field": 62195,
+          "b0": 62195,
+          "b1": 19197,
+          "spectral": 43228869527709145515,
+          "color_bits": 126600680453577947105
+        },
+        {
+          "p_field": 29869,
+          "q_field": 97569,
+          "w_field": 68237,
+          "b0": 68237,
+          "b1": 83767,
+          "spectral": 188627687308494271661,
+          "color_bits": 150758297327089609696
+        },
+        {
+          "p_field": 26589,
+          "q_field": 46554,
+          "w_field": 81572,
+          "b0": 81572,
+          "b1": 113904,
+          "spectral": 256490407380395517917,
+          "color_bits": 143213702801465874042
+        },
+        {
+          "p_field": 94183,
+          "q_field": 1017,
+          "w_field": 706,
+          "b0": 706,
+          "b1": 13365,
+          "spectral": 30095316639024377831,
+          "color_bits": 82072243682368674527
+        },
+        {
+          "p_field": 108772,
+          "q_field": 11468,
+          "w_field": 117887,
+          "b0": 117887,
+          "b1": 109534,
+          "spectral": 246650666076941691108,
+          "color_bits": 14389714890016377236
+        },
+        {
+          "p_field": 74374,
+          "q_field": 38187,
+          "w_field": 47578,
+          "b0": 47578,
+          "b1": 38649,
+          "spectral": 87030628387942507142,
+          "color_bits": 260899008357421866982
+        },
+        {
+          "p_field": 79381,
+          "q_field": 6637,
+          "w_field": 19994,
+          "b0": 19994,
+          "b1": 47618,
+          "spectral": 107226547023238608405,
+          "color_bits": 95724261846420415283
+        },
+        {
+          "p_field": 74270,
+          "q_field": 88888,
+          "w_field": 99970,
+          "b0": 99970,
+          "b1": 58506,
+          "spectral": 131745517382642246174,
+          "color_bits": 285939776801571185890
+        },
+        {
+          "p_field": 53531,
+          "q_field": 5858,
+          "w_field": 90732,
+          "b0": 90732,
+          "b1": 64428,
+          "spectral": 145080517160771834139,
+          "color_bits": 108296294911637096424
+        },
+        {
+          "p_field": 31507,
+          "q_field": 31630,
+          "w_field": 46248,
+          "b0": 46248,
+          "b1": 9202,
+          "spectral": 20721856424267512595,
+          "color_bits": 74834499550431228127
+        },
+        {
+          "p_field": 66027,
+          "q_field": 84002,
+          "w_field": 5048,
+          "b0": 5048,
+          "b1": 27482,
+          "spectral": 61884049214688002539,
+          "color_bits": 113595750273150425776
+        },
+        {
+          "p_field": 126341,
+          "q_field": 79003,
+          "w_field": 8439,
+          "b0": 8439,
+          "b1": 125101,
+          "spectral": 281702553483109461381,
+          "color_bits": 71399112508269293426
+        },
+        {
+          "p_field": 40135,
+          "q_field": 100818,
+          "w_field": 67220,
+          "b0": 67220,
+          "b1": 10193,
+          "spectral": 22953750344914738375,
+          "color_bits": 8450840470770739551
+        },
+        {
+          "p_field": 38145,
+          "q_field": 76048,
+          "w_field": 76591,
+          "b0": 76591,
+          "b1": 61149,
+          "spectral": 137696622640367703297,
+          "color_bits": 192065926547014566552
+        },
+        {
+          "p_field": 39159,
+          "q_field": 46653,
+          "w_field": 43534,
+          "b0": 43534,
+          "b1": 48484,
+          "spectral": 109177010081255561463,
+          "color_bits": 178115234038625651863
+        },
+        {
+          "p_field": 91616,
+          "q_field": 82330,
+          "w_field": 54379,
+          "b0": 54379,
+          "b1": 102821,
+          "spectral": 231533242877828490720,
+          "color_bits": 156106184025839551388
+        },
+        {
+          "p_field": 81109,
+          "q_field": 69202,
+          "w_field": 52429,
+          "b0": 52429,
+          "b1": 110319,
+          "spectral": 248417204378374847701,
+          "color_bits": 87793271155086616521
+        },
+        {
+          "p_field": 18304,
+          "q_field": 120640,
+          "w_field": 58327,
+          "b0": 58327,
+          "b1": 528,
+          "spectral": 1189952367668250496,
+          "color_bits": 270232786160803882755
+        },
+        {
+          "p_field": 19671,
+          "q_field": 38666,
+          "w_field": 102530,
+          "b0": 102530,
+          "b1": 55487,
+          "spectral": 124947377719008840919,
+          "color_bits": 101548224434876521985
+        },
+        {
+          "p_field": 20827,
+          "q_field": 68522,
+          "w_field": 60466,
+          "b0": 60466,
+          "b1": 117791,
+          "spectral": 265242790660750463323,
+          "color_bits": 159748895582169626004
+        },
+        {
+          "p_field": 16992,
+          "q_field": 109784,
+          "w_field": 28855,
+          "b0": 28855,
+          "b1": 20957,
+          "spectral": 47191464434916672096,
+          "color_bits": 40043793322869883412
+        },
+        {
+          "p_field": 25154,
+          "q_field": 92923,
+          "w_field": 2251,
+          "b0": 2251,
+          "b1": 126109,
+          "spectral": 283972261388098101826,
+          "color_bits": 70307225030722710508
+        },
+        {
+          "p_field": 41579,
+          "q_field": 100154,
+          "w_field": 79461,
+          "b0": 79461,
+          "b1": 76813,
+          "spectral": 172968864231317611115,
+          "color_bits": 251949557331073459295
+        },
+        {
+          "p_field": 50122,
+          "q_field": 36117,
+          "w_field": 72105,
+          "b0": 72105,
+          "b1": 37319,
+          "spectral": 84036156006121259978,
+          "color_bits": 183436724251215280293
+        },
+        {
+          "p_field": 31282,
+          "q_field": 17430,
+          "w_field": 32010,
+          "b0": 32010,
+          "b1": 85992,
+          "spectral": 193637319508319042098,
+          "color_bits": 236843402200180400531
+        },
+        {
+          "p_field": 37721,
+          "q_field": 99415,
+          "w_field": 8090,
+          "b0": 8090,
+          "b1": 21148,
+          "spectral": 47621201457987883865,
+          "color_bits": 34093561153409764723
+        },
+        {
+          "p_field": 77416,
+          "q_field": 90607,
+          "w_field": 60233,
+          "b0": 60233,
+          "b1": 55682,
+          "spectral": 125385752032558657128,
+          "color_bits": 240551356060510226766
+        }
+      ],
+      "T_sequence_verified": false,
+      "new_order_claimed": false
+    },
+    "verified_endpoint": null,
+    "search_complete": false,
+    "new_order_claimed": false
+  },
+  "T919_conditions": {
+    "seed": 2026112702,
+    "budget_seconds": 120,
+    "degree": 17,
+    "m": 27,
+    "mu": 207,
+    "concurrent_work": "Larger dense controls and suite validation shared the machine; no isolated speed comparison claimed."
+  },
+  "next_run_policy": [
+    "Skip chart ids with a completed empty certificate.",
+    "Retain weaker alternatives under their own chart ids.",
+    "Benchmark the actual kernel before allocating an exhaustive run.",
+    "Use source-status checks and consistent endpoint ledgers.",
+    "Keep bounded failures incomplete."
+  ],
+  "new_source_found": false,
+  "new_matrix_order_claimed": false,
+  "unrestricted_nonexistence_claimed": false
+}

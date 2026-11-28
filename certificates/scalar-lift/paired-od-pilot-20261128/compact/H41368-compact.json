@@ -1,0 +1,94 @@
+{
+  "schema": "paired-OD-Paley-compact-certificate-v1",
+  "order": 41368,
+  "paired_input_order": 10340,
+  "input_width": 517,
+  "field_recipe": {
+    "q": 1033,
+    "width": 517,
+    "quadratic_field_nonsquare": 5,
+    "primitive_generator": [
+      4,
+      1
+    ],
+    "primitive_order": 1067088,
+    "prime_factors": [
+      2,
+      3,
+      11,
+      43,
+      47
+    ],
+    "denominator": [
+      0,
+      61
+    ]
+  },
+  "WT_rows_int8_sha256": "c470da0398e3e23d0876ea556ed93a2a25bbcf4990b552de8217d88bcbbd7e86",
+  "independent_literal_WT_match": true,
+  "paired_input_verification": {
+    "order": 10340,
+    "WT": {
+      "width": 517,
+      "alphabet": [
+        -1,
+        1
+      ],
+      "summed_cyclic_Gram_coefficients_checked": 517,
+      "pairwise_amicability_coefficients_checked": 3102,
+      "all_exact_integer_identities_verified": true
+    },
+    "formal_OD_coefficient_Gram_verified": true,
+    "all_block_circulant_Gram_coefficients_checked": 206800,
+    "full_input_Gram_verified_by_complete_cyclic_reduction": true,
+    "outer_paired_blocks_checked": 100,
+    "all_lifted_blocks_product_minus_one": true,
+    "lifted_paired_blocks": 26728900
+  },
+  "transfer_verification": {
+    "q": 5171,
+    "conference_order": 5172,
+    "prime_checked": true,
+    "transfer_block_algebra": {
+      "noncommutative_V_Gram_blocks_checked": 4,
+      "paired_Fprime_tile_cases_checked": 8,
+      "core_Gram_coefficient_residuals_zero": true,
+      "Qstar_principal_submatrix_coefficient_identity_verified": true
+    },
+    "all_Paley_cyclic_Gram_coefficients_checked": 5171,
+    "all_Qstar_half_row_sums_checked": 5170,
+    "border_and_sector_identities_exact": true,
+    "input_Gram_precondition": "PairedOD.verify() or an independent full Gram verification of LiteralPaired is required; this transfer verifier does not verify arbitrary literal input Gram.",
+    "transfer_Gram_identity": "8q I follows from input FF^T=2(q-1)I, complete Paley cyclic Gram identity, Qstar principal-submatrix identity, D^2=2I, Fprime=-(DFD)^T/2, and the checked border/sector identities.",
+    "dense_final_Gram_replayed": false
+  },
+  "determinant_sign_nonrankone_witness": {
+    "row_pair_indices": [
+      0,
+      1034
+    ],
+    "column_pair_indices": [
+      0,
+      1034
+    ],
+    "determinant_half_signs": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        -1
+      ]
+    ]
+  },
+  "entry_replay_count": 10289,
+  "entry_replay_sha256": "736485553f33f93efe79f1ba6361747937c7212580ef864d710df1e19ac3895e",
+  "compact_payload": "H41368-compact.npz",
+  "final_dense_entries_allocated": false,
+  "final_dense_Gram_replayed": false,
+  "novelty_status": "Prior published real-Hadamard existence claim: Thomas Pender, Balanced Group Matrices: Theory and Applications (2020 university-hosted work), printed p79, explicitly lists5171(3). Individual old recipe parameters not yet recovered; retired from novelty queue.",
+  "seconds": 1.954771832912229,
+  "compact_payload_sha256": "ffe006a7e16b0bd9ccd28d7070a6ff3740cab5ffbdb796e2c7aad982f4956e39",
+  "original_novelty_status": "unassessed; not a new-order claim"
+}

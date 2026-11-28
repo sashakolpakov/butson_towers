@@ -1,0 +1,11 @@
+{
+  "phase": "finished",
+  "complete_classical_controls": [
+    54968,
+    88568,
+    91928
+  ],
+  "cpu_seconds": 16.829769,
+  "cpu_cap": 30,
+  "inequivalence_claimed": false
+}

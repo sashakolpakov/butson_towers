@@ -1,10 +1,27 @@
 # Symmetry-first production in three order ranges
 
-All search campaigns are **paused for strategy review** as of 27 November
-2026. The ten most recent workers produced no verified source before they
+The [subsequent lower-order audit](https://github.com/sashakolpakov/butson_towers/blob/main/docs/LOWER_ORDER_SEARCH_PIVOT.md) updates
+knownness to Explorer version 63, retires 9260 as a novelty target, and tests
+different bordered/paired constructions at 2876 and 5752. Its finite models
+were empty; their scopes do not exclude the Hadamard orders. The historical
+selection tables below remain dated records.
+
+The [continuing T-source campaign](https://sashakolpakov.github.io/butson_towers/campaigns.html) is now active
+and continues after discoveries. A separate
+[conditional T919 one-head pilot](https://github.com/sashakolpakov/butson_towers/blob/main/docs/ONEHEAD_T919_PILOT.md)
+targets an omitted coordinate-count range. The
+[source-search analysis](https://github.com/sashakolpakov/butson_towers/blob/main/docs/SOURCE_SEARCH_FAILURE_ANALYSIS.md)
+records the remaining coverage gaps and exact controls. Earlier search
+campaigns remain paused.
+The reviewed
+[version-two selector and bounded W919/T919 pilots](https://sashakolpakov.github.io/butson_towers/preflight.html)
+are implemented. They retain weaker charts, use one endpoint ledger and
+check an exact residual symmetry quotient. The pilots found no new source.
+The ten preceding workers produced no verified source before they
 were stopped. Their complete inputs, seeds, checkpoints and frozen engines
-are preserved in a losslessly verified private archive. The current approach
-took too long; these cases remain available for another attempt.
+are preserved in a losslessly verified private archive. Their direct
+per-pattern approach took too long; these cases remain available for another
+attempt with improved reductions or generation.
 
 ## What made the completed constructions productive
 
@@ -16,10 +33,12 @@ The exact modular filters and final integer test completed the source.
 These are search times after the engine and reduction had been developed;
 they are not a timer for the whole research project.
 
-All 34 new real Hadamard orders in the paper reuse that one T631 input.
+The original 34 new real Hadamard orders reuse that one T631 input.
+The current paired-design extension adds twelve new orders by a separate
+order-20 coefficient-design route.
 The later productivity came from combining it with more complete scalar
 sources, including explicit recurrences, rather than finding a fresh
-T-input for each order. The next campaign should therefore rank a missing
+T-input for each order. A source campaign should therefore rank a missing
 ingredient by both its reduced search space and the number of gaps it
 would fill with already verified partners.
 
@@ -32,6 +51,11 @@ the unfiltered space has $4^r=2^{2r}$ coordinate patterns, even though the
 signs are then forced. Thus the length-463 chart with $r=21$ starts with
 $2^{42}$ patterns before further filtering. Eliminating its signs did not
 supply the finite-field parameterization used for T631.
+
+The active selector retains every admissible chart within its stated bounds.
+It does not discard weaker charts after finding a larger multiplier. A
+literal length-31 regression exhausts both strongest charts with no source,
+while verifying a source in the weaker multiplier-order-two chart.
 
 For every proposed source, record the multiplier and its coordinate action,
 the number of orbits, the number of binary parameters after every exact
@@ -48,13 +72,13 @@ construction records and removes positive constructions before considering
 a search. Its compact snapshot retains hashes rather than a long generated
 list of larger candidates.
 
-| Range | Source-listed gaps | Additional orders surviving the current positive construction gates |
+| Range | Source-listed gaps | Additional orders surviving the audited positive construction gates |
 |---|---:|---:|
 | Below 10,000 | 81 | 0 |
 | 10,000 through 50,000 | 37 | 4,102 |
 | Above 50,000 through 100,000 | 0 | 5,981 |
 
-The 81 entries come from the current Hadamard Matrix Explorer table. The
+The 81 entries come from the retained Hadamard Matrix Explorer snapshot. The
 37 further entries come from the author-maintained frontier through
 11,996. The other survivors need individual literature checks; surviving
 this finite set of construction gates alone does not establish unknown
@@ -76,7 +100,18 @@ gaps 2676, 4460, 5892, 9260 and 11596. This is a bounded selection rule;
 the other frontier entries remain available to other source classes or
 better symmetry reductions.
 
-Replay the compact inventories without starting a search:
+Replay the active selection without starting a search:
+
+```sh
+python -m experiments.scalar_lift.echelon_preflight --check
+```
+
+This version retains 117 charts for 85 sources and deduplicates 468 candidate
+orders. Most of these orders remain unassessed by individual literature
+checks. The 1,627-order endpoint ledger also records reachable known orders.
+Both source types use the same positive construction gates and H2 descendants.
+
+The earlier compact inventories remain unchanged historical replays:
 
 ```sh
 python -m experiments.scalar_lift.echelon_frontier --check
@@ -93,17 +128,23 @@ The current complete T-inputs supply the endpoint factors.
 
 | Proposed Williamson source | $m$ | Nonzero orbits $r$ | Unfiltered coordinate bits $2r$ | Conditional endpoints |
 |---|---:|---:|---:|---|
-| $p=463$, identity action | 22 | 21 | 42 | 9260; also 16668 and 20372 |
-| $p=919$ | 54 | 17 | 34 | 25732 and 40436 |
+| $p=463$, identity action | 22 | 21 | 42 | 9260, 18520, 20372 and 40744 |
+| $p=919$ | 54 | 17 | 34 | 25732, 40436, 51464 and 80872 |
 | $p=1801$ | 72 | 25 | 50 | 36020, 50428, 64836, 79244 and 93652 |
 | $p=1951$ | 78 | 25 | 50 | 23412 and 54628 |
 | $p=2269$ | 84 | 27 | 54 | 45380, 63532 and 99836 |
 
-Only 9260 in this table belongs to the current below-10,000 frontier; the
-higher entries currently carry the larger-pool evidence class. No source
+Only 9260 in this table belongs to the audited below-10,000 frontier; the
+higher entries carry the larger-pool evidence class. No source
 or endpoint in this table has been constructed by this audit. In particular,
 the smaller raw coordinate count at 919 is a reason to examine its exact
 algebraic reduction, not a runtime prediction or an existence proof.
+
+The former p463 outputs 16668 and 33336 are removed by the common positive
+gates: Turyn supplies Williamson width 1389 because 2777 is prime, and the
+known T3 and T6 partners give these orders. The full ledger includes all
+power-of-two descendants through the stated bound, including those omitted
+from the remaining illustrative rows above.
 
 The parallel T-input audit retains the successful fixed-coordinate and
 three-cycle actions. For example, T919 with multiplier order 27 has
@@ -119,9 +160,10 @@ the algebraic reduction.
 Before restarting, complete the source-status check, prove or replay the
 chosen symmetry and parity reductions, and list every compatible endpoint
 through 100,000. Prioritize sources with a small actual parameter space
-and several remaining endpoints. When a source is found, replay its full
-integer norm, then construct and check every listed endpoint from that
-source before allocating another long search.
+and several remaining endpoints. When a source is found, durably queue its literal description and independent
+integer verification, then construct and check every listed endpoint from
+that source. The continuing supervisor allocates further source searches
+while its serial verifier handles that queue; discoveries do not end generation.
 
 ## Exact endpoint obligations and current stopping point
 
@@ -138,5 +180,7 @@ source, action, metric, frame factor and actual entry alphabet.
 The mathematical engines, positive controls, certificates and manuscript
 remain available. Generated unsuccessful-run artifacts have been removed
 from the active tree, with complete retry states privately archived.
-There are no active workers and no automatic restart queue. No new matrix,
-family or manuscript claim results from this strategy audit.
+At the original strategy audit there were no active workers or restart queue.
+The subsequent continuing campaign has its own frozen profiles and live
+ledger. No new matrix, family or manuscript claim follows from the strategy
+audit alone.

@@ -1,0 +1,80 @@
+{
+  "schema": "explicit-classical-Turyn-WT-Seberry-Yamada-control-v1",
+  "order": 54968,
+  "Paley_q": 6871,
+  "classical_Turyn_parameter": 6869,
+  "field_recipe": {
+    "q": 6869,
+    "width": 3435,
+    "quadratic_field_nonsquare": 2,
+    "primitive_generator": [
+      2,
+      1
+    ],
+    "primitive_order": 47183160,
+    "prime_factors": [
+      2,
+      3,
+      5,
+      17,
+      101,
+      229
+    ],
+    "denominator": [
+      0,
+      6868
+    ]
+  },
+  "WT_width": 3435,
+  "WT_rows_int8_sha256": "e1ea570b5cc93d59c3ddf098944c997cf156e013d1473a100ca022466211f4f0",
+  "paired_input_verification": {
+    "order": 13740,
+    "WT": {
+      "width": 3435,
+      "alphabet": [
+        -1,
+        1
+      ],
+      "summed_cyclic_Gram_coefficients_checked": 3435,
+      "pairwise_amicability_coefficients_checked": 20610,
+      "all_exact_integer_identities_verified": true
+    },
+    "formal_OD_coefficient_Gram_verified": true,
+    "all_block_circulant_Gram_coefficients_checked": 54960,
+    "full_input_Gram_verified_by_complete_cyclic_reduction": true,
+    "outer_paired_blocks_checked": 4,
+    "all_lifted_blocks_product_minus_one": true,
+    "lifted_paired_blocks": 47196900
+  },
+  "transfer_verification": {
+    "q": 6871,
+    "conference_order": 6872,
+    "prime_checked": true,
+    "transfer_block_algebra": {
+      "noncommutative_V_Gram_blocks_checked": 4,
+      "paired_Fprime_tile_cases_checked": 8,
+      "core_Gram_coefficient_residuals_zero": true,
+      "Qstar_principal_submatrix_coefficient_identity_verified": true
+    },
+    "all_Paley_cyclic_Gram_coefficients_checked": 6871,
+    "all_Qstar_half_row_sums_checked": 6870,
+    "border_and_sector_identities_exact": true,
+    "input_Gram_precondition": "PairedOD.verify() or an independent full Gram verification of LiteralPaired is required; this transfer verifier does not verify arbitrary literal input Gram.",
+    "transfer_Gram_identity": "8q I follows from input FF^T=2(q-1)I, complete Paley cyclic Gram identity, Qstar principal-submatrix identity, D^2=2I, Fprime=-(DFD)^T/2, and the checked border/sector identities.",
+    "dense_final_Gram_replayed": false
+  },
+  "source_url": "https://arxiv.org/html/2610.27175v2#S4.T4",
+  "recipe_scope": "Universal4-coefficient quaterniondesign+classicalTurynWT((q-1)/2), a quaternary-input case ofthe olderSeberry-Yamada/Miyamoto transfer.",
+  "compact_payload": "H54968-classical.npz",
+  "compact_payload_sha256": "f48aead2b9bf0b62988b7b743c0d3e3f0f28ac4d46d85e09276b4e3bce711b1b",
+  "literal_normalized_difference_witness": {
+    "row": 53471,
+    "column": 42200,
+    "classical_normalized_entry": -1,
+    "new_paired20_normalized_entry": 1
+  },
+  "Hadamard_monomial_inequivalence_claimed": false,
+  "matrix_identity_claimed": false,
+  "dense_final_Gram_replayed": false,
+  "cpu_seconds": 2.86097
+}

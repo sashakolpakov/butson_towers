@@ -494,7 +494,9 @@ def main():
     parser.add_argument('--seed',type=int,default=1)
     parser.add_argument('--heads',help='nonorigin head counts, or all; default5,7,9 for631')
     parser.add_argument('--parity-map',type=Path,help='validated small-field determinant/color map JSON')
-    parser.add_argument('--headless',action='store_true',help='conditionally enumerate zero-head axes, with first tail positive')
+    conditional = parser.add_mutually_exclusive_group()
+    conditional.add_argument('--headless',action='store_true',help='conditionally enumerate zero-head axes, with first tail positive')
+    conditional.add_argument('--onehead',action='store_true',help='conditionally enumerate exactly one negative nonorigin head orbit')
     parser.add_argument('--self-test',action='store_true')
     parser.add_argument('--lift-pool',type=Path,help='JSON finite axis pool with p,m,patterns and DC metadata')
     args = parser.parse_args()
@@ -528,7 +530,7 @@ def main():
     write_parity_map(columns,config)
     result = args.workdir/f'seed-{args.seed}.json'
     require(not result.exists(),"result already exists; choose a new seed or workdir")
-    mode = 'headless' if args.headless else 'search'
+    mode = 'onehead' if args.onehead else ('headless' if args.headless else 'search')
     command = [str(binary),mode,str(table),str(columns),str(result),str(args.seconds),str(args.seed)]
     heads = args.heads or ('5,7,9' if data['p'] == 631 else 'all')
     if args.headless:
@@ -536,16 +538,22 @@ def main():
                 and not config['fixed_first_head_negative'],"headless mode requires zero head net and positive tails")
         require(args.heads in (None,'all','0'),"headless mode fixes the head count to zero")
         command.append('search')
+    elif args.onehead:
+        require(config['head_net'] == -1 and config['tail_net']>0
+                and config['fixed_first_head_negative'],"onehead mode requires head net -1, positive tails and negative first head")
+        require(args.heads in (None,'all','1'),"onehead mode fixes the head count to one")
+        command.append('search')
     elif heads != 'all':
         command.extend(['0',heads])
     subprocess.run(command,check=True)
     found = json.loads(result.read_text())
     report = dict(parity_map_validation=audit,search_result=str(result),
                   source_capture_phase='before_native_build_and_search',**source_hashes)
-    if args.headless:
+    if args.headless or args.onehead:
         report['axis_generator'] = 'all admissible w for each uniformly sampled nonzero SL2 first row'
         report['axis_sampling_scope'] = 'uniform visit intensity; emitted axes are not independent draws'
-        report['gauge'] = 'bprime(x)=C^k*b(r*x), positive b(r) chosen; origin and positive tail DC unchanged'
+        report['gauge'] = ('unique negative head scaled to orbit1; origin and tail DC unchanged' if args.onehead else
+                           'bprime(x)=C^k*b(r*x), positive b(r) chosen; origin and positive tail DC unchanged')
     if 'states' in found:
         report['endpoint'] = verify_endpoint(found['states'],data,args.workdir/f'seed-{args.seed}-verified')
     else:

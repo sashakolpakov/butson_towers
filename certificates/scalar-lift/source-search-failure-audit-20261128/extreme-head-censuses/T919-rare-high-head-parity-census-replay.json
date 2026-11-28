@@ -1,0 +1,46 @@
+{
+  "p": 919,
+  "m": 27,
+  "mu": 207,
+  "nonzero_orbits": 34,
+  "head_net": -1,
+  "tail_net": 1,
+  "scope": "Complete sign-independent parity census of the listed head strata in this C3 multiplier chart, using origin and first nonzero orbit on head axis0. No integer sign search is needed for empty parity strata. No exclusion of other head strata or multiplier charts.",
+  "gauge_completeness": "H is positive and signed head net is -1, so a negative head exists; multiplication of residues sends such a head to the orbit of 1, preserving the subgroup and C3 action. Parity is independent of the negative sign.",
+  "map_validation": {
+    "color_map_rank": 68,
+    "determinant_map_rank": 17,
+    "full_quadratic_coefficients_checked": 2347,
+    "exact_identity": "Cabs mod2=L(p*b1+q*b0+1), L invertible"
+  },
+  "inverse_basis_vectors_checked_both_directions": 68,
+  "literal_unsigned_representative_shift_controls": 16,
+  "counts": [
+    {
+      "head_count": 33,
+      "tail_count": 1,
+      "axis_words_exhausted": 99,
+      "expected_axis_words": 99,
+      "parity_survivors": 0
+    },
+    {
+      "head_count": 31,
+      "tail_count": 3,
+      "axis_words_exhausted": 147312,
+      "expected_axis_words": 147312,
+      "parity_survivors": 0
+    }
+  ],
+  "survivors": [],
+  "inputs_sha256": {
+    "script": "563eb34bad773340e07072e1638a7d381bb11d342801d5c61d26307fe31cec77",
+    "config": "b5c5e44c55331f1194194a23a00350dc716bc9cde4465b3403b257a8fb5f1fb6",
+    "parity_and_chart_module": "486cdef73d1e10ae81644d6a0d21e1a85257f8d5c93e79a6ff812dbfdcdacc79"
+  },
+  "input_paths": {
+    "script": "/private/tmp/audit_rare_head_coverage.py",
+    "config": "/Users/sasha/butson_towers/certificates/scalar-lift/hadamard-frame-p919.json",
+    "parity_and_chart_module": "/Users/sasha/butson_towers/experiments/scalar_lift/hadamard_frame_search.py"
+  },
+  "seconds": 0.8476577081019059
+}

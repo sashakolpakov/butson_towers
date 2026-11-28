@@ -1,0 +1,1664 @@
+{
+  "schema": "lower-order2876-exact-structured-search-results-v1",
+  "target_order": 2876,
+  "source_group": "C6 x C7 x C17",
+  "border_width": 20,
+  "source_core_order": 2856,
+  "quotient": "C6",
+  "N": "C7 x C17",
+  "N_multiplier": "C3 generatedby2mod7 x C8 generatedby2mod17",
+  "baseline_extra_symmetry": "Each block invariant under quotient inversion q->-q",
+  "baseline_complete_coarse_classes": 2,
+  "results": {
+    "baseline_profile0": "empty complete finite match",
+    "baseline_profile1": "empty complete D PSD pool",
+    "D_only_release_profile0": "empty complete finite match",
+    "D_only_release_profile1": "D PSD impossible",
+    "CD_release_profile0": "empty complete odd-cancelled finite match",
+    "CD_release_profile1": "D Qfrequency0 PSD impossible without reflection"
+  },
+  "spectrum_coordinates": {
+    "order_per_Q_frequency": [
+      "E(C7zero,C17QR)",
+      "F(C7zero,C17QR)",
+      "E(C7nonzero,C17zero)",
+      "E(C7nonzero,C17QR)",
+      "F(C7nonzero,C17QR)"
+    ],
+    "Q_frequencies": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "scale": "16*PSD=E+F*sqrt17",
+    "target_20_vector": [
+      46016,
+      0,
+      46016,
+      46016,
+      0,
+      46016,
+      0,
+      46016,
+      46016,
+      0,
+      46016,
+      0,
+      46016,
+      46016,
+      0,
+      46016,
+      0,
+      46016,
+      46016,
+      0
+    ],
+    "expanded_average_scope": "Q-reflection averaged spectra. Together with cancelled odd parts, exact20matching determines full source spectra.",
+    "actual_stored_odd_order": "Qshifts1,2, eachC17class0,QR,NQR; PAF(C7NQR)-PAF(C7QR). Originalgeneratortext had opposite-label sign; data and all pairing use this common convention."
+  },
+  "binary_records": {
+    "baseline": "88rawbytes:u64word+20i32; Qorbitplanes0,+/-1,+/-2,3 at9bitoffsets",
+    "expanded_CD": "100rawbytes:u64word+20i32+6i16; sixactualQfibres0..5 at9bitoffsets",
+    "endian": "little",
+    "N_bit_index": "3*C7class+C17class; classorder0,QR,NQR",
+    "padding": "none; C++structpaddingnotserialized"
+  },
+  "scope": {
+    "baseline_complete": "The two coarse classes cover the stated baseline blockwise quotient-inversion/N-multiplier cell, up to stated gauges.",
+    "weaker_cases": "Expanded D and CD results retain fixed symmetric coarse profiles and specific choices of released blocks. They do not classify all weaker models, nonsymmetric coarse tables, or other assignments of released profiles.",
+    "profile1_stronger": "The fixed D coarse profile[7,9,9,9,9,9] is impossible under N symmetry even without quotient-reflection assumptions on any block.",
+    "no_global_nonexistence_claim": true,
+    "new_matrix_order_claimed": false,
+    "new_source_claimed": false,
+    "new_Lean_theorem_claimed": false
+  },
+  "evidence_records": {
+    "coarse_classes": {
+      "schema": "q6-2876-complete-coarse-profile-orbits-v1",
+      "source_cell": {
+        "G": "C6 x C7 x C17",
+        "N": "C7 x C17",
+        "multiplier_group": "independent quotient inversion, order3 onC7,order8 onC17"
+      },
+      "B": [
+        -11,
+        -9,
+        -7,
+        -5,
+        -1,
+        1,
+        5,
+        7,
+        9,
+        11
+      ],
+      "N_orbit_weights": [
+        1,
+        8,
+        8,
+        3,
+        24,
+        24,
+        3,
+        24,
+        24
+      ],
+      "coset_sign_assignment_counts": {
+        "119": 1,
+        "117": 1,
+        "103": 2,
+        "101": 2,
+        "87": 1,
+        "85": 1,
+        "113": 2,
+        "111": 2,
+        "97": 4,
+        "95": 4,
+        "81": 2,
+        "79": 2,
+        "71": 4,
+        "69": 4,
+        "55": 8,
+        "53": 8,
+        "39": 4,
+        "37": 4,
+        "65": 8,
+        "63": 8,
+        "49": 16,
+        "47": 16,
+        "33": 8,
+        "31": 8,
+        "23": 6,
+        "21": 6,
+        "7": 12,
+        "5": 12,
+        "-9": 6,
+        "-11": 6,
+        "17": 12,
+        "15": 12,
+        "1": 24,
+        "-1": 24,
+        "-15": 12,
+        "-17": 12,
+        "107": 1,
+        "105": 1,
+        "91": 2,
+        "89": 2,
+        "75": 1,
+        "73": 1,
+        "59": 4,
+        "57": 4,
+        "43": 8,
+        "41": 8,
+        "27": 4,
+        "25": 4,
+        "11": 6,
+        "9": 6,
+        "-5": 12,
+        "-7": 12,
+        "-21": 6,
+        "-23": 6,
+        "-25": 4,
+        "-27": 4,
+        "-41": 8,
+        "-43": 8,
+        "-57": 4,
+        "-59": 4,
+        "-31": 8,
+        "-33": 8,
+        "-47": 16,
+        "-49": 16,
+        "-63": 8,
+        "-65": 8,
+        "-37": 4,
+        "-39": 4,
+        "-53": 8,
+        "-55": 8,
+        "-69": 4,
+        "-71": 4,
+        "-73": 1,
+        "-75": 1,
+        "-89": 2,
+        "-91": 2,
+        "-105": 1,
+        "-107": 1,
+        "-79": 2,
+        "-81": 2,
+        "-95": 4,
+        "-97": 4,
+        "-111": 2,
+        "-113": 2,
+        "-85": 1,
+        "-87": 1,
+        "-101": 2,
+        "-103": 2,
+        "-117": 1,
+        "-119": 1
+      },
+      "canonical_single_block_coset_profiles": 30,
+      "canonical_four_block_profile_count": 2,
+      "profiles": [
+        {
+          "coset_profiles": [
+            [
+              1,
+              -1,
+              1,
+              1,
+              1,
+              -1
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              5,
+              5,
+              5,
+              5,
+              5,
+              5
+            ],
+            [
+              5,
+              7,
+              9,
+              7,
+              9,
+              7
+            ]
+          ],
+          "Q_orbit_profiles": [
+            [
+              1,
+              -1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              5,
+              5,
+              5,
+              5
+            ],
+            [
+              5,
+              7,
+              9,
+              7
+            ]
+          ],
+          "spectra": [
+            [
+              4,
+              4,
+              4,
+              16
+            ],
+            [
+              36,
+              0,
+              0,
+              0
+            ],
+            [
+              900,
+              0,
+              0,
+              0
+            ],
+            [
+              1936,
+              16,
+              16,
+              4
+            ]
+          ],
+          "unfiltered_block_pool_sizes": [
+            331776,
+            331776,
+            20736,
+            10368
+          ],
+          "pair_splits": [
+            {
+              "pairs": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  2,
+                  3
+                ]
+              ],
+              "unfiltered_pair_caps": [
+                110075314176,
+                214990848
+              ]
+            },
+            {
+              "pairs": [
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  3
+                ]
+              ],
+              "unfiltered_pair_caps": [
+                6879707136,
+                3439853568
+              ]
+            },
+            {
+              "pairs": [
+                [
+                  0,
+                  3
+                ],
+                [
+                  1,
+                  2
+                ]
+              ],
+              "unfiltered_pair_caps": [
+                3439853568,
+                6879707136
+              ]
+            }
+          ],
+          "profile_id": 0,
+          "matches_initial_pilot": true
+        },
+        {
+          "coset_profiles": [
+            [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              5,
+              1,
+              1
+            ],
+            [
+              7,
+              9,
+              9,
+              9,
+              9,
+              9
+            ]
+          ],
+          "Q_orbit_profiles": [
+            [
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              5
+            ],
+            [
+              7,
+              9,
+              9,
+              9
+            ]
+          ],
+          "spectra": [
+            [
+              36,
+              0,
+              0,
+              0
+            ],
+            [
+              36,
+              0,
+              0,
+              0
+            ],
+            [
+              100,
+              16,
+              16,
+              16
+            ],
+            [
+              2704,
+              4,
+              4,
+              4
+            ]
+          ],
+          "unfiltered_block_pool_sizes": [
+            331776,
+            331776,
+            165888,
+            2592
+          ],
+          "pair_splits": [
+            {
+              "pairs": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  2,
+                  3
+                ]
+              ],
+              "unfiltered_pair_caps": [
+                110075314176,
+                429981696
+              ]
+            },
+            {
+              "pairs": [
+                [
+                  0,
+                  2
+                ],
+                [
+                  1,
+                  3
+                ]
+              ],
+              "unfiltered_pair_caps": [
+                55037657088,
+                859963392
+              ]
+            },
+            {
+              "pairs": [
+                [
+                  0,
+                  3
+                ],
+                [
+                  1,
+                  2
+                ]
+              ],
+              "unfiltered_pair_caps": [
+                859963392,
+                55037657088
+              ]
+            }
+          ],
+          "profile_id": 1,
+          "matches_initial_pilot": false
+        }
+      ],
+      "equivalence_scope": "IndependentblocknegationandQshift3;fourblockpermutations. No otherquotienttranslation orHadamardequivalence.",
+      "scope": "Complete quotient-only necessary profiles for the specified cell; no lifted core, no matrix existence or nonexistence.",
+      "script_sha256": "a4f9a44aae483d4bc6697e84a23319490a43080977150f4802fa9536893976ec"
+    },
+    "baseline_profile0_preflight": {
+      "schema": "q6-2876-exact-spectrum-preflight-v1",
+      "N_orbit_weights": [
+        1,
+        8,
+        8,
+        3,
+        24,
+        24,
+        3,
+        24,
+        24
+      ],
+      "Q_orbit_order": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "word_encoding": "four 9-bit fibre words at shifts0,9,18,27; Nindex=3*C7class+C17class; each class0,QR,NQR",
+      "record_bytes": 88,
+      "coordinate_count": 20,
+      "profiles": [
+        {
+          "Q_coset_orbit_sums": [
+            1,
+            -1,
+            1,
+            1
+          ],
+          "considered": 331776,
+          "single_block_PSD_passed": 26984,
+          "seconds": 0.0135019
+        },
+        {
+          "Q_coset_orbit_sums": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "considered": 331776,
+          "single_block_PSD_passed": 22824,
+          "seconds": 0.0121695
+        },
+        {
+          "Q_coset_orbit_sums": [
+            5,
+            5,
+            5,
+            5
+          ],
+          "considered": 20736,
+          "single_block_PSD_passed": 780,
+          "seconds": 0.000495708
+        },
+        {
+          "Q_coset_orbit_sums": [
+            5,
+            7,
+            9,
+            7
+          ],
+          "considered": 10368,
+          "single_block_PSD_passed": 368,
+          "seconds": 0.000350791
+        }
+      ],
+      "C_D_raw_pair_cap": 287040,
+      "C_D_pairs_scanned": 287040,
+      "C_D_pairs_PSD_passed": 56552,
+      "C_D_pair_scan_complete": true,
+      "seconds": 0.0371145,
+      "scope": "Exact integer spectral necessary filters only; no four-block match or lifted core claimed. Pair prefixes are lexicographic, not probability samples."
+    },
+    "baseline_profile1_preflight": {
+      "schema": "q6-2876-exact-spectrum-preflight-v1",
+      "N_orbit_weights": [
+        1,
+        8,
+        8,
+        3,
+        24,
+        24,
+        3,
+        24,
+        24
+      ],
+      "Q_orbit_order": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "word_encoding": "four 9-bit fibre words at shifts0,9,18,27; Nindex=3*C7class+C17class; each class0,QR,NQR",
+      "record_bytes": 88,
+      "coordinate_count": 20,
+      "profiles": [
+        {
+          "Q_coset_orbit_sums": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "considered": 331776,
+          "single_block_PSD_passed": 22824,
+          "seconds": 0.010389
+        },
+        {
+          "Q_coset_orbit_sums": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "considered": 331776,
+          "single_block_PSD_passed": 22824,
+          "seconds": 0.0109016
+        },
+        {
+          "Q_coset_orbit_sums": [
+            1,
+            1,
+            1,
+            5
+          ],
+          "considered": 165888,
+          "single_block_PSD_passed": 10620,
+          "seconds": 0.00694446
+        },
+        {
+          "Q_coset_orbit_sums": [
+            7,
+            9,
+            9,
+            9
+          ],
+          "considered": 2592,
+          "single_block_PSD_passed": 0,
+          "seconds": 3.475e-05
+        }
+      ],
+      "C_D_raw_pair_cap": 0,
+      "C_D_pairs_scanned": 0,
+      "C_D_pairs_PSD_passed": 0,
+      "C_D_pair_scan_complete": true,
+      "seconds": 0.0408491,
+      "scope": "Exact integer spectral necessary filters only; no four-block match or lifted core claimed. Pair prefixes are lexicographic, not probability samples."
+    },
+    "baseline_profile0_matching": {
+      "schema": "q6-2876-exact-mitm-v1",
+      "phase": "exhausted",
+      "first_cursor": 0,
+      "next_cursor": 615882816,
+      "total_A_B_pairs": 615882816,
+      "C_D_pairs_scanned": 287040,
+      "C_D_pairs_hashed": 56552,
+      "hash_coordinate_hits": 0,
+      "exact_20_coordinate_matches": 0,
+      "hash_bits": 64,
+      "preparation_seconds": 0.0105516,
+      "search_seconds": 3.17373,
+      "finite_pool_search_complete": true,
+      "whole_chart_complete": false,
+      "new_order_claimed": false
+    },
+    "D_release_profile0_preflight": {
+      "schema": "q6-2876-one-block-reflection-release-v1",
+      "coarse_profile": 0,
+      "raw_D_words": 746496,
+      "D_PAF_reflection_symmetric": 16400,
+      "D_exact_PSD_passed": 520,
+      "record_bytes": 88,
+      "word_encoding_pool3": "six9bitNpatterns at shifts9*q,q0..5; Nindex3*C7class+C17class with0,QR,NQR",
+      "scope": "OnlyDsource reflection released; A/B/C unchanged. DPAFreflection is necessary for a match and checked exactly. No source or matrix claim.",
+      "seconds": 0.00955825
+    },
+    "D_release_profile1_preflight": {
+      "schema": "q6-2876-one-block-reflection-release-v1",
+      "coarse_profile": 1,
+      "raw_D_words": 93312,
+      "D_PAF_reflection_symmetric": 3200,
+      "D_exact_PSD_passed": 0,
+      "record_bytes": 88,
+      "word_encoding_pool3": "six9bitNpatterns at shifts9*q,q0..5; Nindex3*C7class+C17class with0,QR,NQR",
+      "scope": "OnlyDsource reflection released; A/B/C unchanged. DPAFreflection is necessary for a match and checked exactly. No source or matrix claim.",
+      "seconds": 0.00535829
+    },
+    "D_release_profile0_matching": {
+      "schema": "q6-2876-exact-mitm-v1",
+      "phase": "exhausted",
+      "first_cursor": 0,
+      "next_cursor": 615882816,
+      "total_A_B_pairs": 615882816,
+      "C_D_pairs_scanned": 405600,
+      "C_D_pairs_hashed": 67912,
+      "hash_coordinate_hits": 0,
+      "exact_20_coordinate_matches": 0,
+      "hash_bits": 64,
+      "preparation_seconds": 0.00809158,
+      "search_seconds": 3.03408,
+      "finite_pool_search_complete": true,
+      "whole_chart_complete": false,
+      "new_order_claimed": false
+    },
+    "CD_release_C_preflight": {
+      "schema": "q6-2876-two-block-reflection-release-v1",
+      "coarse_profile": 0,
+      "role": 2,
+      "raw_words": 2985984,
+      "average_PSD_passed": 183012,
+      "zero_odd_PAF_records": 6984,
+      "complete": true,
+      "record_bytes": 100,
+      "word_encoding": "six9bitNpatterns at shifts9*q,q0..5",
+      "odd_coordinate_order": "Qshift1,2; eachN17class0,QR,NQR; PAF(C7QR)-PAF(C7NQR)",
+      "spectrum_scope": "Exact average ofQ-reflected powerspectra. NecessaryloosePSDgate. OppositeoddPAFvectorsrequiredwhenpairingC,D.",
+      "seconds": 0.347687
+    },
+    "CD_release_D_preflight": {
+      "schema": "q6-2876-two-block-reflection-release-v1",
+      "coarse_profile": 0,
+      "role": 3,
+      "raw_words": 746496,
+      "average_PSD_passed": 27472,
+      "zero_odd_PAF_records": 520,
+      "complete": true,
+      "record_bytes": 100,
+      "word_encoding": "six9bitNpatterns at shifts9*q,q0..5",
+      "odd_coordinate_order": "Qshift1,2; eachN17class0,QR,NQR; PAF(C7QR)-PAF(C7NQR)",
+      "spectrum_scope": "Exact average ofQ-reflected powerspectra. NecessaryloosePSDgate. OppositeoddPAFvectorsrequiredwhenpairingC,D.",
+      "seconds": 0.0886617
+    },
+    "CD_release_bucket_cap": {
+      "schema": "q6-2876-expanded-CD-bucket-cap-v1",
+      "record_bytes_CD": 100,
+      "record_bytes_AB": 88,
+      "pool_C": 183012,
+      "pool_D": 27472,
+      "odd_bucket_counts": [
+        1879,
+        4227
+      ],
+      "opposite_odd_pair_cap": 7071840,
+      "zero_odd_pair_cap": 3631680,
+      "nonzero_odd_pair_cap": 3440160,
+      "opposite_nonempty_buckets": 943,
+      "max_bucket_pair_cap": 3631680,
+      "largest_buckets": [
+        [
+          3631680,
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          6984,
+          520
+        ],
+        [
+          117120,
+          [
+            64,
+            -4,
+            -4,
+            64,
+            -4,
+            -4
+          ],
+          1464,
+          80
+        ],
+        [
+          117120,
+          [
+            -64,
+            4,
+            4,
+            -64,
+            4,
+            4
+          ],
+          1464,
+          80
+        ],
+        [
+          117024,
+          [
+            0,
+            0,
+            0,
+            64,
+            -4,
+            -4
+          ],
+          1272,
+          92
+        ],
+        [
+          117024,
+          [
+            0,
+            0,
+            0,
+            -64,
+            4,
+            4
+          ],
+          1272,
+          92
+        ],
+        [
+          86016,
+          [
+            0,
+            0,
+            0,
+            128,
+            -8,
+            -8
+          ],
+          1344,
+          64
+        ],
+        [
+          86016,
+          [
+            0,
+            0,
+            0,
+            -128,
+            8,
+            8
+          ],
+          1344,
+          64
+        ],
+        [
+          76608,
+          [
+            64,
+            -4,
+            -4,
+            -64,
+            4,
+            4
+          ],
+          1368,
+          56
+        ],
+        [
+          76608,
+          [
+            -64,
+            4,
+            4,
+            64,
+            -4,
+            -4
+          ],
+          1368,
+          56
+        ],
+        [
+          67200,
+          [
+            0,
+            0,
+            0,
+            0,
+            4,
+            -4
+          ],
+          480,
+          140
+        ]
+      ],
+      "sha256": {
+        "pool-2.bin": "8d9066931695ed7c2e595bc494dfec4cd53e72d7de7445383be10eeb665fbc0e",
+        "pool-3.bin": "179213ce30dfa0a5fe9633e11b6731e602769c07efe94667a9728f9134ad439f",
+        "pool-1.bin": "cdbad3f3c8aed1332169f33dc120d3012c6754cd41249fbada4a302cb0f7588c",
+        "pool-0.bin": "65c73bd4ab08a78259d887a4c1c5a5828e42bad20b79a04e61a9a1e49f726190"
+      },
+      "scope": "Exactoppositeodd-PAFbucketpaircountsBEFOREpairaveragePSDfilter; nofullpairallocationormatching."
+    },
+    "CD_release_pair_PSD_cap": {
+      "opposite_odd_pairs_scanned": 7071840,
+      "pair_average_PSD_passed": 882456,
+      "nonzero_odd_pairs_PSD_passed": 375168,
+      "scan_complete": true,
+      "seconds": 0.119755
+    },
+    "CD_release_matching": {
+      "schema": "q6-2876-expanded-CD-exact-mitm-v1",
+      "phase": "exhausted",
+      "first_cursor": 0,
+      "next_cursor": 615882816,
+      "total_A_B_pairs": 615882816,
+      "C_D_raw_pair_box": 5027705664,
+      "C_D_pairs_scanned": 7071840,
+      "C_D_pairs_scanned_build": 7071840,
+      "C_D_pairs_hashed": 882456,
+      "nonzero_odd_C_D_pairs_hashed": 375168,
+      "opposite_odd_buckets_D": 4227,
+      "hash_heads": 2097152,
+      "hash_coordinate_hits": 0,
+      "hash_chain_entries_visited": 259818768,
+      "exact_20_coordinate_matches": 0,
+      "hash_bits": 64,
+      "memory_budget_bytes": 536870912,
+      "conservative_memory_estimate_bytes": 79892992,
+      "preparation_complete": true,
+      "preparation_seconds": 0.25648,
+      "search_seconds": 7.79551,
+      "unfinished_chain_at_cursor": false,
+      "suffix_search_complete": true,
+      "finite_pool_search_complete": true,
+      "whole_chart_complete": false,
+      "new_order_claimed": false,
+      "odd_coordinate_convention": "stored NQR-minus-QR; only exact C+D cancellation is used"
+    },
+    "profile1_D_no_reflection_obstruction": {
+      "schema": "q6-2876-profile1-expanded-D-q0-obstruction-v1",
+      "all_ordered_raw_words_checked": 93312,
+      "distinct_Qfrequency0_power_aggregates": 238,
+      "Qfrequency0_survivors": 0,
+      "first_failed_Nfrequency_class_counts": {
+        "(1, 0)": 46920,
+        "(0, 1)": 46392
+      },
+      "independent_integer_length119_PAF_controls": 99,
+      "all_q0_aggregate_controls_match": true,
+      "seconds": 1.280842209002003,
+      "script_sha256": "ea3c4d8173d25632531da18f44f7f89e8ff626d74b483071b29f1af486aedc89",
+      "scope": "Complete D-block exclusion for fixed coset profile[7,9,9,9,9,9] under N=C3xC8 symmetry; no Q-reflection assumption. No other profiles or Hadamard orders excluded."
+    },
+    "baseline_literal_replay": {
+      "all_literal_integer_PAF_keys_match": true,
+      "checks": [
+        {
+          "pool": 0,
+          "pool_records": 26984,
+          "literal_records_checked": 32,
+          "all_cyclic_shifts_per_record": 714,
+          "sha256": "65c73bd4ab08a78259d887a4c1c5a5828e42bad20b79a04e61a9a1e49f726190"
+        },
+        {
+          "pool": 1,
+          "pool_records": 22824,
+          "literal_records_checked": 32,
+          "all_cyclic_shifts_per_record": 714,
+          "sha256": "cdbad3f3c8aed1332169f33dc120d3012c6754cd41249fbada4a302cb0f7588c"
+        },
+        {
+          "pool": 2,
+          "pool_records": 780,
+          "literal_records_checked": 30,
+          "all_cyclic_shifts_per_record": 714,
+          "sha256": "91ceb9921a2fae80ee77b7ca485b69ac75d273134bd4bf06f0d85f8e2f08f9d3"
+        },
+        {
+          "pool": 3,
+          "pool_records": 368,
+          "literal_records_checked": 28,
+          "all_cyclic_shifts_per_record": 714,
+          "sha256": "914f8585c1b92cd58d366f83199f2546ee5fc9d57413edb01e8f2696a0db3701"
+        }
+      ]
+    },
+    "profile1_literal_replay": {
+      "all_literal_integer_PAF_keys_match": true,
+      "checks": [
+        {
+          "pool": 0,
+          "pool_records": 22824,
+          "literal_records_checked": 32,
+          "all_cyclic_shifts_per_record": 714,
+          "sha256": "cdbad3f3c8aed1332169f33dc120d3012c6754cd41249fbada4a302cb0f7588c"
+        },
+        {
+          "pool": 1,
+          "pool_records": 22824,
+          "literal_records_checked": 32,
+          "all_cyclic_shifts_per_record": 714,
+          "sha256": "cdbad3f3c8aed1332169f33dc120d3012c6754cd41249fbada4a302cb0f7588c"
+        },
+        {
+          "pool": 2,
+          "pool_records": 10620,
+          "literal_records_checked": 32,
+          "all_cyclic_shifts_per_record": 714,
+          "sha256": "599f716de64d296fcbe7ba526957af704deeb517e702f6cbbfeb3c6068751407"
+        },
+        {
+          "pool": 3,
+          "pool_records": 0,
+          "literal_records_checked": 0,
+          "all_cyclic_shifts_per_record": 714,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    "profile1_emptyD_literal": {
+      "schema": "q6-2876-profile1-empty-D-independent-literal-v1",
+      "raw_D_words_checked": 2592,
+      "all_nonzero_and_zero_PAF_shifts_per_word": 714,
+      "survivors": [],
+      "first_failed_PSD_constraint_counts": {
+        "(0, 'C7nonzero-C17zero')": 1096,
+        "(0, 'C7zero-C17nonzero')": 1496
+      },
+      "raw_words_little_uint64_sha256": "8ff43c8dc08a2da3895100000442a525f72fd886f9a4afbf1a287cb5e597fce2",
+      "seconds": 1.0036069579655305,
+      "scope": "Complete literal integer PAF-derived spectrum exclusion for the fixed D coset profile[7,9,9,9]. No other source models excluded."
+    },
+    "D_release_literal_complete": {
+      "all_complete_independent_checks_passed": true,
+      "cases": [
+        {
+          "profile": 1,
+          "raw_words_checked": 93312,
+          "exact_PAF_symmetry_passed": 3200,
+          "literal_714_shift_spectrum_checks": 3200,
+          "exact_PSD_passed": 0,
+          "old_reflected_D_count": 0,
+          "new_D_patterns": 0,
+          "seconds": 1.3798023749841377,
+          "pool_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "profile": 0,
+          "raw_words_checked": 746496,
+          "exact_PAF_symmetry_passed": 16400,
+          "literal_714_shift_spectrum_checks": 16400,
+          "exact_PSD_passed": 520,
+          "old_reflected_D_count": 368,
+          "new_D_patterns": 152,
+          "seconds": 7.392992999986745,
+          "pool_sha256": "8539a856c46b4c8327f0567f546cc13fbfc0f8416d4fa085ddfb675603ae8564"
+        }
+      ],
+      "scope": "Fixed coarse profiles, only D reflection released. No matrix or source found by this replay."
+    },
+    "CD_release_literal_samples": {
+      "schema": "q6-2876-expanded-CD-independent-literal-v1",
+      "all_checks_passed": true,
+      "cases": [
+        {
+          "role": 2,
+          "records": 183012,
+          "literal_records_replayed": 64,
+          "all_cyclic_shifts_per_record": 714,
+          "pool_sha256": "8d9066931695ed7c2e595bc494dfec4cd53e72d7de7445383be10eeb665fbc0e"
+        },
+        {
+          "role": 3,
+          "records": 27472,
+          "literal_records_replayed": 63,
+          "all_cyclic_shifts_per_record": 714,
+          "pool_sha256": "179213ce30dfa0a5fe9633e11b6731e602769c07efe94667a9728f9134ad439f"
+        }
+      ],
+      "stored_odd_convention": "PAF(Qshift,C7NQR,C17class)-PAF(Qshift,C7QR,C17class); Qshifts1,2 andC17classes0,QR,NQR",
+      "scope": "Finite full-integer literal replay samples of averages and odd parts; no source or matrix claimed."
+    },
+    "original_MITM_collision_controls": {
+      "all_tiny_full_comparisons_passed": true,
+      "controls": [
+        {
+          "name": "positive-fullhash",
+          "hash_bits": 64,
+          "brute_force_matches": 8,
+          "native_matches": 8,
+          "hash_coordinate_hits": 8
+        },
+        {
+          "name": "positive-collisionhash",
+          "hash_bits": 1,
+          "brute_force_matches": 8,
+          "native_matches": 8,
+          "hash_coordinate_hits": 42
+        },
+        {
+          "name": "negative-collisionhash",
+          "hash_bits": 1,
+          "brute_force_matches": 0,
+          "native_matches": 0,
+          "hash_coordinate_hits": 42
+        }
+      ],
+      "scope": "Synthetic exact-coordinate matching only; no literal core or matrix claim."
+    },
+    "CD_MITM_collision_controls": {
+      "all_tiny_full_comparisons_passed": true,
+      "controls": [
+        {
+          "name": "positive-fullhash",
+          "hash_bits": 64,
+          "brute_force_matches": 8,
+          "native_matches": 8,
+          "hash_coordinate_hits": 8,
+          "native_status": {
+            "schema": "q6-2876-expanded-CD-exact-mitm-v1",
+            "phase": "exhausted",
+            "first_cursor": 0,
+            "next_cursor": 9,
+            "total_A_B_pairs": 9,
+            "C_D_raw_pair_box": 12,
+            "C_D_pairs_scanned": 5,
+            "C_D_pairs_scanned_build": 5,
+            "C_D_pairs_hashed": 5,
+            "nonzero_odd_C_D_pairs_hashed": 4,
+            "opposite_odd_buckets_D": 2,
+            "hash_heads": 16,
+            "hash_coordinate_hits": 8,
+            "hash_chain_entries_visited": 8,
+            "exact_20_coordinate_matches": 8,
+            "hash_bits": 64,
+            "memory_budget_bytes": 536870912,
+            "conservative_memory_estimate_bytes": 16779336,
+            "preparation_complete": true,
+            "preparation_seconds": 0.000212417,
+            "search_seconds": 0.000347959,
+            "unfinished_chain_at_cursor": false,
+            "suffix_search_complete": true,
+            "finite_pool_search_complete": true,
+            "whole_chart_complete": false,
+            "new_order_claimed": false,
+            "odd_coordinate_convention": "stored NQR-minus-QR; only exact C+D cancellation is used"
+          }
+        },
+        {
+          "name": "positive-collisionhash",
+          "hash_bits": 1,
+          "brute_force_matches": 8,
+          "native_matches": 8,
+          "hash_coordinate_hits": 30,
+          "native_status": {
+            "schema": "q6-2876-expanded-CD-exact-mitm-v1",
+            "phase": "exhausted",
+            "first_cursor": 0,
+            "next_cursor": 9,
+            "total_A_B_pairs": 9,
+            "C_D_raw_pair_box": 12,
+            "C_D_pairs_scanned": 5,
+            "C_D_pairs_scanned_build": 5,
+            "C_D_pairs_hashed": 5,
+            "nonzero_odd_C_D_pairs_hashed": 4,
+            "opposite_odd_buckets_D": 2,
+            "hash_heads": 16,
+            "hash_coordinate_hits": 30,
+            "hash_chain_entries_visited": 30,
+            "exact_20_coordinate_matches": 8,
+            "hash_bits": 1,
+            "memory_budget_bytes": 536870912,
+            "conservative_memory_estimate_bytes": 16779336,
+            "preparation_complete": true,
+            "preparation_seconds": 0.000211458,
+            "search_seconds": 0.000366791,
+            "unfinished_chain_at_cursor": false,
+            "suffix_search_complete": true,
+            "finite_pool_search_complete": true,
+            "whole_chart_complete": false,
+            "new_order_claimed": false,
+            "odd_coordinate_convention": "stored NQR-minus-QR; only exact C+D cancellation is used"
+          }
+        },
+        {
+          "name": "negative-collisionhash",
+          "hash_bits": 1,
+          "brute_force_matches": 0,
+          "native_matches": 0,
+          "hash_coordinate_hits": 30,
+          "native_status": {
+            "schema": "q6-2876-expanded-CD-exact-mitm-v1",
+            "phase": "exhausted",
+            "first_cursor": 0,
+            "next_cursor": 9,
+            "total_A_B_pairs": 9,
+            "C_D_raw_pair_box": 12,
+            "C_D_pairs_scanned": 5,
+            "C_D_pairs_scanned_build": 5,
+            "C_D_pairs_hashed": 5,
+            "nonzero_odd_C_D_pairs_hashed": 4,
+            "opposite_odd_buckets_D": 2,
+            "hash_heads": 16,
+            "hash_coordinate_hits": 30,
+            "hash_chain_entries_visited": 30,
+            "exact_20_coordinate_matches": 0,
+            "hash_bits": 1,
+            "memory_budget_bytes": 536870912,
+            "conservative_memory_estimate_bytes": 16779336,
+            "preparation_complete": true,
+            "preparation_seconds": 0.000174834,
+            "search_seconds": 0.000233709,
+            "unfinished_chain_at_cursor": false,
+            "suffix_search_complete": true,
+            "finite_pool_search_complete": true,
+            "whole_chart_complete": false,
+            "new_order_claimed": false,
+            "odd_coordinate_convention": "stored NQR-minus-QR; only exact C+D cancellation is used"
+          }
+        },
+        {
+          "name": "odd-mismatch-excluded",
+          "hash_bits": 1,
+          "brute_force_matches": 0,
+          "native_matches": 0,
+          "hash_coordinate_hits": 0,
+          "native_status": {
+            "schema": "q6-2876-expanded-CD-exact-mitm-v1",
+            "phase": "exhausted",
+            "first_cursor": 0,
+            "next_cursor": 9,
+            "total_A_B_pairs": 9,
+            "C_D_raw_pair_box": 12,
+            "C_D_pairs_scanned": 0,
+            "C_D_pairs_scanned_build": 0,
+            "C_D_pairs_hashed": 0,
+            "nonzero_odd_C_D_pairs_hashed": 0,
+            "opposite_odd_buckets_D": 1,
+            "hash_heads": 16,
+            "hash_coordinate_hits": 0,
+            "hash_chain_entries_visited": 0,
+            "exact_20_coordinate_matches": 0,
+            "hash_bits": 1,
+            "memory_budget_bytes": 536870912,
+            "conservative_memory_estimate_bytes": 16779216,
+            "preparation_complete": true,
+            "preparation_seconds": 0.000156125,
+            "search_seconds": 0.000227083,
+            "unfinished_chain_at_cursor": false,
+            "suffix_search_complete": true,
+            "finite_pool_search_complete": true,
+            "whole_chart_complete": false,
+            "new_order_claimed": false,
+            "odd_coordinate_convention": "stored NQR-minus-QR; only exact C+D cancellation is used"
+          }
+        },
+        {
+          "name": "suffix-not-full-proof",
+          "hash_bits": 1,
+          "brute_force_matches": 4,
+          "native_matches": 4,
+          "hash_coordinate_hits": 25,
+          "native_status": {
+            "schema": "q6-2876-expanded-CD-exact-mitm-v1",
+            "phase": "exhausted",
+            "first_cursor": 1,
+            "next_cursor": 9,
+            "total_A_B_pairs": 9,
+            "C_D_raw_pair_box": 12,
+            "C_D_pairs_scanned": 5,
+            "C_D_pairs_scanned_build": 5,
+            "C_D_pairs_hashed": 5,
+            "nonzero_odd_C_D_pairs_hashed": 4,
+            "opposite_odd_buckets_D": 2,
+            "hash_heads": 16,
+            "hash_coordinate_hits": 25,
+            "hash_chain_entries_visited": 25,
+            "exact_20_coordinate_matches": 4,
+            "hash_bits": 1,
+            "memory_budget_bytes": 536870912,
+            "conservative_memory_estimate_bytes": 16779336,
+            "preparation_complete": true,
+            "preparation_seconds": 0.000171583,
+            "search_seconds": 0.000264209,
+            "unfinished_chain_at_cursor": false,
+            "suffix_search_complete": true,
+            "finite_pool_search_complete": false,
+            "whole_chart_complete": false,
+            "new_order_claimed": false,
+            "odd_coordinate_convention": "stored NQR-minus-QR; only exact C+D cancellation is used"
+          }
+        },
+        {
+          "name": "bounded-empty-prefix",
+          "hash_bits": 1,
+          "brute_force_matches": 8,
+          "native_matches": 0,
+          "hash_coordinate_hits": 0,
+          "native_status": {
+            "schema": "q6-2876-expanded-CD-exact-mitm-v1",
+            "phase": "bounded",
+            "first_cursor": 0,
+            "next_cursor": 0,
+            "total_A_B_pairs": 9,
+            "C_D_raw_pair_box": 12,
+            "C_D_pairs_scanned": 5,
+            "C_D_pairs_scanned_build": 5,
+            "C_D_pairs_hashed": 5,
+            "nonzero_odd_C_D_pairs_hashed": 4,
+            "opposite_odd_buckets_D": 2,
+            "hash_heads": 16,
+            "hash_coordinate_hits": 0,
+            "hash_chain_entries_visited": 0,
+            "exact_20_coordinate_matches": 0,
+            "hash_bits": 1,
+            "memory_budget_bytes": 536870912,
+            "conservative_memory_estimate_bytes": 16779336,
+            "preparation_complete": true,
+            "preparation_seconds": 0.000194333,
+            "search_seconds": 0.000318292,
+            "unfinished_chain_at_cursor": false,
+            "suffix_search_complete": false,
+            "finite_pool_search_complete": false,
+            "whole_chart_complete": false,
+            "new_order_claimed": false,
+            "odd_coordinate_convention": "stored NQR-minus-QR; only exact C+D cancellation is used"
+          }
+        }
+      ],
+      "scope": "Synthetic finite coordinate/odd cancellation tests only; no literal core or matrix claim."
+    }
+  },
+  "evidence_paths": {
+    "coarse_classes": "/tmp/q6-2876-all-coarse-profiles.json",
+    "baseline_profile0_preflight": "/tmp/q6-2876-preflight/preflight.json",
+    "baseline_profile1_preflight": "/tmp/q6-2876-profile1-preflight/preflight.json",
+    "baseline_profile0_matching": "/tmp/lower-order-pivot-20261128/mitm2876-profile0/status.json",
+    "D_release_profile0_preflight": "/tmp/q6-2876-profile0-expandedD/expanded-D-preflight.json",
+    "D_release_profile1_preflight": "/tmp/q6-2876-profile1-expandedD/expanded-D-preflight.json",
+    "D_release_profile0_matching": "/tmp/lower-order-pivot-20261128/mitm2876-profile0-expandedD/status.json",
+    "CD_release_C_preflight": "/tmp/q6-2876-profile0-expandedCD/expanded-pool-2-preflight.json",
+    "CD_release_D_preflight": "/tmp/q6-2876-profile0-expandedCD/expanded-pool-3-preflight.json",
+    "CD_release_bucket_cap": "/tmp/q6-2876-profile0-expandedCD/bucket-cap.json",
+    "CD_release_pair_PSD_cap": "/tmp/q6-2876-profile0-expandedCD/pair-PSD-cap.json",
+    "CD_release_matching": "/tmp/q6-2876-profile0-expandedCD-mitm/status.json",
+    "profile1_D_no_reflection_obstruction": "/tmp/q6-2876-profile1-expandedD-q0-proof.json",
+    "baseline_literal_replay": "/tmp/q6-2876-literal-replay.json",
+    "profile1_literal_replay": "/tmp/q6-2876-profile1-literal-replay.json",
+    "profile1_emptyD_literal": "/tmp/q6-2876-profile1-emptyD-literal-proof.json",
+    "D_release_literal_complete": "/tmp/q6-2876-expandedD-literal-proof.json",
+    "CD_release_literal_samples": "/tmp/q6-2876-profile0-expandedCD/literal-replay.json",
+    "original_MITM_collision_controls": "/tmp/q6-mitm-synthetic-controls.json",
+    "CD_MITM_collision_controls": "/tmp/q6-mitm-CD-synthetic-controls.json"
+  },
+  "small_public_evidence": [
+    {
+      "path": "/tmp/WIDEBORDER_GATES.md",
+      "bytes": 3797,
+      "sha256": "bf04229cd6e837be96bd3019e45358a1d7d4f83cf906c36ff7e2031367cd6a6c"
+    },
+    {
+      "path": "/tmp/enumerate_q6_2876_profiles.py",
+      "bytes": 2966,
+      "sha256": "a4f9a44aae483d4bc6697e84a23319490a43080977150f4802fa9536893976ec"
+    },
+    {
+      "path": "/tmp/lower-order-pivot-20261128/mitm2876-profile0-expandedD/status.json",
+      "bytes": 396,
+      "sha256": "ecd194702950cb2a3cc5449942f6cec60897e0e9fbdb0c95c92e68309c534124"
+    },
+    {
+      "path": "/tmp/lower-order-pivot-20261128/mitm2876-profile0/status.json",
+      "bytes": 395,
+      "sha256": "e60d3db7ef4f48ec3e04f04a37726f9595456a98429d3b9415a82ae2289a39e5"
+    },
+    {
+      "path": "/tmp/lower-order-pivot-20261128/q6_mitm.cpp",
+      "bytes": 5819,
+      "sha256": "772a135713116a87c12f34cc98276cbb50b111d6a2adae72d3b0c50d586d6fe1"
+    },
+    {
+      "path": "/tmp/lower-order-pivot-20261128/q6_mitm_cd.cpp",
+      "bytes": 8507,
+      "sha256": "bd51fe513bf45b8fe32c2ba5058b3820b21724d158afbc773d641af369eb4e5c"
+    },
+    {
+      "path": "/tmp/q6-2876-all-coarse-profiles.json",
+      "bytes": 6357,
+      "sha256": "6b69b97315365abd8c3af5d596c756f36b03b36f03c605653df036490420fd59"
+    },
+    {
+      "path": "/tmp/q6-2876-expandedD-literal-proof.json",
+      "bytes": 929,
+      "sha256": "6525f013a88b64fb99fe22516a02dd0051ac881011b52f4ef31fa478394e70c3"
+    },
+    {
+      "path": "/tmp/q6-2876-literal-replay.json",
+      "bytes": 951,
+      "sha256": "bb1629355307810d1cc4822eb8187ddae43278818655b0573202789bd2e0c41e"
+    },
+    {
+      "path": "/tmp/q6-2876-preflight/preflight.json",
+      "bytes": 987,
+      "sha256": "14f154b30bf5de83af4069f6e5b33deee023edca9e8bbeaf2da874080547cd81"
+    },
+    {
+      "path": "/tmp/q6-2876-profile0-expandedCD-mitm/status.json",
+      "bytes": 857,
+      "sha256": "8bfedbb7c2660f8ba2f58e0e91a5e4c24e9da9ccb5cc7ed211e7dc972e532e41"
+    },
+    {
+      "path": "/tmp/q6-2876-profile0-expandedCD/bucket-cap.json",
+      "bytes": 2193,
+      "sha256": "9c4032fe2c8e69d5beb730dafb036d19f3c699eca5b5024ed335be46081730b0"
+    },
+    {
+      "path": "/tmp/q6-2876-profile0-expandedCD/expanded-pool-2-preflight.json",
+      "bytes": 473,
+      "sha256": "46d2b6a747a138df68b08ba6d0c8a6eb52ca08f4038921a9e0463a440c31540d"
+    },
+    {
+      "path": "/tmp/q6-2876-profile0-expandedCD/expanded-pool-3-preflight.json",
+      "bytes": 471,
+      "sha256": "d5c0974e8aa06cd856cd7075dc67c61fba7b0770b95ea527451f06676cd96452"
+    },
+    {
+      "path": "/tmp/q6-2876-profile0-expandedCD/literal-replay.json",
+      "bytes": 784,
+      "sha256": "a95e10a4469bd3a0a2355d824c1a5d9f8672455524b6b85f7be291721170ce20"
+    },
+    {
+      "path": "/tmp/q6-2876-profile0-expandedCD/pair-PSD-cap.json",
+      "bytes": 150,
+      "sha256": "88d0f36ca0c5b7921f2763ccaa4343f052439d6492c457a5ca276631612a8f17"
+    },
+    {
+      "path": "/tmp/q6-2876-profile0-expandedD/expanded-D-preflight.json",
+      "bytes": 439,
+      "sha256": "04da336a7634dd638fc4f4b589722c578671d35ddf91ad2767a6c09c67b0d8b2"
+    },
+    {
+      "path": "/tmp/q6-2876-profile1-emptyD-literal-proof.json",
+      "bytes": 569,
+      "sha256": "96ab6eea10d46135f3c639122374ce6c461396eece1919bfb60eb8624eb6e588"
+    },
+    {
+      "path": "/tmp/q6-2876-profile1-expandedD-q0-proof.json",
+      "bytes": 665,
+      "sha256": "0229a15def2ea7529c7fa58ad206128f25f9edaa05975eb04840c1fb029ed435"
+    },
+    {
+      "path": "/tmp/q6-2876-profile1-expandedD/expanded-D-preflight.json",
+      "bytes": 435,
+      "sha256": "e605fec72ae90a6e69a3ecd855a5f710657abee2fd8e50f36070855e8b85c070"
+    },
+    {
+      "path": "/tmp/q6-2876-profile1-literal-replay.json",
+      "bytes": 950,
+      "sha256": "792230dee5142b7979c9fdbe76adbc1eddd1ec1c7d1417281b4bd463ce5ba61d"
+    },
+    {
+      "path": "/tmp/q6-2876-profile1-preflight/preflight.json",
+      "bytes": 968,
+      "sha256": "704a93a0c52da08a869734171cdeaa93b2e3f32bca30e355ba4619c06c2118ad"
+    },
+    {
+      "path": "/tmp/q6-mitm-CD-synthetic-controls.json",
+      "bytes": 7788,
+      "sha256": "e6d8a2d9a2e760ee0b595145b5f8a633d0fecadf121793197e2ed70449e25028"
+    },
+    {
+      "path": "/tmp/q6-mitm-synthetic-controls.json",
+      "bytes": 652,
+      "sha256": "9ecf091420cc1f7ce1a2e120d5069fe00f32e41447b92294548935c0661ebb30"
+    },
+    {
+      "path": "/tmp/q6_2396_fullcoarse.py",
+      "bytes": 1819,
+      "sha256": "1ff30a8d9e1d261d96fed0fe558072730d70ffc056c71a2e2529dc7fec6620ab"
+    },
+    {
+      "path": "/tmp/q6_2876_count_pairs.cpp",
+      "bytes": 1933,
+      "sha256": "8f78bff379dba27ca9234547848fbf926c2cd9cfc519c2f9b98cf62035b0e67c"
+    },
+    {
+      "path": "/tmp/q6_2876_expandCD.cpp",
+      "bytes": 4289,
+      "sha256": "cc24140a519d0d4a19bd50b0c222b0d0291fcb8d0c04ae0bf5eeec65c6369971"
+    },
+    {
+      "path": "/tmp/q6_2876_expandD.cpp",
+      "bytes": 3860,
+      "sha256": "432c9d880b95b840c2f362413657016f7a684880c50530948264f24410a7b31f"
+    },
+    {
+      "path": "/tmp/q6_2876_preflight.cpp",
+      "bytes": 4685,
+      "sha256": "3530cfc9966280c50885b4dc60e24325d7d3f56f8373d90600a1908d17cdc58b"
+    },
+    {
+      "path": "/tmp/q6_2876_profile1_preflight.cpp",
+      "bytes": 4684,
+      "sha256": "43226dd8f83c3217e4f1e261991fa5bbca6c04fc39f8fee1512518ff7154ac48"
+    },
+    {
+      "path": "/tmp/q6_2876_profile1_q0_obstruction.py",
+      "bytes": 2929,
+      "sha256": "ea3c4d8173d25632531da18f44f7f89e8ff626d74b483071b29f1af486aedc89"
+    },
+    {
+      "path": "/tmp/q6_2876_symmetric_coarse.py",
+      "bytes": 1800,
+      "sha256": "2752bdbe786d316bcde9f2d239ede42744e25a2f56f45e31fcdaf59adb8a3f8c"
+    },
+    {
+      "path": "/tmp/quotient_symmetry_obstruction.py",
+      "bytes": 2956,
+      "sha256": "f136639d128888b38fc9c6c65c86ee9909a978f464c0a5d638459583d1bc5308"
+    },
+    {
+      "path": "/tmp/replay_q6_2876_expandedCD.py",
+      "bytes": 2088,
+      "sha256": "fc92d46e46309c2ad9585877e18a2862027bf50c08905848e9455a6e80ad3042"
+    },
+    {
+      "path": "/tmp/replay_q6_2876_expandedD.py",
+      "bytes": 4201,
+      "sha256": "bf5d450829b81abef1550acc59553684ed768661ca3a548bdedf01b2ce30f9aa"
+    },
+    {
+      "path": "/tmp/replay_q6_2876_pools.py",
+      "bytes": 1997,
+      "sha256": "901ae32832a586d51de78a85d3847a0a76eee42013a3d6f287d584fc4d5adb71"
+    },
+    {
+      "path": "/tmp/replay_q6_2876_profile1_pools.py",
+      "bytes": 2036,
+      "sha256": "b1406c8b8067626163490256cf1c5bab3df1255ad414acdffb3cfe7a5e799a5e"
+    },
+    {
+      "path": "/tmp/test_q6_mitm_cd_synthetic.py",
+      "bytes": 3643,
+      "sha256": "383d7eeb66407a5a8b99187d171bfb880806301988a2728e7220946dd2ed1a7e"
+    },
+    {
+      "path": "/tmp/test_q6_mitm_synthetic.py",
+      "bytes": 2738,
+      "sha256": "f51221b1486202a06b7c3af709feb2f496f124859d2d5111b8d5f7e478e5b0c2"
+    },
+    {
+      "path": "/tmp/verify_q6_2876_profile1_emptyD.py",
+      "bytes": 1777,
+      "sha256": "c759bfa4e5c18e5e9b024f153089b1adae7f1796475817a1090420132f801c2a"
+    }
+  ],
+  "private_pool_archive_candidates": [
+    {
+      "path": "/tmp/q6-2876-preflight/pool-0.bin",
+      "bytes": 2374592,
+      "sha256": "65c73bd4ab08a78259d887a4c1c5a5828e42bad20b79a04e61a9a1e49f726190"
+    },
+    {
+      "path": "/tmp/q6-2876-preflight/pool-1.bin",
+      "bytes": 2008512,
+      "sha256": "cdbad3f3c8aed1332169f33dc120d3012c6754cd41249fbada4a302cb0f7588c"
+    },
+    {
+      "path": "/tmp/q6-2876-preflight/pool-2.bin",
+      "bytes": 68640,
+      "sha256": "91ceb9921a2fae80ee77b7ca485b69ac75d273134bd4bf06f0d85f8e2f08f9d3"
+    },
+    {
+      "path": "/tmp/q6-2876-preflight/pool-3.bin",
+      "bytes": 32384,
+      "sha256": "914f8585c1b92cd58d366f83199f2546ee5fc9d57413edb01e8f2696a0db3701"
+    },
+    {
+      "path": "/tmp/q6-2876-profile1-preflight/pool-0.bin",
+      "bytes": 2008512,
+      "sha256": "cdbad3f3c8aed1332169f33dc120d3012c6754cd41249fbada4a302cb0f7588c"
+    },
+    {
+      "path": "/tmp/q6-2876-profile1-preflight/pool-1.bin",
+      "bytes": 2008512,
+      "sha256": "cdbad3f3c8aed1332169f33dc120d3012c6754cd41249fbada4a302cb0f7588c"
+    },
+    {
+      "path": "/tmp/q6-2876-profile1-preflight/pool-2.bin",
+      "bytes": 934560,
+      "sha256": "599f716de64d296fcbe7ba526957af704deeb517e702f6cbbfeb3c6068751407"
+    },
+    {
+      "path": "/tmp/q6-2876-profile1-preflight/pool-3.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/tmp/q6-2876-profile0-expandedD/PAF-reflection-D-words.bin",
+      "bytes": 131200,
+      "sha256": "3cbe647cdb8436c46eabc023a469a2d781fce1236d64647086e2e1167bc9b2dc"
+    },
+    {
+      "path": "/tmp/q6-2876-profile0-expandedD/pool-0.bin",
+      "bytes": 2374592,
+      "sha256": "65c73bd4ab08a78259d887a4c1c5a5828e42bad20b79a04e61a9a1e49f726190"
+    },
+    {
+      "path": "/tmp/q6-2876-profile0-expandedD/pool-1.bin",
+      "bytes": 2008512,
+      "sha256": "cdbad3f3c8aed1332169f33dc120d3012c6754cd41249fbada4a302cb0f7588c"
+    },
+    {
+      "path": "/tmp/q6-2876-profile0-expandedD/pool-2.bin",
+      "bytes": 68640,
+      "sha256": "91ceb9921a2fae80ee77b7ca485b69ac75d273134bd4bf06f0d85f8e2f08f9d3"
+    },
+    {
+      "path": "/tmp/q6-2876-profile0-expandedD/pool-3.bin",
+      "bytes": 45760,
+      "sha256": "8539a856c46b4c8327f0567f546cc13fbfc0f8416d4fa085ddfb675603ae8564"
+    },
+    {
+      "path": "/tmp/q6-2876-profile1-expandedD/PAF-reflection-D-words.bin",
+      "bytes": 25600,
+      "sha256": "0fa9f092d58f0efa3c6d3bb7ee149663ba8fed4ac4bb19c65e57f3bdc0beb5aa"
+    },
+    {
+      "path": "/tmp/q6-2876-profile1-expandedD/pool-0.bin",
+      "bytes": 2008512,
+      "sha256": "cdbad3f3c8aed1332169f33dc120d3012c6754cd41249fbada4a302cb0f7588c"
+    },
+    {
+      "path": "/tmp/q6-2876-profile1-expandedD/pool-1.bin",
+      "bytes": 2008512,
+      "sha256": "cdbad3f3c8aed1332169f33dc120d3012c6754cd41249fbada4a302cb0f7588c"
+    },
+    {
+      "path": "/tmp/q6-2876-profile1-expandedD/pool-2.bin",
+      "bytes": 934560,
+      "sha256": "599f716de64d296fcbe7ba526957af704deeb517e702f6cbbfeb3c6068751407"
+    },
+    {
+      "path": "/tmp/q6-2876-profile1-expandedD/pool-3.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/tmp/q6-2876-profile0-expandedCD/pool-0.bin",
+      "bytes": 2374592,
+      "sha256": "65c73bd4ab08a78259d887a4c1c5a5828e42bad20b79a04e61a9a1e49f726190"
+    },
+    {
+      "path": "/tmp/q6-2876-profile0-expandedCD/pool-1.bin",
+      "bytes": 2008512,
+      "sha256": "cdbad3f3c8aed1332169f33dc120d3012c6754cd41249fbada4a302cb0f7588c"
+    },
+    {
+      "path": "/tmp/q6-2876-profile0-expandedCD/pool-2.bin",
+      "bytes": 18301200,
+      "sha256": "8d9066931695ed7c2e595bc494dfec4cd53e72d7de7445383be10eeb665fbc0e"
+    },
+    {
+      "path": "/tmp/q6-2876-profile0-expandedCD/pool-3.bin",
+      "bytes": 2747200,
+      "sha256": "179213ce30dfa0a5fe9633e11b6731e602769c07efe94667a9728f9134ad439f"
+    },
+    {
+      "path": "/tmp/q6-2876-profile1-expandedCD/pool-3.bin",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "arithmetic_and_matching": "All rejection gates and20coordinate tests use exact integers/quadratic-field sign comparisons. Hashes index collision chains; every colliding candidate undergoes full coordinate equality checks.",
+  "human_report": {
+    "path": "/tmp/LOW_BORDER2876_RESULTS.md",
+    "sha256": "e2e29de463ed5f884ee142f6411cdea8a36c00c6dcaa3b75526bbcbf4cd55354"
+  }
+}

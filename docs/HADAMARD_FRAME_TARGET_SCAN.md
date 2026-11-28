@@ -1,9 +1,12 @@
 # Compact scalar-frame target scan
 
-The earlier one-hot T-input workers are paused. Current
-[selection below 10000](WILLIAMSON_SYMMETRY_SEARCH.md) uses dense symmetric
-Williamson sources, whose value at zero permits stronger even multipliers.
-The one-hot chart tables below remain exact arithmetic references.
+The earlier eleven one-hot workers and ten dense Williamson runs remain
+paused. Current generation has a separate [frozen T-source campaign](CONTINUING_SOURCE_CAMPAIGN.md)
+at lengths 919, 1453 and 1951, with a separately validated
+[conditional one-head search](ONEHEAD_T919_PILOT.md) at 919. The
+[dense Williamson selection below 10000](WILLIAMSON_SYMMETRY_SEARCH.md) and
+the one-hot chart tables below remain dated arithmetic references. Their
+source models and multiplier restrictions are different.
 
 The [finite parameter certificate](../certificates/scalar-lift/hadamard-frame-target-scan.json)
 lists every positive DC configuration in the following class: prime

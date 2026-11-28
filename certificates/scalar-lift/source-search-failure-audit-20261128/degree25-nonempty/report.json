@@ -1,0 +1,66 @@
+{
+  "schema": "degree25-independent-literal-mod8-differential-v1",
+  "complete": true,
+  "p": 1951,
+  "m": 39,
+  "mu": 1127,
+  "field_degree": 25,
+  "affine_dimension": 23,
+  "affine_signs_compared": 8388608,
+  "source_sample_file": "/Users/sasha/butson_towers/.local/source-campaigns/continuing-20261127-v1/jobs/00000004/result.json",
+  "source_sample_index": 31,
+  "source_sample": {
+    "p_field": 21454472,
+    "q_field": 24163641,
+    "w_field": 31780512,
+    "b0": 31780512,
+    "b1": 17271430,
+    "spectral": 652496212927510522473648447112,
+    "color_bits": 458904562011146622827308755540
+  },
+  "nonorigin_head_count": 11,
+  "head_net": -1,
+  "tail_net": 1,
+  "first_head_negative": true,
+  "native_source_sha256": "0b8ccb45d64354a4d37ec72d3f3ea71be45200a380757654ec3f5ffa8acc4c4d",
+  "native_binary_sha256": "0f8a4c88328b4d80742f01cb80cde1456c9581ccbceddcdbda13a78aa6c284e0",
+  "native_command": [
+    "/Users/sasha/butson_towers/.local/source-campaigns/continuing-20261127-v1/frozen/engine",
+    "lift",
+    "/Users/sasha/butson_towers/.local/source-campaigns/continuing-20261127-v1/frozen/table-3.bin",
+    "/tmp/hadamard-degree25-nonempty-differential-20261127/pool.bin",
+    "/tmp/hadamard-degree25-nonempty-differential-20261127/native.json",
+    "0",
+    "1",
+    "1",
+    "1"
+  ],
+  "native_seconds": 0.017076167045161128,
+  "native_stdout": "{\"patterns\":1,\"affine_covered\":8388608,\"mod8_passed\":1,\"DC_passed_after_filter\":1,\"solutions\":0,\"seconds\":0.00732617,\"output\":\"/tmp/hadamard-degree25-nonempty-differential-20261127/native.json\"}",
+  "native_status": "enumerated mod8",
+  "native_nullity": 23,
+  "native_rank": 28,
+  "expected_mod8_survivors": 1,
+  "native_mod8_survivors": 1,
+  "expected_mod8_negative_masks": [
+    2205898243089894
+  ],
+  "native_mod8_negative_masks": [
+    2205898243089894
+  ],
+  "independent_literal_evaluations": 406,
+  "additional_literal_checks": 129,
+  "independent_construction": "Literal expanded integer correlations at 0, every singleton, and every pair of affine parameters; complete Boolean truth table evaluated with Python big-integer masks.",
+  "sets_equal": true,
+  "missing_from_native": [],
+  "added_by_native": [],
+  "seconds": 1.166294707916677,
+  "artifact_sha256": {
+    "pool.bin": "26fc5fdc9c617538cdaa71d8747c1430f089f3ff25ddd8f41c5a4a57bb47926c",
+    "native.json": "55aced4ca1b31dfab4217344ec71bd5499024ecc25b6f1f23268a08537a2251b",
+    "literal-mod8-polynomials.json": "3e8e5ada1e7491c2e5cbe572e000abb149cfe1831d984f899a2700e7aae6b3fa",
+    "affine-system.json": "0711186cbcbb1a5b4bb12a46c513dacfb93117e35762233f767e0906c12ef8d8",
+    "axis.json": "68f75b170287a6b80cdefbb532d9e583378dfd1f1fe96a65a39330e633cc1247",
+    "expected-mod8-negative-masks.json": "19f324890b9d0a9c4d3760c9dded0bc516d42a6d392e7d912e9d4a9a4670d1a7"
+  }
+}

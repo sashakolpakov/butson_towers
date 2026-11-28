@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "eight_parameter_module_sha256": "21680f7d6ba1aa83994712ed682c974274455fa15ad7b525e068deeb4f22bc14",
+  "eight_parameter_certificate_sha256": "9f32b501fc3e6afed6037c152709ec36dedc4638786efb957df4bca51f2ad3e5",
+  "all_additional_literal_rows_and_hashes_match": true,
+  "all_eight_nonreparametrization_cases_checked": 8,
+  "all_eight_nonreparametrization_checks_passed": true,
+  "original_source_shift_count": 58746,
+  "additional_starter_shift_count": 20647,
+  "additional_core_shift_count": 41291,
+  "additional_first_recurrence_shift_count": 27261,
+  "total_source_norm_shifts": 106654
+}

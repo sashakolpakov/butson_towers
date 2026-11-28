@@ -1,0 +1,301 @@
+{
+  "retrieved_utc": "2026-11-28T01:34:23.789132+00:00",
+  "sources": [
+    {
+      "path": "/private/tmp/kline-priority-audit/new-hadamard-orders-above-10000/README.md",
+      "url": "https://raw.githubusercontent.com/jeff-kline/new-hadamard-orders-above-10000/main/README.md",
+      "redirected_url": "https://raw.githubusercontent.com/jeff-kline/new-hadamard-orders-above-10000/main/README.md",
+      "http_status": 200,
+      "byte_count": 10148,
+      "sha256": "534c87b988eb3ddb93962684d58ced433ec7776541815e26768846a07b9a47c5"
+    },
+    {
+      "path": "/private/tmp/kline-priority-audit/new-hadamard-orders-above-10000/paper/main.tex",
+      "url": "https://raw.githubusercontent.com/jeff-kline/new-hadamard-orders-above-10000/main/paper/main.tex",
+      "redirected_url": "https://raw.githubusercontent.com/jeff-kline/new-hadamard-orders-above-10000/main/paper/main.tex",
+      "http_status": 200,
+      "byte_count": 29185,
+      "sha256": "1206d737ef397e2068de88296e7c18cb36cb0e6b9188f04af1c2e8e9d7c648d6"
+    },
+    {
+      "path": "/private/tmp/kline-priority-audit/new-hadamard-orders-above-10000/ADMISSION.md",
+      "url": "https://raw.githubusercontent.com/jeff-kline/new-hadamard-orders-above-10000/main/ADMISSION.md",
+      "redirected_url": "https://raw.githubusercontent.com/jeff-kline/new-hadamard-orders-above-10000/main/ADMISSION.md",
+      "http_status": 200,
+      "byte_count": 3628,
+      "sha256": "2b13c885048893a845dc6717b99a2d33931b00084c06da105ee8c69dae51cb31"
+    },
+    {
+      "path": "/private/tmp/kline-priority-audit/new-hadamard-orders-above-10000/CITATION.cff",
+      "url": "https://raw.githubusercontent.com/jeff-kline/new-hadamard-orders-above-10000/main/CITATION.cff",
+      "redirected_url": "https://raw.githubusercontent.com/jeff-kline/new-hadamard-orders-above-10000/main/CITATION.cff",
+      "http_status": 200,
+      "byte_count": 2636,
+      "sha256": "3740748dd453a71182b4c35ab06bbcde4f460ae095abecf59d3cde9ce5e71dbc"
+    },
+    {
+      "path": "/private/tmp/kline-priority-audit/new-hadamard-orders-above-10000/repository.json",
+      "url": "https://api.github.com/repos/jeff-kline/new-hadamard-orders-above-10000",
+      "redirected_url": "https://api.github.com/repos/jeff-kline/new-hadamard-orders-above-10000",
+      "http_status": 200,
+      "byte_count": 6512,
+      "sha256": "f0c37f0d36489528443d719e511d748e7724affb230fd506e46e344c1f03f2a8"
+    },
+    {
+      "path": "/private/tmp/kline-priority-audit/new-hadamard-orders-above-10000/releases.json",
+      "url": "https://api.github.com/repos/jeff-kline/new-hadamard-orders-above-10000/releases",
+      "redirected_url": "https://api.github.com/repos/jeff-kline/new-hadamard-orders-above-10000/releases",
+      "http_status": 200,
+      "byte_count": 2648,
+      "sha256": "a32dce06622356633430d3644a48a5ef543cb7c5b427a577f6572765a7b68cf6"
+    },
+    {
+      "path": "/private/tmp/kline-priority-audit/new-hadamard-orders-above-10000/paper-commits.json",
+      "url": "https://api.github.com/repos/jeff-kline/new-hadamard-orders-above-10000/commits?path=paper/main.tex&per_page=100",
+      "redirected_url": "https://api.github.com/repos/jeff-kline/new-hadamard-orders-above-10000/commits?path=paper/main.tex&per_page=100",
+      "http_status": 200,
+      "byte_count": 14998,
+      "sha256": "d05193c12d1ccb3b83687911c573646963f24b7af6082c06d6e3949bb19c664e"
+    },
+    {
+      "path": "/private/tmp/kline-priority-audit/hadamard-orders-7516-14556-16012/README.md",
+      "url": "https://raw.githubusercontent.com/jeff-kline/hadamard-orders-7516-14556-16012/main/README.md",
+      "redirected_url": "https://raw.githubusercontent.com/jeff-kline/hadamard-orders-7516-14556-16012/main/README.md",
+      "http_status": 200,
+      "byte_count": 7315,
+      "sha256": "23242f06601bdfd7a10a72de8f956fb5005b600eee9a7ec1fe6e257ec49ffc12"
+    },
+    {
+      "path": "/private/tmp/kline-priority-audit/hadamard-orders-7516-14556-16012/paper/main.tex",
+      "url": "https://raw.githubusercontent.com/jeff-kline/hadamard-orders-7516-14556-16012/main/paper/main.tex",
+      "redirected_url": "https://raw.githubusercontent.com/jeff-kline/hadamard-orders-7516-14556-16012/main/paper/main.tex",
+      "http_status": 200,
+      "byte_count": 24274,
+      "sha256": "90250e067f18af2402c8dea0a5e5f683a2cb7a32abd9eb620ba52f5d992fe59b"
+    },
+    {
+      "path": "/private/tmp/kline-priority-audit/hadamard-orders-7516-14556-16012/ADMISSION.md",
+      "url": "https://raw.githubusercontent.com/jeff-kline/hadamard-orders-7516-14556-16012/main/ADMISSION.md",
+      "redirected_url": "https://raw.githubusercontent.com/jeff-kline/hadamard-orders-7516-14556-16012/main/ADMISSION.md",
+      "http_status": 200,
+      "byte_count": 1859,
+      "sha256": "1a50e0905f8a5027cd978976ef6e80b421b9fc29a15f38a5d81e1cbdc0fe7bdf"
+    },
+    {
+      "path": "/private/tmp/kline-priority-audit/hadamard-orders-7516-14556-16012/CITATION.cff",
+      "url": "https://raw.githubusercontent.com/jeff-kline/hadamard-orders-7516-14556-16012/main/CITATION.cff",
+      "redirected_url": "https://raw.githubusercontent.com/jeff-kline/hadamard-orders-7516-14556-16012/main/CITATION.cff",
+      "http_status": 200,
+      "byte_count": 506,
+      "sha256": "8eb8f1fec2a32bf1165c1356bf9327f1dc04dd678eaff300b743ef884cd7c09d"
+    },
+    {
+      "path": "/private/tmp/kline-priority-audit/hadamard-orders-7516-14556-16012/repository.json",
+      "url": "https://api.github.com/repos/jeff-kline/hadamard-orders-7516-14556-16012",
+      "redirected_url": "https://api.github.com/repos/jeff-kline/hadamard-orders-7516-14556-16012",
+      "http_status": 200,
+      "byte_count": 6287,
+      "sha256": "093891e8b70f75e020501ecfbb244fc9c547c89bd5b9e86d8a9bb96f2ee0708f"
+    },
+    {
+      "path": "/private/tmp/kline-priority-audit/hadamard-orders-7516-14556-16012/releases.json",
+      "url": "https://api.github.com/repos/jeff-kline/hadamard-orders-7516-14556-16012/releases",
+      "redirected_url": "https://api.github.com/repos/jeff-kline/hadamard-orders-7516-14556-16012/releases",
+      "http_status": 200,
+      "byte_count": 2366,
+      "sha256": "9572a3ff5b15a2624a2e7c3761bfbb0411e487c4d99e671e6b23bafe0cef07a6"
+    },
+    {
+      "path": "/private/tmp/kline-priority-audit/hadamard-orders-7516-14556-16012/paper-commits.json",
+      "url": "https://api.github.com/repos/jeff-kline/hadamard-orders-7516-14556-16012/commits?path=paper/main.tex&per_page=100",
+      "redirected_url": "https://api.github.com/repos/jeff-kline/hadamard-orders-7516-14556-16012/commits?path=paper/main.tex&per_page=100",
+      "http_status": 200,
+      "byte_count": 10340,
+      "sha256": "b56d831d72fd164c62db9b0d59257daf841aff7ee26c1482bd2d5fba9c3fa789"
+    },
+    {
+      "path": "/private/tmp/kline-priority-audit/hadamard-order-15896/README.md",
+      "url": "https://raw.githubusercontent.com/jeff-kline/hadamard-order-15896/main/README.md",
+      "redirected_url": "https://raw.githubusercontent.com/jeff-kline/hadamard-order-15896/main/README.md",
+      "http_status": 200,
+      "byte_count": 4794,
+      "sha256": "d1724854ecd76e2d90d5bcf06be9dea770ae6c43946ebf94cd66a9564691884e"
+    },
+    {
+      "path": "/private/tmp/kline-priority-audit/hadamard-order-15896/paper/main.tex",
+      "url": "https://raw.githubusercontent.com/jeff-kline/hadamard-order-15896/main/paper/main.tex",
+      "redirected_url": "https://raw.githubusercontent.com/jeff-kline/hadamard-order-15896/main/paper/main.tex",
+      "http_status": 200,
+      "byte_count": 18351,
+      "sha256": "6e8f8d2413914d0e10946bf6f48aa68a153c3cf2a7fd38fe9b7cad8b9dd30443"
+    },
+    {
+      "path": "/private/tmp/kline-priority-audit/hadamard-order-15896/ADMISSION.md",
+      "url": "https://raw.githubusercontent.com/jeff-kline/hadamard-order-15896/main/ADMISSION.md",
+      "redirected_url": "https://raw.githubusercontent.com/jeff-kline/hadamard-order-15896/main/ADMISSION.md",
+      "http_status": 200,
+      "byte_count": 2105,
+      "sha256": "e2bd225c8becd54f5547617412d5ca0d9895058de8ac79128914a97fe4c71176"
+    },
+    {
+      "path": "/private/tmp/kline-priority-audit/hadamard-order-15896/CITATION.cff",
+      "url": "https://raw.githubusercontent.com/jeff-kline/hadamard-order-15896/main/CITATION.cff",
+      "redirected_url": "https://raw.githubusercontent.com/jeff-kline/hadamard-order-15896/main/CITATION.cff",
+      "http_status": 200,
+      "byte_count": 1147,
+      "sha256": "c5c9f5cc71c6030e71fdc6c7f62025bdfc8c07d1f90027adaf5a807087517c9c"
+    },
+    {
+      "path": "/private/tmp/kline-priority-audit/hadamard-order-15896/repository.json",
+      "url": "https://api.github.com/repos/jeff-kline/hadamard-order-15896",
+      "redirected_url": "https://api.github.com/repos/jeff-kline/hadamard-order-15896",
+      "http_status": 200,
+      "byte_count": 5879,
+      "sha256": "eb39a0bd3937e669720aae1ec5f8632b61e496c910968373f6fb6483fbf72ed2"
+    },
+    {
+      "path": "/private/tmp/kline-priority-audit/hadamard-order-15896/releases.json",
+      "url": "https://api.github.com/repos/jeff-kline/hadamard-order-15896/releases",
+      "redirected_url": "https://api.github.com/repos/jeff-kline/hadamard-order-15896/releases",
+      "http_status": 200,
+      "byte_count": 3035,
+      "sha256": "125ea7908313616279047d5ec3cbf64afcd4fdf7b0594ccd9f2a6e9ee1ef6691"
+    },
+    {
+      "path": "/private/tmp/kline-priority-audit/hadamard-order-15896/paper-commits.json",
+      "url": "https://api.github.com/repos/jeff-kline/hadamard-order-15896/commits?path=paper/main.tex&per_page=100",
+      "redirected_url": "https://api.github.com/repos/jeff-kline/hadamard-order-15896/commits?path=paper/main.tex&per_page=100",
+      "http_status": 200,
+      "byte_count": 13603,
+      "sha256": "58696fbfd2fd2b394e4e67ac6b17bb8ced85f264f276e2cc12684edb3db24b09"
+    },
+    {
+      "path": "/private/tmp/kline-priority-audit/hadamard-order-4792/README.md",
+      "url": "https://raw.githubusercontent.com/jeff-kline/hadamard-order-4792/main/README.md",
+      "redirected_url": "https://raw.githubusercontent.com/jeff-kline/hadamard-order-4792/main/README.md",
+      "http_status": 200,
+      "byte_count": 7831,
+      "sha256": "2caccdea5bacb14f8757ffd21c43f9c801313258064c958b9ef03883c837c647"
+    },
+    {
+      "path": "/private/tmp/kline-priority-audit/hadamard-order-4792/paper/main.tex",
+      "url": "https://raw.githubusercontent.com/jeff-kline/hadamard-order-4792/main/paper/main.tex",
+      "redirected_url": "https://raw.githubusercontent.com/jeff-kline/hadamard-order-4792/main/paper/main.tex",
+      "http_status": 200,
+      "byte_count": 27693,
+      "sha256": "d969bec08df723c9881cbf9fb5e51e412f70392a81578dd8539128f3420180d3"
+    },
+    {
+      "path": "/private/tmp/kline-priority-audit/hadamard-order-4792/ADMISSION.md",
+      "url": "https://raw.githubusercontent.com/jeff-kline/hadamard-order-4792/main/ADMISSION.md",
+      "redirected_url": "https://raw.githubusercontent.com/jeff-kline/hadamard-order-4792/main/ADMISSION.md",
+      "http_status": 200,
+      "byte_count": 2117,
+      "sha256": "f02bd9974fc124e54b5e849272f74438f392a26517ce6c760e8d8118c5c1ce63"
+    },
+    {
+      "path": "/private/tmp/kline-priority-audit/hadamard-order-4792/CITATION.cff",
+      "url": "https://raw.githubusercontent.com/jeff-kline/hadamard-order-4792/main/CITATION.cff",
+      "redirected_url": "https://raw.githubusercontent.com/jeff-kline/hadamard-order-4792/main/CITATION.cff",
+      "http_status": 200,
+      "byte_count": 1317,
+      "sha256": "588e20b44257a53641be93acfbf8b8ed8199c4cd30a92be5c0c78986e182684e"
+    },
+    {
+      "path": "/private/tmp/kline-priority-audit/hadamard-order-4792/repository.json",
+      "url": "https://api.github.com/repos/jeff-kline/hadamard-order-4792",
+      "redirected_url": "https://api.github.com/repos/jeff-kline/hadamard-order-4792",
+      "http_status": 200,
+      "byte_count": 5973,
+      "sha256": "0a411056d61a0dde732c0cee299e7a0daaa55fcad2bbea62a8947bb3425cb6b9"
+    },
+    {
+      "path": "/private/tmp/kline-priority-audit/hadamard-order-4792/releases.json",
+      "url": "https://api.github.com/repos/jeff-kline/hadamard-order-4792/releases",
+      "redirected_url": "https://api.github.com/repos/jeff-kline/hadamard-order-4792/releases",
+      "http_status": 200,
+      "byte_count": 3695,
+      "sha256": "58af7ecbc141f0c6213b407c52dee72cb78bda4e93d9985480c527032cb5c997"
+    },
+    {
+      "path": "/private/tmp/kline-priority-audit/hadamard-order-4792/paper-commits.json",
+      "url": "https://api.github.com/repos/jeff-kline/hadamard-order-4792/commits?path=paper/main.tex&per_page=100",
+      "redirected_url": "https://api.github.com/repos/jeff-kline/hadamard-order-4792/commits?path=paper/main.tex&per_page=100",
+      "http_status": 200,
+      "byte_count": 10067,
+      "sha256": "85e8b1bc11ecfbff84e74460cc9a9c7e799878b41a4c752ba2fc9033f0d70a41"
+    },
+    {
+      "path": "/private/tmp/kline-priority-audit/hadamard-orders-5164-and-8332/README.md",
+      "url": "https://raw.githubusercontent.com/jeff-kline/hadamard-orders-5164-and-8332/main/README.md",
+      "redirected_url": "https://raw.githubusercontent.com/jeff-kline/hadamard-orders-5164-and-8332/main/README.md",
+      "http_status": 200,
+      "byte_count": 6277,
+      "sha256": "4f6ffb8f5bf363594525baf53284d211584f48256e583de895aec8b430007fa3"
+    },
+    {
+      "path": "/private/tmp/kline-priority-audit/hadamard-orders-5164-and-8332/paper/main.tex",
+      "url": "https://raw.githubusercontent.com/jeff-kline/hadamard-orders-5164-and-8332/main/paper/main.tex",
+      "redirected_url": "https://raw.githubusercontent.com/jeff-kline/hadamard-orders-5164-and-8332/main/paper/main.tex",
+      "http_status": 200,
+      "byte_count": 13852,
+      "sha256": "7f36558e8d72f11d055d339652b20f2a884461a8e086a56f48dd493ec49a8fde"
+    },
+    {
+      "path": "/private/tmp/kline-priority-audit/hadamard-orders-5164-and-8332/ADMISSION.md",
+      "url": "https://raw.githubusercontent.com/jeff-kline/hadamard-orders-5164-and-8332/main/ADMISSION.md",
+      "redirected_url": "https://raw.githubusercontent.com/jeff-kline/hadamard-orders-5164-and-8332/main/ADMISSION.md",
+      "http_status": 200,
+      "byte_count": 2402,
+      "sha256": "157730e3467d4c9782946aa890d3429ac3bd3c1efcbd49ae79104a3ded0992de"
+    },
+    {
+      "path": "/private/tmp/kline-priority-audit/hadamard-orders-5164-and-8332/CITATION.cff",
+      "url": "https://raw.githubusercontent.com/jeff-kline/hadamard-orders-5164-and-8332/main/CITATION.cff",
+      "redirected_url": "https://raw.githubusercontent.com/jeff-kline/hadamard-orders-5164-and-8332/main/CITATION.cff",
+      "http_status": 200,
+      "byte_count": 1057,
+      "sha256": "cebb5718323fed46cd0f973f20ced12d402cb1b34155331b882a2817b8283eb4"
+    },
+    {
+      "path": "/private/tmp/kline-priority-audit/hadamard-orders-5164-and-8332/repository.json",
+      "url": "https://api.github.com/repos/jeff-kline/hadamard-orders-5164-and-8332",
+      "redirected_url": "https://api.github.com/repos/jeff-kline/hadamard-orders-5164-and-8332",
+      "http_status": 200,
+      "byte_count": 6256,
+      "sha256": "6a9ecc7207940f811fe079007c4ce55a0a3f95373fc4c45758f210937445c2ad"
+    },
+    {
+      "path": "/private/tmp/kline-priority-audit/hadamard-orders-5164-and-8332/releases.json",
+      "url": "https://api.github.com/repos/jeff-kline/hadamard-orders-5164-and-8332/releases",
+      "redirected_url": "https://api.github.com/repos/jeff-kline/hadamard-orders-5164-and-8332/releases",
+      "http_status": 200,
+      "byte_count": 2195,
+      "sha256": "e898074abc24261a9883a04565a87314954ca18aa703ad315e0d61edc7dd594e"
+    },
+    {
+      "path": "/private/tmp/kline-priority-audit/hadamard-orders-5164-and-8332/paper-commits.json",
+      "url": "https://api.github.com/repos/jeff-kline/hadamard-orders-5164-and-8332/commits?path=paper/main.tex&per_page=100",
+      "redirected_url": "https://api.github.com/repos/jeff-kline/hadamard-orders-5164-and-8332/commits?path=paper/main.tex&per_page=100",
+      "http_status": 200,
+      "byte_count": 20895,
+      "sha256": "1b678f7f056166ae385aee090e527f1cc0df6484fa965fcdef370ae6e5bf063a"
+    },
+    {
+      "path": "/private/tmp/kline-priority-audit/hadamard-order-15896/orders-below-10000.tsv",
+      "url": "https://raw.githubusercontent.com/jeff-kline/hadamard-order-15896/main/audit/orders-below-10000.tsv",
+      "redirected_url": "https://raw.githubusercontent.com/jeff-kline/hadamard-order-15896/main/audit/orders-below-10000.tsv",
+      "http_status": 200,
+      "byte_count": 19390,
+      "sha256": "dff680f2ac1e17e46ed2edd29ba294b60ae04e2d8649d1673db3e1160afc52d0"
+    },
+    {
+      "path": "/private/tmp/kline-priority-audit/new-hadamard-orders-above-10000/tree.json",
+      "url": "https://api.github.com/repos/jeff-kline/new-hadamard-orders-above-10000/git/trees/main?recursive=1",
+      "redirected_url": "https://api.github.com/repos/jeff-kline/new-hadamard-orders-above-10000/git/trees/main?recursive=1",
+      "http_status": 200,
+      "byte_count": 18088,
+      "sha256": "0a61034ddd7969032f3b6667a364ee64067c1f54505e86bd7afed773b21c64b8"
+    }
+  ]
+}

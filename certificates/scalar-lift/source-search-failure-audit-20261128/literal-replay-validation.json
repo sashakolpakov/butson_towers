@@ -1,0 +1,35 @@
+{
+  "all_literal_replays_passed": true,
+  "cases": {
+    "T1453": {
+      "literal_records_replayed": 512,
+      "shift_representatives": 22,
+      "zero_residuals": 0
+    },
+    "T1453-headless": {
+      "literal_records_replayed": 512,
+      "shift_representatives": 22,
+      "zero_residuals": 0
+    },
+    "T1951": {
+      "literal_records_replayed": 512,
+      "shift_representatives": 25,
+      "zero_residuals": 0
+    },
+    "T631": {
+      "literal_records_replayed": 512,
+      "shift_representatives": 15,
+      "zero_residuals": 0
+    },
+    "T919": {
+      "literal_records_replayed": 512,
+      "shift_representatives": 17,
+      "zero_residuals": 0
+    },
+    "planted631": {
+      "literal_records_replayed": 1,
+      "shift_representatives": 15,
+      "zero_residuals": 1
+    }
+  }
+}

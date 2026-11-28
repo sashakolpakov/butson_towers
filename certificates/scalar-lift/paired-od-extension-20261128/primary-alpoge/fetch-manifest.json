@@ -1,0 +1,90 @@
+[
+  {
+    "file": "hexagon-work-current.json",
+    "url": "https://hexagonmath.org/api/v1/works/2611.00637",
+    "final_url": "https://hexagonmath.org/api/v1/works/2611.00637",
+    "retrieved_utc": "2026-11-28T02:19:54.615493+00:00",
+    "sha256": "2c2dd578a2569ef50aba975a3252e36a16264b08a29ba2902d6ce943b580d454",
+    "bytes": 33101,
+    "content_type": "application/json"
+  },
+  {
+    "file": "hexagon-work-v1.json",
+    "url": "https://hexagonmath.org/api/v1/works/2611.00637v1",
+    "final_url": "https://hexagonmath.org/api/v1/works/2611.00637v1",
+    "retrieved_utc": "2026-11-28T02:19:54.680673+00:00",
+    "sha256": "2c2dd578a2569ef50aba975a3252e36a16264b08a29ba2902d6ce943b580d454",
+    "bytes": 33101,
+    "content_type": "application/json"
+  },
+  {
+    "file": "hadamard-revised.tex",
+    "url": "https://hexagonmath.org/api/v1/works/2611.00637v1/source?path=hadamard-revised.tex",
+    "final_url": "https://hexagonmath.org/api/v1/works/2611.00637v1/source?path=hadamard-revised.tex",
+    "retrieved_utc": "2026-11-28T02:19:54.370774+00:00",
+    "sha256": "b40d2420405ce96ac56f154cb36adb071c7f67fa2f6b7bd7a23e5ae3b485e15f",
+    "bytes": 172433,
+    "content_type": "text/plain; charset=utf-8"
+  },
+  {
+    "file": "epoch-hadamard.html",
+    "url": "https://epoch.ai/frontiermath/open-problems/hadamard",
+    "final_url": "https://epoch.ai/frontiermath/open-problems/hadamard",
+    "retrieved_utc": "2026-11-28T02:19:54.174410+00:00",
+    "sha256": "f4ee4e4eedcfd62d2511c3d89fd42a9498adef9800145cedde9a7159fd275845",
+    "bytes": 110681,
+    "content_type": "text/html"
+  },
+  {
+    "file": "pender-author-page.html",
+    "url": "https://www.sfu.ca/~tsp7/",
+    "final_url": "https://www.sfu.ca/~tsp7/",
+    "retrieved_utc": "2026-11-28T02:23:32.716474+00:00",
+    "sha256": "26fb4d3b9caa5c72587bd4ae3686c2159b9e76844938c71b63119e48fc725496",
+    "bytes": 16206
+  },
+  {
+    "file": "pender-generators-tree.json",
+    "url": "https://api.github.com/repos/thomas-pender/ex_generation/git/trees/main?recursive=1",
+    "final_url": "https://api.github.com/repos/thomas-pender/ex_generation/git/trees/main?recursive=1",
+    "retrieved_utc": "2026-11-28T02:23:33.047190+00:00",
+    "sha256": "f670397becaeee39bb409dcd919469db4d15d16fd19b4b4a5477578da57f9026",
+    "bytes": 6682
+  },
+  {
+    "file": "pender-generators-README.md",
+    "url": "https://raw.githubusercontent.com/thomas-pender/ex_generation/main/README.md",
+    "final_url": "https://raw.githubusercontent.com/thomas-pender/ex_generation/main/README.md",
+    "retrieved_utc": "2026-11-28T02:23:33.236604+00:00",
+    "sha256": "09576a0932c93cdc1ea2a200e9ca5e63eb02afad2f69e68a43d82892b89ca0a5",
+    "bytes": 1380
+  },
+  {
+    "file": "pender-generators/src/bal_split_hadamard.in",
+    "url": "https://raw.githubusercontent.com/thomas-pender/ex_generation/4773c40e0851ec4aeb14988affdf952820827352/src/bal_split_hadamard.in",
+    "retrieved_utc": "2026-11-28T02:23:43.895875+00:00",
+    "sha256": "599e884bc6c9b19bb70533db2e5417c4cb7f813d3217527b7bb984f4cfc0b849",
+    "bytes": 1429
+  },
+  {
+    "file": "pender-generators/src/bal_split_od.in",
+    "url": "https://raw.githubusercontent.com/thomas-pender/ex_generation/4773c40e0851ec4aeb14988affdf952820827352/src/bal_split_od.in",
+    "retrieved_utc": "2026-11-28T02:23:43.919110+00:00",
+    "sha256": "f288b488bbc0f019de8bdebfdd690275183bc72651376b09861d8dcfb6219adb",
+    "bytes": 1686
+  },
+  {
+    "file": "pender-generators/src/funcs.sage",
+    "url": "https://raw.githubusercontent.com/thomas-pender/ex_generation/4773c40e0851ec4aeb14988affdf952820827352/src/funcs.sage",
+    "retrieved_utc": "2026-11-28T02:23:43.904657+00:00",
+    "sha256": "32b6e50bcc53b51179083e1df2f2efe0517a310a527badb342fd87569faae73e",
+    "bytes": 4494
+  },
+  {
+    "file": "pender-generators/docs/bal_split_hadamard.man",
+    "url": "https://raw.githubusercontent.com/thomas-pender/ex_generation/4773c40e0851ec4aeb14988affdf952820827352/docs/bal_split_hadamard.man",
+    "retrieved_utc": "2026-11-28T02:23:43.914802+00:00",
+    "sha256": "a28ff59c9639b5213225add53737b3f427cac1cc0bf843fa47b456eb9a737181",
+    "bytes": 782
+  }
+]

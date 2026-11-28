@@ -1,0 +1,15 @@
+{
+  "q": 599,
+  "conference_order": 600,
+  "paired_input_order": 1196,
+  "output_order": 4792,
+  "source": "https://github.com/jeff-kline/hadamard-order-4792",
+  "independent_transfer_matches_released_matrix_bytes": true,
+  "all_distinct_row_pairs_checked": 11479236,
+  "every_rowpair_distance": 2396,
+  "all_entries_signs": true,
+  "full_integer_Gram_verified": true,
+  "packed_MSB_sha256": "a92ec95ed93df69d68685818dbe191a7021af4bf4bccdd8f179d9c12d32cc59a",
+  "seconds": 2.4525631250580773,
+  "scope": "KnownH4792positivecontrolonly. H5752conditionalonacquiredvalidpairedH1436."
+}

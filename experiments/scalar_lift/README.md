@@ -1,22 +1,47 @@
 # Scalar-reduction engines and verified constructions
 
+The [lower-order pivot](../../docs/LOWER_ORDER_SEARCH_PIVOT.md) has a current
+read-only positive-exclusion overlay: `current_source_preflight`. It uses
+Explorer version 63 and verified externally published T463 data, while
+preserving the older selector certificates as historical replays. Its
+subsequent bounded 2876/5752 experiments found no new source. Prototype
+source, finite pools and independently tested portable replays are archived
+with that report; they do not start another search automatically.
+
 Start with [the identities and scope](../../docs/SCALAR_REDUCTION.md).
 Every starting design must have an exact Gram proof. The active operations
 restrict its scalars while keeping the source, metric, alphabet and literal
 matrix recipe. General weighted nodes are useful outputs in their own right.
 
-All campaigns are paused for strategy review, including the ten recent
+The [continuing T-source campaign](../../docs/CONTINUING_SOURCE_CAMPAIGN.md)
+retains its original frozen profiles and durable serial verification queue.
+It continues after discoveries. The separately validated
+[conditional T919 one-head pilot](../../docs/ONEHEAD_T919_PILOT.md) explores an
+omitted coordinate-count range; it does not mutate the earlier campaign.
+The [coverage analysis](../../docs/SOURCE_SEARCH_FAILURE_ANALYSIS.md) records
+the remaining model restrictions and independently replayed controls.
+Earlier campaigns remain paused, including the ten recent
 Williamson runs and the earlier eleven one-hot T-input workers. The recent
 direct searches produced no verified new source within their elapsed runs;
 their classes remain eligible for retry. Complete runtime states are archived
 privately under `.local/search-archives`. The [next strategy](../../docs/SYMMETRY_FIRST_ECHELONS.md)
 selects reusable ingredients and stronger symmetry in the below-10000,
 10000–50000 and 50000–100000 tiers before any further launch.
-The earlier 3004 and 5692 queue is withdrawn pending that review.
+The reviewed [version-two preflight and bounded pilots](../../docs/SYMMETRY_PREFLIGHT_V2.md)
+are implemented; the equal-budget W919/T919 comparison found no new source.
+The earlier 3004 and 5692 queue remains withdrawn. The new campaign rotates
+only through its explicitly authorized, frozen T-source profiles.
 
 | Task | Entry module |
 |---|---|
-| Replay the three-tier frontier and symmetry-first source selection through 100000; starts no searches | `echelon_frontier --check`, `echelon_multiplier_scan --check`; [strategy](../../docs/SYMMETRY_FIRST_ECHELONS.md) |
+| Continuing source generation; discoveries are queued and do not end searches | `source_campaign`; [resources, evidence and controls](../../docs/CONTINUING_SOURCE_CAMPAIGN.md) |
+| Conditional T919 H=1 comparison and bounded fresh runs | `onehead_pilot --output FRESH_DIRECTORY`; [controls, measurements and scope](../../docs/ONEHEAD_T919_PILOT.md) |
+| Conditional H=1 source search, with the unique negative head fixed to the first orbit | `hadamard_frame_search --onehead --parity-map certificates/scalar-lift/hadamard-frame-p919.json`; supply `--workdir` and a time budget |
+| Active selection retaining weaker charts and one endpoint ledger through 100000; starts no searches | `echelon_preflight --check`; [version-two audit](../../docs/SYMMETRY_PREFLIGHT_V2.md) |
+| Bounded W919/T919 comparison, exact controls and measured affine ranks | `symmetry_pilot --output FRESH_DIRECTORY --seconds 30`; [scope and results](../../docs/SYMMETRY_PREFLIGHT_V2.md) |
+| Packed forced signs and exact residue-scaling/C3 quotient for dense Williamson pilots | `williamson_quotient`; [proof and bounded replay](../../docs/SYMMETRY_PREFLIGHT_V2.md) |
+| Complete incremental Gray search; W919/m54 C3 exhausted empty in95.402s | `williamson_quotient --mode enumerate` automatically selects the Gray kernel; [efficiency and scope](../../docs/SEARCH_CONTINUATION_20261127.md) |
+| Historical frontier and strongest-chart selection replay | `echelon_frontier --check`, `echelon_multiplier_scan --check` |
 | New real H7572: exact T631, scalar frame, saved matrix and full integer verification | [Standalone recipe and certificate](../../artifacts/hadamard-7572/README.md) |
 | New periodic T127, full T identities and known-order H1524 scalar control | [Standalone recipe and dated scope](../../artifacts/t-matrices-127/README.md) |
 | Paused dense Williamson source searches; seven prime inputs and eight conditional orders in the dated below-10000 selection | `williamson_symmetry`, `williamson_axis_cp`, `williamson_campaign`, `williamson_axis_native`; [proof, selection and replay](../../docs/WILLIAMSON_SYMMETRY_SEARCH.md) |
@@ -34,7 +59,9 @@ The earlier 3004 and 5692 queue is withdrawn pending that review.
 | 19 further compatible inputs; twelve additional new real orders with full field/module reconstruction | `near_williamson_scalar_endpoints`, `commutative_scalar_algebra`; [source inventory](../../docs/SOURCE_INVENTORY.md) |
 | Original five literal Spence families for every integer r>=0; four additional new first expanded orders and known H18629644 | `williamson_spence_family`, `williamson_scalar_endpoints`; [induction and scalar proof](../../docs/SPENCE_SCALAR_FAMILIES.md) |
 | Six additional prime recurrences and higher finite members; three additional announced families | `additional_spence_families`; [current family scope](../../docs/SPENCE_SCALAR_FAMILIES.md) |
-| Positive prior constructions for all 31 known orders; exact order-885924 inequivalence certificate | `scripts/audit_known_order_provenance.py`, `known_order_comparisons`; [scope and replay](../../docs/sphinx/known-orders.md) |
+| Eight added fixed-q Spence families; six complete first-stage replays and two large implicit recurrences; uniform prime-power theorem | `extended_spence_families`; [proof and exact scopes](../../docs/EXTENDED_SPENCE_FAMILIES.md) |
+| Positive prior constructions for the original 31 known orders; paired and extended-family certificates add six known-order controls; exact order-885924 inequivalence certificate | `scripts/audit_known_order_provenance.py`, `known_order_comparisons`; [scope and replay](../../docs/sphinx/known-orders.md) |
+| Replay the current 86-order union, eight-family admissions and all three new known-order parameters | `extended_family_inventory`; [dated statuses](../../certificates/scalar-lift/extended-spence-order-status-20261128.json) |
 | Fixed published order-19 and prime-square source palette checks | `additional_sixth_root_source_gates` |
 | Symbolic endpoint flatness, nonflat trace towers, real H768 examples and complex order-42/294 families | `projective_flat_descent` |
 | Small exact reference for carrying the complete operator and incoming form | `exact_norm_descent` |
@@ -80,10 +107,49 @@ These inventories preserve orthogonality with their recorded metric. Claim a
 Butson or real Hadamard endpoint only after the required ordinary Gram scale
 and root/sign entries have been proved. The
 [completed results and status convention](../../docs/HADAMARD_HIGHER_ORDER_RECORDS.md)
-record **65 completed real orders in the main campaign: 34 new and 31 known
+record **86 completed real orders in the main campaign: 49 new and 37 known
 recovered orders**, plus the separate new periodic T127 ingredient. The
-nine announced infinite constructions have individually audited finite members;
+seventeen selected infinite constructions (sixteen Spence specializations and
+one cubic family) have individually audited finite members;
 their entire order sets are not labelled new. Earlier source inventories
 and reference chains retain their separate known-order control scope.
 The identity-action maps and their affine sign controls are search reductions;
 they provide no new signed T223/T491 witness or additional completed order.
+
+`extended_spence_families` verifies eight fixed-q strong starters and complete
+character-core identities without large dense matrices. Together with the eleven older recurrences, the project has nineteen
+verified fixed-q Spence recurrences, including three unselected construction
+controls. The uniform theorem gives order
+`1262(q+1)q^r` for each prime power `q=1 mod4` and integer `r>=0` and is not
+counted as another family. Run:
+
+```sh
+python -m experiments.scalar_lift.extended_spence_families \
+  --output /tmp/extended-spence-families.json
+```
+
+The six small first stages receive complete exact group-norm replay. The
+q10301/q30757 first stages exceed the bounded finite replay budget and remain
+implicit; individual `.entry` access works for arbitrary r. The eight added
+families have mathematical induction proofs and independent exact replay, with
+no additional Lean claims. The
+[dated certificate](../../certificates/scalar-lift/extended-spence-families-20261128.json)
+and [audit packet](../../certificates/scalar-lift/extended-spence-families-20261128/)
+retain their exact scopes.
+
+`paired_od` verifies paired coefficient-design substitutions and the Paley
+paired-block transfer with exact cyclic input Grams and finite border algebra.
+The [conditional pairing pilot](../../certificates/scalar-lift/paired-od-pilot-20261128/README.md)
+provides portable compact witnesses, explicit scope and replay. Its original exploratory priority fields are superseded for completed outputs
+by the dated current author-knowledge certificate. The earlier41368 existence
+claim and its unresolved representative comparison remain separate. `LiteralPaired`
+requires an independently established full input Gram; its constructor checks
+signs and paired blocks only.
+
+Current paired results are replayed with
+`python -m experiments.scalar_lift.paired_completed_orders`. Its current
+[completed record](../../certificates/scalar-lift/paired-od-completed-orders-20261128.json)
+contains twelve author-knowledge new and three recovered known orders with exact structural Gram proofs,
+separately from the34 finite Lean proofs. The [bounded extension](../../certificates/scalar-lift/paired-od-extension-20261128/README.md)
+retains all tested prime parameters through output order100000 and every
+positive exclusion. Original pilot priority fields are historical checkpoints.

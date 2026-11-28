@@ -1,5 +1,14 @@
 # Provenance of targets through order 100,000
 
+**28 November 2026 current-data update.** Explorer version 63 now lists 79 gaps;
+4792 and 9260 have positive constructions. The [new lower-order audit](LOWER_ORDER_SEARCH_PIVOT.md)
+retains the current responses and the published T463 witness. Ordinary
+products of that external source are positive known-order gates. The tables
+and certificate below preserve their dated version 61 scope. Use
+`python -m experiments.scalar_lift.current_source_preflight` for the current
+positive-exclusion overlay rather than interpreting the historical pool as
+a present-day unknown-order list.
+
 The target inventory has three disjoint ranges: orders below 10,000,
 orders from 10,000 through 50,000, and orders above 50,000 through 100,000.
 The public records checked on 27 November 2026 have different coverage.

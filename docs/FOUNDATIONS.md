@@ -127,16 +127,18 @@ The [Williamson records](WILLIAMSON_ORDER_RECORDS.md) and
 [Spence family proof](SPENCE_SCALAR_FAMILIES.md) retain these algebras,
 field factors, dimensions, source norms and actual sign images. The
 new order claims concern individually completed endpoints in the
-[dated ledger](HADAMARD_HIGHER_ORDER_RECORDS.md). Eleven verified Spence-source
-recurrences are available; eight supply announced new output families.
-Together with the cubic family, the manuscript states nine all-parameter
-families. Their existence theorems and their finite members' novelty labels
-have separate scopes.
+[dated ledger](HADAMARD_HIGHER_ORDER_RECORDS.md). Nineteen verified fixed-q
+Spence-source recurrences are available; sixteen supply selected output
+families. Together with the cubic family, the manuscript states seventeen
+all-parameter sequences. The uniform theorem gives `H(1262(q+1)q^r)` for every
+prime power `q=1 mod4` and integer `r>=0`, using Turyn's strong starters and
+Spence's classical recurrence. Their existence theorems and finite members'
+novelty labels have separate scopes; the uniform theorem is not counted again.
 
 ## Formal verification status
 
 The [Lean development](FORMALIZATION.md) connects literal finite witnesses
-to the thirty-four announced existence theorems and all nine output families:
+to the original thirty-four announced existence theorems and original nine output families:
 eight Spence-source families and the cubic family. It proves the regular
 action and trace metric, the complete orthogonal-design construction, final
 sign entries and the exact matrix recurrences. Run `./scripts/check_formal.sh`
@@ -145,3 +147,10 @@ for the build and all 143 selected axiom reports. The
 contains the complete proof closure and a reproducibility verifier; the
 [original package](../release/lean_verification/README.md) preserves its earlier
 18-order, six-family scope.
+
+The fifteen later paired-design orders have complete exact executable
+proofs and independent algebraic replay. Their existence statements have not
+yet been added to the Lean package; its 34-order and nine-family scope is
+unchanged. The eight added Spence families and six first expansions likewise
+have mathematical proofs and exact executable replay, without additional Lean
+claims.

@@ -1,8 +1,11 @@
 # Earlier one-hot T-input search reference
 
 The eleven one-hot T-input searches are paused; their checkpoints and frozen
-inputs are retained privately. Current searches instead use
-[symmetry-selected dense Williamson sources below 10000](WILLIAMSON_SYMMETRY_SEARCH.md).
+inputs are retained privately. Separate current generation uses the
+[frozen T-source campaign](CONTINUING_SOURCE_CAMPAIGN.md) at lengths 919,
+1453 and 1951, with a [conditional one-head pilot](ONEHEAD_T919_PILOT.md)
+at 919. The [dense Williamson selection below 10000](WILLIAMSON_SYMMETRY_SEARCH.md)
+also remains a dated reference; those ten earlier runs are paused.
 The exact models and replay interfaces below remain references for the
 earlier engines. The manuscript and its construction/proof packages are unchanged.
 
@@ -243,7 +246,7 @@ source of width three. For this search, change the command above to use
 the length-491 certificate, `--target-row=1,21,7,0`,
 `--head-offsets=4,6` and a fresh output directory. It remains a target.
 Neither map certificate adds
-an endpoint to the completed inventory of 34 new and 31 known orders.
+an endpoint to the current completed inventory of 49 new and 37 known orders.
 
 Focused identity checks:
 

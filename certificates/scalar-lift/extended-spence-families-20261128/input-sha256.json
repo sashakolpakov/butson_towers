@@ -1,0 +1,7 @@
+{
+  "previous_preflight_sha256": "89d20805285487065aad5154b67935edc787cbb6c0ba62ea433ae40585170706",
+  "previous_ledger": "certificates/scalar-lift/completed-order-inventory-v2.json",
+  "previous_ledger_sha256": "eef9cc8767226bd965e964d2599470c8bce119ed2e73876c79c80e14b2a11d70",
+  "new_certificate_sha256": "9f32b501fc3e6afed6037c152709ec36dedc4638786efb957df4bca51f2ad3e5",
+  "independent_audited_module_sha256": "21680f7d6ba1aa83994712ed682c974274455fa15ad7b525e068deeb4f22bc14"
+}

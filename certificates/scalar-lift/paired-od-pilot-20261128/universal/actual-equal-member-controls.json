@@ -1,0 +1,292 @@
+{
+  "scope": "Explicit equal-member WT substitution into the six retained-seed conditional paired ODs; no new order claim.",
+  "WT_controls": [
+    {
+      "source": "WT3",
+      "width": 3,
+      "alphabet": [
+        -1,
+        1
+      ],
+      "summed_Gram_verified": true,
+      "pairwise_amicability_verified": true
+    },
+    {
+      "source": "primary-WT23",
+      "width": 23,
+      "alphabet": [
+        -1,
+        1
+      ],
+      "summed_Gram_verified": true,
+      "pairwise_amicability_verified": true
+    }
+  ],
+  "endpoint_controls": [
+    {
+      "order": 60,
+      "all_distinct_row_pairs_checked": 1770,
+      "distance": 30,
+      "full_integer_Gram_verified": true,
+      "paired_blocks_checked": 900,
+      "all_paired_block_products_minus_one": true,
+      "determinant_sign_rank_one": false,
+      "determinant_sign_rank_one_cycle_defects": 156,
+      "matrix_sha256": "91af9982c2bb5cf9b472ba982b4d513333b2afe84fca8e9dd29e3bcf86f25864",
+      "template_order": 20,
+      "variable_identification": "x1=x2",
+      "input": "WT3",
+      "input_width": 3,
+      "input_source_slot_for_template_variable": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "new_order_claimed": false
+    },
+    {
+      "order": 460,
+      "all_distinct_row_pairs_checked": 105570,
+      "distance": 230,
+      "full_integer_Gram_verified": true,
+      "paired_blocks_checked": 52900,
+      "all_paired_block_products_minus_one": true,
+      "determinant_sign_rank_one": false,
+      "determinant_sign_rank_one_cycle_defects": 12052,
+      "matrix_sha256": "9b3a43410eca7d423696a5bb3f22402fb45bb2676db0d846f34eb4020dffdedb",
+      "template_order": 20,
+      "variable_identification": "x1=x2",
+      "input": "primary-WT23",
+      "input_width": 23,
+      "input_source_slot_for_template_variable": [
+        0,
+        0,
+        2,
+        3
+      ],
+      "new_order_claimed": false
+    },
+    {
+      "order": 60,
+      "all_distinct_row_pairs_checked": 1770,
+      "distance": 30,
+      "full_integer_Gram_verified": true,
+      "paired_blocks_checked": 900,
+      "all_paired_block_products_minus_one": true,
+      "determinant_sign_rank_one": false,
+      "determinant_sign_rank_one_cycle_defects": 316,
+      "matrix_sha256": "f401e93eee0de5ac0186e6027bc217e1423846a0fdbdabf54f6dca2844127ace",
+      "template_order": 20,
+      "variable_identification": "x1=x4",
+      "input": "WT3",
+      "input_width": 3,
+      "input_source_slot_for_template_variable": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "new_order_claimed": false
+    },
+    {
+      "order": 460,
+      "all_distinct_row_pairs_checked": 105570,
+      "distance": 230,
+      "full_integer_Gram_verified": true,
+      "paired_blocks_checked": 52900,
+      "all_paired_block_products_minus_one": true,
+      "determinant_sign_rank_one": false,
+      "determinant_sign_rank_one_cycle_defects": 13320,
+      "matrix_sha256": "487fb43910374b58fa7ce1fb8a51138534f2ab8b235a8fa255466cc2cdfd0419",
+      "template_order": 20,
+      "variable_identification": "x1=x4",
+      "input": "primary-WT23",
+      "input_width": 23,
+      "input_source_slot_for_template_variable": [
+        0,
+        2,
+        3,
+        0
+      ],
+      "new_order_claimed": false
+    },
+    {
+      "order": 60,
+      "all_distinct_row_pairs_checked": 1770,
+      "distance": 30,
+      "full_integer_Gram_verified": true,
+      "paired_blocks_checked": 900,
+      "all_paired_block_products_minus_one": true,
+      "determinant_sign_rank_one": false,
+      "determinant_sign_rank_one_cycle_defects": 272,
+      "matrix_sha256": "6358d04249e6a3932e35f9f1f6af3d07db4ea88b9e4225f95e7fa83812d43419",
+      "template_order": 20,
+      "variable_identification": "x2=x3",
+      "input": "WT3",
+      "input_width": 3,
+      "input_source_slot_for_template_variable": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "new_order_claimed": false
+    },
+    {
+      "order": 460,
+      "all_distinct_row_pairs_checked": 105570,
+      "distance": 230,
+      "full_integer_Gram_verified": true,
+      "paired_blocks_checked": 52900,
+      "all_paired_block_products_minus_one": true,
+      "determinant_sign_rank_one": false,
+      "determinant_sign_rank_one_cycle_defects": 37384,
+      "matrix_sha256": "040478ad1d4bab6fb50db4b283d293e4a8441f318c29f8b533e6890805a477ab",
+      "template_order": 20,
+      "variable_identification": "x2=x3",
+      "input": "primary-WT23",
+      "input_width": 23,
+      "input_source_slot_for_template_variable": [
+        2,
+        0,
+        0,
+        3
+      ],
+      "new_order_claimed": false
+    },
+    {
+      "order": 60,
+      "all_distinct_row_pairs_checked": 1770,
+      "distance": 30,
+      "full_integer_Gram_verified": true,
+      "paired_blocks_checked": 900,
+      "all_paired_block_products_minus_one": true,
+      "determinant_sign_rank_one": false,
+      "determinant_sign_rank_one_cycle_defects": 264,
+      "matrix_sha256": "6358d04249e6a3932e35f9f1f6af3d07db4ea88b9e4225f95e7fa83812d43419",
+      "template_order": 20,
+      "variable_identification": "x3=x4",
+      "input": "WT3",
+      "input_width": 3,
+      "input_source_slot_for_template_variable": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "new_order_claimed": false
+    },
+    {
+      "order": 460,
+      "all_distinct_row_pairs_checked": 105570,
+      "distance": 230,
+      "full_integer_Gram_verified": true,
+      "paired_blocks_checked": 52900,
+      "all_paired_block_products_minus_one": true,
+      "determinant_sign_rank_one": false,
+      "determinant_sign_rank_one_cycle_defects": 13072,
+      "matrix_sha256": "2aaa548571746b39d0cb3f4e88d1f9020b90a56d6c0fbfcbdd30315d0737936d",
+      "template_order": 20,
+      "variable_identification": "x3=x4",
+      "input": "primary-WT23",
+      "input_width": 23,
+      "input_source_slot_for_template_variable": [
+        2,
+        3,
+        0,
+        0
+      ],
+      "new_order_claimed": false
+    },
+    {
+      "order": 108,
+      "all_distinct_row_pairs_checked": 5778,
+      "distance": 54,
+      "full_integer_Gram_verified": true,
+      "paired_blocks_checked": 2916,
+      "all_paired_block_products_minus_one": true,
+      "determinant_sign_rank_one": false,
+      "determinant_sign_rank_one_cycle_defects": 1080,
+      "matrix_sha256": "2d5b9e2eb664dde18e204b95007f21981f345005524ffc471e00b840db479f38",
+      "template_order": 36,
+      "variable_identification": "x1=x4",
+      "input": "WT3",
+      "input_width": 3,
+      "input_source_slot_for_template_variable": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "new_order_claimed": false
+    },
+    {
+      "order": 828,
+      "all_distinct_row_pairs_checked": 342378,
+      "distance": 414,
+      "full_integer_Gram_verified": true,
+      "paired_blocks_checked": 171396,
+      "all_paired_block_products_minus_one": true,
+      "determinant_sign_rank_one": false,
+      "determinant_sign_rank_one_cycle_defects": 63452,
+      "matrix_sha256": "e8caed2d3a1669b423cd2f0d6dce16d0f326fbcdf3b8bb99a2791d79f50c8b97",
+      "template_order": 36,
+      "variable_identification": "x1=x4",
+      "input": "primary-WT23",
+      "input_width": 23,
+      "input_source_slot_for_template_variable": [
+        0,
+        2,
+        3,
+        0
+      ],
+      "new_order_claimed": false
+    },
+    {
+      "order": 108,
+      "all_distinct_row_pairs_checked": 5778,
+      "distance": 54,
+      "full_integer_Gram_verified": true,
+      "paired_blocks_checked": 2916,
+      "all_paired_block_products_minus_one": true,
+      "determinant_sign_rank_one": false,
+      "determinant_sign_rank_one_cycle_defects": 1020,
+      "matrix_sha256": "b0f67e3e21c023f16a0116877d6c486743f4987d3e8743b272a92531ed197bfa",
+      "template_order": 36,
+      "variable_identification": "x2=x3",
+      "input": "WT3",
+      "input_width": 3,
+      "input_source_slot_for_template_variable": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "new_order_claimed": false
+    },
+    {
+      "order": 828,
+      "all_distinct_row_pairs_checked": 342378,
+      "distance": 414,
+      "full_integer_Gram_verified": true,
+      "paired_blocks_checked": 171396,
+      "all_paired_block_products_minus_one": true,
+      "determinant_sign_rank_one": false,
+      "determinant_sign_rank_one_cycle_defects": 63744,
+      "matrix_sha256": "ef5f5a9d2e0668baab15776b0b3346be76663b03b74968745932604d1e167812",
+      "template_order": 36,
+      "variable_identification": "x2=x3",
+      "input": "primary-WT23",
+      "input_width": 23,
+      "input_source_slot_for_template_variable": [
+        2,
+        0,
+        0,
+        3
+      ],
+      "new_order_claimed": false
+    }
+  ],
+  "new_order_claimed": false
+}

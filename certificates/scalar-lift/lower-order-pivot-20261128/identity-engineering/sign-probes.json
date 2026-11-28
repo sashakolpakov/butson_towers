@@ -1,0 +1,66 @@
+[
+  {
+    "p": 223,
+    "model": "retained fixed-axis control only",
+    "solver_status": "COMPLETE",
+    "complete_for_fixed_axes": true,
+    "affine_dimension": 30,
+    "forced_sign_count": 6,
+    "quadratic_mod8_equations": 37,
+    "exact_negative_counts": [
+      5,
+      14,
+      7,
+      12
+    ],
+    "mod8_roots": 0,
+    "exact_count_survivors": 0,
+    "solutions": [],
+    "native": {
+      "variables": 30,
+      "equations": 37,
+      "block_variables": 11,
+      "algorithm": "packed-gray-bit-sliced-v2",
+      "complete": true,
+      "time_limit_reached": false,
+      "root_limit_reached": false,
+      "assignments_covered": 1073741824,
+      "elapsed_seconds": 0.0824195,
+      "roots": []
+    },
+    "elapsed_seconds": 2.904512125067413,
+    "scope": "Fixed identity-action coordinate pattern, four exact sums and stated gauges only."
+  },
+  {
+    "p": 491,
+    "model": "retained fixed-axis control only",
+    "solver_status": "COMPLETE",
+    "complete_for_fixed_axes": true,
+    "affine_dimension": 31,
+    "forced_sign_count": 3,
+    "quadratic_mod8_equations": 35,
+    "exact_negative_counts": [
+      1,
+      9,
+      13,
+      10
+    ],
+    "mod8_roots": 0,
+    "exact_count_survivors": 0,
+    "solutions": [],
+    "native": {
+      "variables": 31,
+      "equations": 35,
+      "block_variables": 11,
+      "algorithm": "packed-gray-bit-sliced-v2",
+      "complete": true,
+      "time_limit_reached": false,
+      "root_limit_reached": false,
+      "assignments_covered": 2147483648,
+      "elapsed_seconds": 0.17285,
+      "roots": []
+    },
+    "elapsed_seconds": 2.7396216249326244,
+    "scope": "Fixed identity-action coordinate pattern, four exact sums and stated gauges only."
+  }
+]

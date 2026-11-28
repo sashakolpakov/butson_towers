@@ -34,6 +34,10 @@ specified. The second checks agreement between the public construction
 data and the original Lean literals. The third checks the additional Lean
 source literals. Neither literal-comparison script invokes Lean.
 
+The same standard-library verifier also checks the eight extended starters
+and their core identities and the six bounded first recurrences. These
+additional executable checks do not expand the Lean scope.
+
 The detailed proof correspondence is in
 {repo-file}`MANUSCRIPT_LEAN_AUDIT.md <docs/MANUSCRIPT_LEAN_AUDIT.md>`.
 It records the checked manuscript tables and the exact conventions used
@@ -120,6 +124,23 @@ the recorded finite checks are in
 The general family theorem comes from induction, not from a finite
 transform experiment.
 
+The {repo-file}`extended certificate <certificates/scalar-lift/extended-spence-families-20261128.json>`
+adds eight fixed-q starters and complete core identities. It checks all source
+group coefficients of the first recurrence for q25,73,157,181,193,233.
+Independent integer-bitset checks replay the strong norms separately from the
+NTT implementation; GF25 characters are additionally checked by actual field
+exponentiation. For q10301 and q30757, complete starter/core checks use cyclic
+coefficients and no dense core; the large first sources are not expanded.
+The all-r claims use the mathematical induction and uniform Turyn input
+theorem, not extrapolation from those bounded computations. These additions
+bring the project to nineteen verified fixed-q recurrences and seventeen
+selected output sequences; the eleven recurrences in Lean remain unchanged.
+See the {repo-file}`audit packet <certificates/scalar-lift/extended-spence-families-20261128/README.md>`.
+The current `python -m experiments.scalar_lift.extended_family_inventory`
+replays the 86-order finite union, the eight-family admissions and the three
+new positive prior constructions from the
+{repo-file}`dated status overlay <certificates/scalar-lift/extended-spence-order-status-20261128.json>`.
+
 ## Comparing matrices at known orders
 
 The {ref}`known-order comparison <known-orders>` uses an exact rank
@@ -127,7 +148,7 @@ certificate over $\mathbb F_3$ to distinguish our order-885924 scalar
 representative from the standard Paley matrix. Its largest matrix has order
 702; an algebraic frame decomposition gives the rank of the full endpoint.
 This finite-field comparison is a separate executable check and mathematical
-proof, outside the current Lean formalization. The other thirty known-order
+proof, outside the current Lean formalization. The other thirty-six known-order
 outputs have no equivalence classification asserted.
 
 ## What the Lean project proves
@@ -140,7 +161,10 @@ The additional orders and recurrences are in
 {repo-file}`AdditionalResults.lean <formal/ButsonTowers/AdditionalResults.lean>`,
 {repo-file}`NearWilliamsonEndpoints.lean <formal/ButsonTowers/NearWilliamsonEndpoints.lean>`
 and {repo-file}`AdditionalSpenceFamilies.lean <formal/ButsonTowers/AdditionalSpenceFamilies.lean>`.
-Together they prove the 34 announced orders and nine families.
+Together they prove the original 34 announced orders and nine families.
+The fifteen later paired-design orders, eight added Spence families and six
+extended-family first expansions have mathematical proofs and independent exact
+executable replay, without additional Lean claims.
 In particular the family parameters are universally quantified natural
 numbers.
 
@@ -154,7 +178,7 @@ The dependency chain connects:
    order and Gram scale.
 4. The eleven verified Spence recurrences and the unreal cubic recurrence,
    including their signs, norms and index cardinalities for every iteration.
-   Eight of the Spence recurrences supply the announced new output families;
+   Eight of these original Spence recurrences supply the original selected families;
    the other three are retained as construction controls.
 
 The finite certificates use kernel reduction (`decide +kernel`). No
@@ -185,7 +209,7 @@ rational sixth-root matrix identities in
 A further 48 statements are checked by
 {repo-file}`AuditAdditionalSources.lean <formal/AuditAdditionalSources.lean>`.
 These are **143 selected axiom reports**, not a count of every theorem in
-the project. The lists include the thirty-four announced orders and all nine stated
+the project. The lists include the original thirty-four announced orders and original nine
 all-iteration families. Only `propext`, `Classical.choice` and `Quot.sound`
 are permitted; missing, repeated or unexpected reports are rejected.
 
@@ -200,7 +224,7 @@ route. These checks do not rebuild the Lean compiler itself.
 
 The paper's character identities have a general finite-field proof. Lean
 checks all eleven retained finite character matrices from literals, including
-the eight used by the announced Spence-source families. Its endpoint
+the eight used by the original selected Spence-source families. Its endpoint
 proofs therefore need no general quadratic-character theorem.
 
 The core formal GS reversal uses $u+v=0$; Python uses $u+v=-1$.

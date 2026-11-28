@@ -150,6 +150,32 @@ remain construction controls without a new-family claim. Each added starter
 satisfies the same two strong identities below, and the same induction
 proves every parameter value.
 
+The {repo-file}`extended executor <experiments/scalar_lift/extended_spence_families.py>`
+adds $q=25,73,157,181,193,233,10301,30757$, bringing the verified fixed-q
+recurrences to nineteen. The eight added selected sequences are:
+
+| q | Hadamard order, every integer r>=0 |
+|---:|---|
+| 25 | `32812*25^r` |
+| 73 | `93388*73^r` |
+| 157 | `199396*157^r` |
+| 181 | `229684*181^r` |
+| 193 | `244828*193^r` |
+| 233 | `295308*233^r` |
+| 10301 | `13001124*10301^r` |
+| 30757 | `38816596*30757^r` |
+
+The uniform theorem gives order $1262(q+1)q^r$ for every prime power
+$q\equiv1\pmod4$ and $r\geq0$. Turyn supplies symmetric circulants
+$X+I,X-I,Y,Y$ with $X^2+Y^2=qI$; reordering to $Y,Y,X+I,X-I$ gives
+both strong norms below. See [Seberry–Balonin, Theorem 2 and Lemma 1, p.352](https://ajc.maths.uq.edu.au/pdf/69/ajc_v69_p349.pdf#page=4).
+The uniform theorem unifies the fixed-q sequences and is not counted as
+another family. The eight additions have mathematical induction proofs and
+independent exact executable replay, without new Lean claims. Their
+{repo-file}`detailed proof <docs/EXTENDED_SPENCE_FAMILIES.md>` states the
+six small first-step replay scopes and keeps the two large first sources
+implicit.
+
 Write the four starting matrices as $D_0,E_0,F_0,G_0$. Besides being
 symmetric commuting sign matrices, they must satisfy **both** identities
 
@@ -318,7 +344,7 @@ expanded source for each $q$, using an exact integer NTT with a proved
 residual bound. The all-$r$ conclusion uses the induction above and its
 Lean proof, rather than extrapolation from those five finite replays.
 
-## The sixth family: unreal sixth-root tripling
+## The cubic family: unreal sixth-root tripling
 
 Write a current unreal source of order $n$ as $U=(A+\sqrt{-3}B)/2$,
 where $A,B$ are sign matrices of order $n$ satisfying the two identities
@@ -375,8 +401,9 @@ amicable quadruple $(A_r,B_r,B_r,B_r)$ for the final substitution.
 
 ## What is new
 
-The source recurrences are established constructions; the nine announced
-output families use the new T631 ingredient. Each has a new initial order
+The source recurrences are established constructions; the seventeen selected
+output sequences (sixteen Spence specializations and the cubic family) use the
+new T631 ingredient. Each has a new initial order
 to the best of the author's knowledge. Individual members can have prior
 constructions: for example 885924 in the cubic family and 18629644 in the
 $q=121$ family are known orders. The exact finite labels and prior

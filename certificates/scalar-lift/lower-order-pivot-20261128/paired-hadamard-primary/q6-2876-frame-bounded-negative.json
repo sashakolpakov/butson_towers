@@ -1,0 +1,12 @@
+{
+  "trials": 500,
+  "seed": 1192876,
+  "candidate_E_histogram": {
+    "0": 445,
+    "1": 49,
+    "2": 5,
+    "3": 1
+  },
+  "seconds": 11.918721207999624,
+  "scope": "Bounded random coordinate permutations of knownq6Dframe only; negative does not exclude profile or otherframes."
+}

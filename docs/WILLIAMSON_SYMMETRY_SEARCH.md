@@ -7,7 +7,12 @@ from a later retry. Complete frozen inputs, checkpoints, random-generator
 states and logs are preserved in a verified private archive under
 `.local/search-archives`. The earlier eleven one-hot T-input workers also
 remain paused. The two unstarted choices are withdrawn from the queue.
-No search starts automatically.
+No search starts automatically from this reference. Current T-source
+generation and the separate conditional one-head pilot are documented in
+the [campaign guide](https://sashakolpakov.github.io/butson_towers/campaigns.html).
+The completed empty W919/m54 C3 chart has a separate
+[exhaustion record](https://github.com/sashakolpakov/butson_towers/blob/main/docs/SEARCH_CONTINUATION_20261127.md);
+its weaker charts remain open.
 
 The [next selection strategy](https://sashakolpakov.github.io/butson_towers/echelons.html) uses three order
 tiers, below 10000, 10000–50000 and 50000–100000, and chooses reusable

@@ -1,0 +1,13 @@
+{
+  "schema": "q6-2876-profile1-empty-D-independent-literal-v1",
+  "raw_D_words_checked": 2592,
+  "all_nonzero_and_zero_PAF_shifts_per_word": 714,
+  "survivors": [],
+  "first_failed_PSD_constraint_counts": {
+    "(0, 'C7nonzero-C17zero')": 1096,
+    "(0, 'C7zero-C17nonzero')": 1496
+  },
+  "raw_words_little_uint64_sha256": "8ff43c8dc08a2da3895100000442a525f72fd886f9a4afbf1a287cb5e597fce2",
+  "seconds": 1.0036069579655305,
+  "scope": "Complete literal integer PAF-derived spectrum exclusion for the fixed D coset profile[7,9,9,9]. No other source models excluded."
+}

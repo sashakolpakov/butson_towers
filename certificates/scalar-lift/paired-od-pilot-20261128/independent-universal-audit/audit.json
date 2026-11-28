@@ -1,0 +1,135 @@
+{
+  "scope": "Independent bounded audit of signed-unit cyclic T5/T7 counts, specified-template universal row/column pairing, and literal positive controls. No general OD nonexistence claim.",
+  "universal_2x2": {
+    "signed_label_blocks_checked": 4096,
+    "scalar_substitutions_per_block": 16,
+    "passed": true
+  },
+  "independent_full_T_census": [
+    {
+      "t": 5,
+      "raw_words": 32768,
+      "all_nonzero_lag_valid_T_count": 3840,
+      "seconds": 0.010057958075776696
+    },
+    {
+      "t": 7,
+      "raw_words": 2097152,
+      "all_nonzero_lag_valid_T_count": 37632,
+      "seconds": 0.5095942500047386
+    }
+  ],
+  "complete_naive_pairing_comparisons": [
+    {
+      "case": "random-2-0",
+      "found": true
+    },
+    {
+      "case": "random-2-1",
+      "found": false
+    },
+    {
+      "case": "random-2-2",
+      "found": false
+    },
+    {
+      "case": "random-2-3",
+      "found": false
+    },
+    {
+      "case": "planted-2",
+      "found": true
+    },
+    {
+      "case": "merged-2",
+      "found": true
+    },
+    {
+      "case": "random-4-0",
+      "found": false
+    },
+    {
+      "case": "random-4-1",
+      "found": false
+    },
+    {
+      "case": "random-4-2",
+      "found": false
+    },
+    {
+      "case": "random-4-3",
+      "found": false
+    },
+    {
+      "case": "planted-4",
+      "found": true
+    },
+    {
+      "case": "merged-4",
+      "found": true
+    },
+    {
+      "case": "random-6-0",
+      "found": false
+    },
+    {
+      "case": "random-6-1",
+      "found": false
+    },
+    {
+      "case": "random-6-2",
+      "found": false
+    },
+    {
+      "case": "random-6-3",
+      "found": false
+    },
+    {
+      "case": "planted-6",
+      "found": true
+    },
+    {
+      "case": "merged-6",
+      "found": true
+    },
+    {
+      "case": "random-8-0",
+      "found": false
+    },
+    {
+      "case": "random-8-1",
+      "found": false
+    },
+    {
+      "case": "planted-8",
+      "found": true
+    },
+    {
+      "case": "merged-8",
+      "found": true
+    }
+  ],
+  "literal_positive_controls": [
+    {
+      "template": "OD12",
+      "formal_coefficient_Gram_verified": true,
+      "pairing_scalar_substitutions": 16,
+      "blocks_per_substitution": 36
+    },
+    {
+      "template": "OD52-primary",
+      "formal_coefficient_Gram_verified": true,
+      "pairing_scalar_substitutions": 8,
+      "blocks_per_substitution": 676
+    }
+  ],
+  "source_hashes": {
+    "/tmp/universal-paired-OD/search.cpp": "cc705cc35707d37281e3d4b1f22f0c03d00cb1317bf556f8a827aaab71962452",
+    "/tmp/universal-paired-OD/all_seed_search.cpp": "27746ac924f01cc86f6532e39e4a4320c6b82fae71e52adf5efd36c0f45a3319",
+    "/tmp/universal-paired-OD/make_templates.py": "b768798c4b20d5854813787ef9daae37f83038c23a20f603fe847790cddd0779",
+    "/tmp/universal-paired-OD/all-T5/status.json": "4e2fbdbe97d2a0296bb440ef9cd486f55bf655ba035415fa16f5ec0e4176b990",
+    "/tmp/universal-paired-OD/all-T7/status.json": "c110cddb55d36fe0987d11dca9fe0212da1319fe116d7f35316e130a1ba9ba03"
+  },
+  "passed": true,
+  "seconds": 2.199637958081439
+}

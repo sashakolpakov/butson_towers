@@ -1,0 +1,1394 @@
+{
+  "schema": "bounded-paired20-extension-v1",
+  "checked_utc": "2026-11-28T02:24:16.240041+00:00",
+  "ceiling": 100000,
+  "prime_r_scope": "r prime, r=1 mod4; q=5r+6 prime; final order8q",
+  "cohort": [
+    {
+      "r": 5,
+      "w": 3,
+      "q": 31,
+      "order": 248,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Explorer-v61-positive-table"
+      }
+    },
+    {
+      "r": 13,
+      "w": 7,
+      "q": 71,
+      "order": 568,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Explorer-v61-positive-table"
+      }
+    },
+    {
+      "r": 29,
+      "w": 15,
+      "q": 151,
+      "order": 1208,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Explorer-v61-positive-table"
+      }
+    },
+    {
+      "r": 37,
+      "w": 19,
+      "q": 191,
+      "order": 1528,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Explorer-v61-positive-table"
+      }
+    },
+    {
+      "r": 41,
+      "w": 21,
+      "q": 211,
+      "order": 1688,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Explorer-v61-positive-table"
+      }
+    },
+    {
+      "r": 53,
+      "w": 27,
+      "q": 271,
+      "order": 2168,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Explorer-v61-positive-table"
+      }
+    },
+    {
+      "r": 61,
+      "w": 31,
+      "q": 311,
+      "order": 2488,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Explorer-v61-positive-table"
+      }
+    },
+    {
+      "r": 97,
+      "w": 49,
+      "q": 491,
+      "order": 3928,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Explorer-v61-positive-table"
+      }
+    },
+    {
+      "r": 113,
+      "w": 57,
+      "q": 571,
+      "order": 4568,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Explorer-v61-positive-table"
+      }
+    },
+    {
+      "r": 137,
+      "w": 69,
+      "q": 691,
+      "order": 5528,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Explorer-v61-positive-table"
+      }
+    },
+    {
+      "r": 149,
+      "w": 75,
+      "q": 751,
+      "order": 6008,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Explorer-v61-positive-table"
+      }
+    },
+    {
+      "r": 181,
+      "w": 91,
+      "q": 911,
+      "order": 7288,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Explorer-v61-positive-table"
+      }
+    },
+    {
+      "r": 193,
+      "w": 97,
+      "q": 971,
+      "order": 7768,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Explorer-v61-positive-table"
+      }
+    },
+    {
+      "r": 197,
+      "w": 99,
+      "q": 991,
+      "order": 7928,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Explorer-v61-positive-table"
+      }
+    },
+    {
+      "r": 229,
+      "w": 115,
+      "q": 1151,
+      "order": 9208,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Explorer-v61-positive-table"
+      }
+    },
+    {
+      "r": 233,
+      "w": 117,
+      "q": 1171,
+      "order": 9368,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Explorer-v61-positive-table"
+      }
+    },
+    {
+      "r": 257,
+      "w": 129,
+      "q": 1291,
+      "order": 10328,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Kronecker",
+        "factors": [
+          2,
+          5164
+        ]
+      }
+    },
+    {
+      "r": 293,
+      "w": 147,
+      "q": 1471,
+      "order": 11768,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Miyamoto-III-prime-pair",
+        "q": 1471,
+        "second_prime": 2939,
+        "source_url": "https://arxiv.org/html/2610.27175v2#S4.T4"
+      }
+    },
+    {
+      "r": 313,
+      "w": 157,
+      "q": 1571,
+      "order": 12568,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Craigen-Holzmann-Kharaghani",
+        "complex_Golay_lengths": [
+          11,
+          1560
+        ],
+        "source_url": "https://arxiv.org/html/2610.27175v2#S4.T4"
+      }
+    },
+    {
+      "r": 373,
+      "w": 187,
+      "q": 1871,
+      "order": 14968,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Miyamoto-III-prime-pair",
+        "q": 1871,
+        "second_prime": 3739,
+        "source_url": "https://arxiv.org/html/2610.27175v2#S4.T4"
+      }
+    },
+    {
+      "r": 389,
+      "w": 195,
+      "q": 1951,
+      "order": 15608,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Paley-I",
+        "q": 15607,
+        "prime": 15607,
+        "exponent": 1
+      }
+    },
+    {
+      "r": 401,
+      "w": 201,
+      "q": 2011,
+      "order": 16088,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Paley-I",
+        "q": 16087,
+        "prime": 16087,
+        "exponent": 1
+      }
+    },
+    {
+      "r": 421,
+      "w": 211,
+      "q": 2111,
+      "order": 16888,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Kronecker",
+        "factors": [
+          2,
+          8444
+        ]
+      }
+    },
+    {
+      "r": 449,
+      "w": 225,
+      "q": 2251,
+      "order": 18008,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "published Kline paired12w transfer",
+        "WT_input": {
+          "construction": "classical Spence WT recurrence",
+          "width": 375,
+          "parameter": 5,
+          "iteration": 3
+        },
+        "primary": "https://github.com/jeff-kline/hadamard-order-15896"
+      }
+    },
+    {
+      "r": 461,
+      "w": 231,
+      "q": 2311,
+      "order": 18488,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Kronecker",
+        "factors": [
+          2,
+          9244
+        ]
+      }
+    },
+    {
+      "r": 509,
+      "w": 255,
+      "q": 2551,
+      "order": 20408,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Paley-I",
+        "q": 20407,
+        "prime": 20407,
+        "exponent": 1
+      }
+    },
+    {
+      "r": 541,
+      "w": 271,
+      "q": 2711,
+      "order": 21688,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Miyamoto-III-prime-pair",
+        "q": 2711,
+        "second_prime": 5419,
+        "source_url": "https://arxiv.org/html/2610.27175v2#S4.T4"
+      }
+    },
+    {
+      "r": 557,
+      "w": 279,
+      "q": 2791,
+      "order": 22328,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Kronecker",
+        "factors": [
+          2,
+          11164
+        ]
+      }
+    },
+    {
+      "r": 569,
+      "w": 285,
+      "q": 2851,
+      "order": 22808,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Paley-I",
+        "q": 22807,
+        "prime": 22807,
+        "exponent": 1
+      }
+    },
+    {
+      "r": 593,
+      "w": 297,
+      "q": 2971,
+      "order": 23768,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Paley-I",
+        "q": 23767,
+        "prime": 23767,
+        "exponent": 1
+      }
+    },
+    {
+      "r": 601,
+      "w": 301,
+      "q": 3011,
+      "order": 24088,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Kronecker",
+        "factors": [
+          2,
+          12044
+        ]
+      }
+    },
+    {
+      "r": 653,
+      "w": 327,
+      "q": 3271,
+      "order": 26168,
+      "state": "candidate after sufficient gates",
+      "positive_exclusion": null,
+      "nonsquare": 2,
+      "primitive_generator": [
+        2,
+        1
+      ]
+    },
+    {
+      "r": 673,
+      "w": 337,
+      "q": 3371,
+      "order": 26968,
+      "state": "already constructed in preceding pilot",
+      "positive_exclusion": {
+        "construction": "existing exact compact witness",
+        "order": 26968
+      }
+    },
+    {
+      "r": 677,
+      "w": 339,
+      "q": 3391,
+      "order": 27128,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Paley-I",
+        "q": 27127,
+        "prime": 27127,
+        "exponent": 1
+      }
+    },
+    {
+      "r": 701,
+      "w": 351,
+      "q": 3511,
+      "order": 28088,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Paley-I",
+        "q": 28087,
+        "prime": 28087,
+        "exponent": 1
+      }
+    },
+    {
+      "r": 733,
+      "w": 367,
+      "q": 3671,
+      "order": 29368,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Kronecker",
+        "factors": [
+          2,
+          14684
+        ]
+      }
+    },
+    {
+      "r": 769,
+      "w": 385,
+      "q": 3851,
+      "order": 30808,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Miyamoto-III-prime-pair",
+        "q": 3851,
+        "second_prime": 7699,
+        "source_url": "https://arxiv.org/html/2610.27175v2#S4.T4"
+      }
+    },
+    {
+      "r": 809,
+      "w": 405,
+      "q": 4051,
+      "order": 32408,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Kronecker",
+        "factors": [
+          2,
+          16204
+        ]
+      }
+    },
+    {
+      "r": 821,
+      "w": 411,
+      "q": 4111,
+      "order": 32888,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Paley-I",
+        "q": 32887,
+        "prime": 32887,
+        "exponent": 1
+      }
+    },
+    {
+      "r": 853,
+      "w": 427,
+      "q": 4271,
+      "order": 34168,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Miyamoto-III-prime-pair",
+        "q": 4271,
+        "second_prime": 8539,
+        "source_url": "https://arxiv.org/html/2610.27175v2#S4.T4"
+      }
+    },
+    {
+      "r": 877,
+      "w": 439,
+      "q": 4391,
+      "order": 35128,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Miyamoto-III-prime-pair",
+        "q": 4391,
+        "second_prime": 8779,
+        "source_url": "https://arxiv.org/html/2610.27175v2#S4.T4"
+      }
+    },
+    {
+      "r": 929,
+      "w": 465,
+      "q": 4651,
+      "order": 37208,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "published Kline paired12w transfer",
+        "WT_input": {
+          "construction": "classical Turyn equal-member WT",
+          "width": 775,
+          "prime_power": 1549
+        },
+        "primary": "https://github.com/jeff-kline/hadamard-order-15896"
+      }
+    },
+    {
+      "r": 937,
+      "w": 469,
+      "q": 4691,
+      "order": 37528,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Craigen-Holzmann-Kharaghani",
+        "complex_Golay_lengths": [
+          11,
+          4680
+        ],
+        "source_url": "https://arxiv.org/html/2610.27175v2#S4.T4"
+      }
+    },
+    {
+      "r": 1009,
+      "w": 505,
+      "q": 5051,
+      "order": 40408,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Miyamoto-III-prime-pair",
+        "q": 5051,
+        "second_prime": 10099,
+        "source_url": "https://arxiv.org/html/2610.27175v2#S4.T4"
+      }
+    },
+    {
+      "r": 1033,
+      "w": 517,
+      "q": 5171,
+      "order": 41368,
+      "state": "prior historical claim; old recipe unresolved",
+      "positive_exclusion": {
+        "source": "Thomas Pender, Balanced Group Matrices: Theory and Applications, printed p79",
+        "literal_entry": "5171(3)",
+        "scope": "Positive historical claim only; not an independently replayed old recipe."
+      }
+    },
+    {
+      "r": 1069,
+      "w": 535,
+      "q": 5351,
+      "order": 42808,
+      "state": "already constructed in preceding pilot",
+      "positive_exclusion": {
+        "construction": "existing exact compact witness",
+        "order": 42808
+      }
+    },
+    {
+      "r": 1093,
+      "w": 547,
+      "q": 5471,
+      "order": 43768,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Miyamoto-III-prime-pair",
+        "q": 5471,
+        "second_prime": 10939,
+        "source_url": "https://arxiv.org/html/2610.27175v2#S4.T4"
+      }
+    },
+    {
+      "r": 1117,
+      "w": 559,
+      "q": 5591,
+      "order": 44728,
+      "state": "candidate after sufficient gates",
+      "positive_exclusion": null,
+      "nonsquare": 2,
+      "primitive_generator": [
+        2,
+        1
+      ]
+    },
+    {
+      "r": 1129,
+      "w": 565,
+      "q": 5651,
+      "order": 45208,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Miyamoto-III-prime-pair",
+        "q": 5651,
+        "second_prime": 11299,
+        "source_url": "https://arxiv.org/html/2610.27175v2#S4.T4"
+      }
+    },
+    {
+      "r": 1201,
+      "w": 601,
+      "q": 6011,
+      "order": 48088,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Kronecker",
+        "factors": [
+          2,
+          24044
+        ]
+      }
+    },
+    {
+      "r": 1217,
+      "w": 609,
+      "q": 6091,
+      "order": 48728,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "published Kline paired12w transfer",
+        "WT_input": {
+          "construction": "classical Turyn equal-member WT",
+          "width": 1015,
+          "prime_power": 2029
+        },
+        "primary": "https://github.com/jeff-kline/hadamard-order-15896"
+      }
+    },
+    {
+      "r": 1229,
+      "w": 615,
+      "q": 6151,
+      "order": 49208,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Paley-I",
+        "q": 49207,
+        "prime": 49207,
+        "exponent": 1
+      }
+    },
+    {
+      "r": 1289,
+      "w": 645,
+      "q": 6451,
+      "order": 51608,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Paley-I",
+        "q": 51607,
+        "prime": 51607,
+        "exponent": 1
+      }
+    },
+    {
+      "r": 1297,
+      "w": 649,
+      "q": 6491,
+      "order": 51928,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Miyamoto-III-prime-pair",
+        "q": 6491,
+        "second_prime": 12979,
+        "source_url": "https://arxiv.org/html/2610.27175v2#S4.T4"
+      }
+    },
+    {
+      "r": 1373,
+      "w": 687,
+      "q": 6871,
+      "order": 54968,
+      "state": "candidate after sufficient gates",
+      "positive_exclusion": null,
+      "nonsquare": 2,
+      "primitive_generator": [
+        12,
+        1
+      ]
+    },
+    {
+      "r": 1381,
+      "w": 691,
+      "q": 6911,
+      "order": 55288,
+      "state": "candidate after sufficient gates",
+      "positive_exclusion": null,
+      "nonsquare": 2,
+      "primitive_generator": [
+        2,
+        1
+      ]
+    },
+    {
+      "r": 1429,
+      "w": 715,
+      "q": 7151,
+      "order": 57208,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Kronecker",
+        "factors": [
+          2,
+          28604
+        ]
+      }
+    },
+    {
+      "r": 1481,
+      "w": 741,
+      "q": 7411,
+      "order": 59288,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Kronecker",
+        "factors": [
+          2,
+          29644
+        ]
+      }
+    },
+    {
+      "r": 1489,
+      "w": 745,
+      "q": 7451,
+      "order": 59608,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Kronecker",
+        "factors": [
+          2,
+          29804
+        ]
+      }
+    },
+    {
+      "r": 1601,
+      "w": 801,
+      "q": 8011,
+      "order": 64088,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Craigen-Holzmann-Kharaghani",
+        "complex_Golay_lengths": [
+          11,
+          8000
+        ],
+        "source_url": "https://arxiv.org/html/2610.27175v2#S4.T4"
+      }
+    },
+    {
+      "r": 1621,
+      "w": 811,
+      "q": 8111,
+      "order": 64888,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Kronecker",
+        "factors": [
+          2,
+          32444
+        ]
+      }
+    },
+    {
+      "r": 1637,
+      "w": 819,
+      "q": 8191,
+      "order": 65528,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Kronecker",
+        "factors": [
+          2,
+          32764
+        ]
+      }
+    },
+    {
+      "r": 1657,
+      "w": 829,
+      "q": 8291,
+      "order": 66328,
+      "state": "candidate after sufficient gates",
+      "positive_exclusion": null,
+      "nonsquare": 5,
+      "primitive_generator": [
+        4,
+        1
+      ]
+    },
+    {
+      "r": 1789,
+      "w": 895,
+      "q": 8951,
+      "order": 71608,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Kronecker",
+        "factors": [
+          2,
+          35804
+        ]
+      }
+    },
+    {
+      "r": 1801,
+      "w": 901,
+      "q": 9011,
+      "order": 72088,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "CHK complex Golay full sufficient family",
+        "lengths": [
+          11,
+          9000
+        ],
+        "second_length_parameters": {
+          "a": 2,
+          "u": 1,
+          "b": 2,
+          "c": 3,
+          "d": 0,
+          "e": 0
+        },
+        "primary": "https://arxiv.org/pdf/2401.15381"
+      }
+    },
+    {
+      "r": 1861,
+      "w": 931,
+      "q": 9311,
+      "order": 74488,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Kronecker",
+        "factors": [
+          2,
+          37244
+        ]
+      }
+    },
+    {
+      "r": 1873,
+      "w": 937,
+      "q": 9371,
+      "order": 74968,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Kronecker",
+        "factors": [
+          2,
+          37484
+        ]
+      }
+    },
+    {
+      "r": 1877,
+      "w": 939,
+      "q": 9391,
+      "order": 75128,
+      "state": "candidate after sufficient gates",
+      "positive_exclusion": null,
+      "nonsquare": 2,
+      "primitive_generator": [
+        2,
+        1
+      ]
+    },
+    {
+      "r": 1901,
+      "w": 951,
+      "q": 9511,
+      "order": 76088,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "published Kline paired12w transfer",
+        "WT_input": {
+          "construction": "classical Turyn equal-member WT",
+          "width": 1585,
+          "prime_power": 3169
+        },
+        "primary": "https://github.com/jeff-kline/hadamard-order-15896"
+      }
+    },
+    {
+      "r": 1973,
+      "w": 987,
+      "q": 9871,
+      "order": 78968,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Miyamoto-III-prime-pair",
+        "q": 9871,
+        "second_prime": 19739,
+        "source_url": "https://arxiv.org/html/2610.27175v2#S4.T4"
+      }
+    },
+    {
+      "r": 2017,
+      "w": 1009,
+      "q": 10091,
+      "order": 80728,
+      "state": "candidate after sufficient gates",
+      "positive_exclusion": null,
+      "nonsquare": 5,
+      "primitive_generator": [
+        5,
+        1
+      ]
+    },
+    {
+      "r": 2029,
+      "w": 1015,
+      "q": 10151,
+      "order": 81208,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "CHK complex Golay full sufficient family",
+        "lengths": [
+          11,
+          10140
+        ],
+        "second_length_parameters": {
+          "a": 1,
+          "u": 1,
+          "b": 1,
+          "c": 1,
+          "d": 0,
+          "e": 2
+        },
+        "primary": "https://arxiv.org/pdf/2401.15381"
+      }
+    },
+    {
+      "r": 2053,
+      "w": 1027,
+      "q": 10271,
+      "order": 82168,
+      "state": "candidate after sufficient gates",
+      "positive_exclusion": null,
+      "nonsquare": 2,
+      "primitive_generator": [
+        2,
+        1
+      ]
+    },
+    {
+      "r": 2129,
+      "w": 1065,
+      "q": 10651,
+      "order": 85208,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Craigen-Holzmann-Kharaghani",
+        "complex_Golay_lengths": [
+          3,
+          10648
+        ],
+        "source_url": "https://arxiv.org/html/2610.27175v2#S4.T4"
+      }
+    },
+    {
+      "r": 2137,
+      "w": 1069,
+      "q": 10691,
+      "order": 85528,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Miyamoto-III-prime-pair",
+        "q": 10691,
+        "second_prime": 21379,
+        "source_url": "https://arxiv.org/html/2610.27175v2#S4.T4"
+      }
+    },
+    {
+      "r": 2141,
+      "w": 1071,
+      "q": 10711,
+      "order": 85688,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Miyamoto-III-prime-pair",
+        "q": 10711,
+        "second_prime": 21419,
+        "source_url": "https://arxiv.org/html/2610.27175v2#S4.T4"
+      }
+    },
+    {
+      "r": 2153,
+      "w": 1077,
+      "q": 10771,
+      "order": 86168,
+      "state": "candidate after sufficient gates",
+      "positive_exclusion": null,
+      "nonsquare": 3,
+      "primitive_generator": [
+        5,
+        1
+      ]
+    },
+    {
+      "r": 2213,
+      "w": 1107,
+      "q": 11071,
+      "order": 88568,
+      "state": "candidate after sufficient gates",
+      "positive_exclusion": null,
+      "nonsquare": 2,
+      "primitive_generator": [
+        2,
+        1
+      ]
+    },
+    {
+      "r": 2269,
+      "w": 1135,
+      "q": 11351,
+      "order": 90808,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Kronecker",
+        "factors": [
+          2,
+          45404
+        ]
+      }
+    },
+    {
+      "r": 2281,
+      "w": 1141,
+      "q": 11411,
+      "order": 91288,
+      "state": "candidate after sufficient gates",
+      "positive_exclusion": null,
+      "nonsquare": 7,
+      "primitive_generator": [
+        9,
+        1
+      ]
+    },
+    {
+      "r": 2293,
+      "w": 1147,
+      "q": 11471,
+      "order": 91768,
+      "state": "candidate after sufficient gates",
+      "positive_exclusion": null,
+      "nonsquare": 2,
+      "primitive_generator": [
+        2,
+        1
+      ]
+    },
+    {
+      "r": 2297,
+      "w": 1149,
+      "q": 11491,
+      "order": 91928,
+      "state": "candidate after sufficient gates",
+      "positive_exclusion": null,
+      "nonsquare": 3,
+      "primitive_generator": [
+        7,
+        1
+      ]
+    },
+    {
+      "r": 2309,
+      "w": 1155,
+      "q": 11551,
+      "order": 92408,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Miyamoto-III-prime-pair",
+        "q": 11551,
+        "second_prime": 23099,
+        "source_url": "https://arxiv.org/html/2610.27175v2#S4.T4"
+      }
+    },
+    {
+      "r": 2393,
+      "w": 1197,
+      "q": 11971,
+      "order": 95768,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "published Kline paired12w transfer",
+        "WT_input": {
+          "construction": "classical Turyn equal-member WT",
+          "width": 1995,
+          "prime_power": 3989
+        },
+        "primary": "https://github.com/jeff-kline/hadamard-order-15896"
+      }
+    },
+    {
+      "r": 2441,
+      "w": 1221,
+      "q": 12211,
+      "order": 97688,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Paley-I",
+        "q": 97687,
+        "prime": 97687,
+        "exponent": 1
+      }
+    },
+    {
+      "r": 2477,
+      "w": 1239,
+      "q": 12391,
+      "order": 99128,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Kronecker",
+        "factors": [
+          2,
+          49564
+        ]
+      }
+    }
+  ],
+  "constructed": [
+    {
+      "r": 653,
+      "w": 327,
+      "q": 3271,
+      "order": 26168,
+      "state": "candidate after sufficient gates",
+      "positive_exclusion": null,
+      "nonsquare": 2,
+      "primitive_generator": [
+        2,
+        1
+      ],
+      "proof": "evidence/H26168-compact.json",
+      "seconds": 0.8269738330272958,
+      "cpu_seconds": 0.8024629999999999
+    },
+    {
+      "r": 1117,
+      "w": 559,
+      "q": 5591,
+      "order": 44728,
+      "state": "candidate after sufficient gates",
+      "positive_exclusion": null,
+      "nonsquare": 2,
+      "primitive_generator": [
+        2,
+        1
+      ],
+      "proof": "evidence/H44728-compact.json",
+      "seconds": 2.181842374964617,
+      "cpu_seconds": 2.130197
+    },
+    {
+      "r": 1373,
+      "w": 687,
+      "q": 6871,
+      "order": 54968,
+      "state": "candidate after sufficient gates",
+      "positive_exclusion": null,
+      "nonsquare": 2,
+      "primitive_generator": [
+        12,
+        1
+      ],
+      "proof": "evidence/H54968-compact.json",
+      "seconds": 3.1378269579727203,
+      "cpu_seconds": 3.08898
+    },
+    {
+      "r": 1381,
+      "w": 691,
+      "q": 6911,
+      "order": 55288,
+      "state": "candidate after sufficient gates",
+      "positive_exclusion": null,
+      "nonsquare": 2,
+      "primitive_generator": [
+        2,
+        1
+      ],
+      "proof": "evidence/H55288-compact.json",
+      "seconds": 3.186009166063741,
+      "cpu_seconds": 3.1280520000000003
+    },
+    {
+      "r": 1657,
+      "w": 829,
+      "q": 8291,
+      "order": 66328,
+      "state": "candidate after sufficient gates",
+      "positive_exclusion": null,
+      "nonsquare": 5,
+      "primitive_generator": [
+        4,
+        1
+      ],
+      "proof": "evidence/H66328-compact.json",
+      "seconds": 4.776132791070268,
+      "cpu_seconds": 4.585325000000001
+    },
+    {
+      "r": 1877,
+      "w": 939,
+      "q": 9391,
+      "order": 75128,
+      "state": "candidate after sufficient gates",
+      "positive_exclusion": null,
+      "nonsquare": 2,
+      "primitive_generator": [
+        2,
+        1
+      ],
+      "proof": "evidence/H75128-compact.json",
+      "seconds": 5.91277654201258,
+      "cpu_seconds": 5.754693000000001
+    },
+    {
+      "r": 2017,
+      "w": 1009,
+      "q": 10091,
+      "order": 80728,
+      "state": "candidate after sufficient gates",
+      "positive_exclusion": null,
+      "nonsquare": 5,
+      "primitive_generator": [
+        5,
+        1
+      ],
+      "proof": "evidence/H80728-compact.json",
+      "seconds": 6.497707417001948,
+      "cpu_seconds": 6.412088000000001
+    },
+    {
+      "r": 2053,
+      "w": 1027,
+      "q": 10271,
+      "order": 82168,
+      "state": "candidate after sufficient gates",
+      "positive_exclusion": null,
+      "nonsquare": 2,
+      "primitive_generator": [
+        2,
+        1
+      ],
+      "proof": "evidence/H82168-compact.json",
+      "seconds": 6.383148167049512,
+      "cpu_seconds": 6.332995
+    },
+    {
+      "r": 2153,
+      "w": 1077,
+      "q": 10771,
+      "order": 86168,
+      "state": "candidate after sufficient gates",
+      "positive_exclusion": null,
+      "nonsquare": 3,
+      "primitive_generator": [
+        5,
+        1
+      ],
+      "proof": "evidence/H86168-compact.json",
+      "seconds": 7.0941935000009835,
+      "cpu_seconds": 7.011625000000002
+    },
+    {
+      "r": 2213,
+      "w": 1107,
+      "q": 11071,
+      "order": 88568,
+      "state": "candidate after sufficient gates",
+      "positive_exclusion": null,
+      "nonsquare": 2,
+      "primitive_generator": [
+        2,
+        1
+      ],
+      "proof": "evidence/H88568-compact.json",
+      "seconds": 7.35252458404284,
+      "cpu_seconds": 7.2723609999999965
+    },
+    {
+      "r": 2281,
+      "w": 1141,
+      "q": 11411,
+      "order": 91288,
+      "state": "candidate after sufficient gates",
+      "positive_exclusion": null,
+      "nonsquare": 7,
+      "primitive_generator": [
+        9,
+        1
+      ],
+      "proof": "evidence/H91288-compact.json",
+      "seconds": 7.806396957952529,
+      "cpu_seconds": 7.736132999999995
+    },
+    {
+      "r": 2293,
+      "w": 1147,
+      "q": 11471,
+      "order": 91768,
+      "state": "candidate after sufficient gates",
+      "positive_exclusion": null,
+      "nonsquare": 2,
+      "primitive_generator": [
+        2,
+        1
+      ],
+      "proof": "evidence/H91768-compact.json",
+      "seconds": 8.722855250001885,
+      "cpu_seconds": 8.401139
+    },
+    {
+      "r": 2297,
+      "w": 1149,
+      "q": 11491,
+      "order": 91928,
+      "state": "candidate after sufficient gates",
+      "positive_exclusion": null,
+      "nonsquare": 3,
+      "primitive_generator": [
+        7,
+        1
+      ],
+      "proof": "evidence/H91928-compact.json",
+      "seconds": 7.784210458048619,
+      "cpu_seconds": 7.682239999999998
+    }
+  ],
+  "status": "complete finite cohort",
+  "cpu_budget_seconds": 60,
+  "complete_full_Gram_scope": "Exact compact cyclic input Gram and structural transfer; no dense final replay or Lean claim.",
+  "new_order_labels": "Pending exact construction and dated primary checks; absence from a sufficient gate is not a global priority proof.",
+  "deferred": [],
+  "continue_after_source": true,
+  "cpu_seconds": 74.259372,
+  "wall_seconds": 16.610278915963136,
+  "actual_exact_verified_count": 13,
+  "new_Lean_claimed": false,
+  "batches": [
+    {
+      "batch": 1,
+      "cpu_seconds": 58.077407,
+      "wall_seconds": 59.035389584023505,
+      "accepted_orders": [
+        26168,
+        44728,
+        54968,
+        55288,
+        66328,
+        75128,
+        80728,
+        82168,
+        86168,
+        88568,
+        91288
+      ],
+      "interrupted_order": 91768,
+      "budget_stop_reason": "58 CPU-second pilot cap reached"
+    },
+    {
+      "batch": 2,
+      "cpu_seconds": 16.181961,
+      "wall_seconds": 16.61027499998454,
+      "accepted_orders": [
+        91768,
+        91928
+      ],
+      "cpu_timer_seconds": 28.0,
+      "interrupted_order": null
+    }
+  ],
+  "authorized_batch_cpu_caps_seconds": [
+    60,
+    30
+  ],
+  "total_wall_seconds_across_batches": 75.64566458400805,
+  "scope": "Complete scan of the declared prime-r / prime-q parameter cohort through100000, with positive-gated exclusions and13 exact compact constructions. Not a classification of all Hadamard orders or a global priority guarantee."
+}

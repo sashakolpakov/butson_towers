@@ -1,0 +1,95 @@
+{
+  "schema": "paired-OD-Paley-compact-certificate-v1",
+  "order": 88568,
+  "paired_input_order": 22140,
+  "input_width": 1107,
+  "field_recipe": {
+    "q": 2213,
+    "width": 1107,
+    "quadratic_field_nonsquare": 2,
+    "primitive_generator": [
+      2,
+      1
+    ],
+    "primitive_order": 4897368,
+    "prime_factors": [
+      2,
+      3,
+      7,
+      41,
+      79
+    ],
+    "denominator": [
+      0,
+      2212
+    ]
+  },
+  "WT_rows_int8_sha256": "a70ce715a462b6f40b1928c8668f68e98dd4f6010b4ac0e2abda07e55ec33d91",
+  "independent_literal_WT_match": false,
+  "paired_input_verification": {
+    "order": 22140,
+    "WT": {
+      "width": 1107,
+      "alphabet": [
+        -1,
+        1
+      ],
+      "summed_cyclic_Gram_coefficients_checked": 1107,
+      "pairwise_amicability_coefficients_checked": 6642,
+      "all_exact_integer_identities_verified": true
+    },
+    "formal_OD_coefficient_Gram_verified": true,
+    "all_block_circulant_Gram_coefficients_checked": 442800,
+    "full_input_Gram_verified_by_complete_cyclic_reduction": true,
+    "outer_paired_blocks_checked": 100,
+    "all_lifted_blocks_product_minus_one": true,
+    "lifted_paired_blocks": 122544900
+  },
+  "transfer_verification": {
+    "q": 11071,
+    "conference_order": 11072,
+    "prime_checked": true,
+    "transfer_block_algebra": {
+      "noncommutative_V_Gram_blocks_checked": 4,
+      "paired_Fprime_tile_cases_checked": 8,
+      "core_Gram_coefficient_residuals_zero": true,
+      "Qstar_principal_submatrix_coefficient_identity_verified": true
+    },
+    "all_Paley_cyclic_Gram_coefficients_checked": 11071,
+    "all_Qstar_half_row_sums_checked": 11070,
+    "border_and_sector_identities_exact": true,
+    "input_Gram_precondition": "PairedOD.verify() or an independent full Gram verification of LiteralPaired is required; this transfer verifier does not verify arbitrary literal input Gram.",
+    "transfer_Gram_identity": "8q I follows from input FF^T=2(q-1)I, complete Paley cyclic Gram identity, Qstar principal-submatrix identity, D^2=2I, Fprime=-(DFD)^T/2, and the checked border/sector identities.",
+    "dense_final_Gram_replayed": false
+  },
+  "determinant_sign_nonrankone_witness": {
+    "row_pair_indices": [
+      0,
+      1107
+    ],
+    "column_pair_indices": [
+      0,
+      4428
+    ],
+    "determinant_half_signs": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        -1
+      ]
+    ]
+  },
+  "entry_replay_count": 10289,
+  "entry_replay_sha256": "d379e313392977982575cff3fd3d8d62927aeec2cb6f7eb9b892feda3bf4c0d9",
+  "compact_payload": "H88568-compact.npz",
+  "compact_payload_sha256": "a937d8c10d1cf146a52b3b87282b07418e818cd384590ccdcd6ee939e2774937",
+  "final_dense_entries_allocated": false,
+  "final_dense_Gram_replayed": false,
+  "novelty_status": "new to the best of the author's knowledge after dated scoped primary checks; no exhaustive priority guarantee",
+  "literature_audit": "../additional-primary-checks.json",
+  "seconds": 7.35252458404284,
+  "cpu_seconds": 7.2723609999999965
+}

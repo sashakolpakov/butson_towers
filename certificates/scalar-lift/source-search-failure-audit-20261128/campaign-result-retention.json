@@ -1,0 +1,5 @@
+{
+  "exact_snapshot_results_retained": 48,
+  "advanced_active_job_results_not_retained": [],
+  "scope": "Snapshot aggregate retained as captured. Active result files can advance; their later bytes are never substituted under an old hash."
+}

@@ -394,8 +394,8 @@ integer correlation checks.
 * - 919
   - 27
   - 35
-  - 15
-  - Verified map; no completed input
+  - 15 in ordinary profiles; 16 in checked H=1 patterns
+  - Verified map; ordinary and conditional one-head targets
 * - 1453
   - 33
   - 45
@@ -417,6 +417,12 @@ integer correlation checks.
   - 35 in checked patterns
   - Verified map; no completed input
 ```
+
+The {ref}`conditional one-head route <source-coverage>` covers a separately
+normalized H=1 range at 919; its sign dimension is measured independently
+of the ordinary profiles. The {repo-file}`source-search analysis <docs/SOURCE_SEARCH_FAILURE_ANALYSIS.md>`
+records the remaining model restrictions and the independent complete
+degree-25 sign-filter controls.
 
 For $p=1951$, the
 {repo-file}`coordinate map <certificates/scalar-lift/hadamard-frame-p1951.json>`

@@ -39,6 +39,8 @@ exact-search
 sign-solvers
 williamson-search
 echelons
+preflight
+source-coverage
 campaigns
 verification
 results

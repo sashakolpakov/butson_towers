@@ -1,0 +1,340 @@
+{
+  "schema": "conditional-paired20-36-endpoint-positive-gates-v1",
+  "checked_utc": "2026-11-28T02:04:49.283679+00:00",
+  "endpoints": [
+    {
+      "order": 11608,
+      "m": 1451,
+      "m_prime": true,
+      "m_prime_power": [
+        1451,
+        1
+      ],
+      "Paley_quaternary_parameter": 2899,
+      "Paley_quaternary_parameter_factorization": {
+        "13": 1,
+        "223": 1
+      },
+      "MiyamotoIII_exact_prime_case": false,
+      "Paley_quaternary_plus_transfer_sufficient": false,
+      "complex_Golay_sum_decompositions": [
+        {
+          "x": 11,
+          "y": 1440,
+          "x_parameters": {
+            "a": 0,
+            "u": 0,
+            "b": 0,
+            "c": 0,
+            "d": 1,
+            "e": 0
+          },
+          "y_parameters": {
+            "a": 5,
+            "u": 0,
+            "b": 2,
+            "c": 1,
+            "d": 0,
+            "e": 0
+          }
+        }
+      ],
+      "dihedral_Golay_binary_routes": [],
+      "direct_PaleyI_parameter": 11607,
+      "direct_PaleyI_prime_power": null,
+      "doubled_PaleyI_parameter": 5803,
+      "doubled_PaleyI_prime_power": null,
+      "doubled_PaleyII_parameter": 2901,
+      "doubled_PaleyII_prime_power": null,
+      "fixed_Kline12_input": null,
+      "fixed_Kline52_input": null,
+      "status": "positive prior construction located"
+    },
+    {
+      "order": 12568,
+      "m": 1571,
+      "m_prime": true,
+      "m_prime_power": [
+        1571,
+        1
+      ],
+      "Paley_quaternary_parameter": 3139,
+      "Paley_quaternary_parameter_factorization": {
+        "43": 1,
+        "73": 1
+      },
+      "MiyamotoIII_exact_prime_case": false,
+      "Paley_quaternary_plus_transfer_sufficient": false,
+      "complex_Golay_sum_decompositions": [
+        {
+          "x": 11,
+          "y": 1560,
+          "x_parameters": {
+            "a": 0,
+            "u": 0,
+            "b": 0,
+            "c": 0,
+            "d": 1,
+            "e": 0
+          },
+          "y_parameters": {
+            "a": 3,
+            "u": 0,
+            "b": 1,
+            "c": 1,
+            "d": 0,
+            "e": 1
+          }
+        }
+      ],
+      "dihedral_Golay_binary_routes": [],
+      "direct_PaleyI_parameter": 12567,
+      "direct_PaleyI_prime_power": null,
+      "doubled_PaleyI_parameter": 6283,
+      "doubled_PaleyI_prime_power": null,
+      "doubled_PaleyII_parameter": 3141,
+      "doubled_PaleyII_prime_power": null,
+      "fixed_Kline12_input": null,
+      "fixed_Kline52_input": null,
+      "status": "positive prior construction located"
+    },
+    {
+      "order": 14968,
+      "m": 1871,
+      "m_prime": true,
+      "m_prime_power": [
+        1871,
+        1
+      ],
+      "Paley_quaternary_parameter": 3739,
+      "Paley_quaternary_parameter_factorization": {
+        "3739": 1
+      },
+      "MiyamotoIII_exact_prime_case": true,
+      "Paley_quaternary_plus_transfer_sufficient": true,
+      "complex_Golay_sum_decompositions": [],
+      "dihedral_Golay_binary_routes": [],
+      "direct_PaleyI_parameter": 14967,
+      "direct_PaleyI_prime_power": null,
+      "doubled_PaleyI_parameter": 7483,
+      "doubled_PaleyI_prime_power": null,
+      "doubled_PaleyII_parameter": 3741,
+      "doubled_PaleyII_prime_power": null,
+      "fixed_Kline12_input": null,
+      "fixed_Kline52_input": null,
+      "status": "positive prior construction located"
+    },
+    {
+      "order": 21688,
+      "m": 2711,
+      "m_prime": true,
+      "m_prime_power": [
+        2711,
+        1
+      ],
+      "Paley_quaternary_parameter": 5419,
+      "Paley_quaternary_parameter_factorization": {
+        "5419": 1
+      },
+      "MiyamotoIII_exact_prime_case": true,
+      "Paley_quaternary_plus_transfer_sufficient": true,
+      "complex_Golay_sum_decompositions": [
+        {
+          "x": 11,
+          "y": 2700,
+          "x_parameters": {
+            "a": 0,
+            "u": 0,
+            "b": 0,
+            "c": 0,
+            "d": 1,
+            "e": 0
+          },
+          "y_parameters": {
+            "a": 0,
+            "u": 2,
+            "b": 3,
+            "c": 2,
+            "d": 0,
+            "e": 0
+          }
+        }
+      ],
+      "dihedral_Golay_binary_routes": [
+        {
+          "dihedral_seed": 7,
+          "first_binary_length": 1,
+          "second_binary_length": 2704
+        }
+      ],
+      "direct_PaleyI_parameter": 21687,
+      "direct_PaleyI_prime_power": null,
+      "doubled_PaleyI_parameter": 10843,
+      "doubled_PaleyI_prime_power": null,
+      "doubled_PaleyII_parameter": 5421,
+      "doubled_PaleyII_prime_power": null,
+      "fixed_Kline12_input": null,
+      "fixed_Kline52_input": null,
+      "status": "positive prior construction located"
+    },
+    {
+      "order": 26968,
+      "m": 3371,
+      "m_prime": true,
+      "m_prime_power": [
+        3371,
+        1
+      ],
+      "Paley_quaternary_parameter": 6739,
+      "Paley_quaternary_parameter_factorization": {
+        "23": 1,
+        "293": 1
+      },
+      "MiyamotoIII_exact_prime_case": false,
+      "Paley_quaternary_plus_transfer_sufficient": false,
+      "complex_Golay_sum_decompositions": [],
+      "dihedral_Golay_binary_routes": [],
+      "direct_PaleyI_parameter": 26967,
+      "direct_PaleyI_prime_power": null,
+      "doubled_PaleyI_parameter": 13483,
+      "doubled_PaleyI_prime_power": null,
+      "doubled_PaleyII_parameter": 6741,
+      "doubled_PaleyII_prime_power": null,
+      "fixed_Kline12_input": null,
+      "fixed_Kline52_input": null,
+      "status": "unassessed after these sufficient gates; not an unknown/new claim"
+    },
+    {
+      "order": 37528,
+      "m": 4691,
+      "m_prime": true,
+      "m_prime_power": [
+        4691,
+        1
+      ],
+      "Paley_quaternary_parameter": 9379,
+      "Paley_quaternary_parameter_factorization": {
+        "83": 1,
+        "113": 1
+      },
+      "MiyamotoIII_exact_prime_case": false,
+      "Paley_quaternary_plus_transfer_sufficient": false,
+      "complex_Golay_sum_decompositions": [
+        {
+          "x": 11,
+          "y": 4680,
+          "x_parameters": {
+            "a": 0,
+            "u": 0,
+            "b": 0,
+            "c": 0,
+            "d": 1,
+            "e": 0
+          },
+          "y_parameters": {
+            "a": 3,
+            "u": 0,
+            "b": 2,
+            "c": 1,
+            "d": 0,
+            "e": 1
+          }
+        }
+      ],
+      "dihedral_Golay_binary_routes": [],
+      "direct_PaleyI_parameter": 37527,
+      "direct_PaleyI_prime_power": null,
+      "doubled_PaleyI_parameter": 18763,
+      "doubled_PaleyI_prime_power": null,
+      "doubled_PaleyII_parameter": 9381,
+      "doubled_PaleyII_prime_power": null,
+      "fixed_Kline12_input": null,
+      "fixed_Kline52_input": null,
+      "status": "positive prior construction located"
+    },
+    {
+      "order": 41368,
+      "m": 5171,
+      "m_prime": true,
+      "m_prime_power": [
+        5171,
+        1
+      ],
+      "Paley_quaternary_parameter": 10339,
+      "Paley_quaternary_parameter_factorization": {
+        "7": 2,
+        "211": 1
+      },
+      "MiyamotoIII_exact_prime_case": false,
+      "Paley_quaternary_plus_transfer_sufficient": false,
+      "complex_Golay_sum_decompositions": [],
+      "dihedral_Golay_binary_routes": [],
+      "direct_PaleyI_parameter": 41367,
+      "direct_PaleyI_prime_power": null,
+      "doubled_PaleyI_parameter": 20683,
+      "doubled_PaleyI_prime_power": null,
+      "doubled_PaleyII_parameter": 10341,
+      "doubled_PaleyII_prime_power": null,
+      "fixed_Kline12_input": null,
+      "fixed_Kline52_input": null,
+      "status": "unassessed after these sufficient gates; not an unknown/new claim"
+    },
+    {
+      "order": 42808,
+      "m": 5351,
+      "m_prime": true,
+      "m_prime_power": [
+        5351,
+        1
+      ],
+      "Paley_quaternary_parameter": 10699,
+      "Paley_quaternary_parameter_factorization": {
+        "13": 1,
+        "823": 1
+      },
+      "MiyamotoIII_exact_prime_case": false,
+      "Paley_quaternary_plus_transfer_sufficient": false,
+      "complex_Golay_sum_decompositions": [],
+      "dihedral_Golay_binary_routes": [],
+      "direct_PaleyI_parameter": 42807,
+      "direct_PaleyI_prime_power": null,
+      "doubled_PaleyI_parameter": 21403,
+      "doubled_PaleyI_prime_power": null,
+      "doubled_PaleyII_parameter": 10701,
+      "doubled_PaleyII_prime_power": null,
+      "fixed_Kline12_input": null,
+      "fixed_Kline52_input": null,
+      "status": "unassessed after these sufficient gates; not an unknown/new claim"
+    },
+    {
+      "order": 43768,
+      "m": 5471,
+      "m_prime": true,
+      "m_prime_power": [
+        5471,
+        1
+      ],
+      "Paley_quaternary_parameter": 10939,
+      "Paley_quaternary_parameter_factorization": {
+        "10939": 1
+      },
+      "MiyamotoIII_exact_prime_case": true,
+      "Paley_quaternary_plus_transfer_sufficient": true,
+      "complex_Golay_sum_decompositions": [],
+      "dihedral_Golay_binary_routes": [],
+      "direct_PaleyI_parameter": 43767,
+      "direct_PaleyI_prime_power": null,
+      "doubled_PaleyI_parameter": 21883,
+      "doubled_PaleyI_prime_power": null,
+      "doubled_PaleyII_parameter": 10941,
+      "doubled_PaleyII_prime_power": null,
+      "fixed_Kline12_input": null,
+      "fixed_Kline52_input": null,
+      "status": "positive prior construction located"
+    }
+  ],
+  "cgp_family_primary": "https://arxiv.org/pdf/2401.15381 (Corollary1, p6, formula18)",
+  "sum_construction_primary": "https://doi.org/10.1016/S0012-365X(01)00162-5 (Craigen-Holzmann-Kharaghani2002); also currentKumarFRONTIER+NOTES106 and EganTable4",
+  "Paley_plus_transfer_scope": "See signed-Mobius proof and exact small controls; prime case also EganTable4MiyamotoIII. No widening of the cited survey theorem is assumed.",
+  "negative_scope": "No positive from a sufficient gate is not evidence of nonexistence, unresolved historical status, or novelty."
+}

@@ -98,7 +98,9 @@ uses even multiplier orbits. `chart` checks every expanded coefficient
 table; `coefficients` derives the unique signs for a supplied axis word.
 `verify_source` requires literal integer sign rows, symmetry and every
 integer correlation. Its result is a complete source certificate, whereas
-`select_charts` checks necessary arithmetic before a construction search.
+`select_charts` preserves the historical strongest-chart selection for v1
+certificate replay. Active selection uses `echelon_preflight.dense_charts`,
+which retains every admissible chart within the declared bounds.
 
 ```{eval-rst}
 .. automodule:: experiments.scalar_lift.williamson_symmetry
@@ -125,7 +127,51 @@ repeated words. Both interfaces accept explicit time and seed arguments.
    :member-order: bysource
 ```
 
+## Revised preflight and bounded pilots
+
+The {ref}`version-two preflight <preflight-v2>` keeps source alternatives and
+one conditional endpoint ledger. Its command starts no search. The quotient
+pilot uses residue scaling and C3 coordinate rotation, an equivalence smaller
+than full Hadamard equivalence. It requires fresh output paths and explicit
+bounded execution; its saved cursor and RNG state do not implement resume.
+
+```{eval-rst}
+.. automodule:: experiments.scalar_lift.echelon_preflight
+   :members: dense_charts, endpoint_routes, build_report
+```
+
+```{eval-rst}
+.. automodule:: experiments.scalar_lift.williamson_quotient
+   :members: transformations, orbit_count, run
+```
+
+```{eval-rst}
+.. automodule:: experiments.scalar_lift.symmetry_pilot
+   :members: rank_probe, run
+```
+
+The {ref}`conditional one-head pilot <source-coverage>` validates a complete
+small positive source, checks full field-parameter sets and compares ordinary
+and conditional sampling of the same H=1 range. Its metrics count sign-lift
+calls, modular roots and exact-count survivors separately; a native or CPU
+throughput ratio is not a source-success probability.
+
+```{eval-rst}
+.. automodule:: experiments.scalar_lift.onehead_pilot
+   :members: metrics, run
+```
+
 ## Recursive source entries
+
+The {repo-file}`continuing campaign <docs/CONTINUING_SOURCE_CAMPAIGN.md>`
+keeps native segments, independent verification and endpoint novelty separate.
+Its queue commits before more searches are allocated, including after a source
+is found. Frozen launch inputs and durable observations support recovery.
+
+```{eval-rst}
+.. automodule:: experiments.scalar_lift.source_campaign
+   :members: initialize, serve, literal_source, verify_candidate, recover
+```
 
 The additional compatible finite sources use a separate verifier with an
 explicit first-matrix reversal flag. It checks all full matrix norms and
@@ -166,6 +212,20 @@ additional prime parameters. `finite_member` checks all group coefficients
 of the three source norms with an integer NTT; it does not allocate a dense
 Hadamard endpoint. Its certificate distinguishes these complete finite
 source checks from the all-parameter recurrence proof.
+
+
+
+## Extended Spence families
+
+Eight fixed-q recurrences, complete nondense starter/core checks, bounded
+first-stage replay and implicit entry access. Their all-parameter mathematical
+proof does not extend the original Lean scope.
+
+```{eval-rst}
+.. automodule:: experiments.scalar_lift.extended_spence_families
+   :members: ExtendedSpenceSource, starter, paley_data, cyclic_square_sum, endpoint, finite_member
+```
+
 
 (reference-parity)=
 ## Coordinate charts and determinant maps

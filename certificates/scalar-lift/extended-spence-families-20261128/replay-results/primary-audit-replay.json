@@ -1,0 +1,2018 @@
+{
+  "schema": "eight-new-spence-families-primary-audit-v1",
+  "checked_utc": "2026-11-28T03:24:29.366666+00:00",
+  "new_families": [
+    {
+      "base": 32812,
+      "ratio": 25,
+      "prime_power": {
+        "5": 2
+      },
+      "base_equals_1262_times_qplus1": true
+    },
+    {
+      "base": 93388,
+      "ratio": 73,
+      "prime_power": {
+        "73": 1
+      },
+      "base_equals_1262_times_qplus1": true
+    },
+    {
+      "base": 199396,
+      "ratio": 157,
+      "prime_power": {
+        "157": 1
+      },
+      "base_equals_1262_times_qplus1": true
+    },
+    {
+      "base": 229684,
+      "ratio": 181,
+      "prime_power": {
+        "181": 1
+      },
+      "base_equals_1262_times_qplus1": true
+    },
+    {
+      "base": 244828,
+      "ratio": 193,
+      "prime_power": {
+        "193": 1
+      },
+      "base_equals_1262_times_qplus1": true
+    },
+    {
+      "base": 295308,
+      "ratio": 233,
+      "prime_power": {
+        "233": 1
+      },
+      "base_equals_1262_times_qplus1": true
+    },
+    {
+      "base": 13001124,
+      "ratio": 10301,
+      "prime_power": {
+        "10301": 1
+      },
+      "base_equals_1262_times_qplus1": true
+    },
+    {
+      "base": 38816596,
+      "ratio": 30757,
+      "prime_power": {
+        "30757": 1
+      },
+      "base_equals_1262_times_qplus1": true
+    }
+  ],
+  "old_nine_families": [
+    [
+      7572,
+      5
+    ],
+    [
+      17668,
+      13
+    ],
+    [
+      22716,
+      17
+    ],
+    [
+      32812,
+      3
+    ],
+    [
+      78244,
+      61
+    ],
+    [
+      128724,
+      101
+    ],
+    [
+      153964,
+      121
+    ],
+    [
+      174156,
+      137
+    ],
+    [
+      15131380,
+      109
+    ]
+  ],
+  "exact_new_old_intersections": [
+    {
+      "new": [
+        32812,
+        25
+      ],
+      "old": [
+        7572,
+        5
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 3
+      }
+    },
+    {
+      "new": [
+        32812,
+        25
+      ],
+      "old": [
+        17668,
+        13
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 7
+      }
+    },
+    {
+      "new": [
+        32812,
+        25
+      ],
+      "old": [
+        22716,
+        17
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 3
+      }
+    },
+    {
+      "new": [
+        32812,
+        25
+      ],
+      "old": [
+        32812,
+        3
+      ],
+      "intersection": {
+        "kind": "one_intersection",
+        "r": 0,
+        "s": 0,
+        "order": 32812
+      }
+    },
+    {
+      "new": [
+        32812,
+        25
+      ],
+      "old": [
+        78244,
+        61
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 31
+      }
+    },
+    {
+      "new": [
+        32812,
+        25
+      ],
+      "old": [
+        128724,
+        101
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 3
+      }
+    },
+    {
+      "new": [
+        32812,
+        25
+      ],
+      "old": [
+        153964,
+        121
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 13
+      }
+    },
+    {
+      "new": [
+        32812,
+        25
+      ],
+      "old": [
+        174156,
+        137
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 3
+      }
+    },
+    {
+      "new": [
+        32812,
+        25
+      ],
+      "old": [
+        15131380,
+        109
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 11
+      }
+    },
+    {
+      "new": [
+        93388,
+        73
+      ],
+      "old": [
+        7572,
+        5
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 3
+      }
+    },
+    {
+      "new": [
+        93388,
+        73
+      ],
+      "old": [
+        17668,
+        13
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 37
+      }
+    },
+    {
+      "new": [
+        93388,
+        73
+      ],
+      "old": [
+        22716,
+        17
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 3
+      }
+    },
+    {
+      "new": [
+        93388,
+        73
+      ],
+      "old": [
+        32812,
+        3
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 13
+      }
+    },
+    {
+      "new": [
+        93388,
+        73
+      ],
+      "old": [
+        78244,
+        61
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 31
+      }
+    },
+    {
+      "new": [
+        93388,
+        73
+      ],
+      "old": [
+        128724,
+        101
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 3
+      }
+    },
+    {
+      "new": [
+        93388,
+        73
+      ],
+      "old": [
+        153964,
+        121
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 61
+      }
+    },
+    {
+      "new": [
+        93388,
+        73
+      ],
+      "old": [
+        174156,
+        137
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 3
+      }
+    },
+    {
+      "new": [
+        93388,
+        73
+      ],
+      "old": [
+        15131380,
+        109
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 5
+      }
+    },
+    {
+      "new": [
+        199396,
+        157
+      ],
+      "old": [
+        7572,
+        5
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 3
+      }
+    },
+    {
+      "new": [
+        199396,
+        157
+      ],
+      "old": [
+        17668,
+        13
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 79
+      }
+    },
+    {
+      "new": [
+        199396,
+        157
+      ],
+      "old": [
+        22716,
+        17
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 3
+      }
+    },
+    {
+      "new": [
+        199396,
+        157
+      ],
+      "old": [
+        32812,
+        3
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 13
+      }
+    },
+    {
+      "new": [
+        199396,
+        157
+      ],
+      "old": [
+        78244,
+        61
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 31
+      }
+    },
+    {
+      "new": [
+        199396,
+        157
+      ],
+      "old": [
+        128724,
+        101
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 3
+      }
+    },
+    {
+      "new": [
+        199396,
+        157
+      ],
+      "old": [
+        153964,
+        121
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 61
+      }
+    },
+    {
+      "new": [
+        199396,
+        157
+      ],
+      "old": [
+        174156,
+        137
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 3
+      }
+    },
+    {
+      "new": [
+        199396,
+        157
+      ],
+      "old": [
+        15131380,
+        109
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 5
+      }
+    },
+    {
+      "new": [
+        229684,
+        181
+      ],
+      "old": [
+        7572,
+        5
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 3
+      }
+    },
+    {
+      "new": [
+        229684,
+        181
+      ],
+      "old": [
+        17668,
+        13
+      ],
+      "intersection": {
+        "kind": "one_intersection",
+        "r": 0,
+        "s": 1,
+        "order": 229684
+      }
+    },
+    {
+      "new": [
+        229684,
+        181
+      ],
+      "old": [
+        22716,
+        17
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 3
+      }
+    },
+    {
+      "new": [
+        229684,
+        181
+      ],
+      "old": [
+        32812,
+        3
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 7
+      }
+    },
+    {
+      "new": [
+        229684,
+        181
+      ],
+      "old": [
+        78244,
+        61
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 7
+      }
+    },
+    {
+      "new": [
+        229684,
+        181
+      ],
+      "old": [
+        128724,
+        101
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 3
+      }
+    },
+    {
+      "new": [
+        229684,
+        181
+      ],
+      "old": [
+        153964,
+        121
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 7
+      }
+    },
+    {
+      "new": [
+        229684,
+        181
+      ],
+      "old": [
+        174156,
+        137
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 3
+      }
+    },
+    {
+      "new": [
+        229684,
+        181
+      ],
+      "old": [
+        15131380,
+        109
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 5
+      }
+    },
+    {
+      "new": [
+        244828,
+        193
+      ],
+      "old": [
+        7572,
+        5
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 97
+      }
+    },
+    {
+      "new": [
+        244828,
+        193
+      ],
+      "old": [
+        17668,
+        13
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 97
+      }
+    },
+    {
+      "new": [
+        244828,
+        193
+      ],
+      "old": [
+        22716,
+        17
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 97
+      }
+    },
+    {
+      "new": [
+        244828,
+        193
+      ],
+      "old": [
+        32812,
+        3
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 97
+      }
+    },
+    {
+      "new": [
+        244828,
+        193
+      ],
+      "old": [
+        78244,
+        61
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 97
+      }
+    },
+    {
+      "new": [
+        244828,
+        193
+      ],
+      "old": [
+        128724,
+        101
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 97
+      }
+    },
+    {
+      "new": [
+        244828,
+        193
+      ],
+      "old": [
+        153964,
+        121
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 97
+      }
+    },
+    {
+      "new": [
+        244828,
+        193
+      ],
+      "old": [
+        174156,
+        137
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 97
+      }
+    },
+    {
+      "new": [
+        244828,
+        193
+      ],
+      "old": [
+        15131380,
+        109
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 97
+      }
+    },
+    {
+      "new": [
+        295308,
+        233
+      ],
+      "old": [
+        7572,
+        5
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 3
+      }
+    },
+    {
+      "new": [
+        295308,
+        233
+      ],
+      "old": [
+        17668,
+        13
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 3
+      }
+    },
+    {
+      "new": [
+        295308,
+        233
+      ],
+      "old": [
+        22716,
+        17
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 13
+      }
+    },
+    {
+      "new": [
+        295308,
+        233
+      ],
+      "old": [
+        32812,
+        3
+      ],
+      "intersection": {
+        "kind": "one_intersection",
+        "r": 0,
+        "s": 2,
+        "order": 295308
+      }
+    },
+    {
+      "new": [
+        295308,
+        233
+      ],
+      "old": [
+        78244,
+        61
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 3
+      }
+    },
+    {
+      "new": [
+        295308,
+        233
+      ],
+      "old": [
+        128724,
+        101
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 3
+      }
+    },
+    {
+      "new": [
+        295308,
+        233
+      ],
+      "old": [
+        153964,
+        121
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 3
+      }
+    },
+    {
+      "new": [
+        295308,
+        233
+      ],
+      "old": [
+        174156,
+        137
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 3
+      }
+    },
+    {
+      "new": [
+        295308,
+        233
+      ],
+      "old": [
+        15131380,
+        109
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 3
+      }
+    },
+    {
+      "new": [
+        13001124,
+        10301
+      ],
+      "old": [
+        7572,
+        5
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 101
+      }
+    },
+    {
+      "new": [
+        13001124,
+        10301
+      ],
+      "old": [
+        17668,
+        13
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 3
+      }
+    },
+    {
+      "new": [
+        13001124,
+        10301
+      ],
+      "old": [
+        22716,
+        17
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 3
+      }
+    },
+    {
+      "new": [
+        13001124,
+        10301
+      ],
+      "old": [
+        32812,
+        3
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 101
+      }
+    },
+    {
+      "new": [
+        13001124,
+        10301
+      ],
+      "old": [
+        78244,
+        61
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 3
+      }
+    },
+    {
+      "new": [
+        13001124,
+        10301
+      ],
+      "old": [
+        128724,
+        101
+      ],
+      "intersection": {
+        "kind": "one_intersection",
+        "r": 0,
+        "s": 1,
+        "order": 13001124
+      }
+    },
+    {
+      "new": [
+        13001124,
+        10301
+      ],
+      "old": [
+        153964,
+        121
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 3
+      }
+    },
+    {
+      "new": [
+        13001124,
+        10301
+      ],
+      "old": [
+        174156,
+        137
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 101
+      }
+    },
+    {
+      "new": [
+        13001124,
+        10301
+      ],
+      "old": [
+        15131380,
+        109
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 3
+      }
+    },
+    {
+      "new": [
+        38816596,
+        30757
+      ],
+      "old": [
+        7572,
+        5
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 3
+      }
+    },
+    {
+      "new": [
+        38816596,
+        30757
+      ],
+      "old": [
+        17668,
+        13
+      ],
+      "intersection": {
+        "kind": "one_intersection",
+        "r": 0,
+        "s": 3,
+        "order": 38816596
+      }
+    },
+    {
+      "new": [
+        38816596,
+        30757
+      ],
+      "old": [
+        22716,
+        17
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 3
+      }
+    },
+    {
+      "new": [
+        38816596,
+        30757
+      ],
+      "old": [
+        32812,
+        3
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 13
+      }
+    },
+    {
+      "new": [
+        38816596,
+        30757
+      ],
+      "old": [
+        78244,
+        61
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 7
+      }
+    },
+    {
+      "new": [
+        38816596,
+        30757
+      ],
+      "old": [
+        128724,
+        101
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 3
+      }
+    },
+    {
+      "new": [
+        38816596,
+        30757
+      ],
+      "old": [
+        153964,
+        121
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 7
+      }
+    },
+    {
+      "new": [
+        38816596,
+        30757
+      ],
+      "old": [
+        174156,
+        137
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 3
+      }
+    },
+    {
+      "new": [
+        38816596,
+        30757
+      ],
+      "old": [
+        15131380,
+        109
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 5
+      }
+    }
+  ],
+  "exact_new_new_intersections": [
+    {
+      "left": [
+        32812,
+        25
+      ],
+      "right": [
+        93388,
+        73
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 13
+      }
+    },
+    {
+      "left": [
+        32812,
+        25
+      ],
+      "right": [
+        199396,
+        157
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 13
+      }
+    },
+    {
+      "left": [
+        32812,
+        25
+      ],
+      "right": [
+        229684,
+        181
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 7
+      }
+    },
+    {
+      "left": [
+        32812,
+        25
+      ],
+      "right": [
+        244828,
+        193
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 97
+      }
+    },
+    {
+      "left": [
+        32812,
+        25
+      ],
+      "right": [
+        295308,
+        233
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 3
+      }
+    },
+    {
+      "left": [
+        32812,
+        25
+      ],
+      "right": [
+        13001124,
+        10301
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 3
+      }
+    },
+    {
+      "left": [
+        32812,
+        25
+      ],
+      "right": [
+        38816596,
+        30757
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 13
+      }
+    },
+    {
+      "left": [
+        93388,
+        73
+      ],
+      "right": [
+        199396,
+        157
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 37
+      }
+    },
+    {
+      "left": [
+        93388,
+        73
+      ],
+      "right": [
+        229684,
+        181
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 37
+      }
+    },
+    {
+      "left": [
+        93388,
+        73
+      ],
+      "right": [
+        244828,
+        193
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 97
+      }
+    },
+    {
+      "left": [
+        93388,
+        73
+      ],
+      "right": [
+        295308,
+        233
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 3
+      }
+    },
+    {
+      "left": [
+        93388,
+        73
+      ],
+      "right": [
+        13001124,
+        10301
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 3
+      }
+    },
+    {
+      "left": [
+        93388,
+        73
+      ],
+      "right": [
+        38816596,
+        30757
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 37
+      }
+    },
+    {
+      "left": [
+        199396,
+        157
+      ],
+      "right": [
+        229684,
+        181
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 7
+      }
+    },
+    {
+      "left": [
+        199396,
+        157
+      ],
+      "right": [
+        244828,
+        193
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 97
+      }
+    },
+    {
+      "left": [
+        199396,
+        157
+      ],
+      "right": [
+        295308,
+        233
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 3
+      }
+    },
+    {
+      "left": [
+        199396,
+        157
+      ],
+      "right": [
+        13001124,
+        10301
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 3
+      }
+    },
+    {
+      "left": [
+        199396,
+        157
+      ],
+      "right": [
+        38816596,
+        30757
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 7
+      }
+    },
+    {
+      "left": [
+        229684,
+        181
+      ],
+      "right": [
+        244828,
+        193
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 97
+      }
+    },
+    {
+      "left": [
+        229684,
+        181
+      ],
+      "right": [
+        295308,
+        233
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 3
+      }
+    },
+    {
+      "left": [
+        229684,
+        181
+      ],
+      "right": [
+        13001124,
+        10301
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 3
+      }
+    },
+    {
+      "left": [
+        229684,
+        181
+      ],
+      "right": [
+        38816596,
+        30757
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 13
+      }
+    },
+    {
+      "left": [
+        244828,
+        193
+      ],
+      "right": [
+        295308,
+        233
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 97
+      }
+    },
+    {
+      "left": [
+        244828,
+        193
+      ],
+      "right": [
+        13001124,
+        10301
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 97
+      }
+    },
+    {
+      "left": [
+        244828,
+        193
+      ],
+      "right": [
+        38816596,
+        30757
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 97
+      }
+    },
+    {
+      "left": [
+        295308,
+        233
+      ],
+      "right": [
+        13001124,
+        10301
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 3
+      }
+    },
+    {
+      "left": [
+        295308,
+        233
+      ],
+      "right": [
+        38816596,
+        30757
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 3
+      }
+    },
+    {
+      "left": [
+        13001124,
+        10301
+      ],
+      "right": [
+        38816596,
+        30757
+      ],
+      "intersection": {
+        "kind": "disjoint",
+        "obstructing_prime": 3
+      }
+    }
+  ],
+  "finite_r1_positive_gates": [
+    {
+      "order": 820300,
+      "factorization": {
+        "2": 2,
+        "5": 2,
+        "13": 1,
+        "631": 1
+      },
+      "positive_recipes": [
+        {
+          "construction": "Paley-II",
+          "q": 410149
+        },
+        {
+          "construction": "Cooper-Wallis-Turyn-Spence",
+          "t": 1,
+          "s": 205075,
+          "q": 410149,
+          "r": 0
+        },
+        {
+          "construction": "Paley-sixteen-block-T-product",
+          "t": 65,
+          "s": 3155,
+          "q": 12619
+        }
+      ],
+      "direct_parameters": {
+        "N_minus1": {
+          "3": 1,
+          "273433": 1
+        },
+        "N_over2_minus1": {
+          "410149": 1
+        },
+        "Yamada_q": 205073,
+        "Yamada_q_factorization": {
+          "11": 1,
+          "103": 1,
+          "181": 1
+        },
+        "Yamada_q_mod8": 1,
+        "Yamada_q_prime_power": false,
+        "Yamada_auxiliary_order": 102538,
+        "Yamada_auxiliary_order_factorization": {
+          "2": 1,
+          "167": 1,
+          "307": 1
+        }
+      }
+    },
+    {
+      "order": 6817324,
+      "factorization": {
+        "2": 2,
+        "37": 1,
+        "73": 1,
+        "631": 1
+      },
+      "positive_recipes": [
+        {
+          "construction": "Paley-II",
+          "q": 3408661
+        },
+        {
+          "construction": "Cooper-Wallis-Turyn-Spence",
+          "t": 1,
+          "s": 1704331,
+          "q": 3408661,
+          "r": 0
+        },
+        {
+          "construction": "Spence-quadratic-shape-needs-condition",
+          "q": 1305
+        }
+      ],
+      "direct_parameters": {
+        "N_minus1": {
+          "3": 1,
+          "17": 1,
+          "133673": 1
+        },
+        "N_over2_minus1": {
+          "3408661": 1
+        },
+        "Yamada_q": 1704329,
+        "Yamada_q_factorization": {
+          "11": 1,
+          "41": 1,
+          "3779": 1
+        },
+        "Yamada_q_mod8": 1,
+        "Yamada_q_prime_power": false,
+        "Yamada_auxiliary_order": 852166,
+        "Yamada_auxiliary_order_factorization": {
+          "2": 1,
+          "7": 1,
+          "60869": 1
+        }
+      }
+    },
+    {
+      "order": 31305172,
+      "factorization": {
+        "2": 2,
+        "79": 1,
+        "157": 1,
+        "631": 1
+      },
+      "positive_recipes": [],
+      "direct_parameters": {
+        "N_minus1": {
+          "3": 1,
+          "10435057": 1
+        },
+        "N_over2_minus1": {
+          "5": 1,
+          "13": 1,
+          "257": 1,
+          "937": 1
+        },
+        "Yamada_q": 7826291,
+        "Yamada_q_factorization": {
+          "11": 1,
+          "31": 1,
+          "59": 1,
+          "389": 1
+        },
+        "Yamada_q_mod8": 3,
+        "Yamada_q_prime_power": false,
+        "Yamada_auxiliary_order": 3913147,
+        "Yamada_auxiliary_order_factorization": {
+          "7": 1,
+          "239": 1,
+          "2339": 1
+        }
+      }
+    },
+    {
+      "order": 41572804,
+      "factorization": {
+        "2": 2,
+        "7": 1,
+        "13": 1,
+        "181": 1,
+        "631": 1
+      },
+      "positive_recipes": [
+        {
+          "construction": "Cooper-Wallis-Turyn-Spence",
+          "t": 13,
+          "s": 799477,
+          "q": 1598953,
+          "r": 0
+        },
+        {
+          "construction": "Cooper-Wallis-Turyn-Spence",
+          "t": 91,
+          "s": 114211,
+          "q": 228421,
+          "r": 0
+        }
+      ],
+      "direct_parameters": {
+        "N_minus1": {
+          "3": 1,
+          "17": 1,
+          "887": 1,
+          "919": 1
+        },
+        "N_over2_minus1": {
+          "79": 1,
+          "263119": 1
+        },
+        "Yamada_q": 10393199,
+        "Yamada_q_factorization": {
+          "10393199": 1
+        },
+        "Yamada_q_mod8": 7,
+        "Yamada_q_prime_power": true,
+        "Yamada_auxiliary_order": 5196601,
+        "Yamada_auxiliary_order_factorization": {
+          "5196601": 1
+        }
+      }
+    },
+    {
+      "order": 47251804,
+      "factorization": {
+        "2": 2,
+        "97": 1,
+        "193": 1,
+        "631": 1
+      },
+      "positive_recipes": [],
+      "direct_parameters": {
+        "N_minus1": {
+          "3": 1,
+          "19": 1,
+          "41": 1,
+          "20219": 1
+        },
+        "N_over2_minus1": {
+          "13": 1,
+          "59": 1,
+          "30803": 1
+        },
+        "Yamada_q": 11812949,
+        "Yamada_q_factorization": {
+          "79": 1,
+          "149531": 1
+        },
+        "Yamada_q_mod8": 5,
+        "Yamada_q_prime_power": false,
+        "Yamada_auxiliary_order": 5906476,
+        "Yamada_auxiliary_order_factorization": {
+          "2": 2,
+          "349": 1,
+          "4231": 1
+        }
+      }
+    },
+    {
+      "order": 68806764,
+      "factorization": {
+        "2": 2,
+        "3": 2,
+        "13": 1,
+        "233": 1,
+        "631": 1
+      },
+      "positive_recipes": [],
+      "direct_parameters": {
+        "N_minus1": {
+          "29": 1,
+          "31": 1,
+          "76537": 1
+        },
+        "N_over2_minus1": {
+          "6763": 1,
+          "5087": 1
+        },
+        "Yamada_q": 17201689,
+        "Yamada_q_factorization": {
+          "97": 1,
+          "177337": 1
+        },
+        "Yamada_q_mod8": 1,
+        "Yamada_q_prime_power": false,
+        "Yamada_auxiliary_order": 8600846,
+        "Yamada_auxiliary_order_factorization": {
+          "2": 1,
+          "4300423": 1
+        }
+      }
+    }
+  ],
+  "positive_gate_scope": "Direct Paley I/II; published inventory T inputs excluding own127/271/547/631, including external463, times literal WT, all Turyn-Spence prime-power WT widths, Paley sixteen-block sources, and explicit commuting Miyamoto widths269/509/613/809; direct Spence quadratic/Mathon/SW parameter shapes and Yamada necessary prime-power parameters. Finite gates, not exhaustive literature coverage.",
+  "hexagon_source_capture_utc": "2026-11-28T02:21:02.510920+00:00",
+  "hexagon_sources_checked": [
+    {
+      "source_url": "https://hexagonmath.org/src/2611.01151v1",
+      "sha256": "1c626929a164718d2060b3c3078e451c9c6f82117df42165c4dbd21499058fbf",
+      "tex_files": [
+        "022.tex"
+      ],
+      "literal_or_grouped_order_hits": {
+        "820300": [],
+        "6817324": [],
+        "31305172": [],
+        "41572804": [],
+        "47251804": [],
+        "68806764": []
+      }
+    },
+    {
+      "source_url": "https://hexagonmath.org/src/2611.01100v1",
+      "sha256": "62a38f8f8c429776d5956c401780353e78865b9610e992cbc722bfe070e96286",
+      "tex_files": [
+        "021.tex"
+      ],
+      "literal_or_grouped_order_hits": {
+        "820300": [],
+        "6817324": [],
+        "31305172": [],
+        "41572804": [],
+        "47251804": [],
+        "68806764": []
+      }
+    },
+    {
+      "source_url": "https://hexagonmath.org/src/2611.01070v2",
+      "sha256": "58e596efc057c06362fdcecc2ecaa26d561c2f079d5ce53e24d20be9bae70db1",
+      "tex_files": [
+        "main.tex"
+      ],
+      "literal_or_grouped_order_hits": {
+        "820300": [],
+        "6817324": [],
+        "31305172": [],
+        "41572804": [],
+        "47251804": [],
+        "68806764": []
+      }
+    },
+    {
+      "source_url": "https://hexagonmath.org/src/2611.00906v1",
+      "sha256": "ae08abe0dbe8e555c99391915a1cd9df89b2cba8e3efadc7c0782e25196ddd90",
+      "tex_files": [
+        "018.tex"
+      ],
+      "literal_or_grouped_order_hits": {
+        "820300": [],
+        "6817324": [],
+        "31305172": [],
+        "41572804": [],
+        "47251804": [],
+        "68806764": []
+      }
+    },
+    {
+      "source_url": "https://hexagonmath.org/src/2611.00745v1",
+      "sha256": "9cf87572758129ced64525bc5919eeb7ad08d16a180e0eb07318ff48c5cb82ee",
+      "tex_files": [
+        "013.tex"
+      ],
+      "literal_or_grouped_order_hits": {
+        "820300": [],
+        "6817324": [],
+        "31305172": [],
+        "41572804": [],
+        "47251804": [],
+        "68806764": []
+      }
+    },
+    {
+      "source_url": "https://hexagonmath.org/src/2611.00637v1",
+      "sha256": "5fb27b5ad63a29c0c32c4dba65d2340d716f309f7872b581c0103c9ec3e7bb4e",
+      "tex_files": [
+        "hadamard-revised.tex"
+      ],
+      "literal_or_grouped_order_hits": {
+        "820300": [],
+        "6817324": [],
+        "31305172": [],
+        "41572804": [],
+        "47251804": [],
+        "68806764": []
+      }
+    },
+    {
+      "source_url": "https://hexagonmath.org/src/2611.00632v1",
+      "sha256": "fed9a9c46c139e4442515b456f2096cc9251ee5c236b0e1cc9b9c85cedf6f003",
+      "tex_files": [
+        "011.tex"
+      ],
+      "literal_or_grouped_order_hits": {
+        "820300": [],
+        "6817324": [],
+        "31305172": [],
+        "41572804": [],
+        "47251804": [],
+        "68806764": []
+      }
+    },
+    {
+      "source_url": "https://hexagonmath.org/src/2611.00616v1",
+      "sha256": "21153babf830ce4ed0cc5e6f8ce0b68223518310208a67ca21b79e5e59b0ca87",
+      "tex_files": [
+        "010.tex"
+      ],
+      "literal_or_grouped_order_hits": {
+        "820300": [],
+        "6817324": [],
+        "31305172": [],
+        "41572804": [],
+        "47251804": [],
+        "68806764": []
+      }
+    },
+    {
+      "source_url": "https://hexagonmath.org/src/2611.00418v1",
+      "sha256": "c305ad1e35d705fc615b2d73829be28e67f46d0a993c2d181665b7e074dddc1c",
+      "tex_files": [
+        "005.tex"
+      ],
+      "literal_or_grouped_order_hits": {
+        "820300": [],
+        "6817324": [],
+        "31305172": [],
+        "41572804": [],
+        "47251804": [],
+        "68806764": []
+      }
+    },
+    {
+      "source_url": "https://hexagonmath.org/src/2611.00221v1",
+      "sha256": "02802e4b6d5e0cc11caabddcd98475a006ff828812f387d984f4a020ef562ecd",
+      "tex_files": [
+        "003.tex"
+      ],
+      "literal_or_grouped_order_hits": {
+        "820300": [],
+        "6817324": [],
+        "31305172": [],
+        "41572804": [],
+        "47251804": [],
+        "68806764": []
+      }
+    },
+    {
+      "source_url": "https://hexagonmath.org/src/2611.00079v1",
+      "sha256": "d58e9127339b06bae0f9ecef13a7d1e59f87c2486d071e69480cd9873ee2fe72",
+      "tex_files": [
+        "002.tex"
+      ],
+      "literal_or_grouped_order_hits": {
+        "820300": [],
+        "6817324": [],
+        "31305172": [],
+        "41572804": [],
+        "47251804": [],
+        "68806764": []
+      }
+    },
+    {
+      "source_url": "https://hexagonmath.org/src/2611.00102v1",
+      "sha256": "80aeb9fd44d162e7c7ab042c26c096f9e9ee3899f3d642d24a45b27aa4a92b83",
+      "tex_files": [
+        "hds_cyclic.tex"
+      ],
+      "literal_or_grouped_order_hits": {
+        "820300": [],
+        "6817324": [],
+        "31305172": [],
+        "41572804": [],
+        "47251804": [],
+        "68806764": []
+      }
+    },
+    {
+      "source_url": "https://hexagonmath.org/src/2610.00194v2",
+      "sha256": "6180c3b79c3f94ee523815df89464c62b0ae384d964fa771fb5f961f3e85719f",
+      "tex_files": [
+        "new_srgs_multiorbit.tex"
+      ],
+      "literal_or_grouped_order_hits": {
+        "820300": [],
+        "6817324": [],
+        "31305172": [],
+        "41572804": [],
+        "47251804": [],
+        "68806764": []
+      }
+    }
+  ],
+  "fresh_api_attempt": "2026-11-28 read-only API attempt returned HTTP403. No new full-index result is inferred. Retained13 primary archives were captured in this session; fresh exact site web searches returned no relevant target result.",
+  "applicable_claim_review": {
+    "Alpoge_announcement": "The twelve announced orders below2000 and the subsequent finite examples in Hexagon2611.00637 do not equal these r1 orders. Their factors do not include631. The general bordered theorem requires actual correlation/frame inputs; none for the targets was supplied. Ordinary Kronecker/Agaian cannot directly produce an order4mod8 from smaller nontrivial real Hadamard inputs.",
+    "own_hexagon_2611.01070": "Existing own nine family formulas are handled by the exact intersection proof; own publication is not independent prior art.",
+    "Kline_paired": "Final outputs8m are divisible8, whereas these families are4mod8. The12w and52w paired input families give final8m only with a separate conference hypothesis, and cannot be used to infer an unconditional real-order family."
+  },
+  "primary_sources": {
+    "Spence1977": {
+      "url": "https://doi.org/10.1017/S1446788700020255",
+      "location": "Theorem4 and Corollary5, printedp254; symmetric conference recurrenceTheorem9 printedp256",
+      "domain": "q any primepower congruent1mod4; WT component orderq^r(q+1)/2 for every integerr>=0"
+    },
+    "Turyn_restatement": {
+      "url": "https://ajc.maths.uq.edu.au/pdf/69/ajc_v69_p349.pdf",
+      "location": "Theorem2 and Lemma1, printedp352",
+      "domain": "q any primepower congruent1mod4; symmetric commuting R+I,R-I,S,S with R^2+S^2=qI"
+    },
+    "CooperWallis": {
+      "url": "https://doi.org/10.1017/S0004972700045019",
+      "location": "Theorem3 and Corollary4, printedp274",
+      "domain": "T(t) plus WT(w) givesH(4tw)"
+    },
+    "Kline15896": {
+      "url": "https://github.com/jeff-kline/hadamard-order-15896/blob/v0.1.0/paper/main.tex",
+      "location": "Theorem1 and paragraphfollowing; localprimarysourceinspected"
+    },
+    "Kline4792": {
+      "url": "https://github.com/jeff-kline/hadamard-order-4792/blob/v0.1.0/paper/main.tex",
+      "location": "Theorem1 and pairedOD52corollary; localprimarysourceinspected"
+    },
+    "HexagonAlpoge": {
+      "url": "https://hexagonmath.org/2611.00637v1",
+      "location": "Abstract, relatedwork and Theoremborder; fullsourcehashinchecks"
+    },
+    "survey_gate_conditions": {
+      "url": "https://arxiv.org/html/2610.27175v2#S4.T4",
+      "location": "Table4 and paragraphsafter; browsed2026-11-28"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "all_literal_integer_PAF_keys_match": true,
+  "checks": [
+    {
+      "pool": 0,
+      "pool_records": 26984,
+      "literal_records_checked": 32,
+      "all_cyclic_shifts_per_record": 714,
+      "sha256": "65c73bd4ab08a78259d887a4c1c5a5828e42bad20b79a04e61a9a1e49f726190"
+    },
+    {
+      "pool": 1,
+      "pool_records": 22824,
+      "literal_records_checked": 32,
+      "all_cyclic_shifts_per_record": 714,
+      "sha256": "cdbad3f3c8aed1332169f33dc120d3012c6754cd41249fbada4a302cb0f7588c"
+    },
+    {
+      "pool": 2,
+      "pool_records": 780,
+      "literal_records_checked": 30,
+      "all_cyclic_shifts_per_record": 714,
+      "sha256": "91ceb9921a2fae80ee77b7ca485b69ac75d273134bd4bf06f0d85f8e2f08f9d3"
+    },
+    {
+      "pool": 3,
+      "pool_records": 368,
+      "literal_records_checked": 28,
+      "all_cyclic_shifts_per_record": 714,
+      "sha256": "914f8585c1b92cd58d366f83199f2546ee5fc9d57413edb01e8f2696a0db3701"
+    }
+  ]
+}

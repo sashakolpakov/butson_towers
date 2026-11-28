@@ -1,12 +1,12 @@
 # Higher-order records and repeat-target audit
 
-Completed-order union checked on 26 November 2026. The completed new
+Completed-order union checked on 28 November 2026. The completed new
 real Hadamard orders are
-**7572, 17668, 22716, 32812, 42908, 58052, 73196, 78244, 93388, 98436, 108532, 118628, 128724, 133772, 148916, 153964, 169108, 174156, 184252, 199396, 229684, 234732, 244828, 259972, 275116, 295308, 320548, 386172, 2985892, 4772884, 13001124, 15131380, 38816596, 291145924.**
+**7572, 17668, 22716, 26168, 26968, 32812, 42808, 42908, 44728, 55288, 58052, 66328, 73196, 75128, 78244, 80728, 82168, 86168, 91288, 91768, 93388, 98436, 108532, 118628, 128724, 133772, 148916, 153964, 169108, 174156, 184252, 199396, 229684, 234732, 244828, 259972, 275116, 295308, 320548, 386172, 2985892, 4772884, 13001124, 15131380, 31305172, 38816596, 47251804, 68806764, 291145924.**
 The periodic T-matrices of order **127** are a new ingredient.
 
-The main higher-order campaign has **65 completed real Hadamard orders**:
-**34 new** as listed above and **31 known recovered orders**. The counts
+The main higher-order campaign has **86 completed real Hadamard orders**:
+**49 new** as listed above and **37 known recovered orders**. The counts
 are unions of distinct orders from the exact endpoint certificates;
 repeated constructions of the same order are counted once. The new
 periodic T-matrix order 127 is separate; its known real endpoint H1524
@@ -18,7 +18,7 @@ has been located. These labels apply to completed constructions; an
 incomplete search remains a target.
 
 The current machine-readable union is
-[completed-order-inventory.json](../certificates/scalar-lift/completed-order-inventory.json).
+[completed-order-inventory-v3.json](../certificates/scalar-lift/completed-order-inventory-v3.json).
 The [source inventory](SOURCE_INVENTORY.md) records every additional source
 and the known-order exclusions. The original dated literature record is
 [higher-order-records.json](../certificates/scalar-lift/higher-order-records.json).
@@ -268,12 +268,78 @@ Higher Spence members add the new ranks **2985892** (q13,r2),
 **38816596** (q13,r3), **291145924** (q61,r2), and **15131380** (q109,r1).
 All have complete literal recipes and algebraic Gram/flatness proofs, with
 source identities additionally checked by exact integer NTT. The full
-union has 65 distinct ranks, 34 new and 31 known. The new all-parameter
+union before the paired-design extension has 65 distinct ranks, 34 new and
+31 known. The fifteen paired-design orders raised that checkpoint to 80
+distinct orders, 46 new and 34 known. The subsequent eight-family extension
+adds six distinct finite orders, reaching 86: 49 new and 37 known. The three
+new all-parameter
 families stated alongside the original six are `7572*5^r`,
 `174156*137^r` and `15131380*109^r`, for every r>=0. The q109 formula
 starts at its first expansion because its unshifted initial order 138820
 is known. The other three additional prime recurrences are retained as
 construction controls without a new-family claim.
+
+## Conditional paired-design orders, 28 November 2026
+
+The [conditional paired-design aggregate](../certificates/scalar-lift/paired-od-completed-orders-20261128.json)
+adds fifteen exactly verified finite orders. Twelve, the smallest **26168**,
+are labelled **new to the best of the author's knowledge** after the dated Hexagon,
+Alpöge and retained primary-source checks. The other three, **54968, 88568
+and 91928**, are known by Seberry--Yamada with Turyn Williamson inputs; the
+prime pairs are (6871,6869), (11071,11069) and (11491,11489).
+The manuscript prints every source
+parameter and final order. These finite results add no claimed infinite
+family and have not yet been formalized in Lean.
+
+The [pilot and priority evidence](../certificates/scalar-lift/paired-od-pilot-20261128/README.md)
+keep the exact existence proofs, prior-construction checks and matrix-comparison
+statuses separate. Pender's university-hosted *Balanced Group Matrices: Theory
+and Applications*, printed p.79/PDF p.94, explicitly lists order 5171(3),
+namely 41368. Our compact representative at that order is verified, but the
+prior construction and its representative have not been recovered. Thus no
+identity or inequivalence conclusion is claimed, and 41368 is not added to
+the 37 positively reconstructed known-order entries.
+
+## Eight further Spence families, 28 November 2026
+
+The [extended construction](EXTENDED_SPENCE_FAMILIES.md) adds eight selected
+fixed-q families, for seventeen selected families in total: sixteen Spence
+specializations and the cubic family. Nineteen fixed-q Spence recurrences are
+verified, including three construction controls. The stronger uniform theorem
+is `H(1262(q+1)q^r)` for every prime power `q=1 mod4` and integer `r>=0`;
+classical Turyn starters give the two strong norms required by Spence's
+recurrence. This uniform theorem is not counted as an extra family.
+
+| q | Family, r>=0 | Audited first expansion | Individual status |
+|---:|---|---:|---|
+| 25 | `32812*25^r` | 820300 | Known: Paley II, q=410149 |
+| 73 | `93388*73^r` | 6817324 | Known: Paley II, q=3408661 |
+| 157 | `199396*157^r` | 31305172 | New to the best of the author's knowledge |
+| 181 | `229684*181^r` | 41572804 | Known: Cooper–Wallis/Turyn, t=13, w=799477, q=1598953 |
+| 193 | `244828*193^r` | 47251804 | New to the best of the author's knowledge |
+| 233 | `295308*233^r` | 68806764 | New to the best of the author's knowledge |
+| 10301 | `13001124*10301^r` | Not materialized | All-parameter construction |
+| 30757 | `38816596*30757^r` | Not materialized | All-parameter construction |
+
+The [dated certificate](../certificates/scalar-lift/extended-spence-families-20261128.json)
+and [independent audit packet](../certificates/scalar-lift/extended-spence-families-20261128/)
+retain exact literal starters, all character-core identities and full
+first-step group-source norm checks for the six small parameters. The two large
+first sources are not materialized. Mathematical induction and the complete
+T631 substitution prove all r; these eight additions have no claimed Lean
+proof. Their bases were already in the finite inventory, so only the six
+completed first expansions increase its size. The new finite labels mean new
+to the best of the author's knowledge after the dated primary checks.
+
+The [dated order-status overlay](../certificates/scalar-lift/extended-spence-order-status-20261128.json)
+binds the six finite labels and three positive prior constructions. Replay it
+and the current finite union with
+`python -m experiments.scalar_lift.extended_family_inventory`.
+
+The known cases have positive recipes: Paley II with prime q=410149  at 820300,
+Paley II with prime q=3408661  at 6817324, and Cooper–Wallis with classical T13
+and Turyn WT799477 (prime 1598953)  at 41572804. These recipes establish prior
+existence; no equivalence with our new representatives is claimed.
 
 ## Remaining targets and exact scope
 

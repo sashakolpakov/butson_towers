@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hadamard Matrices of Order 1 to 10000</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body><div class="wrap">
+<h1>Hadamard Matrices of Order 1 to 10000</h1>
+<p>For every order up to 10000, the expression the <i>Hadamard Matrix Explorer</i> uses to build a Hadamard matrix of that order, with the matrix itself as a PNG image. 2423 of the 2502 orders that can exist are covered; the other 79 have no construction in the program yet.</p>
+<form onsubmit="return showMatrix()"><label for="order">Go to order</label> <input id="order" inputmode="numeric" autocomplete="off"> <button type="submit">Show matrix</button> <span class="small">(1, 2 or a multiple of 4)</span></form>
+<p id="msg" class="small" role="status"></p>
+<table>
+<tr><th>Orders</th><th>Formulas</th><th>Possible</th><th>Matrices</th><th>Unknown</th></tr>
+<tr><td class="n">1&ndash;1000</td><td class="c"><a href="00/index.html">HTML</a></td><td class="n">252</td><td class="n">252</td><td class="n"></td></tr>
+<tr><td class="n">1001&ndash;2000</td><td class="c"><a href="01/index.html">HTML</a></td><td class="n">250</td><td class="n">250</td><td class="n"></td></tr>
+<tr><td class="n">2001&ndash;3000</td><td class="c"><a href="02/index.html">HTML</a></td><td class="n">250</td><td class="n">246</td><td class="n">4</td></tr>
+<tr><td class="n">3001&ndash;4000</td><td class="c"><a href="03/index.html">HTML</a></td><td class="n">250</td><td class="n">245</td><td class="n">5</td></tr>
+<tr><td class="n">4001&ndash;5000</td><td class="c"><a href="04/index.html">HTML</a></td><td class="n">250</td><td class="n">241</td><td class="n">9</td></tr>
+<tr><td class="n">5001&ndash;6000</td><td class="c"><a href="05/index.html">HTML</a></td><td class="n">250</td><td class="n">234</td><td class="n">16</td></tr>
+<tr><td class="n">6001&ndash;7000</td><td class="c"><a href="06/index.html">HTML</a></td><td class="n">250</td><td class="n">238</td><td class="n">12</td></tr>
+<tr><td class="n">7001&ndash;8000</td><td class="c"><a href="07/index.html">HTML</a></td><td class="n">250</td><td class="n">238</td><td class="n">12</td></tr>
+<tr><td class="n">8001&ndash;9000</td><td class="c"><a href="08/index.html">HTML</a></td><td class="n">250</td><td class="n">240</td><td class="n">10</td></tr>
+<tr><td class="n">9001&ndash;10000</td><td class="c"><a href="09/index.html">HTML</a></td><td class="n">250</td><td class="n">239</td><td class="n">11</td></tr>
+<tr><th>Total</th><th></th><th class="n">2502</th><th class="n">2423</th><th class="n">79</th></tr>
+</table>
+<p><a href="notation.html">Notation</a> | <a href="unknown.html">Unknown orders</a></p>
+<p class="small">Data from the Hadamard Matrix Explorer, version 63, November 2026.</p>
+<script>
+// The orders below have no construction in the program; every other order
+// that can exist (1, 2 or a multiple of 4) has a PNG named Hadamard_NNNN.png
+// in directory 00 (1-1000), 01 (1001-2000), ... 09 (9001-10000).
+var UNKNOWN = [2396, 2676, 2876, 2956, 3004, 3452, 3628, 3788, 3884, 4076, 4124, 4156, 4348, 4412, 4460, 4676, 4748, 4892, 5028, 5036, 5132, 5276, 5308, 5468, 5692, 5708, 5748, 5752, 5756, 5804, 5884, 5892, 5948, 5996, 6172, 6236, 6268, 6284, 6316, 6332, 6476, 6652, 6668, 6852, 6876, 6988, 7132, 7148, 7180, 7324, 7388, 7484, 7628, 7716, 7876, 7916, 7924, 7948, 8108, 8156, 8252, 8348, 8380, 8396, 8684, 8812, 8828, 8860, 9004, 9148, 9308, 9356, 9388, 9484, 9532, 9596, 9692, 9716, 9836];
+function showMatrix() {
+  var box = document.getElementById('order'), msg = document.getElementById('msg');
+  var text = box.value.replace(/[\s,]/g, '');
+  var n = /^[0-9]+$/.test(text) ? parseInt(text, 10) : NaN;
+  msg.textContent = '';
+  if (isNaN(n) || n < 1 || n > 10000) {
+    msg.textContent = 'Enter a whole number from 1 to 10000.';
+  } else if (!(n === 1 || n === 2 || n % 4 === 0)) {
+    msg.textContent = 'A Hadamard matrix of order ' + n + ' cannot exist: the order must be 1, 2 or a multiple of 4.';
+  } else if (UNKNOWN.indexOf(n) >= 0) {
+    msg.innerHTML = 'Order ' + n + ' has no construction in the program yet. See <a href="unknown.html">Unknown orders</a>.';
+  } else {
+    var d = Math.floor((n - 1) / 1000), name = String(n);
+    while (name.length < 4) name = '0' + name;
+    window.location.href = '0' + d + '/Hadamard_' + name + '.png';
+  }
+  return false;
+}
+</script>
+</div><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"a7a1aaea319e49a8b03c3f6798f44441","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

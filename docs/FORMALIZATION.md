@@ -1,16 +1,24 @@
 # Formal verification
 
-The Lean project proves existence of the thirty-four Hadamard orders in the
-manuscript and every member of its nine stated families: eight from Spence sources
+The Lean project proves existence of the original thirty-four Hadamard orders
+in the current forty-nine-order manuscript and every member of its original
+nine families: eight from Spence sources
 and one from the cubic recurrence. The statements
 construct rational sign matrices with the exact Gram identity and the
 specified positive order; no dense high-order Gram calculation is needed.
+
+The fifteen later paired-design orders, eight added Spence families and six
+newly audited first expansions have mathematical proofs and independent exact
+executable replay. They are not additional Lean theorems. The current seventeen
+selected families and nineteen verified fixed-q Spence recurrences therefore
+exceed the nine-family formal scope. The uniform prime-power source theorem
+also remains a mathematical theorem, not a claimed general Lean theorem.
 
 ## Final statements
 
 `ButsonTowers.HadamardExists n` means that a matrix indexed by `Fin n`
 has entries in `{1,-1}` and satisfies `H * H.transpose = n • 1`, with
-`0 < n`. The named `hadamard_<order>` theorems and all nine stated all-iteration
+`0 < n`. The named `hadamard_<order>` theorems and the original nine all-iteration
 family theorems are collected in `Endpoints.lean`, `NearWilliamsonEndpoints.lean`,
 `AdditionalSpenceFamilies.lean` and `AdditionalResults.lean`.
 Novelty labels belong to the dated literature ledger; the formal
@@ -20,10 +28,10 @@ The separate order-885924 comparison proves inequivalence of our sixth-root
 representative to every skew Hadamard matrix of that order, including the
 standard Paley matrix. Its finite-field rank proof and executable certificate
 are described in the [known-order comparison](sphinx/known-orders.md).
-That comparison and the literature provenance of the 31 known orders are
+That comparison and the literature provenance of the 37 known orders are
 outside the current Lean formalization.
 
-The nine stated families are
+The nine families with complete Lean existence proofs are
 
 | Character order | Hadamard order, for every `r : ℕ` |
 |---|---|
@@ -102,14 +110,14 @@ This builds the project and checks three exact axiom-report lists:
 85 original statements, ten rational sixth-root matrix identities, and
 48 additional source, endpoint and family statements. The 143 selected
 reports include the finite T certificates, construction theorems, every
-announced order and all announced families. The only permitted dependencies are
+originally announced order and all original nine families. The only permitted dependencies are
 Lean's standard `propext`, `Classical.choice` and `Quot.sound` axioms.
 There are no project-specific axioms, proof placeholders or native
 computation certificates. Every numeric T block certificate is axiom-free;
 the coverage and semantic bridges use only the standard axioms.
 
 The [current source-only package](../release/additional_source_verification/README.md)
-contains all current proof dependencies, the literal input bindings and all
+contains all dependencies of the original 34-order/nine-family proof scope, the literal input bindings and all
 three strict audit sets. The earlier
 [source-only reproducibility package](../release/lean_verification/README.md)
 preserves the original 18-order, six-family proof snapshot, dependency lock,

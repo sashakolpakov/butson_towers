@@ -1,0 +1,27 @@
+{
+  "all_tiny_full_comparisons_passed": true,
+  "controls": [
+    {
+      "name": "positive-fullhash",
+      "hash_bits": 64,
+      "brute_force_matches": 8,
+      "native_matches": 8,
+      "hash_coordinate_hits": 8
+    },
+    {
+      "name": "positive-collisionhash",
+      "hash_bits": 1,
+      "brute_force_matches": 8,
+      "native_matches": 8,
+      "hash_coordinate_hits": 42
+    },
+    {
+      "name": "negative-collisionhash",
+      "hash_bits": 1,
+      "brute_force_matches": 0,
+      "native_matches": 0,
+      "hash_coordinate_hits": 42
+    }
+  ],
+  "scope": "Synthetic exact-coordinate matching only; no literal core or matrix claim."
+}

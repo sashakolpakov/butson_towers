@@ -1,0 +1,45 @@
+{
+  "retrieved_utc": "2026-11-28T02:20:06.274426+00:00",
+  "sources": [
+    {
+      "file": "hadamard-index.json",
+      "url": "https://hexagonmath.org/api/v1/works?q=Hadamard&limit=100",
+      "redirected_url": "https://hexagonmath.org/api/v1/works?q=Hadamard&limit=100",
+      "http_status": 200,
+      "sha256": "ed0b54ef70c2795aded03a20507c2dd4d87f5e258302dd1ea2fca08a3f9c3b60",
+      "bytes": 45213
+    },
+    {
+      "file": "order26968-index.json",
+      "url": "https://hexagonmath.org/api/v1/works?q=26968&limit=100",
+      "redirected_url": "https://hexagonmath.org/api/v1/works?q=26968&limit=100",
+      "http_status": 200,
+      "sha256": "9d37d1a5ba1ac65c2bb2f5dd82b8c30bcef366f39382d690825940e2065fbd13",
+      "bytes": 79
+    },
+    {
+      "file": "order42808-index.json",
+      "url": "https://hexagonmath.org/api/v1/works?q=42808&limit=100",
+      "redirected_url": "https://hexagonmath.org/api/v1/works?q=42808&limit=100",
+      "http_status": 200,
+      "sha256": "9d37d1a5ba1ac65c2bb2f5dd82b8c30bcef366f39382d690825940e2065fbd13",
+      "bytes": 79
+    },
+    {
+      "file": "claude-work.json",
+      "url": "https://hexagonmath.org/api/v1/works/2611.00637",
+      "redirected_url": "https://hexagonmath.org/api/v1/works/2611.00637",
+      "http_status": 200,
+      "sha256": "2c2dd578a2569ef50aba975a3252e36a16264b08a29ba2902d6ce943b580d454",
+      "bytes": 33101
+    },
+    {
+      "file": "butson-work.json",
+      "url": "https://hexagonmath.org/api/v1/works/2611.01070",
+      "redirected_url": "https://hexagonmath.org/api/v1/works/2611.01070",
+      "http_status": 200,
+      "sha256": "8c0e523019154dab4736280fb6ba8bcc89f6a1d12f47490ab19d626405dc60d4",
+      "bytes": 12977
+    }
+  ]
+}

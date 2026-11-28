@@ -1,0 +1,17 @@
+{
+  "source_url": "https://www.ulethbridge.ca/sites/default/files/2020/12/pender_thesis.pdf",
+  "author": "Thomas Pender",
+  "title": "Balanced Group Matrices: Theory and Applications",
+  "source_type": "University-hosted work; no degree type asserted",
+  "pdf_sha256": "b9a564173be74150904d97bb5f9d148cc28d12a1bfa520af26bf0dd4e8b7230c",
+  "pdf_bytes": 557518,
+  "printed_page": 79,
+  "pdf_page_1_based": 94,
+  "literal_table_entry": "5171(3)",
+  "defined_real_order_convention": "2^t n for n(t)",
+  "implied_order": 41368,
+  "direct_source_page_checked": true,
+  "individual_prior_recipe_recovered": false,
+  "campaign_status": "Retired from novelty queue because of positive published existence claim; not described as independently replayed prior construction.",
+  "other_priorities_inferred": false
+}

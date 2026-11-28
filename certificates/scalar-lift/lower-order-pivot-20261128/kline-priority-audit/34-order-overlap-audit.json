@@ -1,0 +1,953 @@
+{
+  "schema": "dated-kline-primary-34-order-overlap-audit-v1",
+  "checked_utc": "2026-11-28T01:35:52.233687+00:00",
+  "source_inventory": "/Users/sasha/butson_towers/certificates/scalar-lift/completed-order-inventory.json",
+  "source_inventory_sha256": "b138418bf7418e0a807f93cfe99eba4db176f87ca24bffaff4437bcac718f782",
+  "our_announced_order_count": 34,
+  "external_explicit_finite_claims": {
+    "new-hadamard-orders-above-10000": [
+      159052,
+      824332,
+      22425772,
+      25072,
+      46192,
+      47968
+    ],
+    "hadamard-orders-7516-14556-16012": [
+      7516,
+      14556,
+      16012,
+      30068,
+      58228,
+      64012,
+      80092
+    ],
+    "hadamard-order-15896": [
+      15896,
+      18008,
+      18296,
+      23096
+    ],
+    "hadamard-order-4792": [
+      4792
+    ],
+    "hadamard-orders-5164-and-8332": [
+      5164,
+      8332
+    ]
+  },
+  "exact_finite_intersection": [],
+  "our_cached_public_v1": {
+    "identifier": "2611.01070",
+    "version_id": "2611.01070v1",
+    "published_at": "2026-11-26T00:45:10.780Z",
+    "orders": [
+      7572,
+      17668,
+      22716,
+      32812,
+      42908,
+      58052,
+      73196,
+      78244,
+      93388,
+      98436,
+      108532,
+      128724,
+      153964,
+      229684,
+      295308,
+      386172,
+      4772884,
+      13001124
+    ],
+    "caveat": "Original cached public response records18; current API reuses current34 abstract across versions. No exact public timestamp for additional16 inferred from git or under-review submission; current public metadata does expose34."
+  },
+  "external_primary_metadata": [
+    {
+      "repository": "new-hadamard-orders-above-10000",
+      "url": "https://github.com/jeff-kline/new-hadamard-orders-above-10000",
+      "repo_created_at": "2026-11-24T22:26:27Z",
+      "releases": [
+        {
+          "tag": "v0.1.0",
+          "published_at": "2026-11-24T22:52:12Z",
+          "url": "https://github.com/jeff-kline/new-hadamard-orders-above-10000/releases/tag/v0.1.0"
+        }
+      ],
+      "oldest_paper_commit": {
+        "sha": "a5633c171b0d28b40dbeb3153dc099699e3ccf80",
+        "author_date": "2026-11-24T22:04:47Z",
+        "committer_date": "2026-11-24T22:04:47Z"
+      },
+      "latest_paper_commit": "25f186b5a122f37ecf874e0da477bdcbcbf3e0d1"
+    },
+    {
+      "repository": "hadamard-orders-7516-14556-16012",
+      "url": "https://github.com/jeff-kline/hadamard-orders-7516-14556-16012",
+      "repo_created_at": "2026-11-26T04:15:49Z",
+      "releases": [
+        {
+          "tag": "v0.1.0",
+          "published_at": "2026-11-26T04:42:51Z",
+          "url": "https://github.com/jeff-kline/hadamard-orders-7516-14556-16012/releases/tag/v0.1.0"
+        }
+      ],
+      "oldest_paper_commit": {
+        "sha": "29ab3ec6f7f287c2bea302caec9fcb668f11cb99",
+        "author_date": "2026-11-26T04:13:04Z",
+        "committer_date": "2026-11-26T04:13:04Z"
+      },
+      "latest_paper_commit": "56e6b0131cd7f6985ac8f36846ccc283dc34f18d"
+    },
+    {
+      "repository": "hadamard-order-15896",
+      "url": "https://github.com/jeff-kline/hadamard-order-15896",
+      "repo_created_at": "2026-11-27T23:08:04Z",
+      "releases": [
+        {
+          "tag": "v0.1.0",
+          "published_at": "2026-11-28T01:16:02Z",
+          "url": "https://github.com/jeff-kline/hadamard-order-15896/releases/tag/v0.1.0"
+        }
+      ],
+      "oldest_paper_commit": {
+        "sha": "93802a2365da29c515f678cef6e074f8f197bcf3",
+        "author_date": "2026-11-27T23:03:36Z",
+        "committer_date": "2026-11-27T23:03:36Z"
+      },
+      "latest_paper_commit": "9dff21824995f01299145aac83ca4f493d3fac11"
+    },
+    {
+      "repository": "hadamard-order-4792",
+      "url": "https://github.com/jeff-kline/hadamard-order-4792",
+      "repo_created_at": "2026-11-27T17:15:56Z",
+      "releases": [
+        {
+          "tag": "v0.1.0",
+          "published_at": "2026-11-27T17:25:20Z",
+          "url": "https://github.com/jeff-kline/hadamard-order-4792/releases/tag/v0.1.0"
+        }
+      ],
+      "oldest_paper_commit": {
+        "sha": "4bd54edff6323b88dc88a8b9a3b33f601d1b1c58",
+        "author_date": "2026-11-27T17:03:41Z",
+        "committer_date": "2026-11-27T17:03:41Z"
+      },
+      "latest_paper_commit": "73e85cf03a33cdce353113917793a65da093480f"
+    },
+    {
+      "repository": "hadamard-orders-5164-and-8332",
+      "url": "https://github.com/jeff-kline/hadamard-orders-5164-and-8332",
+      "repo_created_at": "2026-11-25T00:35:55Z",
+      "releases": [
+        {
+          "tag": "v0.1.0",
+          "published_at": "2026-11-25T01:42:31Z",
+          "url": "https://github.com/jeff-kline/hadamard-orders-5164-and-8332/releases/tag/v0.1.0"
+        }
+      ],
+      "oldest_paper_commit": {
+        "sha": "d8ad6c4a0a5b2be6a70b424c538c512b325a2f8c",
+        "author_date": "2026-11-25T00:40:38Z",
+        "committer_date": "2026-11-25T00:40:38Z"
+      },
+      "latest_paper_commit": "4fd4e95b193da24c44dda89280deb5a8b97d380d"
+    }
+  ],
+  "order_parameter_audit": [
+    {
+      "order": 7572,
+      "odd_part": 1893,
+      "source_multiplier": 3,
+      "mod8": 4,
+      "explicit_finite_output_matches": [],
+      "paired_final_family_8_26w_plus_1_possible": false,
+      "paired_final_family_8_6w_plus_1_possible": false,
+      "Golay_16_times_m_plus_n_possible": false,
+      "weighing_transfer_q": 1891,
+      "weighing_transfer_q_prime": false,
+      "weighing_transfer_q_mod4": 3,
+      "ordinary_Miyamoto_I_prime_power_parameter": 1893,
+      "ordinary_Miyamoto_I_factorization": {
+        "3": 1,
+        "631": 1
+      },
+      "paired_intermediate_12w": {
+        "required_WT_order": 631,
+        "Turyn_Spence_parameters": [],
+        "ordinary_existence_before_new_pairing": "Classical Cooper-Wallis if the required WT input is known; pairing property adds no ordinary existence theorem at this intermediate order."
+      }
+    },
+    {
+      "order": 17668,
+      "odd_part": 4417,
+      "source_multiplier": 7,
+      "mod8": 4,
+      "explicit_finite_output_matches": [],
+      "paired_final_family_8_26w_plus_1_possible": false,
+      "paired_final_family_8_6w_plus_1_possible": false,
+      "Golay_16_times_m_plus_n_possible": false,
+      "weighing_transfer_q": 4415,
+      "weighing_transfer_q_prime": false,
+      "weighing_transfer_q_mod4": 3,
+      "ordinary_Miyamoto_I_prime_power_parameter": 4417,
+      "ordinary_Miyamoto_I_factorization": {
+        "7": 1,
+        "631": 1
+      }
+    },
+    {
+      "order": 22716,
+      "odd_part": 5679,
+      "source_multiplier": 9,
+      "mod8": 4,
+      "explicit_finite_output_matches": [],
+      "paired_final_family_8_26w_plus_1_possible": false,
+      "paired_final_family_8_6w_plus_1_possible": false,
+      "Golay_16_times_m_plus_n_possible": false,
+      "weighing_transfer_q": 5677,
+      "weighing_transfer_q_prime": false,
+      "weighing_transfer_q_mod4": 1,
+      "ordinary_Miyamoto_I_prime_power_parameter": 5679,
+      "ordinary_Miyamoto_I_factorization": {
+        "3": 2,
+        "631": 1
+      },
+      "conference_power_candidate_n_to_r": 2839,
+      "conference_power_r_ge_2_solutions": [],
+      "Golay_g_first": 1419,
+      "Golay_g_second": 1417,
+      "paired_intermediate_12w": {
+        "required_WT_order": 1893,
+        "Turyn_Spence_parameters": [],
+        "ordinary_existence_before_new_pairing": "Classical Cooper-Wallis if the required WT input is known; pairing property adds no ordinary existence theorem at this intermediate order."
+      }
+    },
+    {
+      "order": 32812,
+      "odd_part": 8203,
+      "source_multiplier": 13,
+      "mod8": 4,
+      "explicit_finite_output_matches": [],
+      "paired_final_family_8_26w_plus_1_possible": false,
+      "paired_final_family_8_6w_plus_1_possible": false,
+      "Golay_16_times_m_plus_n_possible": false,
+      "weighing_transfer_q": 8201,
+      "weighing_transfer_q_prime": false,
+      "weighing_transfer_q_mod4": 1,
+      "ordinary_Miyamoto_I_prime_power_parameter": 8203,
+      "ordinary_Miyamoto_I_factorization": {
+        "13": 1,
+        "631": 1
+      },
+      "conference_power_candidate_n_to_r": 4101,
+      "conference_power_r_ge_2_solutions": [],
+      "Golay_g_first": 2050,
+      "Golay_g_second": 2048,
+      "paired_intermediate_52w": {
+        "required_WT_order": 631,
+        "Turyn_Spence_parameters": [],
+        "ordinary_existence_before_new_pairing": "Classical Cooper-Wallis if the required WT input is known; pairing property adds no ordinary existence theorem at this intermediate order."
+      }
+    },
+    {
+      "order": 42908,
+      "odd_part": 10727,
+      "source_multiplier": 17,
+      "mod8": 4,
+      "explicit_finite_output_matches": [],
+      "paired_final_family_8_26w_plus_1_possible": false,
+      "paired_final_family_8_6w_plus_1_possible": false,
+      "Golay_16_times_m_plus_n_possible": false,
+      "weighing_transfer_q": 10725,
+      "weighing_transfer_q_prime": false,
+      "weighing_transfer_q_mod4": 1,
+      "ordinary_Miyamoto_I_prime_power_parameter": 10727,
+      "ordinary_Miyamoto_I_factorization": {
+        "17": 1,
+        "631": 1
+      },
+      "conference_power_candidate_n_to_r": 5363,
+      "conference_power_r_ge_2_solutions": [],
+      "Golay_g_first": 2681,
+      "Golay_g_second": 2679,
+      "conference_core_7516_candidate_n": 670,
+      "conference_core_7516_prime_required": 10725
+    },
+    {
+      "order": 58052,
+      "odd_part": 14513,
+      "source_multiplier": 23,
+      "mod8": 4,
+      "explicit_finite_output_matches": [],
+      "paired_final_family_8_26w_plus_1_possible": false,
+      "paired_final_family_8_6w_plus_1_possible": false,
+      "Golay_16_times_m_plus_n_possible": false,
+      "weighing_transfer_q": 14511,
+      "weighing_transfer_q_prime": false,
+      "weighing_transfer_q_mod4": 3,
+      "ordinary_Miyamoto_I_prime_power_parameter": 14513,
+      "ordinary_Miyamoto_I_factorization": {
+        "23": 1,
+        "631": 1
+      }
+    },
+    {
+      "order": 73196,
+      "odd_part": 18299,
+      "source_multiplier": 29,
+      "mod8": 4,
+      "explicit_finite_output_matches": [],
+      "paired_final_family_8_26w_plus_1_possible": false,
+      "paired_final_family_8_6w_plus_1_possible": false,
+      "Golay_16_times_m_plus_n_possible": false,
+      "weighing_transfer_q": 18297,
+      "weighing_transfer_q_prime": false,
+      "weighing_transfer_q_mod4": 1,
+      "ordinary_Miyamoto_I_prime_power_parameter": 18299,
+      "ordinary_Miyamoto_I_factorization": {
+        "29": 1,
+        "631": 1
+      },
+      "conference_power_candidate_n_to_r": 9149,
+      "conference_power_r_ge_2_solutions": [],
+      "Golay_g_first": 4574,
+      "Golay_g_second": 4572
+    },
+    {
+      "order": 78244,
+      "odd_part": 19561,
+      "source_multiplier": 31,
+      "mod8": 4,
+      "explicit_finite_output_matches": [],
+      "paired_final_family_8_26w_plus_1_possible": false,
+      "paired_final_family_8_6w_plus_1_possible": false,
+      "Golay_16_times_m_plus_n_possible": false,
+      "weighing_transfer_q": 19559,
+      "weighing_transfer_q_prime": true,
+      "weighing_transfer_q_mod4": 3,
+      "ordinary_Miyamoto_I_prime_power_parameter": 19561,
+      "ordinary_Miyamoto_I_factorization": {
+        "31": 1,
+        "631": 1
+      }
+    },
+    {
+      "order": 93388,
+      "odd_part": 23347,
+      "source_multiplier": 37,
+      "mod8": 4,
+      "explicit_finite_output_matches": [],
+      "paired_final_family_8_26w_plus_1_possible": false,
+      "paired_final_family_8_6w_plus_1_possible": false,
+      "Golay_16_times_m_plus_n_possible": false,
+      "weighing_transfer_q": 23345,
+      "weighing_transfer_q_prime": false,
+      "weighing_transfer_q_mod4": 1,
+      "ordinary_Miyamoto_I_prime_power_parameter": 23347,
+      "ordinary_Miyamoto_I_factorization": {
+        "37": 1,
+        "631": 1
+      },
+      "conference_power_candidate_n_to_r": 11673,
+      "conference_power_r_ge_2_solutions": [],
+      "Golay_g_first": 5836,
+      "Golay_g_second": 5834
+    },
+    {
+      "order": 98436,
+      "odd_part": 24609,
+      "source_multiplier": 39,
+      "mod8": 4,
+      "explicit_finite_output_matches": [],
+      "paired_final_family_8_26w_plus_1_possible": false,
+      "paired_final_family_8_6w_plus_1_possible": false,
+      "Golay_16_times_m_plus_n_possible": false,
+      "weighing_transfer_q": 24607,
+      "weighing_transfer_q_prime": false,
+      "weighing_transfer_q_mod4": 3,
+      "ordinary_Miyamoto_I_prime_power_parameter": 24609,
+      "ordinary_Miyamoto_I_factorization": {
+        "3": 1,
+        "13": 1,
+        "631": 1
+      },
+      "paired_intermediate_12w": {
+        "required_WT_order": 8203,
+        "Turyn_Spence_parameters": [],
+        "ordinary_existence_before_new_pairing": "Classical Cooper-Wallis if the required WT input is known; pairing property adds no ordinary existence theorem at this intermediate order."
+      },
+      "paired_intermediate_52w": {
+        "required_WT_order": 1893,
+        "Turyn_Spence_parameters": [],
+        "ordinary_existence_before_new_pairing": "Classical Cooper-Wallis if the required WT input is known; pairing property adds no ordinary existence theorem at this intermediate order."
+      }
+    },
+    {
+      "order": 108532,
+      "odd_part": 27133,
+      "source_multiplier": 43,
+      "mod8": 4,
+      "explicit_finite_output_matches": [],
+      "paired_final_family_8_26w_plus_1_possible": false,
+      "paired_final_family_8_6w_plus_1_possible": false,
+      "Golay_16_times_m_plus_n_possible": false,
+      "weighing_transfer_q": 27131,
+      "weighing_transfer_q_prime": false,
+      "weighing_transfer_q_mod4": 3,
+      "ordinary_Miyamoto_I_prime_power_parameter": 27133,
+      "ordinary_Miyamoto_I_factorization": {
+        "43": 1,
+        "631": 1
+      }
+    },
+    {
+      "order": 118628,
+      "odd_part": 29657,
+      "source_multiplier": 47,
+      "mod8": 4,
+      "explicit_finite_output_matches": [],
+      "paired_final_family_8_26w_plus_1_possible": false,
+      "paired_final_family_8_6w_plus_1_possible": false,
+      "Golay_16_times_m_plus_n_possible": false,
+      "weighing_transfer_q": 29655,
+      "weighing_transfer_q_prime": false,
+      "weighing_transfer_q_mod4": 3,
+      "ordinary_Miyamoto_I_prime_power_parameter": 29657,
+      "ordinary_Miyamoto_I_factorization": {
+        "47": 1,
+        "631": 1
+      }
+    },
+    {
+      "order": 128724,
+      "odd_part": 32181,
+      "source_multiplier": 51,
+      "mod8": 4,
+      "explicit_finite_output_matches": [],
+      "paired_final_family_8_26w_plus_1_possible": false,
+      "paired_final_family_8_6w_plus_1_possible": false,
+      "Golay_16_times_m_plus_n_possible": false,
+      "weighing_transfer_q": 32179,
+      "weighing_transfer_q_prime": false,
+      "weighing_transfer_q_mod4": 3,
+      "ordinary_Miyamoto_I_prime_power_parameter": 32181,
+      "ordinary_Miyamoto_I_factorization": {
+        "3": 1,
+        "17": 1,
+        "631": 1
+      },
+      "paired_intermediate_12w": {
+        "required_WT_order": 10727,
+        "Turyn_Spence_parameters": [],
+        "ordinary_existence_before_new_pairing": "Classical Cooper-Wallis if the required WT input is known; pairing property adds no ordinary existence theorem at this intermediate order."
+      }
+    },
+    {
+      "order": 133772,
+      "odd_part": 33443,
+      "source_multiplier": 53,
+      "mod8": 4,
+      "explicit_finite_output_matches": [],
+      "paired_final_family_8_26w_plus_1_possible": false,
+      "paired_final_family_8_6w_plus_1_possible": false,
+      "Golay_16_times_m_plus_n_possible": false,
+      "weighing_transfer_q": 33441,
+      "weighing_transfer_q_prime": false,
+      "weighing_transfer_q_mod4": 1,
+      "ordinary_Miyamoto_I_prime_power_parameter": 33443,
+      "ordinary_Miyamoto_I_factorization": {
+        "53": 1,
+        "631": 1
+      },
+      "conference_power_candidate_n_to_r": 16721,
+      "conference_power_r_ge_2_solutions": [],
+      "Golay_g_first": 8360,
+      "Golay_g_second": 8358
+    },
+    {
+      "order": 148916,
+      "odd_part": 37229,
+      "source_multiplier": 59,
+      "mod8": 4,
+      "explicit_finite_output_matches": [],
+      "paired_final_family_8_26w_plus_1_possible": false,
+      "paired_final_family_8_6w_plus_1_possible": false,
+      "Golay_16_times_m_plus_n_possible": false,
+      "weighing_transfer_q": 37227,
+      "weighing_transfer_q_prime": false,
+      "weighing_transfer_q_mod4": 3,
+      "ordinary_Miyamoto_I_prime_power_parameter": 37229,
+      "ordinary_Miyamoto_I_factorization": {
+        "59": 1,
+        "631": 1
+      }
+    },
+    {
+      "order": 153964,
+      "odd_part": 38491,
+      "source_multiplier": 61,
+      "mod8": 4,
+      "explicit_finite_output_matches": [],
+      "paired_final_family_8_26w_plus_1_possible": false,
+      "paired_final_family_8_6w_plus_1_possible": false,
+      "Golay_16_times_m_plus_n_possible": false,
+      "weighing_transfer_q": 38489,
+      "weighing_transfer_q_prime": false,
+      "weighing_transfer_q_mod4": 1,
+      "ordinary_Miyamoto_I_prime_power_parameter": 38491,
+      "ordinary_Miyamoto_I_factorization": {
+        "61": 1,
+        "631": 1
+      },
+      "conference_power_candidate_n_to_r": 19245,
+      "conference_power_r_ge_2_solutions": [],
+      "Golay_g_first": 9622,
+      "Golay_g_second": 9620
+    },
+    {
+      "order": 169108,
+      "odd_part": 42277,
+      "source_multiplier": 67,
+      "mod8": 4,
+      "explicit_finite_output_matches": [],
+      "paired_final_family_8_26w_plus_1_possible": false,
+      "paired_final_family_8_6w_plus_1_possible": false,
+      "Golay_16_times_m_plus_n_possible": false,
+      "weighing_transfer_q": 42275,
+      "weighing_transfer_q_prime": false,
+      "weighing_transfer_q_mod4": 3,
+      "ordinary_Miyamoto_I_prime_power_parameter": 42277,
+      "ordinary_Miyamoto_I_factorization": {
+        "67": 1,
+        "631": 1
+      }
+    },
+    {
+      "order": 174156,
+      "odd_part": 43539,
+      "source_multiplier": 69,
+      "mod8": 4,
+      "explicit_finite_output_matches": [],
+      "paired_final_family_8_26w_plus_1_possible": false,
+      "paired_final_family_8_6w_plus_1_possible": false,
+      "Golay_16_times_m_plus_n_possible": false,
+      "weighing_transfer_q": 43537,
+      "weighing_transfer_q_prime": false,
+      "weighing_transfer_q_mod4": 1,
+      "ordinary_Miyamoto_I_prime_power_parameter": 43539,
+      "ordinary_Miyamoto_I_factorization": {
+        "3": 1,
+        "23": 1,
+        "631": 1
+      },
+      "conference_power_candidate_n_to_r": 21769,
+      "conference_power_r_ge_2_solutions": [],
+      "Golay_g_first": 10884,
+      "Golay_g_second": 10882,
+      "paired_intermediate_12w": {
+        "required_WT_order": 14513,
+        "Turyn_Spence_parameters": [],
+        "ordinary_existence_before_new_pairing": "Classical Cooper-Wallis if the required WT input is known; pairing property adds no ordinary existence theorem at this intermediate order."
+      }
+    },
+    {
+      "order": 184252,
+      "odd_part": 46063,
+      "source_multiplier": 73,
+      "mod8": 4,
+      "explicit_finite_output_matches": [],
+      "paired_final_family_8_26w_plus_1_possible": false,
+      "paired_final_family_8_6w_plus_1_possible": false,
+      "Golay_16_times_m_plus_n_possible": false,
+      "weighing_transfer_q": 46061,
+      "weighing_transfer_q_prime": true,
+      "weighing_transfer_q_mod4": 1,
+      "ordinary_Miyamoto_I_prime_power_parameter": 46063,
+      "ordinary_Miyamoto_I_factorization": {
+        "73": 1,
+        "631": 1
+      },
+      "conference_power_candidate_n_to_r": 23031,
+      "conference_power_r_ge_2_solutions": [],
+      "Golay_g_first": 11515,
+      "Golay_g_second": 11513,
+      "conference_power_r1_required_QC_order": 23032,
+      "binary_Golay_g_first_factorization": {
+        "5": 1,
+        "7": 2,
+        "47": 1
+      },
+      "binary_Golay_g_second_factorization": {
+        "29": 1,
+        "397": 1
+      }
+    },
+    {
+      "order": 199396,
+      "odd_part": 49849,
+      "source_multiplier": 79,
+      "mod8": 4,
+      "explicit_finite_output_matches": [],
+      "paired_final_family_8_26w_plus_1_possible": false,
+      "paired_final_family_8_6w_plus_1_possible": false,
+      "Golay_16_times_m_plus_n_possible": false,
+      "weighing_transfer_q": 49847,
+      "weighing_transfer_q_prime": false,
+      "weighing_transfer_q_mod4": 3,
+      "ordinary_Miyamoto_I_prime_power_parameter": 49849,
+      "ordinary_Miyamoto_I_factorization": {
+        "79": 1,
+        "631": 1
+      }
+    },
+    {
+      "order": 229684,
+      "odd_part": 57421,
+      "source_multiplier": 91,
+      "mod8": 4,
+      "explicit_finite_output_matches": [],
+      "paired_final_family_8_26w_plus_1_possible": false,
+      "paired_final_family_8_6w_plus_1_possible": false,
+      "Golay_16_times_m_plus_n_possible": false,
+      "weighing_transfer_q": 57419,
+      "weighing_transfer_q_prime": false,
+      "weighing_transfer_q_mod4": 3,
+      "ordinary_Miyamoto_I_prime_power_parameter": 57421,
+      "ordinary_Miyamoto_I_factorization": {
+        "7": 1,
+        "13": 1,
+        "631": 1
+      },
+      "paired_intermediate_52w": {
+        "required_WT_order": 4417,
+        "Turyn_Spence_parameters": [],
+        "ordinary_existence_before_new_pairing": "Classical Cooper-Wallis if the required WT input is known; pairing property adds no ordinary existence theorem at this intermediate order."
+      }
+    },
+    {
+      "order": 234732,
+      "odd_part": 58683,
+      "source_multiplier": 93,
+      "mod8": 4,
+      "explicit_finite_output_matches": [],
+      "paired_final_family_8_26w_plus_1_possible": false,
+      "paired_final_family_8_6w_plus_1_possible": false,
+      "Golay_16_times_m_plus_n_possible": false,
+      "weighing_transfer_q": 58681,
+      "weighing_transfer_q_prime": false,
+      "weighing_transfer_q_mod4": 1,
+      "ordinary_Miyamoto_I_prime_power_parameter": 58683,
+      "ordinary_Miyamoto_I_factorization": {
+        "3": 1,
+        "31": 1,
+        "631": 1
+      },
+      "conference_power_candidate_n_to_r": 29341,
+      "conference_power_r_ge_2_solutions": [],
+      "Golay_g_first": 14670,
+      "Golay_g_second": 14668,
+      "paired_intermediate_12w": {
+        "required_WT_order": 19561,
+        "Turyn_Spence_parameters": [],
+        "ordinary_existence_before_new_pairing": "Classical Cooper-Wallis if the required WT input is known; pairing property adds no ordinary existence theorem at this intermediate order."
+      }
+    },
+    {
+      "order": 244828,
+      "odd_part": 61207,
+      "source_multiplier": 97,
+      "mod8": 4,
+      "explicit_finite_output_matches": [],
+      "paired_final_family_8_26w_plus_1_possible": false,
+      "paired_final_family_8_6w_plus_1_possible": false,
+      "Golay_16_times_m_plus_n_possible": false,
+      "weighing_transfer_q": 61205,
+      "weighing_transfer_q_prime": false,
+      "weighing_transfer_q_mod4": 1,
+      "ordinary_Miyamoto_I_prime_power_parameter": 61207,
+      "ordinary_Miyamoto_I_factorization": {
+        "97": 1,
+        "631": 1
+      },
+      "conference_power_candidate_n_to_r": 30603,
+      "conference_power_r_ge_2_solutions": [],
+      "Golay_g_first": 15301,
+      "Golay_g_second": 15299,
+      "conference_core_7516_candidate_n": 3825,
+      "conference_core_7516_prime_required": 61205
+    },
+    {
+      "order": 259972,
+      "odd_part": 64993,
+      "source_multiplier": 103,
+      "mod8": 4,
+      "explicit_finite_output_matches": [],
+      "paired_final_family_8_26w_plus_1_possible": false,
+      "paired_final_family_8_6w_plus_1_possible": false,
+      "Golay_16_times_m_plus_n_possible": false,
+      "weighing_transfer_q": 64991,
+      "weighing_transfer_q_prime": false,
+      "weighing_transfer_q_mod4": 3,
+      "ordinary_Miyamoto_I_prime_power_parameter": 64993,
+      "ordinary_Miyamoto_I_factorization": {
+        "103": 1,
+        "631": 1
+      }
+    },
+    {
+      "order": 275116,
+      "odd_part": 68779,
+      "source_multiplier": 109,
+      "mod8": 4,
+      "explicit_finite_output_matches": [],
+      "paired_final_family_8_26w_plus_1_possible": false,
+      "paired_final_family_8_6w_plus_1_possible": false,
+      "Golay_16_times_m_plus_n_possible": false,
+      "weighing_transfer_q": 68777,
+      "weighing_transfer_q_prime": true,
+      "weighing_transfer_q_mod4": 1,
+      "ordinary_Miyamoto_I_prime_power_parameter": 68779,
+      "ordinary_Miyamoto_I_factorization": {
+        "109": 1,
+        "631": 1
+      },
+      "conference_power_candidate_n_to_r": 34389,
+      "conference_power_r_ge_2_solutions": [],
+      "Golay_g_first": 17194,
+      "Golay_g_second": 17192,
+      "conference_power_r1_required_QC_order": 34390,
+      "binary_Golay_g_first_factorization": {
+        "2": 1,
+        "8597": 1
+      },
+      "binary_Golay_g_second_factorization": {
+        "2": 3,
+        "7": 1,
+        "307": 1
+      }
+    },
+    {
+      "order": 295308,
+      "odd_part": 73827,
+      "source_multiplier": 117,
+      "mod8": 4,
+      "explicit_finite_output_matches": [],
+      "paired_final_family_8_26w_plus_1_possible": false,
+      "paired_final_family_8_6w_plus_1_possible": false,
+      "Golay_16_times_m_plus_n_possible": false,
+      "weighing_transfer_q": 73825,
+      "weighing_transfer_q_prime": false,
+      "weighing_transfer_q_mod4": 1,
+      "ordinary_Miyamoto_I_prime_power_parameter": 73827,
+      "ordinary_Miyamoto_I_factorization": {
+        "3": 2,
+        "13": 1,
+        "631": 1
+      },
+      "conference_power_candidate_n_to_r": 36913,
+      "conference_power_r_ge_2_solutions": [],
+      "Golay_g_first": 18456,
+      "Golay_g_second": 18454,
+      "paired_intermediate_12w": {
+        "required_WT_order": 24609,
+        "Turyn_Spence_parameters": [],
+        "ordinary_existence_before_new_pairing": "Classical Cooper-Wallis if the required WT input is known; pairing property adds no ordinary existence theorem at this intermediate order."
+      },
+      "paired_intermediate_52w": {
+        "required_WT_order": 5679,
+        "Turyn_Spence_parameters": [],
+        "ordinary_existence_before_new_pairing": "Classical Cooper-Wallis if the required WT input is known; pairing property adds no ordinary existence theorem at this intermediate order."
+      }
+    },
+    {
+      "order": 320548,
+      "odd_part": 80137,
+      "source_multiplier": 127,
+      "mod8": 4,
+      "explicit_finite_output_matches": [],
+      "paired_final_family_8_26w_plus_1_possible": false,
+      "paired_final_family_8_6w_plus_1_possible": false,
+      "Golay_16_times_m_plus_n_possible": false,
+      "weighing_transfer_q": 80135,
+      "weighing_transfer_q_prime": false,
+      "weighing_transfer_q_mod4": 3,
+      "ordinary_Miyamoto_I_prime_power_parameter": 80137,
+      "ordinary_Miyamoto_I_factorization": {
+        "127": 1,
+        "631": 1
+      }
+    },
+    {
+      "order": 386172,
+      "odd_part": 96543,
+      "source_multiplier": 153,
+      "mod8": 4,
+      "explicit_finite_output_matches": [],
+      "paired_final_family_8_26w_plus_1_possible": false,
+      "paired_final_family_8_6w_plus_1_possible": false,
+      "Golay_16_times_m_plus_n_possible": false,
+      "weighing_transfer_q": 96541,
+      "weighing_transfer_q_prime": false,
+      "weighing_transfer_q_mod4": 1,
+      "ordinary_Miyamoto_I_prime_power_parameter": 96543,
+      "ordinary_Miyamoto_I_factorization": {
+        "3": 2,
+        "17": 1,
+        "631": 1
+      },
+      "conference_power_candidate_n_to_r": 48271,
+      "conference_power_r_ge_2_solutions": [],
+      "Golay_g_first": 24135,
+      "Golay_g_second": 24133,
+      "paired_intermediate_12w": {
+        "required_WT_order": 32181,
+        "Turyn_Spence_parameters": [],
+        "ordinary_existence_before_new_pairing": "Classical Cooper-Wallis if the required WT input is known; pairing property adds no ordinary existence theorem at this intermediate order."
+      }
+    },
+    {
+      "order": 2985892,
+      "odd_part": 746473,
+      "source_multiplier": 1183,
+      "mod8": 4,
+      "explicit_finite_output_matches": [],
+      "paired_final_family_8_26w_plus_1_possible": false,
+      "paired_final_family_8_6w_plus_1_possible": false,
+      "Golay_16_times_m_plus_n_possible": false,
+      "weighing_transfer_q": 746471,
+      "weighing_transfer_q_prime": false,
+      "weighing_transfer_q_mod4": 3,
+      "ordinary_Miyamoto_I_prime_power_parameter": 746473,
+      "ordinary_Miyamoto_I_factorization": {
+        "7": 1,
+        "13": 2,
+        "631": 1
+      },
+      "paired_intermediate_52w": {
+        "required_WT_order": 57421,
+        "Turyn_Spence_parameters": [],
+        "ordinary_existence_before_new_pairing": "Classical Cooper-Wallis if the required WT input is known; pairing property adds no ordinary existence theorem at this intermediate order."
+      }
+    },
+    {
+      "order": 4772884,
+      "odd_part": 1193221,
+      "source_multiplier": 1891,
+      "mod8": 4,
+      "explicit_finite_output_matches": [],
+      "paired_final_family_8_26w_plus_1_possible": false,
+      "paired_final_family_8_6w_plus_1_possible": false,
+      "Golay_16_times_m_plus_n_possible": false,
+      "weighing_transfer_q": 1193219,
+      "weighing_transfer_q_prime": false,
+      "weighing_transfer_q_mod4": 3,
+      "ordinary_Miyamoto_I_prime_power_parameter": 1193221,
+      "ordinary_Miyamoto_I_factorization": {
+        "31": 1,
+        "61": 1,
+        "631": 1
+      }
+    },
+    {
+      "order": 13001124,
+      "odd_part": 3250281,
+      "source_multiplier": 5151,
+      "mod8": 4,
+      "explicit_finite_output_matches": [],
+      "paired_final_family_8_26w_plus_1_possible": false,
+      "paired_final_family_8_6w_plus_1_possible": false,
+      "Golay_16_times_m_plus_n_possible": false,
+      "weighing_transfer_q": 3250279,
+      "weighing_transfer_q_prime": false,
+      "weighing_transfer_q_mod4": 3,
+      "ordinary_Miyamoto_I_prime_power_parameter": 3250281,
+      "ordinary_Miyamoto_I_factorization": {
+        "3": 1,
+        "17": 1,
+        "101": 1,
+        "631": 1
+      },
+      "paired_intermediate_12w": {
+        "required_WT_order": 1083427,
+        "Turyn_Spence_parameters": [],
+        "ordinary_existence_before_new_pairing": "Classical Cooper-Wallis if the required WT input is known; pairing property adds no ordinary existence theorem at this intermediate order."
+      }
+    },
+    {
+      "order": 15131380,
+      "odd_part": 3782845,
+      "source_multiplier": 5995,
+      "mod8": 4,
+      "explicit_finite_output_matches": [],
+      "paired_final_family_8_26w_plus_1_possible": false,
+      "paired_final_family_8_6w_plus_1_possible": false,
+      "Golay_16_times_m_plus_n_possible": false,
+      "weighing_transfer_q": 3782843,
+      "weighing_transfer_q_prime": false,
+      "weighing_transfer_q_mod4": 3,
+      "ordinary_Miyamoto_I_prime_power_parameter": 3782845,
+      "ordinary_Miyamoto_I_factorization": {
+        "5": 1,
+        "11": 1,
+        "109": 1,
+        "631": 1
+      }
+    },
+    {
+      "order": 38816596,
+      "odd_part": 9704149,
+      "source_multiplier": 15379,
+      "mod8": 4,
+      "explicit_finite_output_matches": [],
+      "paired_final_family_8_26w_plus_1_possible": false,
+      "paired_final_family_8_6w_plus_1_possible": false,
+      "Golay_16_times_m_plus_n_possible": false,
+      "weighing_transfer_q": 9704147,
+      "weighing_transfer_q_prime": false,
+      "weighing_transfer_q_mod4": 3,
+      "ordinary_Miyamoto_I_prime_power_parameter": 9704149,
+      "ordinary_Miyamoto_I_factorization": {
+        "7": 1,
+        "13": 3,
+        "631": 1
+      },
+      "paired_intermediate_52w": {
+        "required_WT_order": 746473,
+        "Turyn_Spence_parameters": [],
+        "ordinary_existence_before_new_pairing": "Classical Cooper-Wallis if the required WT input is known; pairing property adds no ordinary existence theorem at this intermediate order."
+      }
+    },
+    {
+      "order": 291145924,
+      "odd_part": 72786481,
+      "source_multiplier": 115351,
+      "mod8": 4,
+      "explicit_finite_output_matches": [],
+      "paired_final_family_8_26w_plus_1_possible": false,
+      "paired_final_family_8_6w_plus_1_possible": false,
+      "Golay_16_times_m_plus_n_possible": false,
+      "weighing_transfer_q": 72786479,
+      "weighing_transfer_q_prime": false,
+      "weighing_transfer_q_mod4": 3,
+      "ordinary_Miyamoto_I_prime_power_parameter": 72786481,
+      "ordinary_Miyamoto_I_factorization": {
+        "31": 1,
+        "61": 2,
+        "631": 1
+      }
+    }
+  ],
+  "interpretation": "No overlap found with these explicit external orders or their paired final/conference-power r>=2/Golay output formulas. This is not a comprehensive novelty proof. No existence certificate, Lean proof, frozen package or live status record was modified.",
+  "current_public_article_observation": {
+    "metadata_file": "current-public-hexagon-work.json",
+    "versions_file": "hexagon-version-date-audit.json",
+    "status": "published",
+    "versionId": "2611.01070v3",
+    "versionNumber": 2,
+    "versionCreatedAt": "2026-11-27 00:49:08",
+    "abstract_claim_count": 34,
+    "caveat": "Current article-level metadata is shared across version requests. publishedAt is not a per-version public-release timestamp. v2 request returns v3 internal id; v3 request404. Do not backdate expanded34 using currentv1 abstract."
+  }
+}

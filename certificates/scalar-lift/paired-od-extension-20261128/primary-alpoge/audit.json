@@ -1,0 +1,72 @@
+{
+  "schema": "alpoge-primary-prior-claim-audit-v1",
+  "retrieved_utc": "2026-11-28T02:21:17.327297+00:00",
+  "work_identifier": "2611.00637",
+  "versionNumber": 1,
+  "versionCreatedAt": "2026-11-19 03:14:28",
+  "title": "Hadamard matrices of orders 668, 716, 892, 1132, 1244, 1388, 1436, 1676, 1772, 1916, 1948 and 1964",
+  "primary_announcement_url": "https://epoch.ai/frontiermath/open-problems/hadamard",
+  "primary_paper_url": "https://hexagonmath.org/2611.00637v1",
+  "primary_source_url": "https://hexagonmath.org/api/v1/works/2611.00637v1/source?path=hadamard-revised.tex",
+  "source_sha256": "b40d2420405ce96ac56f154cb36adb071c7f67fa2f6b7bd7a23e5ae3b485e15f",
+  "source_license": "CC0 1.0",
+  "main_theorem_orders": [
+    668,
+    716,
+    892,
+    1132,
+    1244,
+    1388,
+    1436,
+    1676,
+    1772,
+    1916,
+    1948,
+    1964
+  ],
+  "additional_finite_representative": "second order668 matrix",
+  "stated_further_border_applications": [
+    2148,
+    2636,
+    3356,
+    3964,
+    5788,
+    8476
+  ],
+  "general_construction_scope": "Conditional on supplied four-block core with prescribed correlations and compatible finite border; no parameter-only all-order existence family is stated.",
+  "source_reports_none_of_thirteen_cores_are_T_matrix_inputs_after_stated_moves": true,
+  "supplement_status": "Paper section6.3 states supplementary data not publicly deposited; main theorem rests on printed AppendixA.",
+  "targets": {
+    "26968": {
+      "odd_part": 3371,
+      "odd_part_prime": true,
+      "factorization": {
+        "2": 3,
+        "3371": 1
+      },
+      "equals_any_twelve_released_orders": false,
+      "Kronecker_or_Agaian_product_of_twelve_only": false,
+      "exact_digit_occurrences": 0,
+      "TeX_thousands_separator_occurrences": 0,
+      "paired_transfer_needed_input_order": 6740,
+      "needed_input_among_twelve": false
+    },
+    "42808": {
+      "odd_part": 5351,
+      "odd_part_prime": true,
+      "factorization": {
+        "2": 3,
+        "5351": 1
+      },
+      "equals_any_twelve_released_orders": false,
+      "Kronecker_or_Agaian_product_of_twelve_only": false,
+      "exact_digit_occurrences": 0,
+      "TeX_thousands_separator_occurrences": 0,
+      "paired_transfer_needed_input_order": 10700,
+      "needed_input_among_twelve": false
+    }
+  },
+  "prior_claim_found": false,
+  "scope": "Current Alpoge/Voinov/Reynolds-Haertle announcement and Claude paper2611.00637v1: main theorem,all13finiteinputs,conditionalborder theorem,related-work output list,andmultiplicative consequences of12neworders. Not all literature.",
+  "permitted_status_convention": "new to the best of the author's knowledge after dated literature checks; no absolute priority claim"
+}

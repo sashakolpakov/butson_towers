@@ -1,0 +1,28 @@
+{
+  "order": 1388,
+  "group": [
+    6,
+    57
+  ],
+  "quotient": [
+    6
+  ],
+  "border": 20,
+  "core_size": 342,
+  "row_sums": [
+    6,
+    10,
+    26,
+    24
+  ],
+  "core_all_shifts_checked": 342,
+  "corner_all_entries_signs": true,
+  "frame_orthogonality_checked": true,
+  "full_integer_Gram_verified": true,
+  "all_distinct_row_pairs_checked": 962578,
+  "literal_int8_sha256": "d3182fca97d6369a4a080a9121eb0b8f2fdaa054c830e6cbb4eb0d52fb6d1022",
+  "seconds": 0.18466033309232444,
+  "source_url": "https://hexagonmath.org/pdf/2611.00637v1",
+  "source_table": "A2",
+  "scope": "Printedknown-orderpositivecontrol; noH5752claim."
+}

@@ -1,15 +1,21 @@
 (campaigns)=
 # Exact search campaigns and recoverable computation
 
-All campaigns are paused for strategy review. The ten recent Williamson
+The {repo-file}`continuing T-source campaign <docs/CONTINUING_SOURCE_CAMPAIGN.md>`
+retains its original frozen profiles and a serial independent verifier. A
+discovery is saved and queued before further searches, and does not end the
+campaign. The ten preceding Williamson
 runs produced no verified new source within their elapsed runs; their full
 runtime states are preserved privately for retry. The earlier eleven one-hot
 T-input workers remain paused, and 3004 and 5692 are no longer queued.
 The {repo-file}`source model and dated selection <docs/WILLIAMSON_SYMMETRY_SEARCH.md>`
 retain the proofs and exact replay interfaces. The
-{repo-file}`next strategy <docs/SYMMETRY_FIRST_ECHELONS.md>` selects reusable
-ingredients and stronger symmetry across three tiers through order 100000
-before another launch. These bounded computations exclude no source class.
+{ref}`reviewed preflight <preflight-v2>` retains weaker charts, applies common
+endpoint gates and records the completed bounded W919/T919 comparison.
+Neither bounded target pilot found a source. A later complete computation
+excluded only the specific dense W919/m54 C3 chart, as recorded in
+{ref}`preflight-v2`. The {ref}`source-coverage` chapter explains the newer
+conditional T919 H=1 search and the remaining structural coverage gaps.
 
 ## Earlier one-hot T-input engines
 
@@ -310,8 +316,10 @@ of width $w$ to give a real endpoint of order $4pw$. A new T-input needs its
 literal integer certificate and endpoint proof; a new-order label then
 requires the dated literature check. Its new Lean literal bridge must also
 be added and successfully checked before claiming formal verification of
-that new result. These stages do not alter the manuscript's already
-completed thirty-four new orders and nine stated families.
+that new result. These stages preserve the original thirty-four finite Lean proofs and nine
+family proofs. The separately completed paired-design extension contributes
+twelve further author-knowledge new orders and three recovered known orders;
+the current manuscript inventory contains eighty distinct orders.
 
 The {repo-file}`low-gap scanner <experiments/scalar_lift/low_gap_target_scan.py>`
 also screens both odd coordinate actions at prime lengths, with at most

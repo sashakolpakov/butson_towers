@@ -1,0 +1,59 @@
+{
+  "small_order": 152,
+  "small_Gram_pairs_checked": 11476,
+  "small_input_proof": {
+    "order": 36,
+    "WT": {
+      "width": 3,
+      "alphabet": [
+        -1,
+        1
+      ],
+      "summed_cyclic_Gram_coefficients_checked": 3,
+      "pairwise_amicability_coefficients_checked": 18,
+      "all_exact_integer_identities_verified": true
+    },
+    "formal_OD_coefficient_Gram_verified": true,
+    "all_block_circulant_Gram_coefficients_checked": 432,
+    "full_input_Gram_verified_by_complete_cyclic_reduction": true,
+    "outer_paired_blocks_checked": 36,
+    "all_lifted_blocks_product_minus_one": true,
+    "lifted_paired_blocks": 324
+  },
+  "small_transfer_proof": {
+    "q": 19,
+    "conference_order": 20,
+    "prime_checked": true,
+    "transfer_block_algebra": {
+      "noncommutative_V_Gram_blocks_checked": 4,
+      "paired_Fprime_tile_cases_checked": 8,
+      "core_Gram_coefficient_residuals_zero": true,
+      "Qstar_principal_submatrix_coefficient_identity_verified": true
+    },
+    "all_Paley_cyclic_Gram_coefficients_checked": 19,
+    "all_Qstar_half_row_sums_checked": 18,
+    "border_and_sector_identities_exact": true,
+    "transfer_Gram_identity": "8q I follows from input FF^T=2(q-1)I, complete Paley cyclic Gram identity, Qstar principal-submatrix identity, D^2=2I, Fprime=-(DFD)^T/2, and the checked border/sector identities.",
+    "dense_final_Gram_replayed": false
+  },
+  "known_order": 4792,
+  "known_exact_bytes_match_published_4792": true,
+  "known_Gram_pairs_checked": 11479236,
+  "known_transfer_proof": {
+    "q": 599,
+    "conference_order": 600,
+    "prime_checked": true,
+    "transfer_block_algebra": {
+      "noncommutative_V_Gram_blocks_checked": 4,
+      "paired_Fprime_tile_cases_checked": 8,
+      "core_Gram_coefficient_residuals_zero": true,
+      "Qstar_principal_submatrix_coefficient_identity_verified": true
+    },
+    "all_Paley_cyclic_Gram_coefficients_checked": 599,
+    "all_Qstar_half_row_sums_checked": 598,
+    "border_and_sector_identities_exact": true,
+    "transfer_Gram_identity": "8q I follows from input FF^T=2(q-1)I, complete Paley cyclic Gram identity, Qstar principal-submatrix identity, D^2=2I, Fprime=-(DFD)^T/2, and the checked border/sector identities.",
+    "dense_final_Gram_replayed": false
+  },
+  "seconds": 5.957355667022057
+}

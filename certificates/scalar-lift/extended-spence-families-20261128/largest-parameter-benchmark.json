@@ -1,0 +1,14 @@
+{
+  "q": 30757,
+  "CPU_seconds": 0.10766,
+  "maximum_RSS_bytes": 51920896,
+  "starter_shape": [
+    4,
+    15379
+  ],
+  "character_length": 30757,
+  "dense_starter_allocated": false,
+  "dense_Paley_allocated": false,
+  "starter_NTT_length": 32768,
+  "Paley_NTT_length": 65536
+}

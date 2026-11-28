@@ -1,0 +1,14 @@
+{
+  "portable_generator_rerun_passed": true,
+  "recompiled_captured_diagnostic_source": true,
+  "identical_seeded_raw_residual_streams": [
+    "T631",
+    "T919",
+    "T1453",
+    "T1951",
+    "T1453-headless",
+    "planted631"
+  ],
+  "literal_records": 2561,
+  "scope": "Byte-identical stream replay on this host with archived configs and current unchanged chart module. Not an existence census or runtime benchmark."
+}

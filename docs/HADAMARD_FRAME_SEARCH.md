@@ -7,7 +7,10 @@ a small affine space of signs. The active implementation is
 and its [C++ kernel](../experiments/scalar_lift/hadamard_frame_search.cpp).
 They regenerate their coefficient tables and need no ignored research files.
 The original successful sources and the immutable matrix bundle are retained
-unchanged.
+unchanged. Current generation uses the [frozen source campaign](CONTINUING_SOURCE_CAMPAIGN.md)
+and the separate [conditional T919 one-head pilot](ONEHEAD_T919_PILOT.md). The
+[source-search analysis](SOURCE_SEARCH_FAILURE_ANALYSIS.md) records their
+structural limits, full-residual diagnostics and independent replay evidence.
 
 ## Why these variables were useful
 
@@ -138,10 +141,11 @@ the sampler source SHA256 was
 `d5b1b14202e52e39fddb5cf81d91cdd3a271d4bdf4f3230beed62afb93de09aa`.
 The active extraction retains those formulas and checks its generated631
 coefficient table against the successful table's deterministic hash.
-Later ports use 128-bit color coordinates. Retained input maps reach field
-degree 22; the implementation accepts degrees up to25. Binary-polynomial
-[Rabin witnesses](../certificates/scalar-lift/hadamard-frame-fieldhood.json)
-certify every retained modulus. Large fields use polynomial Euclid for
+Later ports use 128-bit color coordinates. Native-compatible supplied maps
+reach field degree 25 at p1951, the implementation's upper bound. The earlier
+ported fields have saved [Rabin witnesses](../certificates/scalar-lift/hadamard-frame-fieldhood.json);
+the [p1951 map](../certificates/scalar-lift/hadamard-frame-p1951.json) retains
+its degree-25 irreducibility audit. Large fields use polynomial Euclid for
 inverses, with the multiplication identity checked at each use.
 
 An independent bounded repeat with seed **2026112421** used 45.0008 seconds,
@@ -236,7 +240,7 @@ can supply another determinant-coordinate map with fields `p,m,mu`,
 `field_degree,field_modulus,inverse_columns`, `head_net,tail_net` and
 `fixed_first_head_negative`. The tool proves the full quadratic identity
 before running it. The current sampler requires one SL2 factor of field
-degree at most 25; the largest validated supplied maps have degree 22. It does
+degree at most 25; the p1951 map reaches that bound. It does
 not infer new field maps automatically. The exact
 [compact target scan and bound](HADAMARD_FRAME_TARGET_SCAN.md) describe this
 parameter scope.
@@ -320,3 +324,42 @@ The completed frame can also be reused with other admitted sources; see
 [`reuse_hadamard_7572_frame`](../experiments/scalar_lift/reuse_hadamard_7572_frame.py).
 Every resulting order still needs its own exact source proof, alphabet test
 and order-novelty audit.
+
+## Conditional one-head coverage at length 919
+
+`--onehead` covers exactly one nonorigin orbit in coordinate zero. In the
+`p=919,m=27,mu=207` chart its signed head net is -1, so that unique orbit
+is negative. Multiplicative residue reindexing moves it to the first orbit
+without losing a source within this chart. The remaining 33 nonorigin
+colours must be nonzero, and the required coordinate sums are
+`(-26,9,9,9)`. The origin is still positive coordinate zero.
+
+For every sampled nonzero first row of the determinant-one field matrix,
+the remaining entries depend affinely on one free field parameter. The
+conditional sampler solves the first-colour equations and checks all
+remaining colours in packed blocks, then sends every emitted axis word
+to the same exact sign lift. It handles deficient and inconsistent
+first-colour systems explicitly. This avoids waiting for the rare H=1
+range to appear in ordinary rejection sampling. It does not make the
+emitted axis stream independent or establish source existence.
+
+```sh
+python -m experiments.scalar_lift.hadamard_frame_search \
+  --onehead --parity-map certificates/scalar-lift/hadamard-frame-p919.json \
+  --seconds 60 --seed 20261128010100 --workdir /tmp/t919-onehead-fresh
+```
+
+`--onehead` and `--headless` are mutually exclusive. One-head mode requires
+head net -1, a positive tail net and a fixed negative first head; its
+optional `--heads` value can only be `1` or `all`. Native reports retain
+first-colour rank/inconsistency counts, sign-cap skips, exact-count survivors
+and source flags. Deadlines and intermediate snapshots are checked between
+field-row batches.
+
+The [validated pilot](ONEHEAD_T919_PILOT.md) compares ordinary and conditional
+H=1 searches using equal requested native budgets, including generation and
+sign lifting. Its controls include all three normalized length-7 one-head
+sources and a complete H84 Gram check, all field parameters for actual
+length-919 rows with full and deficient ranks, and independent literal
+parity at every expanded nonzero shift. A faster generator alone is not
+a measured end-to-end speedup.

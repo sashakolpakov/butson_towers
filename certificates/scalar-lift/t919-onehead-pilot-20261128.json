@@ -1,0 +1,4704 @@
+{
+  "schema": "T919-onehead-pilot-evidence-v1",
+  "specification": {
+    "seed": 20261128010000,
+    "benchmark_seconds": 10.0,
+    "benchmark_repetitions": 2,
+    "pilot_seconds": 120.0,
+    "pilot_runs": 2,
+    "captured_source_sha256": {
+      "source_campaign.py": "a09d6dbfe0c0c670eb5f29ffaafeb3ed893f2167c41ef0a4779ef6019e59f156",
+      "hadamard_frame_search.cpp": "a0e01713e812b60cc154e8acc7d1195401c731e0fc5df87e4dfd1cb15d0277fd",
+      "hadamard-frame-p919.json": "b5c5e44c55331f1194194a23a00350dc716bc9cde4465b3403b257a8fb5f1fb6",
+      "hadamard_frame_search.py": "25158163ad2b512d092d09ea4e1036d718ccb585e995d2d6777abb2f57dc1c6a",
+      "onehead_pilot.py": "0b2d0389c078aedc50e47434465aa3e691574d65c3d726d8a19fa4b11ef6b0cc"
+    },
+    "source_capture_phase": "before native compilation and controls",
+    "scope": "Bounded H1 construction pilots; no chart-wide completeness or novelty claim."
+  },
+  "summary": {
+    "schema": "T919-onehead-validated-pilot-v1",
+    "runs": [
+      {
+        "label": "benchmark-0-search",
+        "mode": "search",
+        "seed": 20261128010000,
+        "requested_native_seconds": 10.0,
+        "subprocess_wall_seconds": 10.368565500015393,
+        "native_child_cpu_seconds": 10.296639999999998,
+        "axis_lifts_per_child_cpu_second": 85.07629673369178,
+        "axis_lifts": 876,
+        "mod8_roots": 445,
+        "exact_count_survivors": 247,
+        "native_seconds": 10.0002,
+        "axis_lifts_per_second": 87.5982480350393,
+        "mod8_roots_per_second": 44.499110017799644,
+        "exact_count_survivors_per_second": 24.699506009879805,
+        "mod4_inconsistent": 0,
+        "rank_limit_skipped": 0
+      },
+      {
+        "label": "benchmark-0-onehead",
+        "mode": "onehead",
+        "seed": 20261128010001,
+        "requested_native_seconds": 10.0,
+        "subprocess_wall_seconds": 10.04487533296924,
+        "native_child_cpu_seconds": 9.971865,
+        "axis_lifts_per_child_cpu_second": 10754.257102357484,
+        "axis_lifts": 107240,
+        "mod8_roots": 53901,
+        "exact_count_survivors": 29246,
+        "native_seconds": 10.0002,
+        "axis_lifts_per_second": 10723.785524289515,
+        "mod8_roots_per_second": 5389.992200155997,
+        "exact_count_survivors_per_second": 2924.541509169817,
+        "mod4_inconsistent": 1,
+        "rank_limit_skipped": 0
+      },
+      {
+        "label": "benchmark-1-onehead",
+        "mode": "onehead",
+        "seed": 20261128010002,
+        "requested_native_seconds": 10.0,
+        "subprocess_wall_seconds": 10.015423749922775,
+        "native_child_cpu_seconds": 9.967585,
+        "axis_lifts_per_child_cpu_second": 10621.630013689375,
+        "axis_lifts": 105872,
+        "mod8_roots": 53389,
+        "exact_count_survivors": 29088,
+        "native_seconds": 10.0004,
+        "axis_lifts_per_second": 10586.77652893884,
+        "mod8_roots_per_second": 5338.686452541898,
+        "exact_count_survivors_per_second": 2908.6836526538937,
+        "mod4_inconsistent": 1,
+        "rank_limit_skipped": 0
+      },
+      {
+        "label": "benchmark-1-search",
+        "mode": "search",
+        "seed": 20261128010003,
+        "requested_native_seconds": 10.0,
+        "subprocess_wall_seconds": 10.355301750008948,
+        "native_child_cpu_seconds": 10.285516000000001,
+        "axis_lifts_per_child_cpu_second": 101.30750853919238,
+        "axis_lifts": 1042,
+        "mod8_roots": 560,
+        "exact_count_survivors": 299,
+        "native_seconds": 10.0002,
+        "axis_lifts_per_second": 104.19791604167916,
+        "mod8_roots_per_second": 55.998880022399554,
+        "exact_count_survivors_per_second": 29.89940201195976,
+        "mod4_inconsistent": 0,
+        "rank_limit_skipped": 0
+      },
+      {
+        "label": "pilot-0",
+        "mode": "onehead",
+        "seed": 20261128010100,
+        "requested_native_seconds": 120.0,
+        "subprocess_wall_seconds": 120.06009854201693,
+        "native_child_cpu_seconds": 119.445765,
+        "axis_lifts_per_child_cpu_second": 11707.514284830442,
+        "axis_lifts": 1398413,
+        "mod8_roots": 697998,
+        "exact_count_survivors": 378830,
+        "native_seconds": 120,
+        "axis_lifts_per_second": 11653.441666666668,
+        "mod8_roots_per_second": 5816.65,
+        "exact_count_survivors_per_second": 3156.9166666666665,
+        "mod4_inconsistent": 9,
+        "rank_limit_skipped": 0
+      },
+      {
+        "label": "pilot-1",
+        "mode": "onehead",
+        "seed": 20261128010101,
+        "requested_native_seconds": 120.0,
+        "subprocess_wall_seconds": 120.03438900003675,
+        "native_child_cpu_seconds": 119.37275899999999,
+        "axis_lifts_per_child_cpu_second": 11589.553693736778,
+        "axis_lifts": 1383477,
+        "mod8_roots": 692617,
+        "exact_count_survivors": 375776,
+        "native_seconds": 120,
+        "axis_lifts_per_second": 11528.975,
+        "mod8_roots_per_second": 5771.808333333333,
+        "exact_count_survivors_per_second": 3131.4666666666667,
+        "mod4_inconsistent": 11,
+        "rank_limit_skipped": 0
+      }
+    ],
+    "benchmark": {
+      "search": {
+        "axis_lifts": 1918,
+        "mod8_roots": 1005,
+        "exact_count_survivors": 546,
+        "native_wall_seconds": 20.0004,
+        "native_child_cpu_seconds": 20.582155999999998,
+        "axis_lifts_per_second": 95.89808203835923,
+        "axis_lifts_per_cpu_second": 93.18751640984551,
+        "mod8_roots_per_second": 50.2489950200996,
+        "mod8_roots_per_cpu_second": 48.828703853959716,
+        "exact_count_survivors_per_second": 27.29945401091978,
+        "exact_count_survivors_per_cpu_second": 26.52783313856916
+      },
+      "onehead": {
+        "axis_lifts": 213112,
+        "mod8_roots": 107290,
+        "exact_count_survivors": 58334,
+        "native_wall_seconds": 20.0006,
+        "native_child_cpu_seconds": 19.93945,
+        "axis_lifts_per_second": 10655.280341589752,
+        "axis_lifts_per_cpu_second": 10687.957792215933,
+        "mod8_roots_per_second": 5364.339069827905,
+        "mod8_roots_per_cpu_second": 5380.790342762714,
+        "exact_count_survivors_per_second": 2916.6125016249516,
+        "exact_count_survivors_per_cpu_second": 2925.557124193496
+      }
+    },
+    "conditional_to_ordinary": {
+      "axis_lifts_per_second": 111.11046347441693,
+      "mod8_roots_per_second": 106.7551513753095,
+      "exact_count_survivors_per_second": 106.83775948260015,
+      "axis_lifts_per_cpu_second": 114.69302116830234
+    },
+    "candidate_observations": 0,
+    "independently_verified_sources": 0,
+    "source_sha256": {
+      "source_campaign.py": "a09d6dbfe0c0c670eb5f29ffaafeb3ed893f2167c41ef0a4779ef6019e59f156",
+      "hadamard_frame_search.cpp": "a0e01713e812b60cc154e8acc7d1195401c731e0fc5df87e4dfd1cb15d0277fd",
+      "hadamard-frame-p919.json": "b5c5e44c55331f1194194a23a00350dc716bc9cde4465b3403b257a8fb5f1fb6",
+      "hadamard_frame_search.py": "25158163ad2b512d092d09ea4e1036d718ccb585e995d2d6777abb2f57dc1c6a",
+      "onehead_pilot.py": "0b2d0389c078aedc50e47434465aa3e691574d65c3d726d8a19fa4b11ef6b0cc",
+      "engine": "5692ce71af5532753a0e27b47694c86ab21338532853bf1bd582a5aff317e663",
+      "columns919.bin": "ddccb772a7893a7b888130ec338c64862f97e8fc872ef5b470637831a7dab3b2",
+      "table919.bin": "b63d3a7081d233e6e143b24d844aa357846595d01a5100115288799029f5f812"
+    },
+    "search_complete": false,
+    "new_order_claimed": false,
+    "scope": "H1 source construction in the fixed p919/m27/mu207 chart only."
+  },
+  "benchmark": {
+    "aggregate": {
+      "search": {
+        "axis_lifts": 1918,
+        "mod8_roots": 1005,
+        "exact_count_survivors": 546,
+        "native_wall_seconds": 20.0004,
+        "native_child_cpu_seconds": 20.582155999999998,
+        "axis_lifts_per_second": 95.89808203835923,
+        "axis_lifts_per_cpu_second": 93.18751640984551,
+        "mod8_roots_per_second": 50.2489950200996,
+        "mod8_roots_per_cpu_second": 48.828703853959716,
+        "exact_count_survivors_per_second": 27.29945401091978,
+        "exact_count_survivors_per_cpu_second": 26.52783313856916
+      },
+      "onehead": {
+        "axis_lifts": 213112,
+        "mod8_roots": 107290,
+        "exact_count_survivors": 58334,
+        "native_wall_seconds": 20.0006,
+        "native_child_cpu_seconds": 19.93945,
+        "axis_lifts_per_second": 10655.280341589752,
+        "axis_lifts_per_cpu_second": 10687.957792215933,
+        "mod8_roots_per_second": 5364.339069827905,
+        "mod8_roots_per_cpu_second": 5380.790342762714,
+        "exact_count_survivors_per_second": 2916.6125016249516,
+        "exact_count_survivors_per_cpu_second": 2925.557124193496
+      }
+    },
+    "conditional_to_ordinary": {
+      "axis_lifts_per_second": 111.11046347441693,
+      "mod8_roots_per_second": 106.7551513753095,
+      "exact_count_survivors_per_second": 106.83775948260015,
+      "axis_lifts_per_cpu_second": 114.69302116830234
+    },
+    "scope": "Same-host H1 end-to-end rates. Different dependent streams; no solution-density comparison. Host contention is retained in both wall and child CPU measurements."
+  },
+  "runs": [
+    {
+      "metrics": {
+        "label": "benchmark-0-search",
+        "mode": "search",
+        "seed": 20261128010000,
+        "requested_native_seconds": 10.0,
+        "subprocess_wall_seconds": 10.368565500015393,
+        "native_child_cpu_seconds": 10.296639999999998,
+        "axis_lifts_per_child_cpu_second": 85.07629673369178,
+        "axis_lifts": 876,
+        "mod8_roots": 445,
+        "exact_count_survivors": 247,
+        "native_seconds": 10.0002,
+        "axis_lifts_per_second": 87.5982480350393,
+        "mod8_roots_per_second": 44.499110017799644,
+        "exact_count_survivors_per_second": 24.699506009879805,
+        "mod4_inconsistent": 0,
+        "rank_limit_skipped": 0
+      },
+      "native": {
+        "schema": "field-parity-mod8-sign-search-v1",
+        "p": 919,
+        "m": 27,
+        "mu": 207,
+        "field_degree": 17,
+        "pid": 73044,
+        "seed": 20261128010000,
+        "field_parameters_sampled": 23650048,
+        "head_gauge_passed": 5912990,
+        "axis_patterns_sign_lifted": 876,
+        "affine_sign_assignments_covered": 57409536,
+        "mod8_passed": 445,
+        "DC_passed_after_mod8": 247,
+        "mod4_inconsistent": 0,
+        "rank_limit_skipped": 0,
+        "head_filter_rejected": 5912114,
+        "seconds": 10.0002,
+        "head_count_histogram": [
+          0,
+          30484,
+          0,
+          593198,
+          0,
+          3058816,
+          0,
+          6575220,
+          0,
+          7124696,
+          0,
+          4314020,
+          0,
+          1555823,
+          0,
+          344971,
+          0,
+          48307,
+          0,
+          4251,
+          0,
+          253,
+          0,
+          9,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "head_filter": [
+          1
+        ],
+        "parameter_examples": [
+          {
+            "p_field": 52890,
+            "q_field": 60191,
+            "w_field": 41175,
+            "b0": 41175,
+            "b1": 87911,
+            "spectral": 197958680809886895770,
+            "color_bits": 21174904446834666716
+          },
+          {
+            "p_field": 43650,
+            "q_field": 21889,
+            "w_field": 31445,
+            "b0": 31445,
+            "b1": 30533,
+            "spectral": 68754743935107246722,
+            "color_bits": 184241198663213921156
+          },
+          {
+            "p_field": 13967,
+            "q_field": 81406,
+            "w_field": 128082,
+            "b0": 128082,
+            "b1": 90148,
+            "spectral": 202997450046772622991,
+            "color_bits": 159680723054401620387
+          },
+          {
+            "p_field": 112956,
+            "q_field": 89174,
+            "w_field": 24656,
+            "b0": 24656,
+            "b1": 41958,
+            "spectral": 94481440181148563772,
+            "color_bits": 47920495541292996272
+          },
+          {
+            "p_field": 68589,
+            "q_field": 98628,
+            "w_field": 90258,
+            "b0": 90258,
+            "b1": 24979,
+            "spectral": 56249258179604057069,
+            "color_bits": 115328766694128590980
+          },
+          {
+            "p_field": 2265,
+            "q_field": 12648,
+            "w_field": 59111,
+            "b0": 59111,
+            "b1": 32518,
+            "spectral": 73225041862322030809,
+            "color_bits": 54746241841135723005
+          },
+          {
+            "p_field": 96339,
+            "q_field": 6353,
+            "w_field": 47473,
+            "b0": 47473,
+            "b1": 28733,
+            "spectral": 64701779627380799571,
+            "color_bits": 38395639542305289066
+          },
+          {
+            "p_field": 64492,
+            "q_field": 78716,
+            "w_field": 25959,
+            "b0": 25959,
+            "b1": 114211,
+            "spectral": 257180754503347534828,
+            "color_bits": 159051301584185639557
+          },
+          {
+            "p_field": 54467,
+            "q_field": 64085,
+            "w_field": 118492,
+            "b0": 118492,
+            "b1": 28646,
+            "spectral": 64507093148286768323,
+            "color_bits": 224192692519135232817
+          },
+          {
+            "p_field": 64555,
+            "q_field": 76904,
+            "w_field": 89416,
+            "b0": 89416,
+            "b1": 126034,
+            "spectral": 283804873883269528619,
+            "color_bits": 260607048226966829255
+          },
+          {
+            "p_field": 106668,
+            "q_field": 11586,
+            "w_field": 35778,
+            "b0": 35778,
+            "b1": 30118,
+            "spectral": 67820321451450671276,
+            "color_bits": 259105768074620403190
+          },
+          {
+            "p_field": 110776,
+            "q_field": 27702,
+            "w_field": 79702,
+            "b0": 79702,
+            "b1": 98501,
+            "spectral": 221805902721375383736,
+            "color_bits": 122366950444196624586
+          },
+          {
+            "p_field": 129121,
+            "q_field": 29153,
+            "w_field": 92078,
+            "b0": 92078,
+            "b1": 76660,
+            "spectral": 172624555608927107169,
+            "color_bits": 143525504648615734982
+          },
+          {
+            "p_field": 59511,
+            "q_field": 55612,
+            "w_field": 75064,
+            "b0": 75064,
+            "b1": 88767,
+            "spectral": 199886803658388072567,
+            "color_bits": 53391006774954489987
+          },
+          {
+            "p_field": 73018,
+            "q_field": 29246,
+            "w_field": 32138,
+            "b0": 32138,
+            "b1": 96817,
+            "spectral": 218013054692033895738,
+            "color_bits": 42945750989989100711
+          },
+          {
+            "p_field": 24063,
+            "q_field": 14652,
+            "w_field": 116751,
+            "b0": 116751,
+            "b1": 18244,
+            "spectral": 41083841569701256703,
+            "color_bits": 154410604846436327326
+          },
+          {
+            "p_field": 2366,
+            "q_field": 113681,
+            "w_field": 114553,
+            "b0": 114553,
+            "b1": 91038,
+            "spectral": 205001319458732640574,
+            "color_bits": 83079957951173617087
+          },
+          {
+            "p_field": 117867,
+            "q_field": 113380,
+            "w_field": 114239,
+            "b0": 114239,
+            "b1": 25523,
+            "spectral": 57474649270625356907,
+            "color_bits": 133077274045374571805
+          },
+          {
+            "p_field": 29866,
+            "q_field": 83528,
+            "w_field": 68019,
+            "b0": 68019,
+            "b1": 112889,
+            "spectral": 254204597735584199850,
+            "color_bits": 255583850821129403271
+          },
+          {
+            "p_field": 115621,
+            "q_field": 87594,
+            "w_field": 103625,
+            "b0": 103625,
+            "b1": 4107,
+            "spectral": 9249922110230741925,
+            "color_bits": 210917528685761460827
+          },
+          {
+            "p_field": 12427,
+            "q_field": 106367,
+            "w_field": 90429,
+            "b0": 90429,
+            "b1": 77118,
+            "spectral": 173655851604111143051,
+            "color_bits": 40658868601372255127
+          },
+          {
+            "p_field": 86421,
+            "q_field": 82335,
+            "w_field": 6915,
+            "b0": 6915,
+            "b1": 73377,
+            "spectral": 165230433738369749397,
+            "color_bits": 68359133830502384613
+          },
+          {
+            "p_field": 80023,
+            "q_field": 97297,
+            "w_field": 123914,
+            "b0": 123914,
+            "b1": 45443,
+            "spectral": 102330667772361783447,
+            "color_bits": 226093893048634926918
+          },
+          {
+            "p_field": 33441,
+            "q_field": 128963,
+            "w_field": 109880,
+            "b0": 109880,
+            "b1": 128759,
+            "spectral": 289941379951228256929,
+            "color_bits": 224187655213933256967
+          },
+          {
+            "p_field": 14362,
+            "q_field": 75181,
+            "w_field": 112161,
+            "b0": 112161,
+            "b1": 78342,
+            "spectral": 176412427924891383834,
+            "color_bits": 190732053564414168537
+          },
+          {
+            "p_field": 63537,
+            "q_field": 127982,
+            "w_field": 8376,
+            "b0": 8376,
+            "b1": 73717,
+            "spectral": 165996070780794632241,
+            "color_bits": 231486076782618235013
+          },
+          {
+            "p_field": 119524,
+            "q_field": 24647,
+            "w_field": 106431,
+            "b0": 106431,
+            "b1": 9899,
+            "spectral": 22292394829558043364,
+            "color_bits": 105873683528560068904
+          },
+          {
+            "p_field": 19757,
+            "q_field": 128387,
+            "w_field": 68217,
+            "b0": 68217,
+            "b1": 122269,
+            "spectral": 275326483395445673261,
+            "color_bits": 129630951187182657697
+          },
+          {
+            "p_field": 88257,
+            "q_field": 9023,
+            "w_field": 124604,
+            "b0": 124604,
+            "b1": 60914,
+            "spectral": 137168274532425750721,
+            "color_bits": 139002466770362191459
+          },
+          {
+            "p_field": 67858,
+            "q_field": 67305,
+            "w_field": 24805,
+            "b0": 24805,
+            "b1": 77632,
+            "spectral": 174812149291490150674,
+            "color_bits": 271850799413786983729
+          },
+          {
+            "p_field": 90651,
+            "q_field": 127252,
+            "w_field": 17183,
+            "b0": 17183,
+            "b1": 113876,
+            "spectral": 256426250801592754715,
+            "color_bits": 121699896383245639449
+          },
+          {
+            "p_field": 71656,
+            "q_field": 54991,
+            "w_field": 88479,
+            "b0": 88479,
+            "b1": 52734,
+            "spectral": 118747931439731251176,
+            "color_bits": 88590990803662228099
+          },
+          {
+            "p_field": 2824,
+            "q_field": 1314,
+            "w_field": 49676,
+            "b0": 49676,
+            "b1": 53242,
+            "spectral": 119891179107583789832,
+            "color_bits": 172546900140161126267
+          },
+          {
+            "p_field": 47360,
+            "q_field": 77083,
+            "w_field": 67579,
+            "b0": 67579,
+            "b1": 90080,
+            "spectral": 202843288225250195712,
+            "color_bits": 14393704632774744833
+          },
+          {
+            "p_field": 115680,
+            "q_field": 130131,
+            "w_field": 66004,
+            "b0": 66004,
+            "b1": 75036,
+            "spectral": 168967184776828535776,
+            "color_bits": 231131596642662049057
+          },
+          {
+            "p_field": 81473,
+            "q_field": 51845,
+            "w_field": 128533,
+            "b0": 128533,
+            "b1": 121635,
+            "spectral": 273899878524526476865,
+            "color_bits": 144247408315877695901
+          },
+          {
+            "p_field": 16869,
+            "q_field": 129927,
+            "w_field": 21822,
+            "b0": 21822,
+            "b1": 6687,
+            "spectral": 15058160270248395237,
+            "color_bits": 153549336887533293591
+          },
+          {
+            "p_field": 90669,
+            "q_field": 129914,
+            "w_field": 121225,
+            "b0": 121225,
+            "b1": 86811,
+            "spectral": 195483076272500073005,
+            "color_bits": 37344899044400198598
+          },
+          {
+            "p_field": 113057,
+            "q_field": 4389,
+            "w_field": 120554,
+            "b0": 120554,
+            "b1": 70832,
+            "spectral": 159501555505478482337,
+            "color_bits": 101608832394669086646
+          },
+          {
+            "p_field": 3702,
+            "q_field": 50704,
+            "w_field": 5337,
+            "b0": 5337,
+            "b1": 63696,
+            "spectral": 143430732628103270006,
+            "color_bits": 134224735058231554929
+          },
+          {
+            "p_field": 22890,
+            "q_field": 45227,
+            "w_field": 10660,
+            "b0": 10660,
+            "b1": 2659,
+            "spectral": 5987718847922592106,
+            "color_bits": 222317429401245835991
+          },
+          {
+            "p_field": 43912,
+            "q_field": 3099,
+            "w_field": 57694,
+            "b0": 57694,
+            "b1": 86593,
+            "spectral": 194991092442225617800,
+            "color_bits": 83011243026449917912
+          },
+          {
+            "p_field": 53790,
+            "q_field": 54011,
+            "w_field": 40172,
+            "b0": 40172,
+            "b1": 18380,
+            "spectral": 41388770732319101470,
+            "color_bits": 144012731823738524508
+          },
+          {
+            "p_field": 17333,
+            "q_field": 102368,
+            "w_field": 122605,
+            "b0": 122605,
+            "b1": 107199,
+            "spectral": 241392794578523800501,
+            "color_bits": 282654617172762741732
+          },
+          {
+            "p_field": 88824,
+            "q_field": 26545,
+            "w_field": 41865,
+            "b0": 41865,
+            "b1": 52574,
+            "spectral": 118386842643391011576,
+            "color_bits": 293493732919925011036
+          },
+          {
+            "p_field": 53851,
+            "q_field": 13832,
+            "w_field": 86736,
+            "b0": 86736,
+            "b1": 88110,
+            "spectral": 198407571698753786459,
+            "color_bits": 191981468326080402242
+          },
+          {
+            "p_field": 62378,
+            "q_field": 65386,
+            "w_field": 50301,
+            "b0": 50301,
+            "b1": 123067,
+            "spectral": 277123111843972576170,
+            "color_bits": 38820096562768247120
+          },
+          {
+            "p_field": 72107,
+            "q_field": 128873,
+            "w_field": 116926,
+            "b0": 116926,
+            "b1": 18074,
+            "spectral": 40701038622823094699,
+            "color_bits": 37494253901409694992
+          },
+          {
+            "p_field": 73661,
+            "q_field": 31926,
+            "w_field": 121483,
+            "b0": 121483,
+            "b1": 89697,
+            "spectral": 201981774954358448061,
+            "color_bits": 28239834414771637108
+          },
+          {
+            "p_field": 122237,
+            "q_field": 98001,
+            "w_field": 21426,
+            "b0": 21426,
+            "b1": 82282,
+            "spectral": 185282960378372021629,
+            "color_bits": 15242535182833503657
+          },
+          {
+            "p_field": 64912,
+            "q_field": 5564,
+            "w_field": 51902,
+            "b0": 51902,
+            "b1": 46260,
+            "spectral": 104169151051379309968,
+            "color_bits": 224545643655598150262
+          },
+          {
+            "p_field": 929,
+            "q_field": 19607,
+            "w_field": 103697,
+            "b0": 103697,
+            "b1": 48349,
+            "spectral": 108874050695332758433,
+            "color_bits": 87181239942084508683
+          },
+          {
+            "p_field": 116725,
+            "q_field": 2729,
+            "w_field": 98481,
+            "b0": 98481,
+            "b1": 62207,
+            "spectral": 140079402900973144053,
+            "color_bits": 44123415950754799181
+          },
+          {
+            "p_field": 125064,
+            "q_field": 121364,
+            "w_field": 94568,
+            "b0": 94568,
+            "b1": 119761,
+            "spectral": 269679422168535525512,
+            "color_bits": 251026986364371584044
+          },
+          {
+            "p_field": 27426,
+            "q_field": 63695,
+            "w_field": 74811,
+            "b0": 74811,
+            "b1": 114659,
+            "spectral": 258190400088879033122,
+            "color_bits": 291616233460664721303
+          },
+          {
+            "p_field": 65243,
+            "q_field": 69740,
+            "w_field": 14464,
+            "b0": 14464,
+            "b1": 24014,
+            "spectral": 54074969224606449371,
+            "color_bits": 172584734146643037434
+          },
+          {
+            "p_field": 76041,
+            "q_field": 95223,
+            "w_field": 37485,
+            "b0": 37485,
+            "b1": 106756,
+            "spectral": 240393784909659842825,
+            "color_bits": 194436066116624950156
+          },
+          {
+            "p_field": 96356,
+            "q_field": 111443,
+            "w_field": 126843,
+            "b0": 126843,
+            "b1": 129383,
+            "spectral": 291346794454792501348,
+            "color_bits": 16932544877702267871
+          },
+          {
+            "p_field": 110228,
+            "q_field": 109480,
+            "w_field": 29700,
+            "b0": 29700,
+            "b1": 8742,
+            "spectral": 19685744227701075604,
+            "color_bits": 174119644009667651096
+          },
+          {
+            "p_field": 49039,
+            "q_field": 12613,
+            "w_field": 80062,
+            "b0": 80062,
+            "b1": 32145,
+            "spectral": 72385480467252166543,
+            "color_bits": 160527566193178084782
+          },
+          {
+            "p_field": 120905,
+            "q_field": 57456,
+            "w_field": 114895,
+            "b0": 114895,
+            "b1": 102426,
+            "spectral": 230644821605126101065,
+            "color_bits": 249254663299068234909
+          },
+          {
+            "p_field": 34556,
+            "q_field": 112,
+            "w_field": 57873,
+            "b0": 57873,
+            "b1": 13971,
+            "spectral": 31460889447580600060,
+            "color_bits": 256136785152603038506
+          },
+          {
+            "p_field": 61418,
+            "q_field": 84779,
+            "w_field": 109131,
+            "b0": 109131,
+            "b1": 23923,
+            "spectral": 53871681810208321514,
+            "color_bits": 120820270764483714355
+          },
+          {
+            "p_field": 13087,
+            "q_field": 3337,
+            "w_field": 112103,
+            "b0": 112103,
+            "b1": 31285,
+            "spectral": 70449483086455517983,
+            "color_bits": 89185273206380567688
+          }
+        ],
+        "T_sequence_verified": false,
+        "new_order_claimed": false
+      },
+      "command": [
+        "/Users/sasha/butson_towers/.local/onehead-pilots/length919-H1-20261128-v1/frozen/engine",
+        "search",
+        "/Users/sasha/butson_towers/.local/onehead-pilots/length919-H1-20261128-v1/frozen/table919.bin",
+        "/Users/sasha/butson_towers/.local/onehead-pilots/length919-H1-20261128-v1/frozen/columns919.bin",
+        "/Users/sasha/butson_towers/.local/onehead-pilots/length919-H1-20261128-v1/benchmark-0-search/result.json",
+        "10.0",
+        "20261128010000",
+        "0",
+        "1"
+      ]
+    },
+    {
+      "metrics": {
+        "label": "benchmark-0-onehead",
+        "mode": "onehead",
+        "seed": 20261128010001,
+        "requested_native_seconds": 10.0,
+        "subprocess_wall_seconds": 10.04487533296924,
+        "native_child_cpu_seconds": 9.971865,
+        "axis_lifts_per_child_cpu_second": 10754.257102357484,
+        "axis_lifts": 107240,
+        "mod8_roots": 53901,
+        "exact_count_survivors": 29246,
+        "native_seconds": 10.0002,
+        "axis_lifts_per_second": 10723.785524289515,
+        "mod8_roots_per_second": 5389.992200155997,
+        "exact_count_survivors_per_second": 2924.541509169817,
+        "mod4_inconsistent": 1,
+        "rank_limit_skipped": 0
+      },
+      "native": {
+        "schema": "conditional-onehead-sign-search-v1",
+        "p": 919,
+        "m": 27,
+        "mu": 207,
+        "field_degree": 17,
+        "pid": 73158,
+        "seed": 20261128010001,
+        "pairs": 21815,
+        "conditional_w_cardinality_sum": 714801152,
+        "onehead_axes": 107240,
+        "sign_kernel_cardinality_sum": 7028080640,
+        "mod8": 53901,
+        "DC": 29246,
+        "mod4_inconsistent": 1,
+        "rank_limit_skipped": 0,
+        "first_axis_inconsistent_pairs": 1,
+        "first_axis_rank_histogram": [
+          0,
+          1,
+          21814
+        ],
+        "seconds": 10.0002,
+        "onehead_first_axis": 0,
+        "first_sign_negative": true,
+        "head_count": 1,
+        "head_net": -1,
+        "tail_net": 1,
+        "search_complete": false,
+        "records": [],
+        "parameter_examples": [
+          {
+            "p_field": 88115,
+            "q_field": 94907,
+            "w_field": 48248,
+            "color_bits": 104301499839332218852,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 88115,
+            "q_field": 94907,
+            "w_field": 125903,
+            "color_bits": 216435673533369538172,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 88115,
+            "q_field": 94907,
+            "w_field": 85334,
+            "color_bits": 195516413755560744552,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 88115,
+            "q_field": 94907,
+            "w_field": 84230,
+            "color_bits": 251872775587825035172,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 88115,
+            "q_field": 94907,
+            "w_field": 75813,
+            "color_bits": 252088405745353845080,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 79532,
+            "q_field": 106044,
+            "w_field": 497,
+            "color_bits": 182620804865414524856,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 79532,
+            "q_field": 106044,
+            "w_field": 60766,
+            "color_bits": 255923478682201861528,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 79532,
+            "q_field": 106044,
+            "w_field": 125866,
+            "color_bits": 221360346582942609332,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 79532,
+            "q_field": 106044,
+            "w_field": 124981,
+            "color_bits": 274357560162666509780,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 79532,
+            "q_field": 106044,
+            "w_field": 67895,
+            "color_bits": 246394941607051483608,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 76735,
+            "q_field": 128170,
+            "w_field": 30087,
+            "color_bits": 220756179324669507452,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 76735,
+            "q_field": 128170,
+            "w_field": 23277,
+            "color_bits": 267147231870040014420,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 76735,
+            "q_field": 128170,
+            "w_field": 58893,
+            "color_bits": 177242424872624940964,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 76735,
+            "q_field": 128170,
+            "w_field": 48676,
+            "color_bits": 104459541823736862188,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 76735,
+            "q_field": 128170,
+            "w_field": 75090,
+            "color_bits": 269452537991966205668,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 76735,
+            "q_field": 128170,
+            "w_field": 67090,
+            "color_bits": 252021318027853080296,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 98481,
+            "q_field": 57677,
+            "w_field": 62754,
+            "color_bits": 195918647266451635100,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 98481,
+            "q_field": 57677,
+            "w_field": 88739,
+            "color_bits": 198223259097766666136,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 98481,
+            "q_field": 57677,
+            "w_field": 90271,
+            "color_bits": 248939844309249121772,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 98481,
+            "q_field": 57677,
+            "w_field": 78920,
+            "color_bits": 211981503071447342456,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 98481,
+            "q_field": 57677,
+            "w_field": 65703,
+            "color_bits": 200596368625120156664,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 71439,
+            "q_field": 85422,
+            "w_field": 14603,
+            "color_bits": 178366997282351917404,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 71439,
+            "q_field": 85422,
+            "w_field": 9647,
+            "color_bits": 284453784190723943384,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 71439,
+            "q_field": 85422,
+            "w_field": 22161,
+            "color_bits": 197074888268996606716,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 71439,
+            "q_field": 85422,
+            "w_field": 61769,
+            "color_bits": 201309389201552020964,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 71439,
+            "q_field": 85422,
+            "w_field": 101587,
+            "color_bits": 119879769233081982572,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 71439,
+            "q_field": 85422,
+            "w_field": 101925,
+            "color_bits": 275073913170352258740,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 71439,
+            "q_field": 85422,
+            "w_field": 85517,
+            "color_bits": 220881957145388367864,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 92388,
+            "q_field": 39170,
+            "w_field": 54293,
+            "color_bits": 136790054307679432148,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 92388,
+            "q_field": 39170,
+            "w_field": 100580,
+            "color_bits": 221209753001488504504,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 92388,
+            "q_field": 39170,
+            "w_field": 91018,
+            "color_bits": 214136721575551299228,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 92388,
+            "q_field": 39170,
+            "w_field": 73656,
+            "color_bits": 251300429812204198484,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 92388,
+            "q_field": 39170,
+            "w_field": 65641,
+            "color_bits": 209356207934679285176,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 128875,
+            "q_field": 96745,
+            "w_field": 64381,
+            "color_bits": 144596488284985322924,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 36089,
+            "q_field": 23143,
+            "w_field": 5156,
+            "color_bits": 182143294838280283884,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 36089,
+            "q_field": 23143,
+            "w_field": 58067,
+            "color_bits": 271690318738752138724,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 36089,
+            "q_field": 23143,
+            "w_field": 128720,
+            "color_bits": 202580539085099263352,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 83770,
+            "q_field": 63418,
+            "w_field": 16094,
+            "color_bits": 255226709282338101144,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 83770,
+            "q_field": 63418,
+            "w_field": 59128,
+            "color_bits": 266787216290297114540,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 83770,
+            "q_field": 63418,
+            "w_field": 75224,
+            "color_bits": 215213486709037948840,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 83770,
+            "q_field": 63418,
+            "w_field": 71632,
+            "color_bits": 257848931873191470708,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 33931,
+            "q_field": 16954,
+            "w_field": 15043,
+            "color_bits": 218900813874909001192,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 33931,
+            "q_field": 16954,
+            "w_field": 9706,
+            "color_bits": 245974779372163661544,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 33931,
+            "q_field": 16954,
+            "w_field": 119249,
+            "color_bits": 197047673337209593780,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 33931,
+            "q_field": 16954,
+            "w_field": 88799,
+            "color_bits": 202336996694643571132,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 8442,
+            "q_field": 113639,
+            "w_field": 13328,
+            "color_bits": 248302974429034442076,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 8442,
+            "q_field": 113639,
+            "w_field": 26585,
+            "color_bits": 283517884048671873708,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 8442,
+            "q_field": 113639,
+            "w_field": 54647,
+            "color_bits": 191067914177668050300,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 8442,
+            "q_field": 113639,
+            "w_field": 62224,
+            "color_bits": 101073065800255317672,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 8442,
+            "q_field": 113639,
+            "w_field": 48760,
+            "color_bits": 270195641070588438520,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 8442,
+            "q_field": 113639,
+            "w_field": 88888,
+            "color_bits": 196460156657885625684,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 13001,
+            "q_field": 73540,
+            "w_field": 20643,
+            "color_bits": 177117414853319441768,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 13001,
+            "q_field": 73540,
+            "w_field": 16604,
+            "color_bits": 200585524662116900436,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 13001,
+            "q_field": 73540,
+            "w_field": 47984,
+            "color_bits": 119444326773461515000,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 13001,
+            "q_field": 73540,
+            "w_field": 48038,
+            "color_bits": 126739632049856354132,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 13001,
+            "q_field": 73540,
+            "w_field": 118506,
+            "color_bits": 184353540117132826100,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 13001,
+            "q_field": 73540,
+            "w_field": 82638,
+            "color_bits": 179745371093953636732,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 13001,
+            "q_field": 73540,
+            "w_field": 89305,
+            "color_bits": 252969995820042279524,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 56914,
+            "q_field": 52977,
+            "w_field": 24182,
+            "color_bits": 219593959437519125848,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 56914,
+            "q_field": 52977,
+            "w_field": 18234,
+            "color_bits": 245977038709721784236,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 56914,
+            "q_field": 52977,
+            "w_field": 41862,
+            "color_bits": 182620870792969885364,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 56914,
+            "q_field": 52977,
+            "w_field": 98763,
+            "color_bits": 248264759770150246116,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 56914,
+            "q_field": 52977,
+            "w_field": 126644,
+            "color_bits": 196383225011934031700,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 56914,
+            "q_field": 52977,
+            "w_field": 89856,
+            "color_bits": 98690165199409372852,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          }
+        ],
+        "T_sequence_verified": false,
+        "new_order_claimed": false
+      },
+      "command": [
+        "/Users/sasha/butson_towers/.local/onehead-pilots/length919-H1-20261128-v1/frozen/engine",
+        "onehead",
+        "/Users/sasha/butson_towers/.local/onehead-pilots/length919-H1-20261128-v1/frozen/table919.bin",
+        "/Users/sasha/butson_towers/.local/onehead-pilots/length919-H1-20261128-v1/frozen/columns919.bin",
+        "/Users/sasha/butson_towers/.local/onehead-pilots/length919-H1-20261128-v1/benchmark-0-onehead/result.json",
+        "10.0",
+        "20261128010001",
+        "search"
+      ]
+    },
+    {
+      "metrics": {
+        "label": "benchmark-1-onehead",
+        "mode": "onehead",
+        "seed": 20261128010002,
+        "requested_native_seconds": 10.0,
+        "subprocess_wall_seconds": 10.015423749922775,
+        "native_child_cpu_seconds": 9.967585,
+        "axis_lifts_per_child_cpu_second": 10621.630013689375,
+        "axis_lifts": 105872,
+        "mod8_roots": 53389,
+        "exact_count_survivors": 29088,
+        "native_seconds": 10.0004,
+        "axis_lifts_per_second": 10586.77652893884,
+        "mod8_roots_per_second": 5338.686452541898,
+        "exact_count_survivors_per_second": 2908.6836526538937,
+        "mod4_inconsistent": 1,
+        "rank_limit_skipped": 0
+      },
+      "native": {
+        "schema": "conditional-onehead-sign-search-v1",
+        "p": 919,
+        "m": 27,
+        "mu": 207,
+        "field_degree": 17,
+        "pid": 73239,
+        "seed": 20261128010002,
+        "pairs": 21430,
+        "conditional_w_cardinality_sum": 702251008,
+        "onehead_axes": 105872,
+        "sign_kernel_cardinality_sum": 6938361856,
+        "mod8": 53389,
+        "DC": 29088,
+        "mod4_inconsistent": 1,
+        "rank_limit_skipped": 0,
+        "first_axis_inconsistent_pairs": 0,
+        "first_axis_rank_histogram": [
+          0,
+          1,
+          21429
+        ],
+        "seconds": 10.0004,
+        "onehead_first_axis": 0,
+        "first_sign_negative": true,
+        "head_count": 1,
+        "head_net": -1,
+        "tail_net": 1,
+        "search_complete": false,
+        "records": [],
+        "parameter_examples": [
+          {
+            "p_field": 56114,
+            "q_field": 93859,
+            "w_field": 7656,
+            "color_bits": 146383764693199019932,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 56114,
+            "q_field": 93859,
+            "w_field": 48966,
+            "color_bits": 256662083858725501884,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 56114,
+            "q_field": 93859,
+            "w_field": 93614,
+            "color_bits": 176889425099217009524,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 56114,
+            "q_field": 93859,
+            "w_field": 78885,
+            "color_bits": 103150441426102753652,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 49820,
+            "q_field": 15751,
+            "w_field": 8940,
+            "color_bits": 190726810753838848956,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 49820,
+            "q_field": 15751,
+            "w_field": 62048,
+            "color_bits": 181505645434939992660,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 49820,
+            "q_field": 15751,
+            "w_field": 129207,
+            "color_bits": 197701812078390247128,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 49820,
+            "q_field": 15751,
+            "w_field": 129604,
+            "color_bits": 252009589932116524984,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 28381,
+            "q_field": 59529,
+            "w_field": 7071,
+            "color_bits": 282961069926200564328,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 28381,
+            "q_field": 59529,
+            "w_field": 11001,
+            "color_bits": 105882722805665852116,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 28381,
+            "q_field": 59529,
+            "w_field": 100034,
+            "color_bits": 283019421093480562328,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 28381,
+            "q_field": 59529,
+            "w_field": 103346,
+            "color_bits": 285779779524539051964,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 28381,
+            "q_field": 59529,
+            "w_field": 128752,
+            "color_bits": 256920149431845247340,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 28381,
+            "q_field": 59529,
+            "w_field": 75068,
+            "color_bits": 117486906365201266088,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 58396,
+            "q_field": 39423,
+            "w_field": 58482,
+            "color_bits": 100986394475416149496,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 58396,
+            "q_field": 39423,
+            "w_field": 49047,
+            "color_bits": 146036389442817275884,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 58396,
+            "q_field": 39423,
+            "w_field": 116584,
+            "color_bits": 146269700196104239064,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 58396,
+            "q_field": 39423,
+            "w_field": 82093,
+            "color_bits": 293633472340497465068,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 58396,
+            "q_field": 39423,
+            "w_field": 83936,
+            "color_bits": 147188537337830698988,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 58396,
+            "q_field": 39423,
+            "w_field": 73193,
+            "color_bits": 275259270279896718956,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 58396,
+            "q_field": 39423,
+            "w_field": 73507,
+            "color_bits": 122167862413667036840,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 40999,
+            "q_field": 1760,
+            "w_field": 1621,
+            "color_bits": 271934802764675047272,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 40999,
+            "q_field": 1760,
+            "w_field": 21758,
+            "color_bits": 216287597375717348980,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 40999,
+            "q_field": 1760,
+            "w_field": 41912,
+            "color_bits": 219764789190233534388,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 40999,
+            "q_field": 1760,
+            "w_field": 45154,
+            "color_bits": 104764801608343969400,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 40999,
+            "q_field": 1760,
+            "w_field": 88708,
+            "color_bits": 142937423636354000796,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 40999,
+            "q_field": 1760,
+            "w_field": 93203,
+            "color_bits": 195397108974420141924,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 40999,
+            "q_field": 1760,
+            "w_field": 76026,
+            "color_bits": 264484432330138416996,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 23698,
+            "q_field": 90110,
+            "w_field": 5230,
+            "color_bits": 178029942799267747772,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 23698,
+            "q_field": 90110,
+            "w_field": 9483,
+            "color_bits": 252983692245436585820,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 23698,
+            "q_field": 90110,
+            "w_field": 17525,
+            "color_bits": 287774240986321383400,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 23698,
+            "q_field": 90110,
+            "w_field": 96191,
+            "color_bits": 196689495982146838392,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 5450,
+            "q_field": 79799,
+            "w_field": 6033,
+            "color_bits": 146812455008195025748,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 5450,
+            "q_field": 79799,
+            "w_field": 19283,
+            "color_bits": 126640576759664852628,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 5450,
+            "q_field": 79799,
+            "w_field": 41713,
+            "color_bits": 179520691080055461880,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 5450,
+            "q_field": 79799,
+            "w_field": 99308,
+            "color_bits": 119207317814353321564,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 5450,
+            "q_field": 79799,
+            "w_field": 85001,
+            "color_bits": 109090234909530351064,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 5450,
+            "q_field": 79799,
+            "w_field": 77331,
+            "color_bits": 265705458632399216220,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 17282,
+            "q_field": 34759,
+            "w_field": 51040,
+            "color_bits": 141734958628591299416,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 17282,
+            "q_field": 34759,
+            "w_field": 47336,
+            "color_bits": 183204598833991054820,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 17282,
+            "q_field": 34759,
+            "w_field": 89908,
+            "color_bits": 295140559331862161268,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 17282,
+            "q_field": 34759,
+            "w_field": 77801,
+            "color_bits": 271494903086657813940,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 17282,
+            "q_field": 34759,
+            "w_field": 68240,
+            "color_bits": 212060290585095763364,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 662,
+            "q_field": 56862,
+            "w_field": 4651,
+            "color_bits": 269773481043021130076,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 662,
+            "q_field": 56862,
+            "w_field": 13267,
+            "color_bits": 276590101452440966520,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 662,
+            "q_field": 56862,
+            "w_field": 9146,
+            "color_bits": 271436288192653680636,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 662,
+            "q_field": 56862,
+            "w_field": 25194,
+            "color_bits": 116874856688247203256,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 662,
+            "q_field": 56862,
+            "w_field": 48751,
+            "color_bits": 108369535772559863452,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 662,
+            "q_field": 56862,
+            "w_field": 107231,
+            "color_bits": 128942257171670662068,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 662,
+            "q_field": 56862,
+            "w_field": 94928,
+            "color_bits": 137096779361719834452,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 28525,
+            "q_field": 122026,
+            "w_field": 20568,
+            "color_bits": 283004720496718018156,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 28525,
+            "q_field": 122026,
+            "w_field": 58792,
+            "color_bits": 110661279527685021116,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 28525,
+            "q_field": 122026,
+            "w_field": 129364,
+            "color_bits": 293663592990671476404,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 28525,
+            "q_field": 122026,
+            "w_field": 96571,
+            "color_bits": 295111313017621174228,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 28525,
+            "q_field": 122026,
+            "w_field": 92089,
+            "color_bits": 126089238833395242484,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 28525,
+            "q_field": 122026,
+            "w_field": 92149,
+            "color_bits": 126782354660655560364,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 28525,
+            "q_field": 122026,
+            "w_field": 72540,
+            "color_bits": 294714055197294814648,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 22189,
+            "q_field": 49888,
+            "w_field": 55301,
+            "color_bits": 99036371716872451420,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 22189,
+            "q_field": 49888,
+            "w_field": 64349,
+            "color_bits": 190780817354034936564,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 22189,
+            "q_field": 49888,
+            "w_field": 57995,
+            "color_bits": 258082675216574930660,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 22189,
+            "q_field": 49888,
+            "w_field": 77316,
+            "color_bits": 247408182697046496600,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 22189,
+            "q_field": 49888,
+            "w_field": 72670,
+            "color_bits": 190706450899693073748,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 22189,
+            "q_field": 49888,
+            "w_field": 69111,
+            "color_bits": 248875101723118900696,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 41444,
+            "q_field": 48475,
+            "w_field": 14989,
+            "color_bits": 109054619324472809188,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          }
+        ],
+        "T_sequence_verified": false,
+        "new_order_claimed": false
+      },
+      "command": [
+        "/Users/sasha/butson_towers/.local/onehead-pilots/length919-H1-20261128-v1/frozen/engine",
+        "onehead",
+        "/Users/sasha/butson_towers/.local/onehead-pilots/length919-H1-20261128-v1/frozen/table919.bin",
+        "/Users/sasha/butson_towers/.local/onehead-pilots/length919-H1-20261128-v1/frozen/columns919.bin",
+        "/Users/sasha/butson_towers/.local/onehead-pilots/length919-H1-20261128-v1/benchmark-1-onehead/result.json",
+        "10.0",
+        "20261128010002",
+        "search"
+      ]
+    },
+    {
+      "metrics": {
+        "label": "benchmark-1-search",
+        "mode": "search",
+        "seed": 20261128010003,
+        "requested_native_seconds": 10.0,
+        "subprocess_wall_seconds": 10.355301750008948,
+        "native_child_cpu_seconds": 10.285516000000001,
+        "axis_lifts_per_child_cpu_second": 101.30750853919238,
+        "axis_lifts": 1042,
+        "mod8_roots": 560,
+        "exact_count_survivors": 299,
+        "native_seconds": 10.0002,
+        "axis_lifts_per_second": 104.19791604167916,
+        "mod8_roots_per_second": 55.998880022399554,
+        "exact_count_survivors_per_second": 29.89940201195976,
+        "mod4_inconsistent": 0,
+        "rank_limit_skipped": 0
+      },
+      "native": {
+        "schema": "field-parity-mod8-sign-search-v1",
+        "p": 919,
+        "m": 27,
+        "mu": 207,
+        "field_degree": 17,
+        "pid": 73391,
+        "seed": 20261128010003,
+        "field_parameters_sampled": 26537728,
+        "head_gauge_passed": 6634128,
+        "axis_patterns_sign_lifted": 1042,
+        "affine_sign_assignments_covered": 68288512,
+        "mod8_passed": 560,
+        "DC_passed_after_mod8": 299,
+        "mod4_inconsistent": 0,
+        "rank_limit_skipped": 0,
+        "head_filter_rejected": 6633086,
+        "seconds": 10.0002,
+        "head_count_histogram": [
+          0,
+          34027,
+          0,
+          665265,
+          0,
+          3432950,
+          0,
+          7378310,
+          0,
+          7994786,
+          0,
+          4840124,
+          0,
+          1745247,
+          0,
+          387775,
+          0,
+          54201,
+          0,
+          4785,
+          0,
+          249,
+          0,
+          8,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "head_filter": [
+          1
+        ],
+        "parameter_examples": [
+          {
+            "p_field": 12743,
+            "q_field": 73918,
+            "w_field": 107429,
+            "b0": 107429,
+            "b1": 49719,
+            "spectral": 111959080562472006087,
+            "color_bits": 174858185707682470439
+          },
+          {
+            "p_field": 97409,
+            "q_field": 74553,
+            "w_field": 55698,
+            "b0": 55698,
+            "b1": 64197,
+            "spectral": 144559749533277584513,
+            "color_bits": 212600665459057597186
+          },
+          {
+            "p_field": 32170,
+            "q_field": 12189,
+            "w_field": 46788,
+            "b0": 46788,
+            "b1": 87308,
+            "spectral": 196600941946548682154,
+            "color_bits": 92055433099165495341
+          },
+          {
+            "p_field": 33689,
+            "q_field": 110498,
+            "w_field": 17434,
+            "b0": 17434,
+            "b1": 59531,
+            "spectral": 134052194236819080089,
+            "color_bits": 248373365399251480237
+          },
+          {
+            "p_field": 84600,
+            "q_field": 121122,
+            "w_field": 104363,
+            "b0": 104363,
+            "b1": 98197,
+            "spectral": 221121779263013735032,
+            "color_bits": 194928519652574249171
+          },
+          {
+            "p_field": 68160,
+            "q_field": 23159,
+            "w_field": 99,
+            "b0": 99,
+            "b1": 62314,
+            "spectral": 140318655293825157696,
+            "color_bits": 157116032841237180125
+          },
+          {
+            "p_field": 61820,
+            "q_field": 23057,
+            "w_field": 66393,
+            "b0": 66393,
+            "b1": 13430,
+            "spectral": 30242812123869802876,
+            "color_bits": 144836319372026274944
+          },
+          {
+            "p_field": 99809,
+            "q_field": 88698,
+            "w_field": 107738,
+            "b0": 107738,
+            "b1": 22672,
+            "spectral": 51054656312244012513,
+            "color_bits": 122550026239617635774
+          },
+          {
+            "p_field": 36739,
+            "q_field": 27758,
+            "w_field": 84988,
+            "b0": 84988,
+            "b1": 101949,
+            "spectral": 229570199291757891459,
+            "color_bits": 223697036247757639241
+          },
+          {
+            "p_field": 128243,
+            "q_field": 47795,
+            "w_field": 77468,
+            "b0": 77468,
+            "b1": 87853,
+            "spectral": 197828699928060753139,
+            "color_bits": 270657982124984817419
+          },
+          {
+            "p_field": 108568,
+            "q_field": 56282,
+            "w_field": 34290,
+            "b0": 34290,
+            "b1": 36374,
+            "spectral": 81907555528078632984,
+            "color_bits": 264213360178376890304
+          },
+          {
+            "p_field": 118283,
+            "q_field": 54071,
+            "w_field": 10943,
+            "b0": 10943,
+            "b1": 106145,
+            "spectral": 239017479230016441867,
+            "color_bits": 290559913317288851511
+          },
+          {
+            "p_field": 111895,
+            "q_field": 75461,
+            "w_field": 9072,
+            "b0": 9072,
+            "b1": 88552,
+            "spectral": 199401532967120254231,
+            "color_bits": 74667543299002733039
+          },
+          {
+            "p_field": 47775,
+            "q_field": 50225,
+            "w_field": 427,
+            "b0": 427,
+            "b1": 6262,
+            "spectral": 14100777775684303519,
+            "color_bits": 290588364115393876422
+          },
+          {
+            "p_field": 24740,
+            "q_field": 88885,
+            "w_field": 82425,
+            "b0": 82425,
+            "b1": 118051,
+            "spectral": 265828635867725062308,
+            "color_bits": 175282266019810750511
+          },
+          {
+            "p_field": 112105,
+            "q_field": 74308,
+            "w_field": 105161,
+            "b0": 105161,
+            "b1": 84272,
+            "spectral": 189765480560846288361,
+            "color_bits": 178442611850529886835
+          },
+          {
+            "p_field": 83709,
+            "q_field": 12398,
+            "w_field": 120642,
+            "b0": 120642,
+            "b1": 88319,
+            "spectral": 198878780360270628605,
+            "color_bits": 165532430684887823980
+          },
+          {
+            "p_field": 14599,
+            "q_field": 83101,
+            "w_field": 125343,
+            "b0": 125343,
+            "b1": 1588,
+            "spectral": 3578011491367532807,
+            "color_bits": 8365775779761149955
+          },
+          {
+            "p_field": 32294,
+            "q_field": 47530,
+            "w_field": 15506,
+            "b0": 15506,
+            "b1": 71675,
+            "spectral": 161398018043171601958,
+            "color_bits": 121932811172008442880
+          },
+          {
+            "p_field": 41491,
+            "q_field": 92055,
+            "w_field": 80942,
+            "b0": 80942,
+            "b1": 32807,
+            "spectral": 73876187072609296915,
+            "color_bits": 146611782338620432818
+          },
+          {
+            "p_field": 93137,
+            "q_field": 108204,
+            "w_field": 54541,
+            "b0": 54541,
+            "b1": 41915,
+            "spectral": 94385126212044942289,
+            "color_bits": 251146279982236649182
+          },
+          {
+            "p_field": 10942,
+            "q_field": 59350,
+            "w_field": 47862,
+            "b0": 47862,
+            "b1": 125764,
+            "spectral": 283196174038989548222,
+            "color_bits": 177652360224858659204
+          },
+          {
+            "p_field": 104935,
+            "q_field": 42687,
+            "w_field": 89459,
+            "b0": 89459,
+            "b1": 50808,
+            "spectral": 114410981833232587239,
+            "color_bits": 210145048529651126228
+          },
+          {
+            "p_field": 103215,
+            "q_field": 49116,
+            "w_field": 35438,
+            "b0": 35438,
+            "b1": 127466,
+            "spectral": 287028523877845799727,
+            "color_bits": 2408759693303772095
+          },
+          {
+            "p_field": 109336,
+            "q_field": 92993,
+            "w_field": 105284,
+            "b0": 105284,
+            "b1": 15393,
+            "spectral": 34663763309593078552,
+            "color_bits": 69703353589022155259
+          },
+          {
+            "p_field": 120934,
+            "q_field": 95927,
+            "w_field": 106188,
+            "b0": 106188,
+            "b1": 58390,
+            "spectral": 131484415429604005990,
+            "color_bits": 146368778828045914888
+          },
+          {
+            "p_field": 106248,
+            "q_field": 71107,
+            "w_field": 8390,
+            "b0": 8390,
+            "b1": 120636,
+            "spectral": 271648266472156274440,
+            "color_bits": 108455422908801432241
+          },
+          {
+            "p_field": 15484,
+            "q_field": 62905,
+            "w_field": 128701,
+            "b0": 128701,
+            "b1": 20875,
+            "spectral": 47008532185268501628,
+            "color_bits": 173192742708547539447
+          },
+          {
+            "p_field": 39015,
+            "q_field": 52191,
+            "w_field": 16293,
+            "b0": 16293,
+            "b1": 31979,
+            "spectral": 72010586160289978471,
+            "color_bits": 37700279563550115394
+          },
+          {
+            "p_field": 84090,
+            "q_field": 33976,
+            "w_field": 109643,
+            "b0": 109643,
+            "b1": 124575,
+            "spectral": 280519845446690097274,
+            "color_bits": 153577328507224858368
+          },
+          {
+            "p_field": 79717,
+            "q_field": 60335,
+            "w_field": 1902,
+            "b0": 1902,
+            "b1": 43619,
+            "spectral": 98221288757156329317,
+            "color_bits": 250816313710660431622
+          },
+          {
+            "p_field": 36632,
+            "q_field": 67683,
+            "w_field": 75973,
+            "b0": 75973,
+            "b1": 13720,
+            "spectral": 30895998658834501400,
+            "color_bits": 276475941864631080124
+          },
+          {
+            "p_field": 22803,
+            "q_field": 5342,
+            "w_field": 39923,
+            "b0": 39923,
+            "b1": 56691,
+            "spectral": 127657469110248036627,
+            "color_bits": 177125537728121320300
+          },
+          {
+            "p_field": 62232,
+            "q_field": 82498,
+            "w_field": 84289,
+            "b0": 84289,
+            "b1": 73610,
+            "spectral": 165756432370177995544,
+            "color_bits": 51340647129861997449
+          },
+          {
+            "p_field": 57227,
+            "q_field": 54904,
+            "w_field": 123077,
+            "b0": 123077,
+            "b1": 32783,
+            "spectral": 73822867745999478667,
+            "color_bits": 265262158680273199086
+          },
+          {
+            "p_field": 23906,
+            "q_field": 130827,
+            "w_field": 23716,
+            "b0": 23716,
+            "b1": 128294,
+            "spectral": 288892812751860555106,
+            "color_bits": 12210351765604995137
+          },
+          {
+            "p_field": 74755,
+            "q_field": 72702,
+            "w_field": 130155,
+            "b0": 130155,
+            "b1": 128175,
+            "spectral": 288626677174509577219,
+            "color_bits": 25768329727975656252
+          },
+          {
+            "p_field": 84163,
+            "q_field": 16254,
+            "w_field": 32009,
+            "b0": 32009,
+            "b1": 62577,
+            "spectral": 140911426853545003203,
+            "color_bits": 185017544900443356959
+          },
+          {
+            "p_field": 124189,
+            "q_field": 68743,
+            "w_field": 64202,
+            "b0": 64202,
+            "b1": 48597,
+            "spectral": 109431818536633754909,
+            "color_bits": 132595258515077225714
+          },
+          {
+            "p_field": 118346,
+            "q_field": 15574,
+            "w_field": 111925,
+            "b0": 111925,
+            "b1": 5809,
+            "spectral": 13082627976597458506,
+            "color_bits": 190382284564854167420
+          },
+          {
+            "p_field": 10836,
+            "q_field": 23410,
+            "w_field": 35798,
+            "b0": 35798,
+            "b1": 117112,
+            "spectral": 263713394788332218964,
+            "color_bits": 163700525016783860616
+          },
+          {
+            "p_field": 53169,
+            "q_field": 121536,
+            "w_field": 89581,
+            "b0": 89581,
+            "b1": 2653,
+            "spectral": 5975563911498354609,
+            "color_bits": 283494095941552176293
+          },
+          {
+            "p_field": 15854,
+            "q_field": 112314,
+            "w_field": 98726,
+            "b0": 98726,
+            "b1": 117958,
+            "spectral": 265619498537170779630,
+            "color_bits": 220419979543216789551
+          },
+          {
+            "p_field": 3378,
+            "q_field": 85099,
+            "w_field": 16879,
+            "b0": 16879,
+            "b1": 53879,
+            "spectral": 121325012151713533234,
+            "color_bits": 147860830393928423187
+          },
+          {
+            "p_field": 96998,
+            "q_field": 40663,
+            "w_field": 118653,
+            "b0": 118653,
+            "b1": 78413,
+            "spectral": 176572417238849518310,
+            "color_bits": 227544758903917877036
+          },
+          {
+            "p_field": 56,
+            "q_field": 120150,
+            "w_field": 44365,
+            "b0": 44365,
+            "b1": 56218,
+            "spectral": 126592444126401921080,
+            "color_bits": 273448718448112649541
+          },
+          {
+            "p_field": 16411,
+            "q_field": 67482,
+            "w_field": 64691,
+            "b0": 64691,
+            "b1": 114016,
+            "spectral": 256742318948899635227,
+            "color_bits": 62447303184419842681
+          },
+          {
+            "p_field": 110039,
+            "q_field": 51813,
+            "w_field": 117974,
+            "b0": 117974,
+            "b1": 113489,
+            "spectral": 255556535840003567063,
+            "color_bits": 180489057447092036350
+          },
+          {
+            "p_field": 77413,
+            "q_field": 23482,
+            "w_field": 99007,
+            "b0": 99007,
+            "b1": 57147,
+            "spectral": 128685304883057077861,
+            "color_bits": 286200565833586141396
+          },
+          {
+            "p_field": 61077,
+            "q_field": 30871,
+            "w_field": 73659,
+            "b0": 73659,
+            "b1": 51572,
+            "spectral": 116131085447406218901,
+            "color_bits": 3613655135042340769
+          },
+          {
+            "p_field": 76668,
+            "q_field": 31318,
+            "w_field": 113557,
+            "b0": 113557,
+            "b1": 94174,
+            "spectral": 212062946552504462204,
+            "color_bits": 60284953240615997564
+          },
+          {
+            "p_field": 76903,
+            "q_field": 16407,
+            "w_field": 128083,
+            "b0": 128083,
+            "b1": 69727,
+            "spectral": 157013446060166556775,
+            "color_bits": 143174100064489227315
+          },
+          {
+            "p_field": 60165,
+            "q_field": 39821,
+            "w_field": 17696,
+            "b0": 17696,
+            "b1": 9867,
+            "spectral": 22218812781816900357,
+            "color_bits": 99294681166200970283
+          },
+          {
+            "p_field": 50484,
+            "q_field": 66575,
+            "w_field": 126411,
+            "b0": 126411,
+            "b1": 76832,
+            "spectral": 173012455018234561844,
+            "color_bits": 29286011675487543970
+          },
+          {
+            "p_field": 61577,
+            "q_field": 21614,
+            "w_field": 72474,
+            "b0": 72474,
+            "b1": 22537,
+            "spectral": 50750057497696727177,
+            "color_bits": 268377971841223523424
+          },
+          {
+            "p_field": 113865,
+            "q_field": 29705,
+            "w_field": 88491,
+            "b0": 88491,
+            "b1": 48822,
+            "spectral": 109938890771438746825,
+            "color_bits": 54905962755042431227
+          },
+          {
+            "p_field": 43423,
+            "q_field": 91894,
+            "w_field": 26884,
+            "b0": 26884,
+            "b1": 46022,
+            "spectral": 103632792901070399903,
+            "color_bits": 214954419336787325903
+          },
+          {
+            "p_field": 83214,
+            "q_field": 96430,
+            "w_field": 30589,
+            "b0": 30589,
+            "b1": 45162,
+            "spectral": 101696308713310995726,
+            "color_bits": 36477200429528268259
+          },
+          {
+            "p_field": 61944,
+            "q_field": 48094,
+            "w_field": 120104,
+            "b0": 120104,
+            "b1": 1196,
+            "spectral": 2695215954479870456,
+            "color_bits": 175186966351296535523
+          },
+          {
+            "p_field": 30985,
+            "q_field": 24100,
+            "w_field": 17484,
+            "b0": 17484,
+            "b1": 120605,
+            "spectral": 271578616905501014281,
+            "color_bits": 142680093908295107994
+          },
+          {
+            "p_field": 118017,
+            "q_field": 98244,
+            "w_field": 114539,
+            "b0": 114539,
+            "b1": 38626,
+            "spectral": 86979987381320011009,
+            "color_bits": 242965115320110713701
+          },
+          {
+            "p_field": 88151,
+            "q_field": 93708,
+            "w_field": 74773,
+            "b0": 74773,
+            "b1": 33607,
+            "spectral": 75677520941161207895,
+            "color_bits": 267837249745802348680
+          },
+          {
+            "p_field": 532,
+            "q_field": 19481,
+            "w_field": 113039,
+            "b0": 113039,
+            "b1": 115100,
+            "spectral": 259184100552958149140,
+            "color_bits": 162067176498329495143
+          },
+          {
+            "p_field": 79287,
+            "q_field": 40424,
+            "w_field": 113954,
+            "b0": 113954,
+            "b1": 121852,
+            "spectral": 274388268617286366647,
+            "color_bits": 176231535445884744841
+          }
+        ],
+        "T_sequence_verified": false,
+        "new_order_claimed": false
+      },
+      "command": [
+        "/Users/sasha/butson_towers/.local/onehead-pilots/length919-H1-20261128-v1/frozen/engine",
+        "search",
+        "/Users/sasha/butson_towers/.local/onehead-pilots/length919-H1-20261128-v1/frozen/table919.bin",
+        "/Users/sasha/butson_towers/.local/onehead-pilots/length919-H1-20261128-v1/frozen/columns919.bin",
+        "/Users/sasha/butson_towers/.local/onehead-pilots/length919-H1-20261128-v1/benchmark-1-search/result.json",
+        "10.0",
+        "20261128010003",
+        "0",
+        "1"
+      ]
+    },
+    {
+      "metrics": {
+        "label": "pilot-0",
+        "mode": "onehead",
+        "seed": 20261128010100,
+        "requested_native_seconds": 120.0,
+        "subprocess_wall_seconds": 120.06009854201693,
+        "native_child_cpu_seconds": 119.445765,
+        "axis_lifts_per_child_cpu_second": 11707.514284830442,
+        "axis_lifts": 1398413,
+        "mod8_roots": 697998,
+        "exact_count_survivors": 378830,
+        "native_seconds": 120,
+        "axis_lifts_per_second": 11653.441666666668,
+        "mod8_roots_per_second": 5816.65,
+        "exact_count_survivors_per_second": 3156.9166666666665,
+        "mod4_inconsistent": 9,
+        "rank_limit_skipped": 0
+      },
+      "native": {
+        "schema": "conditional-onehead-sign-search-v1",
+        "p": 919,
+        "m": 27,
+        "mu": 207,
+        "field_degree": 17,
+        "pid": 73446,
+        "seed": 20261128010100,
+        "pairs": 283400,
+        "conditional_w_cardinality_sum": 9286385664,
+        "onehead_axes": 1398413,
+        "sign_kernel_cardinality_sum": 91646590976,
+        "mod8": 697998,
+        "DC": 378830,
+        "mod4_inconsistent": 9,
+        "rank_limit_skipped": 0,
+        "first_axis_inconsistent_pairs": 5,
+        "first_axis_rank_histogram": [
+          0,
+          8,
+          283392
+        ],
+        "seconds": 120,
+        "onehead_first_axis": 0,
+        "first_sign_negative": true,
+        "head_count": 1,
+        "head_net": -1,
+        "tail_net": 1,
+        "search_complete": false,
+        "records": [],
+        "parameter_examples": [
+          {
+            "p_field": 36610,
+            "q_field": 115943,
+            "w_field": 1553,
+            "color_bits": 273728639831298259944,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 36610,
+            "q_field": 115943,
+            "w_field": 19780,
+            "color_bits": 257786000568590440024,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 36610,
+            "q_field": 115943,
+            "w_field": 62374,
+            "color_bits": 144571923944883812980,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 36610,
+            "q_field": 115943,
+            "w_field": 43641,
+            "color_bits": 103021509983904595816,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 36610,
+            "q_field": 115943,
+            "w_field": 48788,
+            "color_bits": 123193427753860767096,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 36610,
+            "q_field": 115943,
+            "w_field": 34883,
+            "color_bits": 285196620975886400104,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 36610,
+            "q_field": 115943,
+            "w_field": 71385,
+            "color_bits": 215523830206962768824,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 102887,
+            "q_field": 121927,
+            "w_field": 48025,
+            "color_bits": 295056630831019023992,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 102887,
+            "q_field": 121927,
+            "w_field": 127387,
+            "color_bits": 288074964002792986532,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 102887,
+            "q_field": 121927,
+            "w_field": 89528,
+            "color_bits": 177939181065203997660,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 111290,
+            "q_field": 107575,
+            "w_field": 17598,
+            "color_bits": 109086187351736974012,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 111290,
+            "q_field": 107575,
+            "w_field": 16857,
+            "color_bits": 110367928190588676692,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 111290,
+            "q_field": 107575,
+            "w_field": 63604,
+            "color_bits": 117590815835433627372,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 111290,
+            "q_field": 107575,
+            "w_field": 86500,
+            "color_bits": 126238530806617103740,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 111290,
+            "q_field": 107575,
+            "w_field": 80263,
+            "color_bits": 201355841201702332116,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 111290,
+            "q_field": 107575,
+            "w_field": 69552,
+            "color_bits": 174505085456098368924,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 23086,
+            "q_field": 69683,
+            "w_field": 125423,
+            "color_bits": 191920607556995229036,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 23086,
+            "q_field": 69683,
+            "w_field": 129242,
+            "color_bits": 109984481724503318456,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 23086,
+            "q_field": 69683,
+            "w_field": 117417,
+            "color_bits": 137174831391079028308,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 95565,
+            "q_field": 35242,
+            "w_field": 18125,
+            "color_bits": 124350823203406715288,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 95565,
+            "q_field": 35242,
+            "w_field": 56045,
+            "color_bits": 103111564378477820796,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 95565,
+            "q_field": 35242,
+            "w_field": 120465,
+            "color_bits": 127879683791639993172,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 95565,
+            "q_field": 35242,
+            "w_field": 117445,
+            "color_bits": 122743239976938088148,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 95565,
+            "q_field": 35242,
+            "w_field": 78700,
+            "color_bits": 221209910320234850740,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 95565,
+            "q_field": 35242,
+            "w_field": 73507,
+            "color_bits": 119135541629860697772,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 32497,
+            "q_field": 66822,
+            "w_field": 118867,
+            "color_bits": 195924239730595163564,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 119362,
+            "q_field": 35823,
+            "w_field": 122722,
+            "color_bits": 119573664097491151768,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 119362,
+            "q_field": 35823,
+            "w_field": 92894,
+            "color_bits": 197122097879130152792,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 119362,
+            "q_field": 35823,
+            "w_field": 79213,
+            "color_bits": 267035147633041205924,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 119362,
+            "q_field": 35823,
+            "w_field": 72563,
+            "color_bits": 269701115782786023080,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 11216,
+            "q_field": 76488,
+            "w_field": 45044,
+            "color_bits": 283451629612851457660,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 11216,
+            "q_field": 76488,
+            "w_field": 107517,
+            "color_bits": 290417354666856344228,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 11216,
+            "q_field": 76488,
+            "w_field": 127500,
+            "color_bits": 210649070371151533496,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 11216,
+            "q_field": 76488,
+            "w_field": 121932,
+            "color_bits": 177458563560746367912,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 127798,
+            "q_field": 40005,
+            "w_field": 26589,
+            "color_bits": 126812317478974896984,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 127798,
+            "q_field": 40005,
+            "w_field": 47087,
+            "color_bits": 182871945914829232792,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 127798,
+            "q_field": 40005,
+            "w_field": 35977,
+            "color_bits": 284050611767054038996,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 127798,
+            "q_field": 40005,
+            "w_field": 110897,
+            "color_bits": 126816569263623413656,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 127798,
+            "q_field": 40005,
+            "w_field": 113057,
+            "color_bits": 137726539236289407740,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 127798,
+            "q_field": 40005,
+            "w_field": 90646,
+            "color_bits": 284474261886159796568,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 127798,
+            "q_field": 40005,
+            "w_field": 79486,
+            "color_bits": 213701958895953402360,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 122120,
+            "q_field": 18129,
+            "w_field": 54523,
+            "color_bits": 219442043526509979996,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 122120,
+            "q_field": 18129,
+            "w_field": 43887,
+            "color_bits": 252181695270709025720,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 122120,
+            "q_field": 18129,
+            "w_field": 47851,
+            "color_bits": 183123093078560038244,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 122120,
+            "q_field": 18129,
+            "w_field": 35567,
+            "color_bits": 108923965410402461308,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 122120,
+            "q_field": 18129,
+            "w_field": 100275,
+            "color_bits": 172207056414528482996,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 122120,
+            "q_field": 18129,
+            "w_field": 104451,
+            "color_bits": 174925973250404425108,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 122120,
+            "q_field": 18129,
+            "w_field": 112791,
+            "color_bits": 109363142239557647292,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 122120,
+            "q_field": 18129,
+            "w_field": 80595,
+            "color_bits": 109448403779484237396,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 43424,
+            "q_field": 64821,
+            "w_field": 38891,
+            "color_bits": 135421545238979328404,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 43424,
+            "q_field": 64821,
+            "w_field": 77736,
+            "color_bits": 190929937323954666332,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 43424,
+            "q_field": 64821,
+            "w_field": 72309,
+            "color_bits": 246395786907923872228,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 43424,
+            "q_field": 64821,
+            "w_field": 67631,
+            "color_bits": 197653540067587282780,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 28482,
+            "q_field": 116572,
+            "w_field": 3968,
+            "color_bits": 172908492008110052796,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 28482,
+            "q_field": 116572,
+            "w_field": 2464,
+            "color_bits": 117514040630629260628,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 28482,
+            "q_field": 116572,
+            "w_field": 5879,
+            "color_bits": 295051568074984119980,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 28482,
+            "q_field": 116572,
+            "w_field": 46153,
+            "color_bits": 142788484819618343268,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 28482,
+            "q_field": 116572,
+            "w_field": 104255,
+            "color_bits": 275525412326594804440,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 28482,
+            "q_field": 116572,
+            "w_field": 114234,
+            "color_bits": 195543687673311385956,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 113621,
+            "q_field": 27946,
+            "w_field": 19341,
+            "color_bits": 128453533303500529388,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 113621,
+            "q_field": 27946,
+            "w_field": 52590,
+            "color_bits": 174079531881353682616,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 113621,
+            "q_field": 27946,
+            "w_field": 128807,
+            "color_bits": 140271251072600178680,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 113621,
+            "q_field": 27946,
+            "w_field": 74649,
+            "color_bits": 141640417848095321432,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 113621,
+            "q_field": 27946,
+            "w_field": 81450,
+            "color_bits": 210578103544773795196,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          }
+        ],
+        "T_sequence_verified": false,
+        "new_order_claimed": false
+      },
+      "command": [
+        "/Users/sasha/butson_towers/.local/onehead-pilots/length919-H1-20261128-v1/frozen/engine",
+        "onehead",
+        "/Users/sasha/butson_towers/.local/onehead-pilots/length919-H1-20261128-v1/frozen/table919.bin",
+        "/Users/sasha/butson_towers/.local/onehead-pilots/length919-H1-20261128-v1/frozen/columns919.bin",
+        "/Users/sasha/butson_towers/.local/onehead-pilots/length919-H1-20261128-v1/pilot-0/result.json",
+        "120.0",
+        "20261128010100",
+        "search"
+      ]
+    },
+    {
+      "metrics": {
+        "label": "pilot-1",
+        "mode": "onehead",
+        "seed": 20261128010101,
+        "requested_native_seconds": 120.0,
+        "subprocess_wall_seconds": 120.03438900003675,
+        "native_child_cpu_seconds": 119.37275899999999,
+        "axis_lifts_per_child_cpu_second": 11589.553693736778,
+        "axis_lifts": 1383477,
+        "mod8_roots": 692617,
+        "exact_count_survivors": 375776,
+        "native_seconds": 120,
+        "axis_lifts_per_second": 11528.975,
+        "mod8_roots_per_second": 5771.808333333333,
+        "exact_count_survivors_per_second": 3131.4666666666667,
+        "mod4_inconsistent": 11,
+        "rank_limit_skipped": 0
+      },
+      "native": {
+        "schema": "conditional-onehead-sign-search-v1",
+        "p": 919,
+        "m": 27,
+        "mu": 207,
+        "field_degree": 17,
+        "pid": 74361,
+        "seed": 20261128010101,
+        "pairs": 280448,
+        "conditional_w_cardinality_sum": 9189687296,
+        "onehead_axes": 1383477,
+        "sign_kernel_cardinality_sum": 90667417600,
+        "mod8": 692617,
+        "DC": 375776,
+        "mod4_inconsistent": 11,
+        "rank_limit_skipped": 0,
+        "first_axis_inconsistent_pairs": 1,
+        "first_axis_rank_histogram": [
+          0,
+          1,
+          280447
+        ],
+        "seconds": 120,
+        "onehead_first_axis": 0,
+        "first_sign_negative": true,
+        "head_count": 1,
+        "head_net": -1,
+        "tail_net": 1,
+        "search_complete": false,
+        "records": [],
+        "parameter_examples": [
+          {
+            "p_field": 76004,
+            "q_field": 110767,
+            "w_field": 18334,
+            "color_bits": 287822477773158067612,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 76004,
+            "q_field": 110767,
+            "w_field": 44434,
+            "color_bits": 275176366604433137516,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 76004,
+            "q_field": 110767,
+            "w_field": 44553,
+            "color_bits": 196781959589589351276,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 76004,
+            "q_field": 110767,
+            "w_field": 111457,
+            "color_bits": 265134467442567740084,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 76004,
+            "q_field": 110767,
+            "w_field": 130756,
+            "color_bits": 181801281169237978104,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 76004,
+            "q_field": 110767,
+            "w_field": 70832,
+            "color_bits": 124041051781690120156,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 72270,
+            "q_field": 23883,
+            "w_field": 49751,
+            "color_bits": 172766444225745034200,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 72270,
+            "q_field": 23883,
+            "w_field": 37425,
+            "color_bits": 246319850110694291804,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 72270,
+            "q_field": 23883,
+            "w_field": 35514,
+            "color_bits": 103084833238679152312,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 72270,
+            "q_field": 23883,
+            "w_field": 88095,
+            "color_bits": 216707495438755557028,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 70594,
+            "q_field": 19950,
+            "w_field": 8619,
+            "color_bits": 274060272072725786204,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 70594,
+            "q_field": 19950,
+            "w_field": 17602,
+            "color_bits": 177432349618604567000,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 70594,
+            "q_field": 19950,
+            "w_field": 109620,
+            "color_bits": 172890285882898644860,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 70594,
+            "q_field": 19950,
+            "w_field": 130221,
+            "color_bits": 122670833900825966936,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 111509,
+            "q_field": 30627,
+            "w_field": 2803,
+            "color_bits": 119284441608974473852,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 111509,
+            "q_field": 30627,
+            "w_field": 30383,
+            "color_bits": 173729090505289689752,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 111509,
+            "q_field": 30627,
+            "w_field": 99131,
+            "color_bits": 284094556287588071096,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 111509,
+            "q_field": 30627,
+            "w_field": 105550,
+            "color_bits": 123193271712784815524,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 71533,
+            "q_field": 6553,
+            "w_field": 123632,
+            "color_bits": 129106913176285985428,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 71533,
+            "q_field": 6553,
+            "w_field": 121203,
+            "color_bits": 191087374155885029204,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 71533,
+            "q_field": 6553,
+            "w_field": 118417,
+            "color_bits": 147246838351669131956,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 71533,
+            "q_field": 6553,
+            "w_field": 93610,
+            "color_bits": 136502955672958627224,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 67781,
+            "q_field": 2676,
+            "w_field": 5968,
+            "color_bits": 140327026332219830184,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 67781,
+            "q_field": 2676,
+            "w_field": 13381,
+            "color_bits": 105472468146701620892,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 67781,
+            "q_field": 2676,
+            "w_field": 61891,
+            "color_bits": 146233739545706880740,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 67781,
+            "q_field": 2676,
+            "w_field": 48717,
+            "color_bits": 127352602691624431064,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 67781,
+            "q_field": 2676,
+            "w_field": 101402,
+            "color_bits": 265939202485416255080,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 67781,
+            "q_field": 2676,
+            "w_field": 126936,
+            "color_bits": 103453978951782652572,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 67781,
+            "q_field": 2676,
+            "w_field": 117045,
+            "color_bits": 264806836067169134068,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 67781,
+            "q_field": 2676,
+            "w_field": 117706,
+            "color_bits": 288119358937766813608,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 67781,
+            "q_field": 2676,
+            "w_field": 91667,
+            "color_bits": 193689079255740160408,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 57469,
+            "q_field": 117739,
+            "w_field": 69098,
+            "color_bits": 247732136206369990552,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 103071,
+            "q_field": 32189,
+            "w_field": 30122,
+            "color_bits": 257003918789686746984,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 103071,
+            "q_field": 32189,
+            "w_field": 23368,
+            "color_bits": 209243897291239553020,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 103071,
+            "q_field": 32189,
+            "w_field": 122720,
+            "color_bits": 173475660298670925496,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 103071,
+            "q_field": 32189,
+            "w_field": 116183,
+            "color_bits": 179258936898076016380,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 103071,
+            "q_field": 32189,
+            "w_field": 81592,
+            "color_bits": 214326285890823911420,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 24618,
+            "q_field": 20904,
+            "w_field": 13827,
+            "color_bits": 192510688929051735476,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 24618,
+            "q_field": 20904,
+            "w_field": 105497,
+            "color_bits": 144896278915354110948,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 84801,
+            "q_field": 14504,
+            "w_field": 28825,
+            "color_bits": 139897379735725266348,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 84801,
+            "q_field": 14504,
+            "w_field": 58361,
+            "color_bits": 255657448062764890532,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 84801,
+            "q_field": 14504,
+            "w_field": 36051,
+            "color_bits": 196471079073100523368,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 84801,
+            "q_field": 14504,
+            "w_field": 124396,
+            "color_bits": 182727614604628630172,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 84801,
+            "q_field": 14504,
+            "w_field": 121789,
+            "color_bits": 99968623960825634712,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 84801,
+            "q_field": 14504,
+            "w_field": 83872,
+            "color_bits": 126080082101432919396,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 3296,
+            "q_field": 58628,
+            "w_field": 3763,
+            "color_bits": 172910900347767773784,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 3296,
+            "q_field": 58628,
+            "w_field": 15217,
+            "color_bits": 247440613236237383548,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 3296,
+            "q_field": 58628,
+            "w_field": 60892,
+            "color_bits": 269477011938891906916,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 3296,
+            "q_field": 58628,
+            "w_field": 98615,
+            "color_bits": 196982762250116265400,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 3296,
+            "q_field": 58628,
+            "w_field": 103099,
+            "color_bits": 219819408495954205660,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 3296,
+            "q_field": 58628,
+            "w_field": 127048,
+            "color_bits": 255361388610088990644,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 3296,
+            "q_field": 58628,
+            "w_field": 120953,
+            "color_bits": 216729802836782311132,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 67288,
+            "q_field": 90537,
+            "w_field": 3980,
+            "color_bits": 290461588343437628904,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 67288,
+            "q_field": 90537,
+            "w_field": 60130,
+            "color_bits": 99847722849294544232,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 67288,
+            "q_field": 90537,
+            "w_field": 36558,
+            "color_bits": 181834695169304615540,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 67288,
+            "q_field": 90537,
+            "w_field": 105693,
+            "color_bits": 183883920551572926328,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 67288,
+            "q_field": 90537,
+            "w_field": 71359,
+            "color_bits": 104472809145538043868,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 67288,
+            "q_field": 90537,
+            "w_field": 69247,
+            "color_bits": 274854543815943564772,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 49910,
+            "q_field": 96486,
+            "w_field": 93570,
+            "color_bits": 175125187674998663604,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 56030,
+            "q_field": 26671,
+            "w_field": 29736,
+            "color_bits": 201036094567216010972,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 56030,
+            "q_field": 26671,
+            "w_field": 44512,
+            "color_bits": 216436900673902583476,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 56030,
+            "q_field": 26671,
+            "w_field": 128382,
+            "color_bits": 220710927806912380568,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 56030,
+            "q_field": 26671,
+            "w_field": 66485,
+            "color_bits": 172249150438235364828,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          },
+          {
+            "p_field": 34947,
+            "q_field": 94494,
+            "w_field": 5027,
+            "color_bits": 146848547175832395364,
+            "lift_status": "enumerated mod8",
+            "rank": 19,
+            "nullity": 16
+          }
+        ],
+        "T_sequence_verified": false,
+        "new_order_claimed": false
+      },
+      "command": [
+        "/Users/sasha/butson_towers/.local/onehead-pilots/length919-H1-20261128-v1/frozen/engine",
+        "onehead",
+        "/Users/sasha/butson_towers/.local/onehead-pilots/length919-H1-20261128-v1/frozen/table919.bin",
+        "/Users/sasha/butson_towers/.local/onehead-pilots/length919-H1-20261128-v1/frozen/columns919.bin",
+        "/Users/sasha/butson_towers/.local/onehead-pilots/length919-H1-20261128-v1/pilot-1/result.json",
+        "120.0",
+        "20261128010101",
+        "search"
+      ]
+    }
+  ],
+  "controls": {
+    "parity_audits": {
+      "T919": {
+        "color_map_rank": 68,
+        "determinant_map_rank": 17,
+        "full_quadratic_coefficients_checked": 2347,
+        "exact_identity": "Cabs mod2=L(p*b1+q*b0+1), L invertible"
+      },
+      "T7": {
+        "color_map_rank": 4,
+        "determinant_map_rank": 1,
+        "full_quadratic_coefficients_checked": 11,
+        "exact_identity": "Cabs mod2=L(p*b1+q*b0+1), L invertible"
+      }
+    },
+    "complete_T7_sources": 3,
+    "complete_T7_axis_words": 3,
+    "full_H84_integer_Gram_verified": true,
+    "pair_checks": [
+      {
+        "schema": "onehead-complete-pair-check-v1",
+        "p_field": 0,
+        "q_field": 1,
+        "all_w_checked": 131072,
+        "first_axis_rank": 2,
+        "first_axis_nullity": 15,
+        "first_axis_inconsistent": false,
+        "first_axis_affine_space_size": 32768,
+        "onehead_w_count": 4,
+        "complete_w_sets_equal": true,
+        "naive_seconds": 0.00233308,
+        "conditional_seconds": 3.0584e-05,
+        "points": [
+          {
+            "w": 2500,
+            "color_bits": 200281119830975078076
+          },
+          {
+            "w": 56665,
+            "color_bits": 118604946007050268280
+          },
+          {
+            "w": 104780,
+            "color_bits": 123055189059791399668
+          },
+          {
+            "w": 103833,
+            "color_bits": 201431222615003590268
+          }
+        ],
+        "new_order_claimed": false
+      },
+      {
+        "schema": "onehead-complete-pair-check-v1",
+        "p_field": 1,
+        "q_field": 0,
+        "all_w_checked": 131072,
+        "first_axis_rank": 2,
+        "first_axis_nullity": 15,
+        "first_axis_inconsistent": false,
+        "first_axis_affine_space_size": 32768,
+        "onehead_w_count": 4,
+        "complete_w_sets_equal": true,
+        "naive_seconds": 0.00408642,
+        "conditional_seconds": 3.325e-05,
+        "points": [
+          {
+            "w": 2501,
+            "color_bits": 105415730053837093224
+          },
+          {
+            "w": 56664,
+            "color_bits": 255635529502903982564
+          },
+          {
+            "w": 104781,
+            "color_bits": 246033536498662200748
+          },
+          {
+            "w": 103832,
+            "color_bits": 103102858365760887272
+          }
+        ],
+        "new_order_claimed": false
+      },
+      {
+        "schema": "onehead-complete-pair-check-v1",
+        "p_field": 1,
+        "q_field": 2,
+        "all_w_checked": 131072,
+        "first_axis_rank": 2,
+        "first_axis_nullity": 15,
+        "first_axis_inconsistent": false,
+        "first_axis_affine_space_size": 32768,
+        "onehead_w_count": 5,
+        "complete_w_sets_equal": true,
+        "naive_seconds": 0.00405442,
+        "conditional_seconds": 3.1583e-05,
+        "points": [
+          {
+            "w": 28966,
+            "color_bits": 142950350595623049076
+          },
+          {
+            "w": 41067,
+            "color_bits": 193362043049595993852
+          },
+          {
+            "w": 37234,
+            "color_bits": 200490117550298782324
+          },
+          {
+            "w": 120836,
+            "color_bits": 248429090308734958236
+          },
+          {
+            "w": 73316,
+            "color_bits": 288778405274236925684
+          }
+        ],
+        "new_order_claimed": false
+      },
+      {
+        "schema": "onehead-complete-pair-check-v1",
+        "p_field": 1,
+        "q_field": 44642,
+        "all_w_checked": 131072,
+        "first_axis_rank": 1,
+        "first_axis_nullity": 16,
+        "first_axis_inconsistent": true,
+        "first_axis_affine_space_size": 0,
+        "onehead_w_count": 0,
+        "complete_w_sets_equal": true,
+        "naive_seconds": 0.00312162,
+        "conditional_seconds": 2.125e-06,
+        "points": [],
+        "new_order_claimed": false
+      },
+      {
+        "schema": "onehead-complete-pair-check-v1",
+        "p_field": 2,
+        "q_field": 72539,
+        "all_w_checked": 131072,
+        "first_axis_rank": 1,
+        "first_axis_nullity": 16,
+        "first_axis_inconsistent": false,
+        "first_axis_affine_space_size": 65536,
+        "onehead_w_count": 13,
+        "complete_w_sets_equal": true,
+        "naive_seconds": 0.00490113,
+        "conditional_seconds": 5.5834e-05,
+        "points": [
+          {
+            "w": 14060,
+            "color_bits": 172756955147124006572
+          },
+          {
+            "w": 29729,
+            "color_bits": 183866730908365778616
+          },
+          {
+            "w": 49586,
+            "color_bits": 200132540743950985688
+          },
+          {
+            "w": 62819,
+            "color_bits": 275397050942710848924
+          },
+          {
+            "w": 46370,
+            "color_bits": 122171950536515346284
+          },
+          {
+            "w": 99362,
+            "color_bits": 174000704013330939628
+          },
+          {
+            "w": 102299,
+            "color_bits": 283501014511955408632
+          },
+          {
+            "w": 112273,
+            "color_bits": 269629940691113995772
+          },
+          {
+            "w": 119601,
+            "color_bits": 142883980629168323028
+          },
+          {
+            "w": 82446,
+            "color_bits": 136467782985901332972
+          },
+          {
+            "w": 76990,
+            "color_bits": 105661976574646001372
+          },
+          {
+            "w": 81237,
+            "color_bits": 284031712286246524248
+          },
+          {
+            "w": 67525,
+            "color_bits": 179567095111498055596
+          }
+        ],
+        "new_order_claimed": false
+      },
+      {
+        "schema": "onehead-complete-pair-check-v1",
+        "p_field": 1,
+        "q_field": 128134,
+        "all_w_checked": 131072,
+        "first_axis_rank": 1,
+        "first_axis_nullity": 16,
+        "first_axis_inconsistent": false,
+        "first_axis_affine_space_size": 65536,
+        "onehead_w_count": 10,
+        "complete_w_sets_equal": true,
+        "naive_seconds": 0.00460267,
+        "conditional_seconds": 5.55e-05,
+        "points": [
+          {
+            "w": 43212,
+            "color_bits": 103594427008744668908
+          },
+          {
+            "w": 46848,
+            "color_bits": 126707061789669686872
+          },
+          {
+            "w": 112841,
+            "color_bits": 284188916544694089208
+          },
+          {
+            "w": 130738,
+            "color_bits": 293993692532799041428
+          },
+          {
+            "w": 119391,
+            "color_bits": 195634774987222251892
+          },
+          {
+            "w": 119966,
+            "color_bits": 269736790573772880472
+          },
+          {
+            "w": 115123,
+            "color_bits": 193075930000087953272
+          },
+          {
+            "w": 83663,
+            "color_bits": 202750465244467715484
+          },
+          {
+            "w": 92470,
+            "color_bits": 292722363121228770004
+          },
+          {
+            "w": 71739,
+            "color_bits": 246612321009912370520
+          }
+        ],
+        "new_order_claimed": false
+      }
+    ],
+    "independence_scope": "Native full-w versus packed controls; additional external Python full-set and literal-parity controls are retained in test_onehead_search.py."
+  },
+  "archive": {
+    "path": ".local/search-archives/length919-H1-20261128-v1.tar.gz",
+    "sha256": "ea5e4a2e42d84105be1f39f79500169c53599a126dc10a09519384e32f16d412",
+    "bytes": 254048,
+    "members": 58
+  },
+  "continued_generation": {
+    "path": ".local/source-campaigns/onehead919-20261128-v1",
+    "plan_sha256": "92bddd3b2dca8a7fbb64f80f88d9629bf5b07df28772ee436d9fa68c00a38444",
+    "workers": 1,
+    "segment_seconds": 600.0,
+    "base_seed": 20261128030000,
+    "continue_after_source": true,
+    "captured_status": {
+      "schema": "continuing-T-source-campaign-v1",
+      "phase": "running",
+      "supervisor_pid": 75111,
+      "updated_utc": "2026-11-28T00:43:51.991798+00:00",
+      "job_counts": {
+        "running": 1
+      },
+      "source_counts": {},
+      "candidate_observations": 0,
+      "active_searches": [
+        {
+          "job": {
+            "id": 1,
+            "profile_index": 0,
+            "seed": 20261128030001,
+            "state": "running",
+            "pid": 75112,
+            "started": "2026-11-28T00:43:16.714145+00:00",
+            "finished": null,
+            "error": null
+          },
+          "profile": {
+            "p": 919,
+            "mode": "onehead",
+            "heads": [
+              1
+            ],
+            "config_file": "config-0.json",
+            "id": "length919-onehead-0"
+          },
+          "native_snapshot": {
+            "schema": "conditional-onehead-sign-search-v1",
+            "p": 919,
+            "m": 27,
+            "mu": 207,
+            "field_degree": 17,
+            "pid": 75112,
+            "seed": 20261128030001,
+            "pairs": 99618,
+            "conditional_w_cardinality_sum": 3264249856,
+            "onehead_axes": 492096,
+            "sign_kernel_cardinality_sum": 32250003456,
+            "mod8": 245929,
+            "DC": 132987,
+            "mod4_inconsistent": 1,
+            "rank_limit_skipped": 0,
+            "first_axis_inconsistent_pairs": 3,
+            "first_axis_rank_histogram": [
+              0,
+              5,
+              99613
+            ],
+            "seconds": 35.0019,
+            "onehead_first_axis": 0,
+            "first_sign_negative": true,
+            "head_count": 1,
+            "head_net": -1,
+            "tail_net": 1,
+            "search_complete": false,
+            "T_sequence_verified": false,
+            "new_order_claimed": false
+          }
+        }
+      ],
+      "verification_queue": 0,
+      "independently_verified_literal_sources": 0,
+      "verified_endpoint_orders": [],
+      "continue_after_source": true,
+      "all_searches_complete": false,
+      "new_order_claimed": false,
+      "novelty_review_required": true
+    },
+    "original_campaign_captured_status": {
+      "schema": "continuing-T-source-campaign-v1",
+      "phase": "running",
+      "supervisor_pid": 27325,
+      "updated_utc": "2026-11-28T00:43:55.324267+00:00",
+      "job_counts": {
+        "bounded": 50,
+        "running": 2
+      },
+      "source_counts": {},
+      "candidate_observations": 0,
+      "active_searches": [
+        {
+          "job": {
+            "id": 51,
+            "profile_index": 0,
+            "seed": 20261128000051,
+            "state": "running",
+            "pid": 73925,
+            "started": "2026-11-28T00:39:22.032726+00:00",
+            "finished": null,
+            "error": null
+          },
+          "profile": {
+            "p": 919,
+            "mode": "search",
+            "heads": [
+              5,
+              7,
+              9
+            ],
+            "config_file": "config-0.json",
+            "id": "length919-search-0"
+          },
+          "native_snapshot": {
+            "schema": "field-parity-mod8-sign-search-v1",
+            "p": 919,
+            "m": 27,
+            "mu": 207,
+            "field_degree": 17,
+            "pid": 73925,
+            "seed": 20261128000051,
+            "field_parameters_sampled": 28395264,
+            "head_gauge_passed": 7096282,
+            "axis_patterns_sign_lifted": 4428083,
+            "affine_sign_assignments_covered": 145099948032,
+            "mod8_passed": 1106182,
+            "DC_passed_after_mod8": 401563,
+            "mod4_inconsistent": 69,
+            "rank_limit_skipped": 0,
+            "head_filter_rejected": 2668199,
+            "seconds": 270.065,
+            "head_count_histogram": [
+              0,
+              36331,
+              0,
+              710772,
+              0,
+              3675190,
+              0,
+              7895004,
+              0,
+              8547398,
+              0,
+              5183245,
+              0,
+              1868731,
+              0,
+              415115,
+              0,
+              57999,
+              0,
+              5166,
+              0,
+              304,
+              0,
+              9,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "head_filter": [
+              5,
+              7,
+              9
+            ],
+            "T_sequence_verified": false,
+            "new_order_claimed": false
+          }
+        },
+        {
+          "job": {
+            "id": 52,
+            "profile_index": 1,
+            "seed": 20261128000052,
+            "state": "running",
+            "pid": 73926,
+            "started": "2026-11-28T00:39:23.068360+00:00",
+            "finished": null,
+            "error": null
+          },
+          "profile": {
+            "p": 1453,
+            "mode": "search",
+            "heads": [
+              6,
+              8,
+              10,
+              12
+            ],
+            "config_file": "config-1.json",
+            "id": "length1453-search-1"
+          },
+          "native_snapshot": {
+            "schema": "field-parity-mod8-sign-search-v1",
+            "p": 1453,
+            "m": 33,
+            "mu": 1321,
+            "field_degree": 22,
+            "pid": 73926,
+            "seed": 20261128000052,
+            "field_parameters_sampled": 3104768,
+            "head_gauge_passed": 775528,
+            "axis_patterns_sign_lifted": 525724,
+            "affine_sign_assignments_covered": 551262617600,
+            "mod8_passed": 141278,
+            "DC_passed_after_mod8": 33354,
+            "mod4_inconsistent": 0,
+            "rank_limit_skipped": 0,
+            "head_filter_rejected": 249804,
+            "seconds": 270.651,
+            "head_count_histogram": [
+              27,
+              0,
+              2073,
+              0,
+              33416,
+              0,
+              192059,
+              0,
+              534464,
+              0,
+              829527,
+              0,
+              783063,
+              0,
+              475383,
+              0,
+              190840,
+              0,
+              52658,
+              0,
+              9827,
+              0,
+              1307,
+              0,
+              117,
+              0,
+              6,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "head_filter": [
+              6,
+              8,
+              10,
+              12
+            ],
+            "T_sequence_verified": false,
+            "new_order_claimed": false
+          }
+        }
+      ],
+      "verification_queue": 0,
+      "independently_verified_literal_sources": 0,
+      "verified_endpoint_orders": [],
+      "continue_after_source": true,
+      "all_searches_complete": false,
+      "new_order_claimed": false,
+      "novelty_review_required": true
+    }
+  },
+  "validation": {
+    "full_suite_command": "./scripts/run_tests.sh",
+    "full_suite_passed": 501,
+    "full_suite_subtests_passed": 4,
+    "full_suite_seconds": 299.59,
+    "final_orchestration_patch_scope": "Pilot source-request preservation and dependency capture only; core native/campaign unchanged.",
+    "final_focused_command": "./scripts/run_tests.sh tests/test_onehead_pilot.py tests/test_onehead_search.py tests/test_source_campaign.py",
+    "final_focused_passed": 36,
+    "final_focused_seconds": 8.75,
+    "strict_sphinx_html_passed": true,
+    "strict_sphinx_html_command": "BUTSON_DOCS_PYTHON=/tmp/butson-sphinx-env/bin/python ./scripts/build_docs.sh html",
+    "documentation_local_links_checked": 198,
+    "documentation_missing_local_links": 0,
+    "git_diff_check_passed": true
+  },
+  "claims": {
+    "search_complete": false,
+    "new_order_claimed": false,
+    "new_equivalence_class_claimed": false,
+    "new_Lean_theorem_claimed": false
+  }
+}

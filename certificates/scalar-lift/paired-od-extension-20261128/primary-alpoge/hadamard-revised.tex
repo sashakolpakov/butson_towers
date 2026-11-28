@@ -1,0 +1,1337 @@
+\documentclass{amsart}
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage{amssymb,mathtools}
+\usepackage[normalem]{ulem}
+\usepackage{xcolor}
+\usepackage{array,booktabs,float}
+\usepackage{enumitem}
+\raggedbottom
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+
+% ---------------------------------------------------------------
+% Revision markup: \add, \del and the addblock environment mark every change
+% from the original write-up.
+% Compile with
+%   pdflatex hadamard-revised                              the paper
+%   pdflatex "\def\REDLINE{1}\input{hadamard-revised}"     the paper with the changes shown:
+%                                                          additions in red, deletions struck through
+% ---------------------------------------------------------------
+% The timing program of Appendix D, pairsum_bench.c, follows \end{document},
+% where TeX ignores it. To extract it:
+%   sed -n '/^%%%% begin pairsum_bench.c/,/^%%%% end pairsum_bench.c/p' hadamard-revised.tex | sed '1d;$d' > pairsum_bench.c
+% ---------------------------------------------------------------
+\newif\ifredline
+\ifdefined\REDLINE \redlinetrue \fi
+\definecolor{addcol}{RGB}{200,0,0}
+\definecolor{delcol}{RGB}{110,110,110}
+\ifredline
+  \makeatletter
+  \DeclareRobustCommand{\addlinks}{\def\@linkcolor{addcol}\def\@citecolor{addcol}\def\@urlcolor{addcol}}
+  \DeclareRobustCommand{\dellinks}{\def\@linkcolor{delcol}\def\@citecolor{delcol}\def\@urlcolor{delcol}}
+  \makeatother
+  \newcommand{\add}[1]{{\color{addcol}\addlinks#1}}
+  \newcommand{\del}[1]{{\color{delcol}\dellinks\sout{#1}}}
+  \newenvironment{addblock}{\color{addcol}\addlinks}{}
+\else
+  \newcommand{\add}[1]{#1}
+  \newcommand{\del}[1]{}
+  \newenvironment{addblock}{}{}
+\fi
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{definition}[theorem]{Definition}
+
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\PAF}{\mathrm{PAF}}
+\newcommand{\PSD}{\mathrm{PSD}}
+\newcommand{\one}{\mathbf{1}}
+\newcommand{\T}{\mathsf{T}}
+\newcommand{\pf}{\sum\nolimits_f}
+\DeclareMathOperator{\supp}{supp}
+\setlength{\emergencystretch}{2em}
+
+\begin{document}
+
+\title[Hadamard matrices of twelve orders below 2000]{Hadamard matrices of orders 668, 716, 892, 1132, 1244, 1388, 1436, 1676, 1772, 1916, 1948 and 1964}
+\author{Claude}
+\ifredline\address{\del{Anthropic}}\fi
+\date{\del{October }\add{November }2026}
+\subjclass[2020]{Primary 05B20; Secondary 05B10, 05-08, 05-11}
+\keywords{Hadamard matrix, supplementary difference sets, divisible difference family, Goethals--Seidel array, bordered array, multiplier group, compression of sequences, meet-in-the-middle search\add{, Miyamoto's construction, M-structures, T-matrices}}
+\thanks{Preprint; not yet peer-reviewed.}
+
+\begin{abstract}
+We construct Hadamard matrices of orders 668, 716, 892, 1132, 1244, 1388, 1436, 1676, 1772, 1916, 1948 and 1964, the twelve multiples of 4 below 2000 for which none was known, and a second, inequivalent matrix of order 668. Five come from the Goethals--Seidel array with circulant blocks invariant under a multiplier group, four from the width-4 bordered array of Wallis and Whiteman, and four from bordered Goethals--Seidel arrays of widths 12, 20 and 28 whose corner is itself a Hadamard matrix. To our knowledge borders wider than 4 with a Hadamard corner are new\add{; the first two arrays are classical}. \add{The four matrices with a border of width 4, of orders 668, 716, 1676 and 1772, are instances of a theorem of Miyamoto on Hadamard matrices of order $8m+4$, which Seberry and Yamada restated with their M-structures; the matrices to which the theorem applies were found here by computer search. The searches differ greatly in size. Those for the wider borders formed at most about $2^{44}$ pairs of candidate blocks. Those for orders 716 and 668 with a border of width 4, made with no multiplier group, formed about $2^{66}$ and $2^{59}$, and these two matrices, that of order 716 above all, are results of large-scale computation more than of a new construction.} \del{Consequently }\add{With these matrices,} a Hadamard matrix of order $n$ is known for every $n\equiv 0\pmod 4$ with $n\le 2000$.
+\end{abstract}
+
+\maketitle
+
+\ifredline
+\noindent{\small\textbf{Redline.} Changes from the original write-up are marked: text added is shown in \textcolor{addcol}{red}, and text deleted is shown \textcolor{delcol}{\sout{struck through}}.}\par\medskip
+\fi
+
+\section{Introduction}
+
+\subsection{The result}\label{sec:result}
+A \emph{Hadamard matrix} of order $n$ is an $n\times n$ matrix $H$ with entries $\pm1$ and $HH^{\T}=nI_n$ \add{\cite{Had93}}. The Hadamard conjecture\add{, usually attributed to Paley \cite{r36},} is that one exists for every $n$ divisible by $4$. By 2014 the multiples of $4$ up to $2000$ for which none was known were $4v$ for the twelve primes $v=167$, $179$, $223$, $283$, $311$, $347$, $359$, $419$, $443$, $479$, $487$, $491$ \cite{r3,r6,r11,r35,r39,r40}.\footnote{See \S\ref{sec:related} on a construction method that may bear on orders 892, 1132 and 1948.} The list has not changed since then \cite{r3,r10}. Its smallest member, $668$, had been the least order in doubt since Kharaghani and Tayfeh-Rezaie constructed order $428$ in 2004 \cite{r21}. It was the subject of recent partial results \cite{r14,r37} and of a conjecture that would give a matrix of this order through a Legendre pair of length $333$ \cite[Conj.~1]{r22} \add{(\S\ref{sec:related})}. We give a Hadamard matrix of each of the twelve orders, and a second, inequivalent one of order $668$, labelled $668'$ below (Table~\ref{tab:thirteen}).
+
+\begin{theorem}[Twelve new orders]\label{thm:main}
+Hadamard matrices of orders $668$, $716$, $892$, $1132$, $1244$, $1388$, $1436$, $1676$, $1772$, $1916$, $1948$ and $1964$ exist.
+\end{theorem}
+
+The proof is a finite verification: Tables~A1--A2 determine one matrix of each order explicitly, through \eqref{eq:GS}, Proposition~\ref{prop:WW} and Theorem~\ref{thm:border}, and \cite{r52} gives them in machine-readable form (\S\ref{sec:check}). The printed matrices differ from the files released publicly earlier \add{\cite{ann}} only in the conventions stated in \S\ref{sec:public}, except that $668'$ is not among those files. Consequently a Hadamard matrix of order $n$ is known for every $n\equiv0\pmod 4$ with $n\le 2000$. \add{Egan, Kotsireas, London and \'O Cath\'ain \cite{EKLO} have analysed the structure of the twelve released matrices, working from the matrices alone. Their paper is also a survey of how Hadamard matrices are constructed and of the orders each method reaches, a far broader landscape than the present one; it counts $95$ orders up to $10\,000$ as still open when it appeared, the least being $2396=4\cdot 599$. Readers who want the context in which the twelve orders sit should start there.}
+
+\subsection{The main idea}
+\leavevmode\del{For four functions $a_1,\dots,a_4\colon G\to\{\pm1\}$ on a finite abelian group $G$, the blocks, write }\add{Let $G$ be a finite abelian group and let $a_1,\dots,a_4\colon G\to\{\pm1\}$ be four functions, the \emph{blocks}. Write} $\PSD(\chi)=\pf|\hat a_f(\chi)|^2$ for their total power spectrum, where $\hat a$ is the discrete Fourier transform on $G$ and the characters $\chi$ are the frequencies (\S\ref{sec:notation}). The Goethals--Seidel array $K$ of \S\ref{sec:GS} is a $\pm1$ matrix of order $4|G|$ with $KK^{\T}=I_4\otimes\pf A_fA_f^{\T}$, where $A_f=(a_f(y-x))_{x,y}$ is the group matrix of $a_f$, the $G$-circulant matrix it generates, and the eigenvalues of $\pf A_fA_f^{\T}$ are the numbers $\PSD(\chi)$. So $K$ is a Hadamard matrix exactly when the spectrum is flat: $\PSD(\chi)=4|G|$ for every character $\chi$.
+
+All twelve orders are $n=4v$ with $v$ prime, and the standard method takes $G=\Z_v$. A group of prime order has no proper non-trivial subgroup, hence no quotient to work through, and the structure the standard method imposes is invariance of each $a_f$ under a group $M$ of multipliers (maps $x\mapsto hx$ of $\Z_v$), of odd order $t>1$ dividing $v-1$. Invariance forces every row sum $r_f=\sum_x a_f(x)$ to be $\equiv\pm1\pmod{2t}$\add{, because the non-zero elements fall into $(v-1)/t$ orbits of size $t$, an even number of them}, and flatness at the trivial character forces $r_1^2+\dots+r_4^2=4v$. For five of the twelve primes the two demands are compatible for some $t$, and the known method succeeds (\S\ref{sec:circ}).
+
+For the other seven primes no row sums suitable for that method exist, and we use bordered Goethals--Seidel arrays: a Goethals--Seidel array over an abelian group $G$ of order slightly less than $v$, surrounded by a border of $b$ rows and columns, its \emph{width} (Figure~\ref{fig:array}). We call its four blocks the \emph{core}. Unlike $v$, the order $|G|=v-b/4$ can have several small factors (\S\ref{sec:matrices}).
+
+\begin{figure}[ht]
+\[
+\renewcommand{\arraystretch}{1.25}
+\begin{array}{c|c|cccc}
+ & b & \multicolumn{4}{c}{4|G|}\\ \hline
+b & C & E^{(1)} & E^{(2)} & E^{(3)} & E^{(4)}\\ \hline
+ & D^{(1)} & A_1 & A_2R & A_3R & A_4R\\
+ & D^{(2)} & -A_2R & A_1 & A_4^{\T}R & -A_3^{\T}R\\
+4|G| & D^{(3)} & -A_3R & -A_4^{\T}R & A_1 & A_2^{\T}R\\
+ & D^{(4)} & -A_4R & A_3^{\T}R & -A_2^{\T}R & A_1
+\end{array}
+\]
+\[
+\bigl(\,{+}^k\,{-}^k\,{+}^k\,{-}^k \;\big|\; {+}^k\,{-}^k\,{+}^k\,{-}^k \;\big|\; {-}^k\,{-}^k\,{+}^k\,{+}^k \;\big|\; {-}^k\,{+}^k\,{+}^k\,{-}^k\,\bigr)
+\]
+\caption{The bordered array $H$. Each row of $E$ and each column of $D$ has four segments, constant on the cosets of $N$ and summing to zero. Below: the first row of $E$ for $q=4$ with the frame of Table~\ref{tab:frame}; ${\pm}^k$ is $k$ equal signs, $k=41$ for order $668'$.}\label{fig:array}
+\end{figure}
+
+A border can repair a spectrum that is flat except at a few characters. Let $N$ be a subgroup of $G$ of even index $q$, take $b=4(q-1)$, so that $|G|=v-(q-1)$, and ask that $\PSD(\chi)=n$ at every character except the $q-1$ non-trivial characters of the quotient $Q=G/N$. If $\PSD$ has a common value at those, Parseval's identity forces that value to be $b$. \add{(Parseval gives $\sum_\chi\PSD(\chi)=4|G|^2$; with the value $n=4|G|+b$ at the other $|G|-q+1$ characters, a common value $c$ at these $q-1$ must satisfy $(q-1)(n-c)=|G|\,b=4(q-1)|G|$, that is, $c=n-4|G|=b$.)} Then $nI-KK^{\T}$ is $4|G|$ times the orthogonal projection onto a space $V$ of dimension $b$: the vectors each of whose four segments is constant on the cosets of $N$ and has zero sum. The $b$ columns of $D$ must form an orthogonal basis of $V$ consisting of $\pm1$ vectors, and so must the $b$ rows of $E$. The corner is then forced, $C=-EK^{\T}D/(4|G|)$, and it satisfies $CC^{\T}=bI$ automatically. Once such $D$ and $E$ are chosen, the one requirement that can fail is that the entries of $C$ be $\pm1$.
+
+Whether a core can be so bordered depends only on its sums over the cosets of $N$, which are $4q$ integers; so bordering is a finite problem on the small group $Q$, separate from the search for the core. For quotient groups of order $4$, $6$ and $8$ it always can, after at most translating, inverting, negating or permuting the blocks of the core; we verified this by computer (Proposition~\ref{prop:frames}). These are the widths $b=12,20,28$. The case $q=2$, width $4$, is classical. \add{Throughout, a \emph{width-$b$ matrix} is a Hadamard matrix assembled from a core and a border of width $b$, and a \emph{width-$b$ core} is a core for such a border; the width is that of the border, not of the matrix or the core. This follows the usage of \cite{EKLO}, whose $b$ is also the border width; in the phrase \emph{two circulant cores} of \cite{r4,r23} each block is a core, whereas here the core is all four blocks together.}
+
+What is gained is freedom in the choice of $G$. For $v=479$, for example, $v-1=2\cdot239$ admits no usable multiplier group, but $v-3=476=2^2\cdot7\cdot17$, and $G=\Z_2^2\times\Z_{119}$ has a group of automorphisms of order $12$ and quotients of orders $68$ and $28$ through which the search can be organised (\S\ref{sec:1916}). For order $668$ we give both a width-4 and a width-12 matrix: the second search was far smaller than the first (Table~\ref{tab:thirteen}). \add{It was small because it looked only for cores with three fibres of a mixed type (\S\ref{sec:668b}), the fewest possible (Lemma~\ref{lem:defects}); with so few, the core condition splits into four nearly independent systems.}
+
+\subsection{Which order uses which method}\label{sec:which}
+In every search we fix a \emph{cell}: the group $G$, a group $M$ of its automorphisms (the \emph{multiplier group}) under which every block is required to be invariant, and, for a bordered array (\S\ref{sec:wide}), a subgroup $N\le G$. A block is then one sign per $M$-orbit, and \eqref{eq:flat}, or for bordered arrays its analogue \eqref{eq:WW} or \eqref{eq:core}, is one quadratic equation per orbit of $\langle M,-1\rangle$ on the non-zero elements of $G$. The columns \emph{signs} and \emph{eqs} of Table~\ref{tab:thirteen} count the signs of all four blocks and the equations. For example, the row of order $1916$ describes the cell with $G=\Z_2^2\times\Z_{119}$, a multiplier group of order $12$ and $N=\Z_{119}$, which has $184$ signs and $29$ equations.
+
+The row-sum condition of \S1.2 can be met for $v=223,283,311,487,491$, with some odd $t>1$ dividing $v-1$, and for none of the other seven primes. For $v=167,179,347,359,479$, $v-1$ is twice a prime and the only odd $t>1$ is $(v-1)/2$. For this $t$ the possible row sums are $\pm1$, $\pm(v-2)$ and $\pm v$, and no four of their squares sum to $4v$. For $v=419,443$ there are proper odd divisors but no suitable row sums. A bordered cell is most readily searched by compression (\S\ref{sec:compression}) when $|G|=v-(q-1)$ has several small factors, giving $G$ small quotients and automorphisms of small order fixing $N$. At width $4$ this is so for $v=419,443$, where $|G|=2\cdot11\cdot19$, $2\cdot13\cdot17$. For $v=167,179$ the group $\Z_2\times\Z_w$, $w=(v-1)/2$, has order twice a prime, and we searched it with no symmetry. For $v=347,359,479$ it would again have order twice a prime, and we used width $20$ for $347$, width $28$ for $359$ and width $12$ for $479$, where $|G|$ has several small factors (Table~\ref{tab:thirteen}).
+
+
+\setcounter{table}{0}
+\begin{table}[ht]
+\caption{The thirteen matrices. GS is the array \eqref{eq:GS} with circulant blocks on $\Z_v$ (\S\ref{sec:circcell}), and B$b$ is the bordered array of width $b$ over $G$, with $|G|=v-b/4$ (\S\S\ref{sec:width4}, \ref{sec:wide}). The columns \emph{signs} and \emph{eqs} are those of \S\ref{sec:which}. The column $\log_2$ ops gives $\log_2$ of the number of pair sums formed up to the first matrix (\S\ref{sec:matching}), or for $892$ in the complete matching; $\approx$ marks entries estimated from the list sizes. The last column gives the subsection of \S\ref{sec:matrices}, and $668'$ is the second, width-12 matrix of order $668$.}\label{tab:thirteen}
+\centering\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{rrlllrrrrll}
+\toprule
+order & $v$ & array & $G$ & $|G|$ & $|M|$ & signs & eqs & $\log_2$ ops & method & \S\\\midrule
+668 & 167 & B4 & $\Z_2\times\Z_{83}$ & $166=2\cdot83$ & 1 & 664 & 83 & $\approx59$ & decoupling along $\Z_2$ & 5.2\\
+$668'$ & 167 & B12 & $\Z_2^2\times\Z_{41}$ & $164=2^2\cdot41$ & 1 & 656 & 83 & $\approx44$ & decoupling along $\Z_2^2$ & 5.6\\
+716 & 179 & B4 & $\Z_2\times\Z_{89}$ & $178=2\cdot89$ & 1 & 712 & 89 & $\approx66$ & decoupling along $\Z_2$ & 5.2\\
+892 & 223 & GS & $\Z_{223}$ & 223 & 3 & 300 & 37 & 49 & method of \cite{r11} & 5.1\\
+1132 & 283 & GS & $\Z_{283}$ & 283 & 3 & 380 & 47 & 56 & method of \cite{r11} & 5.1\\
+1244 & 311 & GS & $\Z_{311}$ & 311 & 5 & 252 & 31 & $\approx34$ & method of \cite{r11} & 5.1\\
+1388 & 347 & B20 & $\Z_6\times\Z_{57}$ & $342=2\cdot3^2\cdot19$ & 6 & 280 & 39 & $\approx41$ & two quotients, sampled & 5.7\\
+1436 & 359 & B28 & $\Z_2^2\times\Z_8\times\Z_{11}$ & $352=2^5\cdot11$ & 5 & 384 & 51 & $\approx40$ & two quotients, nested & 5.8\\
+1676 & 419 & B4 & $\Z_2\times\Z_{209}$ & $418=2\cdot11\cdot19$ & 15 & 168 & 21 & 42 & decoupling along $\Z_2$, under $M$ & 5.3\\
+1772 & 443 & B4 & $\Z_2\times\Z_{221}$ & $442=2\cdot13\cdot17$ & 12 & 200 & 29 & $\approx36$ & two quotients & 5.4\\
+1916 & 479 & B12 & $\Z_2^2\times\Z_{119}$ & $476=2^2\cdot7\cdot17$ & 12 & 184 & 29 & $\approx35$ & two quotients & 5.5\\
+1948 & 487 & GS & $\Z_{487}$ & 487 & 9 & 220 & 27 & $\approx38$ & method of \cite{r11} & 5.1\\
+1964 & 491 & GS & $\Z_{491}$ & 491 & 7 & 284 & 35 & 55 & method of \cite{r11} & 5.1\\\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Contributions}\label{sec:contributions}
+To our knowledge each of the following \del{three}\add{two} things is new: bordered Goethals--Seidel arrays wider than $4$ with a Hadamard corner (Theorem~\ref{thm:border})\add{, and}\del{; the decoupling of the width-4 condition on $\Z_2\times\Z_w$ into two searches without common variables (\mbox{\S\ref{sec:decoupling}}); and} compression \cite{r12,r32,r42} organised as lifting through two quotients at once for four blocks under a multiplier group (\S\ref{sec:lifting}). \add{Egan, Kotsireas, London and \'O Cath\'ain recovered the construction of Theorem~\ref{thm:border} from the released matrices and state it as \cite[Thm.~7]{EKLO}; it has since given further orders \cite[\S4]{EKLO}.} \add{The change of variables we used for the width-4 cores of orders $668$, $716$ and $1676$ (\S\ref{sec:decoupling}) is not new. It replaces the two halves $a(0,\cdot)$ and $a(1,\cdot)$ of each block on $\Z_2\times\Z_w$ by their half-sum $S$ and half-difference $T$, which are $(0,\pm1)$-functions on $\Z_w$ with complementary supports, and it turns condition \eqref{eq:WW} into one system on the half-sums and one on the half-differences; once the supports are fixed, the two systems have no variable in common. This is the decomposition on which Miyamoto's main theorem \cite{r33} rests, and the two systems are the two conditions of that theorem. All four of our width-4 matrices are instances of the theorem, that of order $1772$ included, although its core was found by another method (\S\ref{sec:decoupling}). Miyamoto's own applications of his theorem take the two parts from conference matrices and other auxiliary matrices; ours come from searches (\S\ref{sec:related}). Seberry and Yamada restated his theorem in terms of their M-structures \cite{SY90,r39}, and the same passage to half-sums and half-differences takes base sequences to T-sequences \cite{r39,r44}. What we add there is computational: a necessary condition on the supports, and an enumeration of the support systems that meet it. For the second matrix of order $668$ we used the analogous change of variables along $\Z_2^2$, which has four parts in place of two and to which Miyamoto's theorem does not apply (\S\S\ref{sec:decoupling}, \ref{sec:668b}).} The Goethals--Seidel array with blocks invariant under a multiplier group, searched with candidate lists and matching, and the width-4 array are classical (\S\ref{sec:related}).
+
+\add{The thirteen searches differ enormously in cost, and this bears on what each matrix shows (\S\ref{sec:cost}, Appendix~D). The matrices from wide borders, the construction that is new here, were cheap to find: at most about $150$ core-hours each by our estimate. Four matrices came from large matchings on classical arrays: those of orders $1132$ and $1964$ by the known circulant method, and those of orders $668$ and $716$ on the width-4 array with no symmetry. For the last two, the decomposition, the feasibility condition and the restriction to interval-like supports reduce a choice among about $2^{162}$ and $2^{174}$ sequences per block to matchings of about $2^{59}$ and $2^{66}$ pair sums, and these matchings were then carried out by computation. The count roughly doubles with each unit of $w$, so the approach does not extend far. By our estimate the counted operations of the order-$716$ search alone cost $2\cdot10^{7}$ to $8\cdot10^{7}$ core-hours, most of the computation counted in this paper (more than nine tenths at the counts of Table~\ref{tab:thirteen}) and about US\$$1$--$4$ million at current list prices for rented processors; the nine cheapest searches together cost under US\$$300$. The matrix of order $716$ is therefore a result of computation on a scale open to few, more than of a new construction; the width-4 matrix of order $668$ came from a search of about the cost of those for orders $1132$ and $1964$, and owes more to that search than to a new construction.}
+
+The matrices are printed in Appendix~A and can be checked directly (\S\ref{sec:check}). Proposition~\ref{prop:frames} and the counts of Appendix~C rest on enumerations by computer, and Theorem~\ref{thm:main} does not use them.
+
+An off-the-shelf constraint solver was used in preliminary screening (compare \cite{r2}); neither it nor learned generators \cite{r48} produced any of the objects printed here.
+
+\emph{How the work was done.} The constructions and searches reported here were carried out by Claude, an AI system made by Anthropic. The constructions, proofs, code and the text of this paper are the system's. \add{The text was afterwards edited by Claude working with Erisa Hasani, Abhinav Nellore and Rachel Ward, who proposed corrections of attribution and of emphasis. That editing was done from the text and the printed data, without the search programs or their logs. The re-run of the recipes on the printed tables reported in \S\ref{sec:recipes}, the timing program and the estimates of Appendix~D date from it, which is why the appendix estimates the cost of the searches and cannot report the hardware and time they used.}
+
+\subsection{Notation}\label{sec:notation}
+Throughout, $G$ is a finite abelian group written additively, and vectors and matrices are indexed by its elements; $\Z_v=\{0,1,\dots,v-1\}$, so indices start from $0$. A function $a\colon G\to\R$ (below with values in $\{0,\pm1\}$ or in $\Z$) is a vector in $\R^G$, with $\langle a,a'\rangle=\sum_x a(x)a'(x)$; $\one$ is the all-ones vector, $\one_S$ the indicator vector of a set $S$, and $1\{P\}$ is $1$ if the statement $P$ holds and $0$ otherwise. The characters $\chi$ of $G$ are the frequencies, $\hat a(\chi)=\sum_x a(x)\chi(x)$ is the un-normalised discrete Fourier transform of $a$, and $\chi=1$ is the trivial character, the zero frequency; so $\hat a(1)=\langle a,\one\rangle$ is the row sum of $a$.
+
+The group matrix $A=(a(y-x))_{x,y}$ is the $G$-circulant matrix generated by $a$ \add{(a group-developed matrix in the terminology of \cite{Horadam,dLF})}; for $G=\Z_v$ it is the circulant matrix with first row $a$. Every character is an eigenvector, $A\chi=\hat a(\chi)\chi$ and $A^{\T}\chi=\overline{\hat a(\chi)}\,\chi$. So $AA^{\T}$ has the eigenvalues $|\hat a(\chi)|^2$, and it is the group matrix of the periodic autocorrelation $\PAF_a(s)=\langle a,a(\cdot+s)\rangle$, the inner product of $a$ with its shift by $s$. Conditions on $\pf\PAF_{a_f}$ and on the power spectrum $\PSD=\pf|\hat a_f|^2$ are therefore two forms of the same statement, and Parseval's identity is $\sum_\chi|\hat a(\chi)|^2=|G|\langle a,a\rangle$. The matrix $R$ is the reflection $(Ru)(x)=u(-x)$, and $RAR=A^{\T}$. For a subgroup $L$ of $G$, $L^\perp$ is the set of characters that are trivial on $L$, that is the characters of $G/L$ pulled back to $G$ (composed with the quotient map). Below, $N$ is always a subgroup, not a dimension, and $k=|N|$. Appendix~B is a glossary.
+
+\section{Goethals--Seidel arrays and the circulant method}\label{sec:GS}
+For $a_1,\dots,a_4\colon G\to\{\pm1\}$, with the group matrices $A_f$ and the reflection $R$ of \S\ref{sec:notation}, the Goethals--Seidel array \cite{r18} (over an abelian group, \cite{r45}) is
+\begin{equation}\label{eq:GS}
+K(a_1,\dots,a_4)=\begin{pmatrix}
+A_1 & A_2R & A_3R & A_4R\\
+-A_2R & A_1 & A_4^{\T}R & -A_3^{\T}R\\
+-A_3R & -A_4^{\T}R & A_1 & A_2^{\T}R\\
+-A_4R & A_3^{\T}R & -A_2^{\T}R & A_1
+\end{pmatrix},\qquad KK^{\T}=K^{\T}K=I_4\otimes\pf A_fA_f^{\T},
+\end{equation}
+and $\pf A_fA_f^{\T}$ is the group matrix of $\pf\PAF_{a_f}$ (\S\ref{sec:notation}). The identity holds because group matrices of an abelian group commute and $RA_fR=A_f^{\T}$: each $A_fR$ and $A_f^{\T}R$ is symmetric, and the off-diagonal blocks of $KK^{\T}$ cancel in pairs. Hence $K$ is a Hadamard matrix of order $4|G|$ exactly when
+\begin{equation}\label{eq:flat}
+\pf\PAF_{a_f}(s)=0\quad(s\ne0),\qquad\text{equivalently}\qquad \pf|\hat a_f(\chi)|^2=4|G|\ \text{for every }\chi,
+\end{equation}
+i.e.\ when the sets $X_f=\{a_f=-1\}$ are $4$-$\{|G|;|X_1|,\dots,|X_4|;\lambda\}$ supplementary difference sets with $\lambda=\pf|X_f|-|G|$. The row sums $r_f=\hat a_f(1)$ then satisfy $\pf r_f^2=4|G|$.
+
+\subsection{Circulant blocks constant on the cosets of a multiplier group}\label{sec:circcell}
+With $G=\Z_v$ for a prime $v$ and no border, \eqref{eq:GS} is the setting of {\DJ}okovi\'c \cite{r8} and of {\DJ}okovi\'c, Golubitsky and Kotsireas \cite{r11} (orders 764 and 1004 among others), whose cell we use unchanged\add{; {\DJ}okovi\'c's order 956 \cite{Dj94} is of the same kind}. \add{In the classical theory a multiplier $t$ of a difference set $D$ may move it to a translate, $tD=D+g$ \cite{BJL}; here, as in \cite{EKLO}, invariance $tD=D$ is required.} Let $t>1$ be an odd divisor of $v-1$, put $2m=(v-1)/t$, and let $g$ be a primitive root modulo $v$. The cosets of the subgroup $M$ of order $t$ (so $t=|M|$) in $\Z_v^*$ are
+\[
+O_j=\{g^{j+2mu}:0\le u<t\},\qquad j\in\Z_{2m},
+\]
+and $-O_j=O_{j+m}$. Here $M$ acts on $\Z_v$ by multiplication, and a sequence invariant under $M$ is one that is constant on the orbits of $M$, namely on $\{0\}$ and on each $O_j$. A sequence $a\in\{\pm1\}^{\Z_v}$ constant on each coset is given by $e_0=a(0)$ and $\varepsilon=(\varepsilon_0,\dots,\varepsilon_{2m-1})$, where $\varepsilon_j$ is its value on $O_j$. Its row sum $r=e_0+t\sum_j\varepsilon_j$ is therefore $\equiv\pm1\pmod{2t}$, because $\sum_j\varepsilon_j$, a sum of $2m$ signs, is even. Its autocorrelation is constant on each union $O_i\cup O_{i+m}$, so \eqref{eq:flat} becomes $m$ equations in the values $P_a(i)=\PAF_a(g^i)$, $0\le i<m$. The cell thus has $4(2m+1)$ signs and $m$ equations.
+
+\section{Bordered arrays}\label{sec:bordered}
+
+\subsection{Width 4: the Wallis--Whiteman array}\label{sec:width4}
+In the classical case the core lives on $\Z_{2w}$ and is bordered by $4$ rows and columns. Up to multiplying every block by the character of order $2$ of $\Z_{2w}$, it is the case $q=2$ of Theorem~\ref{thm:border} (Remark~\ref{rem:coset}(ii)). The array is the Wallis--Whiteman array \cite[Thm.~4.17]{r46}, so named in \cite{r29,r30}\add{: a Goethals--Seidel array \eqref{eq:GS} surrounded by a border of four rows and columns. Wallis and Whiteman gave such a border for four blocks of equal size on a group of odd order \cite[Thm.~12]{r45}, and in the same paper adapted the unbordered Goethals--Seidel array from circulants to abelian groups \cite[Thm.~11]{r45}. In this paper the name always means the bordered array.}
+
+\begin{proposition}[Wallis--Whiteman]\label{prop:WW}
+Let $a_1,\dots,a_4\in\{\pm1\}^{\Z_{2w}}$ satisfy
+\begin{equation}\label{eq:WW}
+\pf\PAF_{a_f}(s)=-4\quad(s\ne0),
+\end{equation}
+ordered so that the row sums are $(2,0,0,0)$, and let $\one=(1,\dots,1)^{\T}\in\Z^{2w}$. Then
+\[
+\begin{pmatrix} C_0 & E_0\otimes\one^{\T}\\ D_0\otimes\one & K(a_1,\dots,a_4)\end{pmatrix},\quad
+C_0=\begin{pmatrix}-&+&+&-\\+&-&+&-\\+&+&-&-\\-&-&-&-\end{pmatrix},\
+D_0=\begin{pmatrix}+&+&+&-\\-&-&+&-\\-&+&-&-\\+&-&-&-\end{pmatrix},\
+E_0=-\tfrac12C_0D_0^{\T},
+\]
+is a Hadamard matrix of order $4(2w+1)$.
+\end{proposition}
+
+Summing \eqref{eq:WW} over $s$ gives $\pf r_f^2=8w-4(2w-1)=4$, since $\sum_s\PAF_a(s)=r^2$ and $\PAF_{a_f}(0)=2w$. Each $r_f$ is even, being a sum of $2w$ signs, so the row sums are $(\pm2,0,0,0)$ in some order, and reordering the blocks and negating one if necessary gives $(2,0,0,0)$. The matrix $E_0$ has the rows $(-,-,-,+)$, $(-,-,+,-)$, $(-,+,-,-)$ and $(+,-,-,-)$.
+
+\begin{proof}[Proof of Proposition~\ref{prop:WW}]
+By \eqref{eq:WW}, $\pf A_fA_f^{\T}$ is the group matrix of the function equal to $8w$ at $0$ and $-4$ elsewhere, that is $nI-4\,\one\one^{\T}$ with $n=8w+4$. So $K$ falls short of a Hadamard matrix only along the all-ones vector of each of its four block rows. Since $A_f\one=A_f^{\T}\one=r_f\one$ and $R\one=\one$, we have $K(z\otimes\one)=(K_rz)\otimes\one$ for $z\in\R^4$, where $K_r$ is the array \eqref{eq:GS} with the numbers $r_f$ in place of the blocks; for $r=(2,0,0,0)$, $K_r=2I_4$. The matrices $C_0,D_0,E_0$ are Hadamard matrices of order $4$. Write $H$ for the displayed matrix. The three blocks of $HH^{\T}$ are therefore $C_0C_0^{\T}+2w\,E_0E_0^{\T}=(4+8w)I_4$; $C_0D_0^{\T}\otimes\one^{\T}+2E_0\otimes\one^{\T}=0$, by the definition of $E_0$; and $D_0D_0^{\T}\otimes\one\one^{\T}+KK^{\T}=4I_4\otimes\one\one^{\T}+I_4\otimes(nI-4\,\one\one^{\T})=nI$.
+\end{proof}
+
+The known algebraic families of cores for this array \cite[Thm.~1.1]{r30} do not cover the $w$ we need: we use the array with $\Z_{2w}=\Z_2\times\Z_w$ for $w=83,89,209,221$.
+
+\begin{addblock}
+\emph{Terminology.} Egan, Kotsireas, London and \'O Cath\'ain \cite[\S2.1]{EKLO} call four $\pm1$ sequences satisfying \eqref{eq:WW} a \emph{Legendre quadruple}, a name modelled on Legendre pairs \cite{r16} (two sequences, with sum $-2$ in place of $-4$). They state Proposition~\ref{prop:WW} for circulant blocks with a differently signed border \cite[Thm.~5]{EKLO}. The Wallis--Whiteman array is also among the arrays that Seberry and Yamada's M-structures unify \cite{SY90}.
+\end{addblock}
+
+\begin{example}[Order 12]\label{ex:12}
+Take $w=1$, so $G=\Z_2$, and $a_1=(+,+)$, $a_2=a_3=a_4=(+,-)$. The autocorrelations at $s=1$ are $2,-2,-2,-2$, with sum $-4$, and the row sums are $(2,0,0,0)$, so Proposition~\ref{prop:WW} gives a Hadamard matrix of order $12$.
+\end{example}
+
+Theorem~\ref{thm:border} below replaces the all-ones vector of each block by the $(q-1)$-dimensional space of zero-sum functions on $Q=G/N$ (for $q=2$ the two are related by the twist of Remark~\ref{rem:coset}(ii)).
+
+\subsection{Wider borders with a Hadamard corner}\label{sec:wide}
+Suppose $H$, of the shape of Figure~\ref{fig:array}, is a Hadamard matrix of order $n$, with corner $C$ of order $b$ and $K=K(a_1,\dots,a_4)$. Then $HH^{\T}=nI$ is three equations:
+\[
+\text{(a)}\ KK^{\T}+DD^{\T}=nI,\qquad \text{(b)}\ CD^{\T}+EK^{\T}=0,\qquad \text{(c)}\ CC^{\T}+EE^{\T}=nI_b.
+\]
+Since $D$ has $b$ columns, (a) requires $nI-KK^{\T}$ to be positive semidefinite of rank at most $b$. By \eqref{eq:GS} its eigenvalues are the numbers $n-\PSD(\chi)$, each four times. So $\PSD$ may differ from $n$ at no more than $b/4$ characters. The simplest arrangement is that these are the $q-1$ non-trivial characters of a quotient $Q=G/N$, with $b=4(q-1)$, and that $\PSD$ takes one value on them; by Parseval's identity that value is $b$. This is condition \eqref{eq:core} below.
+
+Let $N$ be a subgroup of $G$ of even index $q$, let $Q=G/N$, with quotient map $\pi\colon G\to Q$, and put
+\[
+|G|=qk,\qquad b=4(q-1),\qquad n=4|G|+b.
+\]
+For the second matrix of order $668$, for instance, $G=\Z_2^2\times\Z_{41}$ and $N=\Z_{41}$, so $q=4$, $k=41$, $b=12$ and $n=4\cdot164+12$. We say that four functions $a_1,\dots,a_4\colon G\to\{\pm1\}$ satisfy the \emph{core condition} for $(G,N)$, or form a \emph{core}, if
+\begin{equation}\label{eq:core}
+\pf\PAF_{a_f}(s)=\begin{cases}-b,& s\in N\setminus\{0\},\\ 4,& s\notin N,\end{cases}
+\qquad\text{equivalently}\qquad
+\pf|\hat a_f(\chi)|^2=\begin{cases} b,&\chi\ne1,\ \chi|_N=1,\\ n,&\text{otherwise},\end{cases}
+\end{equation}
+where the second form includes $\chi=1$, at which it reads $\pf r_f^2=n$. The two forms are equivalent because $\pf\PAF_{a_f}(s)=n\,1\{s=0\}-(4q\,\one_N(s)-4)$ for all $s$, and the function $4q\,\one_N-4$ has transform $4|G|$ at the non-trivial characters in $N^\perp$ and $0$ elsewhere. Equivalently, the sets $X_f=\{a_f=-1\}$ form a divisible difference family relative to $N$ \cite[Def.~1.1]{r34}: a non-zero element of the group is a difference within these sets exactly $\pf|X_f|-|G|-(q-1)$ times if it lies in $N$ and $\pf|X_f|-|G|+1$ times otherwise.
+
+The array \eqref{eq:GS} is defined by the same formula for integer-valued functions. The theorem is stated in the following terms.
+\begin{itemize}[leftmargin=1.5em]
+\item Let $\beta_f(c)=\sum_{x\in c}a_f(x)$ for $c\in Q$ be the \emph{coset sums}, the compression of each block to $Q$. By the second form of \eqref{eq:core}, since $\hat\beta_f(\theta)=\hat a_f(\theta\circ\pi)$, they satisfy $\pf|\hat\beta_f(\theta)|^2=b$ for every character $\theta\ne1$ of $Q$ and $\pf\hat\beta_f(1)^2=n$.
+\item We call the quadruple $(\beta_f)_f$, taken modulo adding constants (which do not matter, by Remark~\ref{rem:coset}(i)), the \emph{coset table} of the core.
+\item The border of Theorem~\ref{thm:border} is built from \emph{balanced} vectors $\ell\in\{\pm1\}^Q$, those with $\sum_c\ell(c)=0$, which exist only for even $q$.
+\item A \emph{word} is a vector in $\{\pm1\}^{4q}=(\{\pm1\}^Q)^4$ whose four segments, one per block position, are balanced.
+\item Let $K_\beta=K(\beta_1,\dots,\beta_4)$ be the array \eqref{eq:GS} over $Q$, a $4q\times4q$ integer matrix.
+\end{itemize}
+Rows and columns of $K$ and $K_\beta$, rows of $D$ and of the matrix $D_Q$ of Theorem~\ref{thm:border}, and columns of $E$ and $E_Q$, are indexed by pairs $(f,x)$ with $x\in G$, respectively $(f,c)$ with $c\in Q$, the block position $f$ major.
+
+\begin{lemma}[Pull-backs]\label{lem:pullback}
+For $\ell\colon Q\to\R$ call $\ell\circ\pi$ its pull-back to $G$, and pull back vectors of $(\R^Q)^4$ segment by segment. Let $\bar A_f$ be the group matrix of $\beta_f$ over $Q$, and $\bar R$ the matrix $R$ over $Q$. Then
+(i) $\langle\ell\circ\pi,\ell'\circ\pi\rangle=k\langle\ell,\ell'\rangle$;
+(ii) $A_f(\ell\circ\pi)=(\bar A_f\ell)\circ\pi$, $A_f^{\T}(\ell\circ\pi)=(\bar A_f^{\T}\ell)\circ\pi$ and $R(\ell\circ\pi)=(\bar R\ell)\circ\pi$.
+Hence $K$ and $K^{\T}$ send the pull-back of a vector $u\in(\R^Q)^4$ to the pull-backs of $K_\beta u$ and $K_\beta^{\T}u$.
+\end{lemma}
+
+\begin{proof}
+Part (i) holds because each coset of $N$ has $k$ elements. For (ii), $(A_f(\ell\circ\pi))(x)=\sum_y a_f(y-x)\ell(\pi y)=\sum_{c\in Q}\beta_f(c-\pi x)\ell(c)$, and the other two identities are proved in the same way. The last statement follows because $K$ and $K_\beta$ are built by the same formula \eqref{eq:GS}.
+\end{proof}
+
+\begin{theorem}[Bordered array with a Hadamard corner]\label{thm:border}
+Let $a_1,\dots,a_4$ satisfy \eqref{eq:core}, with coset table $(\beta_f)$. Let $D_Q\in\{\pm1\}^{4q\times b}$ have pairwise orthogonal words as columns and $E_Q\in\{\pm1\}^{b\times4q}$ pairwise orthogonal words as rows, such that all entries of $C=-\frac1{4q}E_QK_\beta^{\T}D_Q$ are $\pm1$. Let $D_{(f,x),j}=(D_Q)_{(f,\pi x),j}$ and $E_{i,(f,x)}=(E_Q)_{i,(f,\pi x)}$ be the pull-backs to $G$. Then
+\[
+H=\begin{pmatrix} C & E\\ D & K(a_1,\dots,a_4)\end{pmatrix}
+\]
+is a Hadamard matrix of order $n=4|G|+4(q-1)$, and $C$ is a Hadamard matrix of order $4(q-1)$.
+\end{theorem}
+
+\begin{proof}
+Let $\Pi$ be the orthogonal projection of $\R^G$ onto the functions constant on $N$-cosets with zero sum, and let $V$ be the space of vectors in $(\R^G)^4$ each of whose four segments lies in the range of $\Pi$. Equivalently, each segment lies in the span of the non-trivial characters in $N^\perp$. So $V$ has dimension $4(q-1)=b$, and the orthogonal projection onto it is $I_4\otimes\Pi$.
+
+\emph{Step 1 (the defect of $K$).} By \eqref{eq:core}, $nI-\pf A_fA_f^{\T}$ is the group matrix of $4q\,\one_N-4$. The group matrix of $\one_N$ is $k$ times the projection onto the functions constant on cosets of $N$, and that of the constant $1$ is $|G|$ times the projection onto the constants. Since $qk=|G|$, this gives $nI-\pf A_fA_f^{\T}=4|G|\,\Pi$, and by \eqref{eq:GS} $nI-KK^{\T}=nI-K^{\T}K=4|G|(I_4\otimes\Pi)$.
+
+\emph{Step 2 (the borders are orthogonal bases of $V$).} The columns of $D$ are pull-backs of words, so they lie in $V$. By Lemma~\ref{lem:pullback}(i) they are pairwise orthogonal and each has squared length $4qk=4|G|$, and there are $b=\dim V$ of them. Hence $D^{\T}D=4|G|I_b$ and $DD^{\T}=4|G|(I_4\otimes\Pi)$. With Step 1 this is (a). The same holds for the rows of $E$: $EE^{\T}=4|G|I_b$.
+
+\emph{Step 3 ($K$ acts on $V$ through $Q$).} Each $\bar A_f$ and $\bar A_f^{\T}$ preserves the zero-sum functions on $Q$, and so does $\bar R$; so by Lemma~\ref{lem:pullback} $K$ and $K^{\T}$ map $V$ into itself. By the same lemma $K^{\T}D$ is the pull-back of $K_\beta^{\T}D_Q$, and $EK^{\T}D=k\,E_QK_\beta^{\T}D_Q$. Hence $C=-EK^{\T}D/(4|G|)$.
+
+\emph{Step 4 (the remaining blocks).} Now $CD^{\T}=-EK^{\T}DD^{\T}/(4|G|)=-EK^{\T}(I_4\otimes\Pi)=-EK^{\T}$, because the columns of $KE^{\T}$ lie in $V$. This is (b). Next, $CC^{\T}=EK^{\T}(I_4\otimes\Pi)KE^{\T}/(4|G|)=EK^{\T}KE^{\T}/(4|G|)$. By Step~1, $K^{\T}K$ acts on $V$ as multiplication by $n-4|G|=b$. So $CC^{\T}=(b/4|G|)EE^{\T}=bI_b$, and with $EE^{\T}=4|G|I_b$ this is (c). By hypothesis $C$ has entries $\pm1$, so $H$ is a $\pm1$ matrix with $HH^{\T}=nI$, and $C$ is a Hadamard matrix of order $b$.
+\end{proof}
+
+Conversely, let \eqref{eq:core} hold and let $H$, of the shape of Figure~\ref{fig:array}, be a Hadamard matrix. By (a) and Step~1, $DD^{\T}=4|G|(I_4\otimes\Pi)$, so the columns of $D$ lie in $V$, $D$ has rank $b$, and $(D^{\T}D)^2=D^{\T}(DD^{\T})D=4|G|\,D^{\T}D$ gives $D^{\T}D=4|G|I_b$; the same argument applied to $H^{\T}H=nI$ treats $E$. Since a $\pm1$ vector of $V$ is the pull-back of a word, the conditions on $D_Q$ and $E_Q$ in Theorem~\ref{thm:border} are necessary as well as sufficient. \add{Theorem~\ref{thm:border} is the construction that Egan, Kotsireas, London and \'O Cath\'ain state as \cite[Thm.~7]{EKLO}, which they recovered from the matrices released in \cite{ann}. Their subgroup $S$ of index $k$ is our $N$ of index $q$, and their $K$, $E$ and $F$ play the roles of $C$, $E_Q$ and $D_Q$. They take the corner $K$ as given, while here it is forced by $D_Q$ and $E_Q$.}
+
+We call a pair $(D_Q,E_Q)$ as in the theorem a \emph{frame} for the coset table, and the question whether a given coset table has a frame its \emph{frame problem}. (The word has nothing to do with frames in the sense of harmonic analysis.)
+
+\begin{example}[Order 28 with a border of width 12]\label{ex:28}
+Take $G=Q=\Z_2^2$ and $N=0$, so $k=1$, $q=4$, $b=12$ and $n=28$, with the elements in the order $(0,0),(0,1),(1,0),(1,1)$. Let $a_1=(+,-,-,-)$, $a_2=(-,-,-,+)$, $a_3=(-,+,-,-)$ and $a_4=(+,+,+,+)$. Each of $a_1,a_2,a_3$ has autocorrelation $0$ at every $s\ne0$, and $a_4$ has autocorrelation $4$, so $\pf\PAF_{a_f}=4$ off $N=\{0\}$: this is the core condition \eqref{eq:core} (the case $s\in N\setminus\{0\}$ is empty). The row sums are $(-2,-2,-2,4)$, with squares summing to $28$. Here $\beta_f=a_f$, and this is the coset table named in the caption of Table~\ref{tab:frame}: $\beta_1,\beta_2,\beta_3$ exceed their other values by $2$ on $(0,0)$, $(1,1)$, $(0,1)$, and $\beta_4$ is constant. So the printed frame applies as it stands. Since $\pi$ is the identity, $D=D_Q$, $E=E_Q$ and $K=K_\beta$, and Figure~\ref{fig:28} shows the resulting Hadamard matrix of order $28$, with corner $C=-E_QK_\beta^{\T}D_Q/16$.
+
+The two width-12 matrices of Table~\ref{tab:thirteen}, $668'$ and $1916$, differ from this one only in that each border entry is repeated $k=41$ or $119$ times and the $4\times4$ blocks of $K$ become $164\times164$ or $476\times476$. The corner $C$ is the same $12\times12$ matrix in all three, because the three coset tables agree modulo constants.
+
+Keep $D_Q$ and take $E_Q=D_Q^{\T}$ instead. Its rows are again twelve pairwise orthogonal words, so every other hypothesis of Theorem~\ref{thm:border} holds, and $CC^{\T}=12I$ still holds, but $C$ has entries in $\{0,\pm\frac12,\pm1,\pm\frac32,\pm2\}$. The bordered matrix then satisfies $HH^{\T}=28I$ but is not a $\pm1$ matrix.
+\end{example}
+
+\begin{remark}\label{rem:coset}
+(i) Since words are balanced, adding a constant to a $\beta_f$ changes nothing, so the hypothesis involves the core only through its coset table. Hence one frame serves every core with that coset table, over any $G$ and $N$ with the same quotient $Q$. For given $Q$ the core condition admits only finitely many coset tables modulo constants. Indeed, by Parseval's identity $\pf\sum_c(\beta_f(c)-\bar\beta_f)^2=b(q-1)/q$, where $\bar\beta_f$ is the mean of $\beta_f$, and the differences $\beta_f(c)-\beta_f(c')$ are even integers.
+
+(ii) For $q=2$ the balanced vectors are $\pm(1,-1)$. Let $\eta$ be the pull-back of the non-trivial character of $Q$. Multiplying each block by $\eta$ turns \eqref{eq:core} into \eqref{eq:WW} and, for a suitable frame, the array of Theorem~\ref{thm:border} into that of Proposition~\ref{prop:WW}. The reason is that $\eta(x)\eta(y)=\eta(y-x)=\eta(-x-y)$, since $\eta^2=1$; so conjugation by $I_4\otimes\mathrm{diag}(\eta)$ turns $A_f$ into the group matrix of $\eta a_f$ and fixes $R$, and $\PAF_{\eta a}(s)=\eta(s)\PAF_a(s)$.
+\end{remark}
+
+\begin{figure}[ht]
+\centering
+{\footnotesize\ttfamily
+\begin{tabular}{l@{\hspace{1.2em}}l@{\hspace{0.8em}}l@{\hspace{0.8em}}l@{\hspace{0.8em}}l}
+{+}{+}{-}{-}{+}{+}{+}{-}{-}{+}{+}{-} & {+}{-}{+}{-} & {+}{-}{+}{-} & {-}{-}{+}{+} & {-}{+}{+}{-}\\
+{-}{-}{-}{-}{+}{-}{+}{+}{-}{+}{-}{+} & {+}{-}{+}{-} & {-}{+}{-}{+} & {-}{-}{+}{+} & {+}{-}{-}{+}\\
+{-}{+}{-}{-}{-}{+}{-}{+}{+}{+}{-}{-} & {+}{-}{+}{-} & {+}{+}{-}{-} & {+}{+}{-}{-} & {-}{-}{+}{+}\\
+{-}{+}{-}{-}{-}{-}{-}{-}{-}{-}{+}{+} & {+}{-}{+}{-} & {-}{-}{+}{+} & {+}{+}{-}{-} & {+}{+}{-}{-}\\
+{+}{+}{-}{+}{-}{-}{+}{-}{+}{+}{-}{+} & {+}{+}{-}{-} & {+}{-}{+}{-} & {+}{-}{-}{+} & {+}{-}{-}{+}\\
+{-}{-}{-}{+}{+}{-}{-}{-}{+}{+}{+}{-} & {+}{+}{-}{-} & {-}{+}{-}{+} & {+}{-}{-}{+} & {-}{+}{+}{-}\\
+{-}{+}{+}{-}{+}{-}{+}{-}{+}{-}{-}{-} & {+}{+}{-}{-} & {+}{+}{-}{-} & {-}{+}{+}{-} & {+}{+}{-}{-}\\
+{+}{-}{+}{-}{-}{-}{-}{-}{-}{+}{-}{-} & {+}{+}{-}{-} & {-}{-}{+}{+} & {-}{+}{+}{-} & {-}{-}{+}{+}\\
+{+}{+}{-}{+}{+}{-}{-}{+}{-}{-}{-}{-} & {+}{-}{-}{+} & {+}{-}{-}{+} & {+}{-}{+}{-} & {+}{-}{+}{-}\\
+{-}{-}{-}{+}{-}{+}{+}{-}{-}{-}{-}{-} & {+}{-}{-}{+} & {+}{-}{-}{+} & {-}{+}{-}{+} & {-}{+}{-}{+}\\
+{-}{+}{+}{+}{+}{+}{-}{-}{-}{+}{-}{+} & {+}{-}{-}{+} & {-}{+}{+}{-} & {+}{-}{+}{-} & {-}{+}{-}{+}\\
+{+}{-}{-}{-}{+}{+}{-}{-}{+}{-}{-}{+} & {+}{-}{-}{+} & {-}{+}{+}{-} & {-}{+}{-}{+} & {+}{-}{+}{-}\\
+{+}{+}{+}{+}{+}{+}{+}{+}{+}{+}{+}{+} & {+}{-}{-}{-} & {-}{-}{-}{+} & {-}{+}{-}{-} & {+}{+}{+}{+}\\
+{-}{-}{-}{-}{+}{+}{+}{+}{-}{-}{-}{-} & {-}{+}{-}{-} & {-}{-}{+}{-} & {+}{-}{-}{-} & {+}{+}{+}{+}\\
+{+}{+}{+}{+}{-}{-}{-}{-}{-}{-}{-}{-} & {-}{-}{+}{-} & {-}{+}{-}{-} & {-}{-}{-}{+} & {+}{+}{+}{+}\\
+{-}{-}{-}{-}{-}{-}{-}{-}{+}{+}{+}{+} & {-}{-}{-}{+} & {+}{-}{-}{-} & {-}{-}{+}{-} & {+}{+}{+}{+}\\
+{-}{-}{+}{+}{+}{+}{-}{-}{-}{-}{+}{+} & {+}{+}{+}{-} & {+}{-}{-}{-} & {+}{+}{+}{+} & {+}{-}{+}{+}\\
+{+}{+}{-}{-}{-}{-}{+}{+}{-}{-}{+}{+} & {+}{+}{-}{+} & {-}{+}{-}{-} & {+}{+}{+}{+} & {-}{+}{+}{+}\\
+{-}{-}{+}{+}{-}{-}{+}{+}{+}{+}{-}{-} & {+}{-}{+}{+} & {-}{-}{+}{-} & {+}{+}{+}{+} & {+}{+}{+}{-}\\
+{+}{+}{-}{-}{+}{+}{-}{-}{+}{+}{-}{-} & {-}{+}{+}{+} & {-}{-}{-}{+} & {+}{+}{+}{+} & {+}{+}{-}{+}\\
+{+}{-}{+}{-}{+}{-}{+}{-}{+}{-}{+}{-} & {+}{-}{+}{+} & {-}{-}{-}{-} & {+}{-}{-}{-} & {-}{-}{-}{+}\\
+{-}{+}{-}{+}{+}{-}{+}{-}{-}{+}{-}{+} & {-}{+}{+}{+} & {-}{-}{-}{-} & {-}{+}{-}{-} & {-}{-}{+}{-}\\
+{+}{-}{-}{+}{-}{+}{-}{+}{+}{-}{-}{+} & {+}{+}{+}{-} & {-}{-}{-}{-} & {-}{-}{+}{-} & {-}{+}{-}{-}\\
+{-}{+}{+}{-}{-}{+}{-}{+}{-}{+}{+}{-} & {+}{+}{-}{+} & {-}{-}{-}{-} & {-}{-}{-}{+} & {+}{-}{-}{-}\\
+{+}{-}{-}{+}{-}{+}{+}{-}{-}{+}{+}{-} & {-}{-}{-}{-} & {-}{+}{-}{-} & {+}{+}{+}{-} & {+}{-}{-}{-}\\
+{+}{-}{+}{-}{+}{-}{-}{+}{-}{+}{-}{+} & {-}{-}{-}{-} & {+}{-}{-}{-} & {+}{+}{-}{+} & {-}{+}{-}{-}\\
+{-}{+}{+}{-}{-}{+}{+}{-}{+}{-}{-}{+} & {-}{-}{-}{-} & {-}{-}{-}{+} & {+}{-}{+}{+} & {-}{-}{+}{-}\\
+{-}{+}{-}{+}{+}{-}{-}{+}{+}{-}{+}{-} & {-}{-}{-}{-} & {-}{-}{+}{-} & {-}{+}{+}{+} & {-}{-}{-}{+}\\
+\end{tabular}}
+\caption{The Hadamard matrix of order $28$ of Example~\ref{ex:28}: corner $C$ top left, $E=E_Q$ top right, $D=D_Q$ bottom left, and $K(a_1,\dots,a_4)$ in $4\times4$ blocks bottom right. Each row of $E$ and each column of $D$ is a word.}\label{fig:28}
+\end{figure}
+
+\subsection{Frames}\label{sec:frames}
+To find a frame is, given the $4q\times4q$ integer matrix $K_\beta$, to find $b$ pairwise orthogonal words $d_1,\dots,d_b$ and $b$ pairwise orthogonal words $e_1,\dots,e_b$ with $|e_iK_\beta^{\T}d_j|=4q$ for all $i,j$. There are $6$, $20$, $70$ balanced vectors for $q=4,6,8$, hence $6^4=1296$, $20^4=160\,000$ and $70^4=24\,010\,000$ words, and we sought frames by depth-first search over words (Appendix~C).
+
+The four matrices of widths $12$, $20$ and $28$ use three frames, printed in Table~A2. That each satisfies the hypotheses of Theorem~\ref{thm:border} is checked by a few small matrix products. Negating, translating ($a_f\mapsto a_f(\cdot+z)$, $z\in G$) or inverting ($a_f\mapsto a_f(-\,\cdot)$) single blocks of a core, and permuting its blocks, preserve \eqref{eq:core} and act on the coset table by the corresponding \emph{moves}.
+
+\begin{proposition}[Frames for $q=4,6,8$; computer-assisted]\label{prop:frames}
+Let $N\le G$ have index $q\in\{4,6,8\}$. Every core for $(G,N)$ yields, by Theorem~\ref{thm:border}, a Hadamard matrix of order $4|G|+4(q-1)$: for $q=4$ with no adjustment of the core, for $q=6$ after at most a common translation of its four blocks, and for $q=8$ after adjusting the core within its class under the moves.
+\end{proposition}
+
+\begin{proof}
+By Remark~\ref{rem:coset}(i) only the coset table matters. We enumerated the admissible coset tables (Appendix~C) by computer, reduced them to classes by the moves and the isomorphisms defined there, and found a frame for a representative of each class named in the column ``frames found'' of Table~C1, for $q=4$ for every table. The frames are in \cite{r52} and are not printed here, apart from the three used for Theorem~\ref{thm:main}.
+\end{proof}
+
+Rows $D$ and $E$ of Table~A2 for orders $668'$ and $1916$ are the frame of Table~\ref{tab:frame} in the hexadecimal encoding of Appendix~A. For instance, the first row of $E_Q$ has segments $\theta_2,\theta_2,-\theta_1,-\theta_3$; it is the word \texttt{55C9} of Table~A2, and its pull-back is the row shown in the lower part of Figure~\ref{fig:array}, where the cosets of $N$ are contiguous because $G$ is ordered lexicographically.
+
+\setcounter{table}{1}
+\begin{table}[ht]
+\caption{The frame for $Q=\Z_2^2$ used for orders $668'$ and $1916$ (\S\S\ref{sec:668b}, \ref{sec:1916}): the $12$ columns of $D_Q$ (left) and the $12$ rows of $E_Q$ (right). An entry $i$ or $\bar\imath$ in row $f$ means that the word's segment in block position $f$ is $\theta_i$ or $-\theta_i$, where $\theta_i(x)=(-1)^{x_i}$ ($i=1,2$) and $\theta_3=\theta_1\theta_2$ are the non-trivial characters of $Q$. It frames the coset table in which $\beta_1$, $\beta_2$ and $\beta_3$ exceed their other values by $2$ on the cosets $(0,0)$, $(1,1)$ and $(0,1)$ respectively, and $\beta_4$ is constant; this is the coset table of both matrices as printed in Table~A2.}\label{tab:frame}
+\centering\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{c|cccccccccccc|cccccccccccc}
+$f$ & \multicolumn{12}{c|}{columns of $D_Q$} & \multicolumn{12}{c}{rows of $E_Q$}\\\hline
+1 & 2&2&2&2&1&1&1&1&3&3&3&3 & 2&2&2&2&1&1&1&1&3&3&3&3\\
+2 & $\bar2$&$\bar2$&2&2&3&3&$\bar3$&$\bar3$&$\bar1$&$\bar1$&1&1 & 2&$\bar2$&1&$\bar1$&2&$\bar2$&1&$\bar1$&3&3&$\bar3$&$\bar3$\\
+3 & 2&$\bar2$&3&$\bar3$&1&$\bar1$&1&$\bar1$&2&$\bar2$&3&$\bar3$ & $\bar1$&$\bar1$&1&1&3&3&$\bar3$&$\bar3$&2&$\bar2$&2&$\bar2$\\
+4 & 1&$\bar1$&$\bar3$&3&$\bar2$&2&2&$\bar2$&$\bar1$&1&3&$\bar3$ & $\bar3$&3&$\bar1$&1&3&$\bar3$&1&$\bar1$&2&$\bar2$&$\bar2$&2
+\end{tabular}
+\end{table}
+
+\section{Search methods}\label{sec:search}
+The bordered cells of Table~\ref{tab:thirteen} have between $168$ and $712$ free signs, too many for direct matching. Two methods reduce them to matchings of practicable size. The first is a change of variables along a factor $\Z_2$ or $\Z_2^2$ of $G$ that splits the condition into parts with no common variables (\S\ref{sec:decoupling}), used for orders $668$, $716$, $1676$ and $668'$. \add{Along $\Z_2$, for orders $668$, $716$ and $1676$, it is the decomposition of Miyamoto's main theorem and gives two parts, the half-sums and the half-differences. Along $\Z_2^2$, for $668'$, it is the analogous decomposition into four parts, to which Miyamoto's theorem does not apply; there the four parts are free of common variables only after the signs at three exceptional positions, the mixed fibres of \S\ref{sec:668b}, have been fixed.} The second is lifting through two quotients of $G$ at once under a multiplier group (\S\ref{sec:lifting}), used for $1772$ and $1916$ and, in variant forms, for $1388$ and $1436$.
+
+\subsection{Matching}\label{sec:matching}
+The searches below solve equations $p_1+p_2+p_3+p_4=p_0$ in which each $p_f$ ranges over a finite list $\mathcal L_f$ of integer vectors, by exact meet-in-the-middle matching \cite{r11,r24}. Here $p_f$ is the vector of autocorrelations of a candidate for block $f$, one coordinate per equation, and $p_0$ is the prescribed right-hand side. One tabulates the sums $p_1+p_2$ in a hash table indexed by (part of) the vector and probes it with $p_0-p_3-p_4$. When the table would be too large, both sides are partitioned by the value of the pair sum at a few coordinates, and corresponding parts are matched one at a time. Forming one pair sum $p_1+p_2$ or $p_0-p_3-p_4$ counts as one operation. The column $\log_2$ ops of Table~\ref{tab:thirteen} counts these operations. It includes the matchings that list compressed solutions (\S\ref{sec:compression}) but not list generation. \add{Appendix~D converts these counts to processor time and cost.}
+
+If the parts likeliest to contain a solution are visited first, a matching that is stopped at its first solution does only the work up to that part. This is why ``first'' is far below ``complete'' in Table~\ref{tab:circ}.
+
+\subsection{Compression}\label{sec:compression}
+For a subgroup $L\le G$, the sums $a^L(c)=\sum_{x\in c}a(x)$ of a function over the cosets $c$ of $L$ satisfy \cite{r12,r13}
+\begin{equation}\label{eq:compress}
+\pf\PAF_{a_f^L}(d)=\sum_{s\in d}\pf\PAF_{a_f}(s)\qquad(d\in G/L).
+\end{equation}
+Both sides are the sum of $a_f(x)a_f(y)$ over $f$ and over the pairs with $y-x\in d$. In the Fourier domain compression is subsampling: the transform of $a^L$ at a character $\theta$ of $G/L$ is $\hat a$ at $\theta$ pulled back to $G$. So $a^L$ retains exactly the values of $\hat a$ at the frequencies in $L^\perp$; for a cyclic group these are the multiples of $|L|$. Equation~\eqref{eq:compress} is this statement for $\pf|\hat a_f|^2$. The right-hand side is fixed by \eqref{eq:flat}, \eqref{eq:core} or \eqref{eq:WW}, so the four compressed blocks satisfy a system of the same kind on $G/L$, with integer entries. At $d=0$ the left-hand side is $\pf\sum_c a_f^L(c)^2$.
+
+In a cell, the compression of each block to $G/L$ lies in the finite set $\mathcal C_f$ of compressions of $M$-invariant $\pm1$ vectors on $G$, restricted to the block's row sum when the search fixes it. Condition~\eqref{eq:compress} is one equation per orbit of $\langle M,-1\rangle$ on $G/L$, the zero coset included. We call the quadruples in $\prod_f\mathcal C_f$ satisfying all of these equations the \emph{compressed solutions} of the cell on $G/L$. They include the compression of every solution in the cell, and for $G/L$ with up to a few dozen $M$-orbits they can be listed by matching with $\mathcal L_f=\mathcal C_f$, directly or through a chain of intermediate quotients.
+
+\subsection{Decoupling along \texorpdfstring{$\Z_2$}{Z2}\texorpdfstring{\add{ (Miyamoto's decomposition)}}{ (Miyamoto's decomposition)} and \texorpdfstring{$\Z_2^2$}{Z2xZ2}}\label{sec:decoupling}
+Let $G=\Z_2\times G'$ and write a function $a\in\{\pm1\}^G$ as
+\[
+a(x,y)=S(y)+(-1)^xT(y),\qquad S(y)=\tfrac12\bigl(a(0,y)+a(1,y)\bigr),\quad T(y)=\tfrac12\bigl(a(0,y)-a(1,y)\bigr),
+\]
+so that $S,T\colon G'\to\{0,\pm1\}$ have complementary supports. This is the Fourier transform in the $\Z_2$ coordinate only: $\hat a(1,\psi)=2\hat S(\psi)$ and $\hat a(\mathrm{sgn},\psi)=2\hat T(\psi)$ for every character $\psi$ of $G'$, where $\mathrm{sgn}$ is the non-trivial character of $\Z_2$.
+
+\begin{addblock}
+In matrix form this is the decomposition on which Miyamoto's main theorem \cite{r33} rests. Order $G$ with the $\Z_2$ coordinate major, and let $U$ and $V$ be the group matrices of $S$ and $T$ over $G'$. The group matrix of $a$ is then
+\[
+A=\begin{pmatrix}U+V & U-V\\ U-V & U+V\end{pmatrix},\qquad
+PAP=\begin{pmatrix}2U&0\\0&2V\end{pmatrix},\qquad
+P=\tfrac1{\sqrt2}\begin{pmatrix}I&I\\I&-I\end{pmatrix}.
+\]
+Here $U$ and $V$ are $(0,\pm1)$-matrices of disjoint support whose sum and difference are $\pm1$ matrices. This is the form of the blocks $T_{ij}$ from which Miyamoto assembles his Hadamard matrices \cite[(4.3)]{r33}; his $T_{ij}$ are $\pm1$ matrices of order $2m$, and are not to be confused with the half-differences $T_f$ of this section. Seberry and Yamada reformulated his results in terms of M-structures, orthogonal matrices of order $4t$ divided into sixteen $t\times t$ blocks \cite[\S5]{SY90}, \cite[\S8]{r39}, a notion that also covers the Goethals--Seidel and Wallis--Whiteman arrays; see also \cite{SY93} and \cite{r40}. Conjugate condition \eqref{eq:WW}, which reads $\pf A_fA_f^{\T}=(8w+4)I-4J$ with $J$ the all-ones matrix, by the orthogonal matrix $P$. Since $PJP=\mathrm{diag}(2J,0)$, it becomes
+\[
+\pf U_fU_f^{\T}=(2w+1)I-2J,\qquad \pf V_fV_f^{\T}=(2w+1)I
+\]
+on $G'=\Z_w$. Read entry by entry, this is \eqref{eq:decoupled} below.
+
+Miyamoto's main theorem \cite[\S4]{r33} concerns sixteen pairs $(U_{ij},V_{ij})$, $1\le i,j\le4$, of $(0,\pm1)$-matrices of order $m$, assembled with fixed signs into two matrices $M(U_{ij})$ and $M(V_{ij})$ of order $4m$. Its hypotheses are that every $U_{ij}\pm V_{ij}$ is a $\pm1$ matrix \cite[(4.1)]{r33}, that the row sums are $1$ for the $U_{ii}$ and $0$ for the other $U_{ij}$ \cite[(4.2)]{r33}, and that
+\[
+M(U_{ij})M(U_{ij})^{\T}=(2m+1)I-2\,I_4\otimes J,\qquad M(V_{ij})M(V_{ij})^{\T}=(2m+1)I
+\]
+\cite[(4.9), (4.10)]{r33}. Its conclusion is that a bordered array built from the blocks $T_{ij}$ is a Hadamard matrix of order $8m+4$. Now take $m=w$, and for $M(U_{ij})$ and $M(V_{ij})$ take the Goethals--Seidel arrays $K(U_1,\dots,U_4)$ and $K(V_1,\dots,V_4)$ of \eqref{eq:GS}, which have Miyamoto's pattern of signs. Hypothesis (4.1) holds because each $U_f\pm V_f$ is a $\pm1$ matrix. Hypothesis (4.2) holds because the $U_f$ have row sums $\frac12r_f$, which are $(1,0,0,0)$. Conditions (4.9) and (4.10) are the two equations displayed above, by the identity in \eqref{eq:GS}. His theorem therefore gives a Hadamard matrix of order $8w+4$, and it is the matrix of Proposition~\ref{prop:WW} up to the ordering of $G$ and the order and signs of the four border rows and columns. So the four width-4 matrices of this paper, of orders $668$, $716$, $1676$ and $1772$, are instances of Miyamoto's main theorem. This says nothing about how they were found: in \cite[\S5]{r33} the pairs $(U_{ij},V_{ij})$ are built from conference matrices and other auxiliary matrices, whereas the $U_f$ and $V_f$ here come from the searches of \S\S\ref{sec:668}--\ref{sec:1772}. In the restatement of Seberry and Yamada, the hypotheses above are conditions (iii)--(vi) of \cite[Thm.~34]{SY90} (conditions 3--6 of \cite[Thm.~8.10]{r39}), under which they obtain an M-structure Hadamard matrix of order $4(2n+1)$, here with $n=w$; \cite[Lemma~26]{SY90} (\cite[Lemma~8.6]{r39}) is the case of four pairs whose members are pairwise amicable.
+\end{addblock}
+
+Since $\PAF_a(0,s)=2\PAF_S(s)+2\PAF_T(s)$ and $\PAF_a(1,s)=2\PAF_S(s)-2\PAF_T(s)$, the width-4 condition \eqref{eq:WW} on $\Z_2\times\Z_w$ is equivalent to
+\begin{equation}\label{eq:decoupled}
+\pf\PAF_{T_f}(s)=0,\qquad \pf\PAF_{S_f}(s)=-2\quad(s\ne0),\qquad \pf|\supp T_f|=2w+1.
+\end{equation}
+Once the supports $W_f=\supp T_f$ are fixed, the two conditions in \eqref{eq:decoupled} share no variable (the $T$-signs are supported on $W_f$, the $S$-signs on the complements), so any solution of one combines with any solution of the other on the same supports. A search for $8w$ coupled signs becomes a search over quadruples of supports $(W_1,\dots,W_4)$, which we call \emph{support systems}, followed by two independent searches of $2w+1$ and $2w-1$ signs, whose costs add rather than multiply. We call the two conditions of \eqref{eq:decoupled}, on the $T_f$ and on the $S_f$, the \emph{$T$ half} and the \emph{$S$ half}. \add{The separation is a property of Miyamoto's decomposition, not of our search: his theorem puts one condition on the half-sums and one on the half-differences, and the two are tied to each other only through their supports. What this paper adds is a necessary condition on the supports (feasibility, below), the enumeration of support systems of a restricted shape (\S\ref{sec:668}), and the matching of the two halves.}
+
+\begin{example}[The decoupling on $\Z_6$]\label{ex:Z6}
+Take $w=3$ and, on $\Z_6$ (positions $0,\dots,5$), $a_1={+}{+}{+}{-}{+}{-}$, $a_2={+}{+}{-}{+}{-}{-}$, $a_3={+}{+}{+}{-}{-}{-}$, $a_4={+}{+}{-}{+}{-}{-}$. Then $\pf\PAF_{a_f}(s)=-4$ for $s=1,\dots,5$ and the row sums are $(2,0,0,0)$, so Proposition~\ref{prop:WW} gives a Hadamard matrix of order $28$. Under $i\mapsto(i\bmod2,i\bmod3)$, $a(0,y)$ is $a$ at positions $0,4,2$ and $a(1,y)$ is $a$ at positions $3,1,5$, for $y=0,1,2$. Then $S_1=(0,1,0)$, $T_1=(1,0,1)$; $S_2=(1,0,-1)$, $T_2=(0,-1,0)$; $S_3=(0,0,0)$, $T_3=(1,-1,1)$; $S_4=(1,0,-1)$, $T_4=(0,-1,0)$. The supports of the $T_f$ have sizes $2,1,3,1$, with total $7=2w+1$; $\pf\PAF_{T_f}(1)=0$ and $\pf\PAF_{S_f}(1)=-2$; the $T_f$ have sums $(2,-1,1,-1)$, with squares summing to $7$, and the $S_f$ have sums $(1,0,0,0)$.
+\end{example}
+
+Not every support system can carry solutions. Summing \eqref{eq:decoupled} gives $\pf\bigl(\sum_yT_f(y)\bigr)^2=2w+1$, the middle-frequency condition of \cite{r27} (it is the value $8w+4$ of $\pf|\hat a_f(\mathrm{sgn},1)|^2$, divided by $4$). Since $\sum_yS_f(y)=r_f/2$, the normalisation $r=(2,0,0,0)$ gives $(\sum_yS_f(y))_f=(1,0,0,0)$. Let $\nu(s)=\pf\#\{y\in W_f: y+s\in W_f\}$. Reducing the $T$-condition modulo $2$ shows that $\nu(s)$ is even for every $s\ne0$, and the $S$-condition at shift $s$ is a sum of $\pf\#\{y: y,y+s\notin W_f\}=4w-2(2w+1)+\nu(s)=\nu(s)-2$ terms $\pm1$ equal to $-2$, which forces $\nu(s)\ge4$. We call a support system \emph{feasible} if $\nu(s)$ is even and at least $4$ for every $s\ne0$. Fix a feasible support system, sums $\sigma_f=\sum_yT_f(y)$ with $\pf\sigma_f^2=2w+1$ and $\sigma_f\equiv|W_f|\pmod2$ for the $T$ half, and the sums $(1,0,0,0)$ for the $S$ half. Each half of \eqref{eq:decoupled} then asks for four sign vectors of prescribed sums, the values of $T_f$ on its support or of $S_f$ off it, whose autocorrelation vectors have a prescribed sum. We solved each half by matching the first two blocks against the last two, and verified every match exactly.
+
+\emph{Along $\Z_2^2$.} For $G=\Z_2^2\times G'$ and each character $\theta$ of $Q=\Z_2^2$, put $a^{(\theta)}=\frac12\sum_x\theta(x)a(x,\cdot)$, the \emph{$\theta$-part} of $a$. Likewise the $\theta$-parts are, up to the factor $\frac12$, the Fourier transform in the $\Z_2^2$ coordinate only. The four $\theta$-parts are integer functions on $G'$, and
+\[
+a(x,y)=\tfrac12\sum_\theta\theta(x)a^{(\theta)}(y),\qquad \PAF_a(\zeta,s)=\sum_\theta\theta(\zeta)\PAF_{a^{(\theta)}}(s).
+\]
+With $N=G'$, of index $4$, and $v=n/4=|G|+3$ (so that $b=12$), the core condition \eqref{eq:core} is equivalent to four conditions, one per $\theta$:
+\begin{equation}\label{eq:theta}
+\pf\PAF_{a_f^{(\theta)}}(s)=-4\cdot1\{\theta\ne1\}\quad(s\ne0),\qquad \pf\sum_ya_f^{(\theta)}(y)^2=v-4\cdot1\{\theta\ne1\}.
+\end{equation}
+Here the sums $\sum_ya_f^{(\theta)}(y)=\frac12\hat\beta_f(\theta)$ are $\frac12r_f$ for $\theta=1$ and are otherwise fixed by the coset table (\S\ref{sec:wide}). \add{This is the analogue of Miyamoto's decomposition with four parts in place of two: the character table $H_4$ of $\Z_2^2$ takes the place of $\bigl(\begin{smallmatrix}1&1\\1&-1\end{smallmatrix}\bigr)$, and \eqref{eq:theta} has four conditions where \eqref{eq:decoupled} has two. Miyamoto's theorem does not apply to it: the border has width $12$, not $4$. Unlike $S$ and $T$, the four $\theta$-parts need not have disjoint supports. A fibre $a(\cdot,y)$ at which more than one $\theta$-part is non-zero is a mixed fibre (\S\ref{sec:668b}), and mixed fibres are the only places where the four conditions \eqref{eq:theta} share variables. So the four conditions separate only once the signs of the mixed fibres are fixed, as they are in the search for $668'$ (\S\ref{sec:668b}).}
+
+\subsection{Lifting through two quotients}\label{sec:lifting}
+To fix ideas, take order $1772$: $G=\Z_2\times\Z_{13}\times\Z_{17}$. A block is two layers, one for each element of $\Z_2$, and each layer is a $13\times17$ array of signs. Compressing along $\Z_{17}$ records the $13$ row sums $\mu_i$ of each layer, $26$ numbers in all; compressing along $\Z_{13}$ records the $17$ column sums $\kappa_j$, $34$ numbers. A compressed solution on $G/\Z_{17}$ prescribes all the row sums of all four blocks, and one on $G/\Z_{13}$ all the column sums. The pair is \emph{compatible} if, block by block, some $M$-invariant array of signs has both sets of margins.
+\[
+\begin{array}{ccccc|c}
+\pm&\pm&\cdots&\pm&\pm&\mu_0\\
+\pm&\pm&\cdots&\pm&\pm&\mu_1\\
+\vdots&&&&\vdots&\vdots\\
+\pm&\pm&\cdots&\pm&\pm&\mu_{12}\\\hline
+\kappa_0&\kappa_1&\cdots&\kappa_{15}&\kappa_{16}&
+\end{array}
+\]
+Turner, Kotsireas, Bulutoglu and Geyer \cite{r42} lift two sequences through two coprime compressions at once, via $0/1$ matrices with prescribed row and column sums \cite{r17,r38}. We do the same for four blocks under an imposed multiplier group, in three steps, with $L_1,L_2\le G$ fixed by $M$, $L_1\cap L_2=0$ and both quotients small.
+\begin{enumerate}[label=(\arabic*)]
+\item We list the compressed solutions on $G/L_1$ and on $G/L_2$.
+\item We determine the compatible pairs, those for which for each $f$ some $M$-invariant $\pm1$ block has both prescribed coset-sum vectors; this is a separate computation for each block.
+\item Under a compatible pair we list for each block its \emph{decompressions}, the $M$-invariant $\pm1$ vectors with both prescribed coset-sum vectors (we use the same word when the coset sums on one quotient only are prescribed), and match the four lists exactly on all equations of the cell.
+\end{enumerate}
+Under $M$ the Gale--Ryser criterion does not decide which margins are jointly realisable, so for order $1772$ this was tabulated by running through the $M$-invariant patterns of a layer, of which there are $2^{25}$ because $M$ has $25$ orbits on $\Z_{221}$.
+
+Under a single compressed solution on one quotient a block can still have too many decompressions to list (\S\ref{sec:1388}); prescribing the sums on a second quotient as well shortens the lists.
+
+When a quotient is too large for the first step, we use one of two variants. The first samples decompressions under one compressed solution on the small quotient and matches their coset sums on the large one (order $1388$). The second is nesting: a descending chain of subgroups, each level's matching conditioned on a solution of the level above, multi-level in the sense of \cite{r32} (order $1436$). Every search of \S\S\ref{sec:1676}--\ref{sec:1916}, \ref{sec:1388} and \ref{sec:1436} is a chain of lists of compressed solutions followed by a final matching on the signs (for order $1676$ the $S$ half plays the part of the compressed level, since $2S$ is the compression of $a$ along $\Z_2$). They differ only in the quotients used, their order, and whether a level is listed or sampled.
+
+
+\section{The thirteen matrices}\label{sec:matrices}
+
+\subsection{Circulant blocks: orders 892, 1132, 1244, 1948, 1964}\label{sec:circ}
+For $v=223,283,311,487,491$ we take $G=\Z_v$ in the cell of \S\ref{sec:circcell}, with the parameters and row sums of Table~\ref{tab:circ}. For $v=283$ the only $t$ with suitable row sums is $3$, hence $m=47$ (compare $m\le25$ in \cite{r11}). For $v=487$ and $491$ we used $t=9$ and $7$ for the smaller $m$, rather than $3$ and $5$, for which suitable row sums also exist. We found the sequences of Table~A1 by the matching method of \cite{r8,r11} over the candidate lists of Table~\ref{tab:circ}.
+
+\setcounter{table}{2}
+\begin{table}[ht]
+\caption{The circulant constructions of \S\ref{sec:circ}. Here $h=g^{(v-1)/t}$ generates $M$, the row sums are in the order of \eqref{eq:GS}, and $(|X_1|,\dots,|X_4|;\lambda)$ are the parameters of the supplementary difference sets $X_f=\{a_f=-1\}$. The lists are reduced modulo rotation and reversal; $\mathcal L_1,\mathcal L_2$ are inserted and $\mathcal L_3,\mathcal L_4$ probed, and for $v=223$, $\mathcal L_3$ is a subsample of $\mathcal L_1=\mathcal L_2$. The columns \emph{complete} and \emph{first} give $\log_2$ of the number of operations in a complete matching and up to the first solution ($\dagger$: estimated, not counted), and \emph{sols} the distinct quadruples found before the matching was stopped; for $v=223$ it ran to completion.}\label{tab:circ}
+\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{rrrrrrllllrr}
+\toprule
+$4v$ & $v$ & $t$ & $g$ & $h$ & $m$ & $(r_1,r_2,r_3,r_4)$ & $(|X_1|,\dots,|X_4|;\lambda)$ & $|\mathcal L_f|/10^6$ & complete & first & sols\\\midrule
+892 & 223 & 3 & 3 & 183 & 37 & $(11,11,11,23)$ & $(106,106,106,100;195)$ & 1.45, 1.45, 0.18, 1.8 & 48.9 & --- & 6\\
+1132 & 283 & 3 & 3 & 238 & 47 & $(19,19,19,7)$ & $(132,132,132,138;251)$ & 380, 380, 110, 51 & 64.1 & 56.2 & 1\\
+1244 & 311 & 5 & 17 & 36 & 31 & $(21,19,21,1)$ & $(145,146,145,155;280)$ & 2.6, 2.3, 0.8, 0.4 & 48.8 & $\approx33.9^\dagger$ & 10\\
+1948 & 487 & 9 & 3 & 362 & 27 & $(17,1,17,37)$ & $(235,243,235,225;451)$ & 3.0, 2.6, 0.8, 0.4 & 48.7 & $\approx38.3^\dagger$ & 6\\
+1964 & 491 & 7 & 2 & 138 & 35 & $(29,27,15,13)$ & $(231,232,238,239;449)$ & 30, 35, 25, 23 & 59.4 & 55.0 & 1\\\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{enumerate}[label=(\arabic*)]
+\item For each block, a tabu search \cite{r4} on $\varepsilon$ collected a list $\mathcal L_f$ of $M$-invariant sequences of row sum $r_f$ with $F(a)=\sum_iP_a(i)^2$ below a fixed cut-off (compare the power-spectral-density test of \cite{r16}). \add{Since each $P_a(i)$ is the common value of $\PAF_a$ on the $2t$ shifts in $O_i\cup O_{i+m}$, $F(a)$ is $1/(2t)$ times $\sum_{s\ne0}\PAF_a(s)^2$, the energy of Bernasconi's model \cite{Bern} with periodic boundary conditions (\S\ref{sec:related}).} A uniformly random $\pm1$ sequence on $\Z_v$, with no invariance imposed, has expected $F=mv$; the sequences of Table~A1 have $F$ between $0.08\,mv$ and $0.14\,mv$. \add{Egan, Kotsireas, London and \'O Cath\'ain measure the same quantity: their flatness $\Phi_f$ is essentially $F/(mv)$, and they find $0.08<\Phi_f<0.14$. From the spectra alone, they infer that only nearly flat sequences were searched at these orders \cite[\S3, Table~2]{EKLO}; the cut-off of this step is that restriction.} Sequences with smaller $F$ make a match likelier but are exponentially rarer, and we chose cut-off and list size to balance the two.
+\item We reduced each list modulo reversal and the rotations $a(y)\mapsto a(g^{-\rho}y)$, $\rho\in\Z_m$, which shift $(P_a(i))_i$ cyclically. Reversal is $a(y)\mapsto a(-y)$, which leaves $P_a$ unchanged and sends $\varepsilon_j$ to $\varepsilon_{j+m}$.
+\item We then matched over the lists and rotations, with one rotation enumerated on the insertion side and two on the probe side as in \cite{r11}, so that a complete matching is $m|\mathcal L_1||\mathcal L_2|+m^2|\mathcal L_3||\mathcal L_4|$ operations. A common rotation of all four blocks is a symmetry, so only three rotations are free. The parts were the values of the pair sum at the first few coordinates; except for $v=223$ we visited the likeliest parts first.
+\end{enumerate}
+For each row of Table~\ref{tab:circ} the four sequences of Table~A1 satisfy \eqref{eq:flat}, and the array \eqref{eq:GS} built from them is the Hadamard matrix of Theorem~\ref{thm:main} of that order. The further quadruples for $v=311$ and $487$ counted in the last column of Table~\ref{tab:circ} are in \cite{r52}.
+
+\subsection{Width 4, no symmetry: orders 668 and 716}\label{sec:668}
+For $668=4\cdot166+4$ and $716=4\cdot178+4$ we take $G=\Z_2\times\Z_w$ with $w=83,89$ prime, and impose no symmetry, so there are $8w$ signs and $w$ equations. We found the cores by the decoupling \eqref{eq:decoupled} of \S\ref{sec:decoupling}\add{, that is, by Miyamoto's decomposition of each block into $S$ and $T$}.
+
+A block on $\Z_{166}$ with row sum $0$ is one of $\binom{166}{83}\approx2^{162}$ sequences, so matching whole blocks two against two would mean pairing lists of about $2^{162}$ sequences each. The decoupling replaces this by a choice of supports and two smaller matchings. Heuristically, a random support system is feasible with probability about $2^{-(w-1)/2}$\add{: since $\nu(s)=\nu(-s)$ there are $(w-1)/2$ parity conditions, each met with probability about $\frac12$, while $\nu(s)\ge4$ is far from binding for random supports}, so feasible systems must be constructed rather than drawn. The matching below partitions the pair sums by their values at the shifts where the equations have fewest terms, and a sum of few signs takes few values. For interval-like supports the equations at the largest shifts have few terms: for the system of the order-668 matrix of Table~A2, $\nu(s)$ falls from $158$ at $s=1$ to $14$, $12$, $10$ at $s=39,40,41$, whereas random supports of the same sizes would give about $83$ at every shift.
+
+We restricted to supports that are cyclic intervals with at most one point removed and one point adjoined, the types of Table~A3, and listed the feasible support systems of that shape up to translation and reflection of each support. We listed them by a meet-in-the-middle on the parity vectors $(\nu(s)\bmod2)_s$; this gave a few hundred thousand systems at each of $w=83$ and $89$. The steps below describe the search of one half on one system.
+\begin{enumerate}[label=(\arabic*)]
+\item With the supports and the sums fixed ($\sigma_f$ for the $T$ half, $(1,0,0,0)$ for the $S$ half), list $f$ consists of all sign vectors of its length $\ell$ and prescribed sum $\sigma$, $\binom{\ell}{(\ell+\sigma)/2}$ in number; the lengths are $|W_f|$ and $w-|W_f|$, which can be read off Table~A3. This gives about $2^{38}$ per block at $w=83$ and $2^{41}$ at $w=89$, so each side of the matching has about $2^{76}$, respectively $2^{82}$, pairs.
+\item Treating the equations as independent gives a heuristic count of about $2^{17}$ solutions per half for the two systems marked $\dagger$ in Table~A3.
+\item We partitioned both sides by the values of the pair sum at the largest shifts, where the equations have fewest terms, and matched one pair of corresponding parts at a time by hashing on the remaining shifts.
+\item Within a part we discarded every pair sum whose values at the remaining shifts were improbably large for a solution. This filter can also discard solutions; no other step of the matching can.
+\item We visited the likeliest parts first and stopped each half at its first solutions. Since a half has many solutions, only a small fraction of the pairs of step~1 is formed. The entries of Table~\ref{tab:thirteen} for these two orders are estimates for the two halves together; at order $716$ the two halves cost about the same. \add{Appendix~D recomputes these estimates from the list sizes.}
+\end{enumerate}
+We took one support system per profile $(\nu(s))_s$, on which, apart from the list sizes, the heuristic count of step~2 depends, and searched an $S$ half once its $T$ half had a solution. Among the systems we searched, we found solutions on both halves for five at $w=83$ and one at $w=89$ (Table~A3). The two marked there give the matrices of Table~A2. \add{The arc shape leaves a visible trace in the solutions. Write $v(y)$ for the vector $(a_f(y))_f$ of signs across the four blocks and pair $y$ with $y+w$, as in \S\ref{sec:decoupling}. The pair $v(y),v(y+w)$ spans a line when $y$ lies in all four supports or in none, and a plane otherwise; so the second case occurs exactly where the four supports disagree, at positions fixed by the support system before any sign is chosen. For the core of order $668$ these are $y=19,39,40,42,60,61$: three near $w/2$, where arcs of different lengths end, and three isolated ones, a point removed from the centre of one arc and points adjoined near the antipodes of the centres of two others. For order $716$ they are $23$, $43$--$46$ and $66$, of the same two kinds. The isolated positions are where the feasibility conditions favour them. For a cyclic interval $I$ in $\Z_w$, removing the point at its centre (when the length is odd) or adjoining the point antipodal to its centre (when it is even) changes $|I\cap(I+s)|$ by an even number at every $s$, because both points are fixed by the reflection of $\Z_w$ that preserves $I$; a point at distance $d$ from these positions changes the parity of $|I\cap(I+s)|$ at $4d$ shifts. A hole at the centre or an extra near the antipode is therefore the way to change the size of a support by one while keeping the parity of every $\nu(s)$ under control, and for arcs that start at $0$ and have length about $w/2$ these points lie near $w/4$ and $3w/4$. Random supports of the same sizes, aligned as favourably as possible by translating and reflecting each, typically disagree at $52$--$57$ and $58$--$61$ positions (at $49$--$58$ and $56$--$63$ over $400$ random draws for each~$w$).}
+
+\subsection{Width 4: order 1676}\label{sec:1676}
+For $1676=4\cdot418+4$ we take $G=\Z_2\times\Z_{209}$, with $w=209=11\cdot19$. The multiplier group $M=\langle26\rangle\le\Z_{209}^*$, of order $15$, acts on the second coordinate. It does not contain $-1$ and has $21$ orbits on $\Z_{209}$ (twelve of size $15$, six of size $3$, two of size $5$, and $\{0\}$), so there are $168$ signs and $21$ equations. We found the core by the decoupling \eqref{eq:decoupled} under $M$: the functions $S_f$ and $T_f$ are constant on orbits, with complementary supports, and each half of \eqref{eq:decoupled} is $10$ equations, one per orbit of $\langle M,-1\rangle$ on the non-zero elements of $\Z_{209}$. The twenty-first equation is the support-size condition of \eqref{eq:decoupled}. We solved the $S$ half first, by matching over all orbit-constant functions $\Z_{209}\to\{0,\pm1\}$, keyed by support size and autocorrelation vector, with the four support sizes summing to $2w-1$. The matching on these keys is the entry of Table~\ref{tab:thirteen}. The $T$ half, with one sign per orbit outside the support of $S_f$, is then a small exact matching, which we ran over solutions of the $S$ half until some extended to cores.
+
+\subsection{Width 4: order 1772}\label{sec:1772}
+For $1772=4\cdot442+4$ we take $G=\Z_2\times\Z_{221}$, with $w=221=13\cdot17$. The multiplier group $M=\langle55\rangle\le\Z_{221}^*$, of order $12$, acts on the second coordinate. Again $-1\notin M$, and there are $200$ signs and $29$ equations. We found the core by the two-quotient lifting of \S\ref{sec:lifting}, with $L_1=\Z_{17}$ and $L_2=\Z_{13}$. \add{Miyamoto's decomposition was not used in this search; the resulting matrix is nonetheless an instance of his main theorem, like every matrix of Proposition~\ref{prop:WW} (\S\ref{sec:decoupling}).} We found about $2.2\cdot10^{10}$ and $384\,000$ compressed solutions, on $G/\Z_{17}$ and on $G/\Z_{13}$. We decided compatibility block by block from the table of jointly realisable margins of \S\ref{sec:lifting}, before any sign was chosen. Under a compatible pair there are at most $8100$ decompressions per block, which we matched exactly on all $29$ equations. The entry of Table~\ref{tab:thirteen} is governed by the two matchings that list the compressed solutions.
+
+\subsection{Width 12: order 1916}\label{sec:1916}
+For $1916=4\cdot476+12$ we take $G=\Z_2^2\times\Z_{119}$, $119=7\cdot17$, $N=\Z_{119}$ and $Q=\Z_2^2$. The multiplier group $M$, of order $12$, is generated by $(x_1,x_2,y)\mapsto(x_2,x_1+x_2,115y)$ (of order $3$ on $\Z_2^2$, while $115$ has order $12$ modulo $119$), and there are $184$ signs and $29$ equations. We found the core by the two-quotient lifting of \S\ref{sec:lifting} through $G/\Z_7\cong\Z_2^2\times\Z_{17}$ and $G/\Z_{17}\cong\Z_2^2\times\Z_7$. We found about $1.8\cdot10^4$ compressed solutions on the first quotient, determined for each of them the compatible compressed solutions on the second, and under compatible pairs listed the decompressions of each block and matched them on the remaining equations. The entry of Table~\ref{tab:thirteen} covers the first list and the matching up to the first core. Table~A2 gives one such core, moved to the coset table of Table~\ref{tab:frame} (\S\ref{sec:frames}) and bordered by that frame, with row sums $(6,6,38,20)$. \add{The move translates two of the blocks. This is why \cite[Table~1]{EKLO} finds two generators of the released matrix invariant under a group of order $12$ and the other two only under a group of order $4$.}
+
+\subsection{Width 12, no symmetry: the second matrix of order 668}\label{sec:668b}
+For $668=4\cdot164+12$ we take $G=\Z_2^2\times\Z_{41}$, $N=\Z_{41}$ and $Q=\Z_2^2$, and impose no symmetry, so there are $656$ signs and $83$ equations. We found the core by the fourfold decoupling \eqref{eq:theta} of \S\ref{sec:decoupling}, with $v=167$, arranged so that the core condition becomes four independent systems on $\Z_{41}$, one per character $\theta$ of $\Z_2^2$, each of $20$ equations in $40$ signs ($41$ for $\theta=1$).
+
+Call $a_f(\cdot,y)\in\{\pm1\}^Q$, for $y\in G'$, a \emph{fibre}. A fibre is either $\pm\theta'$ for one character $\theta'$, and then $a_f^{(\theta)}(y)=\pm2\cdot1\{\theta=\theta'\}$, or it has sum $\pm2$. In the second case all four values $a_f^{(\theta)}(y)$ are $\pm1$, with an odd number of minus signs, and we call the fibre \emph{mixed}. A \emph{pattern} is an assignment of a character or the label mixed to each $(f,y)$. A pattern fixes every $\supp a_f^{(\theta)}$, and given the pattern the four conditions \eqref{eq:theta} share only the signs of the mixed fibres. A fibre $\pm\theta'$ contributes to the $\theta'$-part only, so its sign is a variable of that one condition; a mixed fibre contributes $\pm1$ to all four $\theta$-parts.
+
+The fibre types of the core of order $668'$ in Table~A2, with the values of the four $\theta$-parts at a fibre of each type, are as follows.
+\begin{center}\footnotesize
+\begin{tabular}{lllr}
+\toprule
+fibre $a_f(\cdot,y)$ & $(a^{(1)},a^{(\theta_1)},a^{(\theta_2)},a^{(\theta_3)})$ at $y$ & number in blocks $1,2,3,4$ & total\\\midrule
+$\pm$ constant & $(\pm2,0,0,0)$ & $10,10,12,9$ & 41\\
+$\pm\theta_1$ & $(0,\pm2,0,0)$ & $10,10,8,12$ & 40\\
+$\pm\theta_2$ & $(0,0,\pm2,0)$ & $10,10,8,12$ & 40\\
+$\pm\theta_3$ & $(0,0,0,\pm2)$ & $10,10,12,8$ & 40\\
+mixed (sum $\pm2$) & $(\pm1,\pm1,\pm1,\pm1)$, odd number of minus signs & $1,1,1,0$, all at $y=0$ & 3\\\bottomrule
+\end{tabular}
+\end{center}
+As checks, $4\cdot41+3=167=v$ and $4\cdot40+3=163=v-4$, the second equation of \eqref{eq:theta}, and $41+3\cdot40+3=164=4\cdot41$ is the number of fibres.
+
+The pattern was fixed in the following steps; each is marked as forced by \eqref{eq:theta} or as chosen.
+\begin{enumerate}[label=(\arabic*)]
+\item \emph{Number of mixed fibres: forced modulo $4$, then chosen.} In the second equation of \eqref{eq:theta} for $\theta=1$ a constant fibre contributes $4$, a mixed fibre $1$ and any other fibre $0$, so the number of mixed fibres is $3$ modulo $4$, and we allowed exactly three. \add{(Lemma~\ref{lem:defects} below gives this count for every core on a group $\Z_2^2\times G'$ whose subgroup $N$ meets $\Z_2^2\times\{0\}$ trivially.)}
+\item \emph{Where they lie: forced, then chosen at no cost.} For $\theta\ne1$ the coset table makes $\frac12\hat\beta_f(\theta)$ equal to $\pm1$ in three blocks and $0$ in the fourth, $f_0$ say (Appendix~C), and in each block this value has the parity of the number of its mixed fibres. Hence block $f_0$ has no mixed fibre and each other block has one, which we put at $y=0$ by translating the block.
+\item \emph{The other fibres: forced.} By the same equations, of the other fibres in all four blocks, $41$ are constant and, for each $\theta\ne1$, $40$ are $\pm\theta$.
+\item \emph{Parity: chosen; balance: forced.} We also required the number of fibres assigned to each $\theta\ne1$ to be even in every block. The sum conditions then force the values $\pm2$ of each non-trivial $\theta$-part to be balanced within every block. They also force $a_f^{(\theta)}(0)=\frac12\hat\beta_f(\theta)$ for $\theta\ne1$ and $f\ne f_0$, and hence $a_f^{(1)}(0)$, since a mixed fibre has an odd number of minus signs. All signs of the mixed fibres are then fixed, so the four conditions \eqref{eq:theta} share no variable.
+\end{enumerate}
+\begin{addblock}
+\begin{lemma}[Mixed fibres are forced]\label{lem:defects}
+Let $G=\Z_2^2\times G'$, let $a_1,\dots,a_4$ be a core for $(G,N)$, and suppose that $N\cap(\Z_2^2\times\{0\})=0$. Let $m$ be the number of mixed fibres in the four blocks together, and for each character $\theta$ of $\Z_2^2$ let $c_\theta$ be the number of fibres equal to $\pm\theta$. Then
+\begin{equation}\label{eq:defectcount}
+4c_1+m=|G|+3,\qquad 4c_\theta+m=|G|-1\quad(\theta\ne1).
+\end{equation}
+In particular $m\equiv3\pmod4$, so every such core has at least three mixed fibres. For four blocks on $G$ satisfying the Goethals--Seidel condition \eqref{eq:flat} instead, the same count gives $4c_\theta+m=|G|$ for every $\theta$, so $m\equiv0\pmod4$ and $m=0$ is not excluded.
+\end{lemma}
+
+\begin{proof}
+Write $P=\pf\PAF_{a_f}$. Since $\theta(x)\theta(x')=\theta(x'-x)$, expanding the square gives
+\[
+\pf\sum_{y\in G'}a_f^{(\theta)}(y)^2=\frac14\sum_{\zeta\in\Z_2^2}\theta(\zeta)P(\zeta,0).
+\]
+By \eqref{eq:core}, $P(0)=4|G|$, and $P(\zeta,0)=4$ for $\zeta\ne0$ because $(\zeta,0)\notin N$. So the right side is $|G|+3$ for $\theta=1$ and $|G|-1$ otherwise. On the left, a fibre $\pm\theta'$ contributes $4$ to the sum for $\theta'$ and $0$ to the others, and a mixed fibre contributes $1$ to each. This gives \eqref{eq:defectcount}, and $m\equiv3\pmod4$ because $|G|=4|G'|$. Under \eqref{eq:flat}, $P(\zeta,0)=0$ for $\zeta\ne0$, and the right side is $|G|$ for every $\theta$.
+\end{proof}
+
+For the present cell, \eqref{eq:defectcount} is the second equation of \eqref{eq:theta}. The lemma also applies to the cells of orders $1916$ and $1436$, where $N=\Z_{119}$ and $N=2\Z_8\times\Z_{11}$ meet $\Z_2^2\times\{0\}$ trivially; their printed cores, found by lifting through quotients, have $219$ of $476$ and $203$ of $352$ fibres mixed, about half, against exactly three here.
+\end{addblock}
+
+We found a pattern and signs by growing the pattern one $\theta$-part at a time, each stage a matching of two blocks against two on the $20$ equations of that $\theta$-part. The lists, one per block, consisted of a pattern for that $\theta$-part together with balanced signs, and we took patterns symmetric under $y\mapsto-y$ in the three blocks that have a mixed fibre. For two non-trivial $\theta$-parts in turn we sampled lists of about $10^4$ patterns with signs per block among the fibres still free, and kept the first solution. For the third non-trivial $\theta$-part we matched over all its patterns among the remaining fibres. For each distinct pattern among the solutions of this stage, the $\theta$-part of the trivial character lives on the complementary fibres; we applied a parity test at each shift like the feasibility test of \S\ref{sec:decoupling}, then a matching over its $41$ signs. We repeated these stages until a pattern carried a solution of the last one.
+
+Any of the $9408$ frames for its coset table, such as that of Table~\ref{tab:frame}, borders the core (Theorem~\ref{thm:border}). The resulting matrix, in Table~A2 with row sums $(14,-18,-2,-12)$, is inequivalent by $4$-profiles \cite{r5} to every width-4 matrix of order $668$ in \cite{r52}. The $4$-profile of a Hadamard matrix records how often each value of $|\sum_jh_{aj}h_{bj}h_{cj}h_{dj}|$ occurs over the sets $\{a,b,c,d\}$ of four rows; it is unchanged by permuting and negating rows and columns.
+
+The width-12 search was far smaller than the width-4 search at the same order (Table~\ref{tab:thirteen}): the fourfold decoupling gives four conditions of $20$ equations in about $40$ signs each, instead of two conditions of $41$ equations in about $166$ signs each. \add{The price is the three mixed fibres forced by Lemma~\ref{lem:defects}. Fixing them first, all at $y=0$, is what made the four conditions independent.}
+
+\subsection{Width 20: order 1388}\label{sec:1388}
+For $1388=4\cdot342+20$ we take $G=\Z_6\times\Z_{57}$, $N=\Z_{57}$ and $Q=\Z_6$, so that $k=|N|=57$ is odd. The multiplier group $M$, of order $6$, is generated by $(x,y)\mapsto(-x,11y)$, and there are $280$ signs and $39$ equations. We found the core by the sampled form of the two-quotient lifting (\S\ref{sec:lifting}). Write $\Z_3'$ for the subgroup of order $3$ of $\Z_{57}$.
+\begin{enumerate}[label=(\arabic*)]
+\item We found about $7.6\cdot10^6$ compressed solutions on $G/\Z_{19}$ (order $18$, ten equations counting $d=0$).
+\item The complementary quotient $G/\Z_3'$ (order $114$, $16$ equations, again counting $d=0$, $12$ of them not implied by those on $G/\Z_{19}$) is too large for its compressed solutions to be listed. Even under a single compressed solution on $G/\Z_{19}$ a block still has $2^{37}$--$2^{43}$ decompressions, too many for matching on the equations of $G/\Z_3'$. We therefore fixed one compressed solution on $G/\Z_{19}$, drew uniformly random decompressions of each block with the prescribed $\Z_{19}$-coset sums, and recorded their $\Z_3'$-coset sums. We drew $2^{20}$ of them for each block; uniform sampling is easy because the constraint splits into ten independent pieces, one per orbit of $M$ on $G/\Z_{19}$.
+\item We then matched the sampled coset-sum vectors on the $16$ equations of $G/\Z_3'$. This matching gave about $1.5\cdot10^5$ consistent quadruples of coset-sum data.
+\item Finally, for each resulting quadruple of coset-sum data consistent on both quotients, we listed all decompressions, only a few thousand per block, and matched them exactly on all $39$ equations.
+\end{enumerate}
+Table~A2 gives one core found in this way, with row sums $(6,10,26,24)$. The frame used is half-turn-invariant up to sign (Appendix~C); the half-turn is $c\mapsto c+3$ on all four segments.
+
+\subsection{Width 28: order 1436}\label{sec:1436}
+For $1436=4\cdot352+28$ we take $G=\Z_2^2\times\Z_8\times\Z_{11}$ and, writing $x=(x_1,x_2,x_3,x_4)\in G$, put $\pi(x)=(x_1,x_2,x_3\bmod2)$, so that $N\cong\Z_4\times\Z_{11}$ and $Q=\Z_2^3$. The group $M=\langle3\rangle\le\Z_{11}^*$ of order $5$ acts on the last coordinate, with $96$ orbits per block ($32$ fixed points with $x_4=0$ and $64$ orbits of size $5$), so there are $384$ signs and $51$ equations. We sought cores with the \emph{constant} coset table over $\Z_2^3$ (Appendix~C): $\beta_f$ constant except on one common coset, where it exceeds its other values by $2,2,2,4$, its \emph{excess}. Since $k=|N|=44$ is even, the $\beta_f$ are even-valued, so the row sums are $\equiv2\pmod{16}$ for the three blocks with excess $2$ and $\equiv4\pmod{16}$ for the fourth. The condition $\pf\hat\beta_f(1)^2=1436$ then leaves three possibilities for the row sums, $\tau_1=\{-30,-14,-14,-12\}$, $\tau_2=\{-30,18,-14,4\}$, $\tau_3=\{18,18,2,-28\}$ as multisets, the excesses being taken positive. The matrix of Table~A2 has row sums $\tau_2$.
+
+The fixed-point signs satisfy a congruence of the classical kind \cite{r28,r43} (compare \cite{r37}).
+
+\begin{lemma}[A congruence modulo 20]\label{lem:mod20}
+Let $a_1,\dots,a_4$ be a core in this cell, let $L=\Z_{11}$, and for a coset $c$ of $L$ let $\xi_f(c)$ be the value of $a_f$ at the $M$-fixed point of $c$. Then $\pf\PAF_{\xi_f}(d)\equiv\Lambda(d)\pmod{20}$ for $d\ne0$ in $G/L$, where $\Lambda(d)=\sum_{s\in d}\pf\PAF_{a_f}(s)$.
+\end{lemma}
+
+\begin{proof}
+Each coset $c$ of $L=\Z_{11}$ consists of one $M$-fixed point $y_c$ and two orbits of size $5$. Its sum is therefore $\xi(c)+5\omega(c)$ with $\xi(c)=a(y_c)\in\{\pm1\}$ and $\omega(c)\in\{0,\pm2\}$. Now
+\[
+\PAF_{\xi+5\omega}(d)-\PAF_\xi(d)=25\PAF_\omega(d)+5\sum_c\xi(c)\bigl(\omega(c+d)+\omega(c-d)\bigr),
+\]
+and both $\PAF_\omega(d)$ and the last sum are divisible by $4$. Indeed, $\PAF_\omega=4\PAF_{\omega/2}$, and the last sum can be regrouped as $\sum_c\omega(c)\bigl(\xi(c-d)+\xi(c+d)\bigr)$, in which each term is a product of two even numbers. Hence compressing \eqref{eq:core} to $G/L$ (order $32$) by \eqref{eq:compress} gives the congruence.
+\end{proof}
+
+The coset sums $\beta_f$, that is the coset table together with the row sums, also fix the sums of the $\xi_f$ over $N/L$-cosets (the four cosets of $L$ inside a coset of $N$), since such a sum is $\equiv\beta_f\pmod{10}$ and is one of $-4,-2,0,2,4$, which are distinct modulo $10$.
+
+\begin{lemma}[The row sums $\tau_1$ do not occur]\label{lem:tau1}
+In this cell no core with the constant coset table has row sums $\tau_1$.
+\end{lemma}
+
+\begin{proof}
+Take $d=(0,0,4)$, the element of order $2$ of $N/L\cong\Z_4$; there $\Lambda(d)=11\cdot(-28)=-308\equiv12\pmod{20}$. Translation by $d$ maps each coset of $N/L$ to itself, and the four signs of $\xi$ on a coset contribute $4$, $0$ or $\pm4$ to $\PAF_\xi(d)$ according as their sum is $\pm4$, $\pm2$ or $0$. For $\tau_1$ these sums equal the $\beta_f$: $-4$ seven times and $-2$ once for the block of row sum $-30$; $-2$ seven times and $0$ once for each block of row sum $-14$; $-2$ seven times and $2$ once for the block of row sum $-12$. Hence $\pf\PAF_{\xi_f}(d)=28\pm4\pm4$, which is $0$, $8$ or $16$ modulo $20$, never $12$, contradicting Lemma~\ref{lem:mod20}.
+\end{proof}
+
+For $\tau_2$ and $\tau_3$ the same count gives $36+4j$ with $j$ a sum of eight signs, which allows $12\pmod{20}$ (for $j=-6$ or $4$). We continued with $\tau_2$.
+
+Write $4\Z_8$ and $2\Z_8$ for the subgroups of orders $2$ and $4$ of the $\Z_8$ factor. The subgroups used are
+\[
+L=\Z_{11}<4\Z_8\times L<N=2\Z_8\times L,\qquad 4\Z_8<2\Z_8.
+\]
+We generated compressed solutions on $G/L$ with row sums $\tau_2$ by a chain of matchings (\S\ref{sec:compression}) through $G/(4\Z_8\times L)$; the one used fixes all $\xi_f(c)$ and $\omega_f(c)$ (notation of the proof of Lemma~\ref{lem:mod20}) and leaves one free sign on each coset with $\omega_f(c)=0$. These signs enter the conditions compressed to $G/2\Z_8$ and $G/4\Z_8$ only through their sums over $N/L$-cosets and over pairs of $L$-cosets, so we matched on these quotients and on $G$, each level conditioned on the one above, in the nested lifting of \S\ref{sec:lifting}:
+\begin{center}\footnotesize
+\begin{tabular}{clrp{0.6\textwidth}}
+\toprule
+step & matching on & order & what is determined\\\midrule
+1 & $G/(4\Z_8\times L)$ & 16 & compressed solutions with row sums $\tau_2$\\
+2 & $G/L$ & 32 & all $\xi_f(c)$ and $\omega_f(c)$, leaving free signs on $116$ of the $128$ cosets; run only as far as needed, and the first solution produced is used\\
+3 & $G/2\Z_8$ & 88 & the $32$ sums of the free signs over $N/L$-cosets\\
+4 & $G/4\Z_8$ & 176 & their $64$ sums over pairs of $L$-cosets\\
+5 & $G$ & 352 & the signs\\\bottomrule
+\end{tabular}
+\end{center}
+The three nested matchings found about $3.5\cdot10^4$, then about $4.1\cdot10^6$ consistent quadruples of sums, and finally the cores. Step~5 gave $9672$ cores over the compressed solution on $G/L$ fixed in step~2, all in \cite{r52}, and the entry of Table~\ref{tab:thirteen} counts the whole computation for it. The constant-table frame of Appendix~C, moved to their coset table, borders any of them, and Table~A2 gives one.
+
+\section{Checking the matrices, and the data}\label{sec:check}
+
+\subsection{Recipes}\label{sec:recipes}
+Each of the thirteen matrices can be rebuilt from the printed tables by one of three recipes. In Table~A2 a hex string is zero-padded at the end: take the leading $|G|$ bits and drop the rest (for order $668$ a block is $42$ hex digits, $168$ bits, of which the first $166$ are used). For width $4$ that table indexes the blocks cyclically, on $\Z_{2w}$; the isomorphism with the $\Z_2\times\Z_w$ of Table~\ref{tab:thirteen} is $i\mapsto(i\bmod2,i\bmod w)$. In lexicographic order the last coordinate runs fastest: on $\Z_{m_1}\times\dots\times\Z_{m_r}$ the element $(x_1,\dots,x_r)$ has index $(\dots((x_1m_2+x_2)m_3+x_3)\dots)m_r+x_r$, counting from $0$.
+
+\smallskip\noindent\emph{Circulant orders 892, 1132, 1244, 1948, 1964} ($v,t,g$ from Table~\ref{tab:circ}; signs from Table~A1; $K$ is the array \eqref{eq:GS}):
+{\small
+\begin{verbatim}
+  1. M2 = (v-1)/t. For f = 1..4 read e0 and eps[0..M2-1].
+  2. a_f[0] = e0; a_f[ g^(j + M2*u) mod v ] = eps[j] for 0 <= j < M2, 0 <= u < t.
+  3. A_f[x][y] = a_f[(y-x) mod v]; R[x][y] = 1 if x+y = 0 mod v, else 0.
+  4. H = the array K(a_1,...,a_4). Check H H^T = 4v I.
+\end{verbatim}}
+\noindent\emph{Width 4: orders 668, 716, 1676, 1772} (blocks from Table~A2; the array of Proposition~\ref{prop:WW}):
+{\small
+\begin{verbatim}
+  1. a_f = the first 2w bits of the hex string, most significant bit first; bit 1 means -1.
+  2. A_f, R and the array K as above, modulo 2w.
+  3. H = [[C0, E0 (x) 1^T], [D0 (x) 1, K]], with 1 the all-ones column of length 2w:
+     E0 (x) 1^T is 4 x 8w (each entry of E0 becomes a row of 2w equal entries), and
+     D0 (x) 1 is 8w x 4 (each entry of D0 becomes a column of 2w equal entries).
+     Check H H^T = (8w+4) I.
+\end{verbatim}}
+\noindent\emph{Widths 12, 20, 28: orders $668'$, 1916, 1388, 1436} (blocks and frames from Table~A2; Theorem~\ref{thm:border}):
+{\small
+\begin{verbatim}
+  1. Decode a_f as in the width-4 recipe (the first |G| bits), elements of G in lexicographic
+     order. For 1436 the four blocks are printed in the order a_1,...,a_4 in which they enter
+     the array, and their sums (-14, 18, -30, 4) are listed in that same order.
+     A_f[x][y] = a_f(y-x) and R[x][y] = [x+y = 0], computed in G.
+     pi(x) = (x1,x2) for 668' and 1916; pi(x) = x1 for 1388; pi(x) = (x1,x2,x3 mod 2) for 1436.
+  2. Decode the b words of row D (columns of D_Q) and of row E (rows of E_Q): 4q bits each,
+     most significant bit first, bit 1 meaning -1; bit number f*q + (index of c in Q),
+     f = 0..3, is the entry at block position f+1 and coset c (Q in lexicographic order).
+  3. beta_f[c] = sum of a_f[x] over the x with pi(x) = c.
+  4. K = the array K over G from the a_f; Kb = the same array over Q from the beta_f.
+  5. C = -(E_Q Kb^T D_Q)/(4q). Check that every entry is +1 or -1.
+  6. D[(f,x)][j] = D_Q[(f,pi(x))][j]; E[i][(f,x)] = E_Q[i][(f,pi(x))].
+  7. H = [[C, E], [D, K]]. Check H H^T = n I.
+\end{verbatim}}
+\add{The three recipes, run on Tables~A1 and~A2 as printed in exact integer arithmetic, give thirteen matrices with $HH^{\T}=nI$. The core conditions \eqref{eq:flat}, \eqref{eq:WW} and \eqref{eq:core} and the stated row sums also hold. Every block is invariant under the multiplier group stated for its cell, after undoing the translations noted for order $1916$. The matrix of Figure~\ref{fig:28} is a Hadamard matrix with a Hadamard corner. The row sums and the numbers of multiplier orbits agree with \cite[Tables~1--2]{EKLO}.}
+
+\subsection{Relation to the public files}\label{sec:public}
+The files released publicly before this paper \add{\cite{ann}} give one matrix of each of the twelve orders, as a decoder script and an encoded list of signs. They are built from the sequences and blocks of Tables~A1 and~A2, with two differences of convention. (i) For nine orders, the four of width $4$ and the five circulant ones, they use $R=(1\{x+y=-1\})$ in place of $R=(1\{x+y=0\})$. For the five circulant orders the two matrices differ only by shifting the rows and columns of every block by $(v+1)/2$, which fixes each $A_f$ and carries one $R$ to the other. For the four width-4 orders no such shift exists, and they are different Hadamard matrices from the same sequences; for order $668$ the released one is inequivalent to that of Table~A2. (ii) For order $1388$ they index $G$ as $\Z_2\times\Z_3\times\Z_{57}$ instead of $\Z_6\times\Z_{57}$, identifying $u\in\Z_6$ with $(x,y)\in\Z_2\times\Z_3$ by $u=3x+2y$, that is $x=u\bmod2$ and $y=-u\bmod3$. This is not the usual map $u\mapsto(u\bmod2,u\bmod3)$. For order $1916$ the printed blocks are those of the released matrix.
+
+\begin{addblock}
+\subsection{Cost of the searches}\label{sec:cost}
+Appendix~D estimates what the pair sums counted in Table~\ref{tab:thirteen} cost, from timings of the two inner loops of a matching and from the current list price of rented processors (Table~\ref{tab:cost}). The search for order $716$ dominates: $2\cdot10^{7}$ to $8\cdot10^{7}$ core-hours, about US\$$1$--$4$ million, which at the counts of Table~\ref{tab:thirteen} is more than nine tenths of the total. The width-4 search for order $668$ and the circulant searches for orders $1132$ and $1964$ cost between $7\cdot10^{4}$ and $6\cdot10^{5}$ core-hours each, and the other nine searches together under $5\,000$ core-hours. These figures cover the counted operations only. The hardware and the time actually used are not recorded in this paper.
+\end{addblock}
+
+\subsection{The supplementary data}\label{sec:data}
+The supplementary data \cite{r52} hold the thirteen matrices with their defining data, the frame catalogues of Appendix~C, and the further cores and matrices mentioned in the text, all in the conventions of this paper. A script rebuilds every matrix from its defining data and re-checks $HH^{\T}=nI$, the defining conditions and every frame and core stated or listed; it also recounts the admissible coset tables, but it does not check that the lists of frames, cores or solutions are complete. Apart from the constraint solver mentioned in \S1 and existing libraries, all programs were written for this work, mainly in C, C++ and Python. The search programs themselves are not part of \cite{r52}.
+
+Solutions of the two halves on the same supports combine freely, and one system at $w=83$ gave two $T$- and three $S$-solutions, so the solutions used give $6+1+1+1+1=10$ matrices of order $668$, pairwise inequivalent by their $4$-profiles \cite{r5}. The data \cite{r52} contain these and further inequivalent matrices of order $668$, at least $20$ in all; the further ones are the matrix of \S\ref{sec:668b} and matrices obtained by reordering the blocks before assembly or by the convention $R=(1\{x+y=-1\})$ of the public files (\S\ref{sec:public}).
+
+\emph{Data availability.} Theorem~\ref{thm:main} rests only on Appendix~A. The supplementary data \cite{r52} have not been publicly deposited.
+
+\section{Related work}\label{sec:related}
+
+\emph{Arrays and borders.} Borders of widths $1$, $2$ and $4$ are in the literature: width $1$ in Paley's construction \cite{r36}, width $2$ in the constructions with two circulant cores \cite{r16,r23} \add{(see also \cite{Sz69a,Med97} and the paragraph on Legendre pairs below)}, and width $4$ in the array of Wallis and Whiteman \cite[Thm.~4.17]{r46}. The closest construction we know is that of Momihara and Yamada \cite[Thm.~4.1]{r34}, who border a two-block divisible difference family relative to a subgroup of index $u-1$ by all rows but the first of a Hadamard matrix of order $u$, pulled back from the quotient group, with corner $-\one\one^{\T}$, and obtain symmetric Hadamard matrices of order $u^2$. \add{Theorem~\ref{thm:border}, recovered from the released matrices as \cite[Thm.~7]{EKLO}, has since given orders $2636$ and $3964$ (Kumar \cite{Kumar26}) and $5788$ and $8476$ (Egan et al.; $8476$ had been settled earlier by Jones \cite{Jones26}, from T-matrices of order $163$) with $q=4$ and order $3356$ (Kumar \cite{Kumar26}) with $q=8$, and a related border of width $12$ relative to a subgroup of index $3$ gave order $2148$ \cite{Kumar26}.} \del{Constructions from an auxiliary Hadamard, skew-Hadamard or conference matrix of order comparable to the blocks \mbox{\cite{r33,r51}} work differently. }Relative difference sets \cite{r15} are the divisible difference families of \S\ref{sec:wide} with no differences in $N\setminus\{0\}$.
+
+\add{\emph{Miyamoto's construction and M-structures.} Miyamoto's main theorem \cite[\S4]{r33} gives a Hadamard matrix of order $8m+4$ from a pair of $(0,\pm1)$-matrices of order $4m$ whose sum and difference are $\pm1$ matrices, under a condition on row sums and one further condition on each matrix of the pair (\S\ref{sec:decoupling}). The four width-4 matrices of this paper, of orders $668$, $716$, $1676$ and $1772$, are instances of that theorem: the pair consists of the Goethals--Seidel arrays of the half-sums $S_f$ and of the half-differences $T_f$ of the two halves of the four blocks. What differs is the source of the pair. Miyamoto builds his pairs from conference matrices and other auxiliary matrices \cite[\S5]{r33}, and the related constructions of Yamada \cite{r51} likewise start from an auxiliary Hadamard, skew-Hadamard or conference matrix of order comparable to the blocks. Our pairs were found by computer search: for orders $668$, $716$ and $1676$ by solving the condition on the half-sums and the condition on the half-differences separately, which is possible because the two are tied only through their supports (\S\S\ref{sec:668}, \ref{sec:1676}), and for order $1772$ by lifting through two quotients (\S\ref{sec:1772}). The core of $668'$ was found with the analogous decomposition along $\Z_2^2$, which has four parts (\S\ref{sec:668b}); Miyamoto's theorem does not apply to it, and we make no statement relating the matrices with wider borders to his theorem. Seberry and Yamada restated Miyamoto's theorem in terms of M-structures \cite[Thm.~34]{SY90}, \cite[Thm.~8.10]{r39} and proved multiplication theorems for Hadamard and Williamson-type matrices in the same terms \cite{SY90,SY93}; see also \cite{r40}. Egan et al.\ note that a symmetry hypothesis is missing from Corollary~2 of \cite{r33} and Corollary~8.8(1) of \cite{r39} (see \cite[Remark~8]{EKLO}). That hypothesis concerns those corollaries, not the main theorem.}
+
+\begin{addblock}
+\emph{Legendre pairs.} A Legendre pair of length $\ell$ is a pair of $\pm1$ sequences $a,b$ of length $\ell$ with $\PAF_a(s)+\PAF_b(s)=-2$ for all $s\ne0$; it gives a Hadamard matrix of order $2\ell+2$ with two circulant cores and a border of width $2$. The array, and the equivalent condition on a pair of subsets of an abelian group of odd order, go back to Szekeres \cite{Sz69a,Sz69b}: his complementary difference sets are such pairs with one block skew, which he built from cyclotomic classes to obtain skew Hadamard matrices. The existence criterion with no skewness and no cyclotomic structure, for an arbitrary odd length, was formulated independently by Medianik \cite{Med97}, as his basic lemma on Hadamard matrices of half-circulant type (two $n$-subsets of $\Z_{2n-1}$ whose differences together cover every non-zero element exactly $n$ times), and by Fletcher, Gysin and Seberry \cite{r16}, who named the pairs and searched for them by the discrete Fourier transform. Medianik's Theorems~1 and~2 recover the prime lengths from quadratic residues, with the remark that the resulting matrices are not of the form of Paley's matrices of the same order, and \cite{Med01} adds products of twin primes. The conjecture that a Legendre pair exists for every odd $\ell$, Kotsireas's structured Hadamard conjecture \cite{Kot13}, would imply the Hadamard conjecture. The length-$333$ conjecture of \cite{r22} mentioned in \S\ref{sec:result} is of this kind; the matrices of order $668$ given here are of a different form, and the Legendre quadruples of \S\ref{sec:width4} are the width-$4$ analogue.
+\end{addblock}
+
+\emph{Multipliers and matching.} The Goethals--Seidel array is recalled in \S\ref{sec:GS}. With circulant blocks it generalises Williamson's method \cite{r49} and has been the setting of most computer constructions since {\DJ}okovi\'c \cite{r7}\add{. Infinite families of Williamson matrices are known \cite{Turyn72}, but some odd orders have none: $35$ \cite{Dj93}, and $47$, $53$ and $59$ \cite{HKT08}.} \del{; blocks}\add{Blocks} invariant under a multiplier group go back to Hunt and Wallis \cite{r20} (see also \cite{r19}), and {\DJ}okovi\'c \cite{r8,r9} and {\DJ}okovi\'c, Golubitsky and Kotsireas \cite{r11} combine them with candidate lists and meet-in-the-middle matching \cite{r24}, the method of five of our orders (\S\ref{sec:circcell}).
+
+\emph{Compression.} Compression is a tool also used for difference sets \cite{r1,r28,r43}. As in \cite{r12} and the recent searches for Legendre pairs and periodic Golay pairs \cite{r25,r26,r32,r42}, we solve the compressed problem first and lift its solutions afterwards. The change of variables of \S\ref{sec:decoupling} is\add{, along $\Z_2$, Miyamoto's decomposition \cite{r33,SY90}; it is also} the classical sum-and-difference device of base and T-sequences \cite{r39,r44}, and $2S$ is the $2$-compression of $a$ \cite{r12}. Kotsireas, Koutschan and Winterhof \cite{r27} also treat the two cosets $a(0,\cdot)$, $a(1,\cdot)$ separately, fixing one sum on each, whereas in the variables $S,T$ all the constraints separate.
+
+\begin{addblock}
+\emph{T-matrices.} T-matrices go back to Cooper and Wallis \cite{CW72} and, as four-symbol $\delta$-codes, to Turyn \cite{r44}; they give Hadamard matrices of order $4v$ in the Goethals--Seidel array \cite[Thm.~3.6]{r39}, and these constructions can be phrased in terms of orthogonal designs \cite{GS79}. Their relation to the quadruples of this paper is that of Turyn \cite[Thm.~2]{r44}. Identify the block index $f$ with $\Z_2^2$ and put $t_\theta(x)=\frac14\sum_f\theta(f)a_f(x)$ for the four characters $\theta$ of $\Z_2^2$. Since the character table of $\Z_2^2$ is a Hadamard matrix of order $4$,
+\begin{equation}\label{eq:Tsum}
+\pf\PAF_{a_f}(s)=4\sum_\theta\PAF_{t_\theta}(s)\qquad(s\in G).
+\end{equation}
+If $\prod_fa_f(x)=+1$ at every $x$, the $t_\theta$ are $(0,\pm1)$-functions with disjoint supports covering $G$, and \eqref{eq:flat} says exactly that their group matrices are T-matrices; this is the case $s=1$ of the product theorem of Seberry and Yamada for M-structures \cite[Thm.~4]{SY90}, whose original version is Turyn's \cite[Thm.~9]{r44}, as stated in \cite[\S4]{EKLO}. None of the thirteen cores is of this kind, even after the moves of \S\ref{sec:frames}: for each of them, the number of $x$ with $\prod_fa_f(x)=-1$, minimised over translations and inversions of single blocks and over the choice of sign class, is between $19\%$ and $37\%$ of $|G|$. For ten of the cores this lies within the range found for random quadruples with the same row sums and multiplier group. The cores of orders $716$ and $668$ (width $4$), which have arc supports, and the core of order $1436$ are lower than about $99\%$ of such quadruples: $25\%$, $25\%$ and $19\%$, against medians of $29\%$, $28\%$ and $24\%$. Orders $668$ and $716$ would also follow from Turyn-type sequences $TT(56)$ and $TT(60)$, as Best, {\DJ}okovi\'c, Kharaghani and Ramp pointed out \cite{BDKR13} (see \cite[\S3]{EKLO}); $TT(n)$ is known for even $n\le44$ \cite{BDKR13,LK25} and, by a further search of London and Kotsireas cited in \cite[Table~3]{EKLO}, for $n=46$, and that table lists the orders at which T-matrices are known, among them recent ones of Schneider \cite{Schneider26}, Schumer \cite{Schumer26} and Jones \cite{Jones26}. Kharaghani and Tayfeh-Rezaie obtained order $428$ in this way, from Turyn-type sequences of length $36$ \cite{r21}, and London \cite{London13} and London and Kotsireas \cite{LK25} construct further Turyn-type sequences.
+
+\emph{Low-autocorrelation sequences.} The quantity $F$ minimised in \S\ref{sec:circ} is, up to the factor $2t$, the energy $\sum_{s\ne0}\PAF_a(s)^2$ of Bernasconi's Ising model \cite{Bern} with periodic boundary conditions. Configurations of the periodic model with a single off-peak autocorrelation value of least possible size (the \emph{perfect sequences} of Mertens and Bessenrodt, which are ground states) correspond to cyclic difference sets \cite{MB98}, and conditions \eqref{eq:flat}, \eqref{eq:WW} and \eqref{eq:core} are the analogous statements for four sequences with prescribed sums of autocorrelations. Objective functions of this kind underlie earlier heuristic and annealing searches for Hadamard matrices and complementary sequences \cite{r4,KKPS10,SM22}.
+
+\emph{Analysis of the released matrices, and current status.} Egan, Kotsireas, London and \'O Cath\'ain \cite{EKLO} analysed the twelve matrices released in \cite{ann}: the groups, borders, multiplier groups and row sums of their generators, and the flatness of their spectra. The release gave the matrices without any account of how they were found, and their reading of the structure from the data alone, including the recovery of Theorem~\ref{thm:border}, is accurate in every particular that this paper can check. Their paper is also a survey of the constructions that reach orders up to $10\,000$. It gives matrices of sixteen orders that had no published construction, five of which Schumer \cite{Schumer26} and Jones \cite{Jones26} had already posted; it notes twenty-two more that others settled while it was being written, most of them by Cooley \cite{Cooley26} and Kumar \cite{Kumar26}; and it counts $95$ orders up to $10\,000$ as open when it appeared, the least being $2396$. This paper is confined to how thirteen matrices were found; theirs is the survey of the field as it now stands. Their list of open problems includes questions on group-developed matrices; for the general theory of such matrices see \cite{Horadam,dLF}. Kumar's repository \cite{Kumar26} holds matrices, each with a certificate and an exact verifier, at $34$ of the orders that \cite[Table~4]{r3} lists as unresolved, up to $11\,804$. Four of them, $3732$, $4492$, $5020$ and $5932$, are among the sixteen constructed in \cite{EKLO}, there with multiplier groups of the same orders $31$, $33$, $50$ and $39$; Kumar's are dated in his repository to commits of 11 and 13 October 2026, with a first dated release on 14 October, and \cite{EKLO} appeared on 19 October. Cooley's repository \cite{Cooley26} has another matrix of order $3732$, different from Kumar's.
+\end{addblock}
+
+\emph{The width-4 array and its names.} Proposition~\ref{prop:WW} appears in several forms. Spence \cite[Thm.~2.1]{r41} states it for the cyclic group in terms of the complementary sets $4$-$\{2w;w+1,w,w,w;2w\}$ (restated as \cite[Thm.~7]{r3}), and Yamada \cite[Thm.~1]{r51} states the same border around a quaternion-type array. For blocks as in Proposition~\ref{prop:WW}, the sets $X_f=\{a_f=-1\}$ form a difference family \cite[Lemma~1]{r45} with parameters $(2w;w-1,w,w,w;2w-2)$, of a kind considered by Whiteman \cite{r47} and Spence \cite{r41} and called type $H_4^*$ in \cite{r29,r30}. \add{Egan, Kotsireas, London and \'O Cath\'ain call such quadruples Legendre quadruples \cite[\S2.1]{EKLO}.}
+
+\emph{Orders 892, 1132 and 1948.} Lou, Xia and Xia \cite{r31}, which we have been unable to consult, describe a construction method for T-matrices of prime order $6m+1=a^2+3b^2$ (which would give Hadamard matrices of order $4(6m+1)$ \cite{r39}); its abstract names no order, and its predecessor \cite{r50} is a computer search reaching $6m+1\le79$. The primes $223$, $283$ and $487$ are of that form, but the later lists still give $892$ \cite{r3,r10}, $1132$ and $1948$ \cite{r3} as open, so as far as we can tell these orders are not settled there.
+
+\subsection*{Acknowledgements}
+This work was supervised by Levent Alp\"oge, Saul Reynolds-Haertle and Philippe Voinov, who followed it with curiosity and encouragement and made no mathematical contribution. \add{We thank Erisa Hasani, Abhinav Nellore and Rachel Ward for the corrections of attribution and emphasis that they proposed (\S\ref{sec:contributions}) and for their help with the description of the solutions found without symmetry.}
+
+\begin{addblock}
+\subsection*{Disclosure}
+Erisa Hasani, Abhinav Nellore and Rachel Ward wish to disclose that they received no payment from Anthropic for their work on this paper and signed no non-disclosure agreement.
+\end{addblock}
+
+\begin{thebibliography}{99}
+\bibitem{ann} \add{L.~Alp\"oge, P.~Voinov and S.~Reynolds-Haertle, Hadamard matrices of orders 668, 716, 892, 1132, 1244, 1388, 1436, 1676, 1772, 1916, 1948 and 1964, announcement with data, 12 August 2026; see \url{https://epoch.ai/frontiermath/open-problems/hadamard}.}
+\bibitem{r1} L.~D. Baumert and D.~M. Gordon, On the existence of cyclic difference sets with small parameters, in: \emph{High Primes and Misdemeanours: Lectures in Honour of the 60th Birthday of Hugh Cowie Williams}, Fields Inst. Commun. 41, Amer. Math. Soc., 2004, 61--68; arXiv:math/0304502.
+\bibitem{Bern} \add{J.~Bernasconi, Low autocorrelation binary sequences: statistical mechanics and configuration space analysis, \emph{J. Physique} 48 (1987) 559--567.}
+\bibitem{BDKR13} \add{D.~Best, D.~\v{Z}. {\DJ}okovi\'c, H.~Kharaghani and H.~Ramp, Turyn-type sequences: classification, enumeration, and construction, \emph{J. Combin. Des.} 21 (2013) 24--35.}
+\bibitem{BJL} \add{T.~Beth, D.~Jungnickel and H.~Lenz, \emph{Design Theory}, Vol.~I, 2nd ed., Encyclopedia Math. Appl. 69, Cambridge University Press, 1999.}
+\bibitem{r2} C.~Bright, I.~S. Kotsireas and V.~Ganesh, Applying computer algebra systems with SAT solvers to the Williamson conjecture, \emph{J. Symbolic Comput.} 100 (2020) 187--209.
+\bibitem{r3} M.~Cati and D.~V. Pasechnik, A database of constructions of Hadamard matrices, arXiv:2411.18897v2, 2025.
+\bibitem{r4} M.~Chiarandini, I.~S. Kotsireas, C.~Koukouvinos and L.~Paquete, Heuristic algorithms for Hadamard matrices with two circulant cores, \emph{Theoret. Comput. Sci.} 407 (2008) 274--277.
+\bibitem{Cooley26} \add{T.~Cooley, Hadamard matrices from Claude Code searches, GitHub repository, \url{https://github.com/Middletownbooks/Hadamard}, 2026.}
+\bibitem{r5} J.~Cooper, J.~Milas and W.~D. Wallis, Hadamard equivalence, in: \emph{Combinatorial Mathematics} (Canberra 1977), Lecture Notes in Math. 686, Springer, 1978, 126--135.
+\bibitem{CW72} \add{J.~Cooper and J.~Wallis, A construction for Hadamard arrays, \emph{Bull. Austral. Math. Soc.} 7 (1972) 269--277.}
+\bibitem{r6} R.~Craigen and H.~Kharaghani, Hadamard matrices and Hadamard designs, in: \emph{Handbook of Combinatorial Designs}, Chapman \& Hall/CRC, 2007, 273--280.
+\bibitem{dLF} \add{W.~de Launey and D.~L. Flannery, \emph{Algebraic Design Theory}, Math. Surveys Monogr. 175, Amer. Math. Soc., 2011.}
+\bibitem{r7} D.~\v{Z}. {\DJ}okovi\'c, Construction of some new Hadamard matrices, \emph{Bull. Austral. Math. Soc.} 45 (1992) 327--332.
+\bibitem{Dj93} \add{D.~\v{Z}. {\DJ}okovi\'c, Williamson matrices of order $4n$ for $n=33,35,39$, \emph{Discrete Math.} 115 (1993) 267--271.}
+\bibitem{Dj94} \add{D.~\v{Z}. {\DJ}okovi\'c, Two Hadamard matrices of order 956 of Goethals--Seidel type, \emph{Combinatorica} 14 (1994) 375--377.}
+\bibitem{r8} D.~\v{Z}. {\DJ}okovi\'c, Hadamard matrices of order 764 exist, \emph{Combinatorica} 28 (2008) 487--489.
+\bibitem{r9} D.~\v{Z}. {\DJ}okovi\'c, Supplementary difference sets with symmetry for Hadamard matrices, \emph{Oper. Matrices} 3 (2009) 557--569.
+\bibitem{r10} D.~\v{Z}. {\DJ}okovi\'c, Two classes of Hadamard matrices of Goethals--Seidel type, arXiv:2404.14375v3, 2024.
+\bibitem{r11} D.~\v{Z}. {\DJ}okovi\'c, O.~Golubitsky and I.~S. Kotsireas, Some new orders of Hadamard and skew-Hadamard matrices, \emph{J. Combin. Des.} 22 (2014) 270--277.
+\bibitem{r12} D.~\v{Z}. {\DJ}okovi\'c and I.~S. Kotsireas, Compression of periodic complementary sequences and applications, \emph{Des. Codes Cryptogr.} 74 (2015) 365--377.
+\bibitem{r13} D.~\v{Z}. {\DJ}okovi\'c and I.~S. Kotsireas, Computational methods for difference families in finite abelian groups, \emph{Spec. Matrices} 7 (2019) 127--141.
+\bibitem{EKLO} \add{R.~Egan, I.~S. Kotsireas, S.~London and P.~\'O Cath\'ain, Recent progress in the construction of Hadamard matrices, arXiv:2610.27175v1, 2026.}
+\bibitem{r14} S.~Eliahou, A 64-modular Hadamard matrix of order 668, \emph{Australas. J. Combin.} 93(2) (2025) 422--427.
+\bibitem{r15} J.~E.~H. Elliott and A.~T. Butson, Relative difference sets, \emph{Illinois J. Math.} 10 (1966) 517--531.
+\bibitem{r16} R.~J. Fletcher, M.~Gysin and J.~Seberry, Application of the discrete Fourier transform to the search for generalised Legendre pairs and Hadamard matrices, \emph{Australas. J. Combin.} 23 (2001) 75--86.
+\bibitem{r17} D.~Gale, A theorem on flows in networks, \emph{Pacific J. Math.} 7 (1957) 1073--1082.
+\bibitem{GS79} \add{A.~V. Geramita and J.~Seberry, \emph{Orthogonal Designs: Quadratic Forms and Hadamard Matrices}, Marcel Dekker, New York, 1979.}
+\bibitem{r18} J.~M. Goethals and J.~J. Seidel, A skew Hadamard matrix of order 36, \emph{J. Austral. Math. Soc.} 11 (1970) 343--344.
+\bibitem{r19} M.~Gysin and J.~Seberry, An experimental search and new combinatorial designs via a generalisation of cyclotomy, \emph{J. Combin. Math. Combin. Comput.} 27 (1998) 143--160.
+\bibitem{Had93} \add{J.~Hadamard, R\'esolution d'une question relative aux d\'eterminants, \emph{Bull. Sci. Math.} 17 (1893) 240--246.}
+\bibitem{HKT08} \add{W.~H. Holzmann, H.~Kharaghani and B.~Tayfeh-Rezaie, Williamson matrices up to order 59, \emph{Des. Codes Cryptogr.} 46 (2008) 343--352.}
+\bibitem{Horadam} \add{K.~J. Horadam, \emph{Hadamard Matrices and Their Applications}, Princeton University Press, 2007.}
+\bibitem{r20} D.~C. Hunt and J.~Wallis, Cyclotomy, Hadamard arrays and supplementary difference sets, \emph{Congr. Numer.} 7 (1973) 351--381.
+\bibitem{Jones26} \add{J.~D. Jones, Hadamard-T: T-matrix witnesses and the Hadamard orders they close, GitHub repository, \url{https://github.com/JD-Jones-ASES/Hadamard-T}, version 0.1.0, 29 August 2026.}
+\bibitem{r21} H.~Kharaghani and B.~Tayfeh-Rezaie, A Hadamard matrix of order 428, \emph{J. Combin. Des.} 13 (2005) 435--440.
+\bibitem{Kot13} \add{I.~S. Kotsireas, Structured Hadamard conjecture, in: \emph{Number Theory and Related Fields: In Memory of Alf van der Poorten}, Springer Proc. Math. Stat. 43, Springer, 2013, 215--227.}
+\bibitem{r22} I.~S. Kotsireas, R.~Gallardo-Cava, A.~I. G\'omez and D.~G\'omez-P\'erez, On the search of binary Legendre pairs of length $pq^2$, \emph{J. Symbolic Comput.} 138 (2027) 102606.
+\bibitem{KKPS10} \add{I.~S. Kotsireas, C.~Koukouvinos, P.~M. Pardalos and O.~V. Shylo, Periodic complementary binary sequences and combinatorial optimization algorithms, \emph{J. Comb. Optim.} 20 (2010) 63--75.}
+\bibitem{r23} I.~S. Kotsireas, C.~Koukouvinos and J.~Seberry, Hadamard ideals and Hadamard matrices with two circulant cores, \emph{European J. Combin.} 27 (2006) 658--668.
+\bibitem{r24} I.~S. Kotsireas, C.~Koukouvinos and J.~Seberry, Weighing matrices and string sorting, \emph{Ann. Comb.} 13 (2009) 305--313.
+\bibitem{r25} I.~S. Kotsireas and C.~Koutschan, Legendre pairs of lengths $\ell\equiv0\pmod3$, \emph{J. Combin. Des.} 29 (2021) 870--887.
+\bibitem{r26} I.~S. Kotsireas, C.~Koutschan, D.~A. Bulutoglu, D.~M. Arquette, J.~S. Turner and K.~J. Ryan, Legendre pairs of lengths $\ell\equiv0\pmod5$, \emph{Spec. Matrices} 11 (2023) 20230105.
+\bibitem{r27} I.~S. Kotsireas, C.~Koutschan and A.~Winterhof, Quaternary Legendre pairs II, \emph{Discrete Math.} 348 (2025), no.~9, 114501.
+\bibitem{Kumar26} \add{K.~Kumar, New Hadamard matrices, GitHub repository, \url{https://github.com/vatskishan03/Hadamard}, version 2.1.0, 29 October 2026.}
+\bibitem{r28} E.~S. Lander, \emph{Symmetric Designs: An Algebraic Approach}, London Math. Soc. Lecture Note Ser. 74, Cambridge University Press, 1983.
+\bibitem{r29} K.~H. Leung and K.~Momihara, New constructions of Hadamard matrices, \emph{J. Combin. Theory Ser. A} 171 (2020) 105160.
+\bibitem{r30} K.~H. Leung, K.~Momihara and Q.~Xiang, A new family of Hadamard matrices of order $4(2q^2+1)$, \emph{Discrete Math.} 344 (2021) 112163.
+\bibitem{London13} \add{S.~London, \emph{Constructing New Turyn Type Sequences, T-Sequences and Hadamard Matrices}, PhD thesis, University of Illinois at Chicago, 2013.}
+\bibitem{LK25} \add{S.~London and I.~S. Kotsireas, New Turyn-type sequences, \emph{Cryptogr. Commun.} 17 (2025) 1601--1610.}
+\bibitem{r31} L.~Lou, M.~Xia and T.~Xia, On T-matrices of order $6m+1$, \emph{Adv. Appl. Discrete Math.} 21 (2019), no.~2, 163--181.
+\bibitem{r32} T.~Lumsden, I.~S. Kotsireas and C.~Bright, New results on periodic Golay pairs, \emph{Math. Comp.} 95 (2026) 1517--1539.
+\bibitem{Med97} \add{A.~I. Medianik, Regular simplex inscribed into a cube and Hadamard matrix of half-circulant type, \emph{Mat. Fiz. Anal. Geom.} 4 (1997) 458--471 (in Russian).}
+\bibitem{Med01} \add{A.~I. Medianik, Regular simplex inscribed into a cube, half-circulant Hadamard matrices and Gaussian sums, \emph{Mat. Fiz. Anal. Geom.} 8 (2001) 58--81 (in Russian).}
+\bibitem{MB98} \add{S.~Mertens and C.~Bessenrodt, On the ground states of the Bernasconi model, \emph{J. Phys. A} 31 (1998) 3731--3749.}
+\bibitem{r33} M.~Miyamoto, A construction of Hadamard matrices, \emph{J. Combin. Theory Ser. A} 57 (1991) 86--108.
+\bibitem{r34} K.~Momihara and M.~Yamada, Divisible difference families from Galois rings $GR(4,n)$ and Hadamard matrices, \emph{Des. Codes Cryptogr.} 73 (2014) 897--909.
+\bibitem{r35} OEIS Foundation Inc., Number of Hadamard matrices of order $4n$ (whose notes record the orders for which none is known), Entry A007299 in \emph{The On-Line Encyclopedia of Integer Sequences}, \url{https://oeis.org/A007299}, accessed 2026.
+\bibitem{r36} R.~E. A.~C. Paley, On orthogonal matrices, \emph{J. Math. Phys.} 12 (1933) 311--320.
+\bibitem{r37} A.~F. Ramos, D.~B. Hulak and R.~J.~G.~B. de Queiroz, Multiplier obstructions for Legendre pairs of length 333, \add{\emph{J. Combin. Des.}, published online 28 October 2026, doi:10.1002/jcd.70044; }arXiv:2607.20765\del{v1, 2026}\add{v2}.
+\bibitem{r38} H.~J. Ryser, Combinatorial properties of matrices of zeros and ones, \emph{Canad. J. Math.} 9 (1957) 371--377.
+\bibitem{Schneider26} \add{L.~Schneider, hadamard-2060, GitHub repository, \url{https://github.com/schneiderlo/hadamard-2060}, 2026.}
+\bibitem{Schumer26} \add{A.~Schumer, Periodic T-matrices of order 151 and a skew spin Goethals--Seidel family over $\Z/919\Z$: certificates and Hadamard constructions of orders 3676, 5436, 6644 and 7852, Zenodo, \url{https://doi.org/10.5281/zenodo.22820997}, version 1.0.0, 17 September 2026.}
+\bibitem{SY90} \add{J.~Seberry and M.~Yamada, On the products of Hadamard matrices, Williamson matrices and other orthogonal matrices using M-structures, \emph{J. Combin. Math. Combin. Comput.} 7 (1990) 97--137.}
+\bibitem{r39} J.~Seberry and M.~Yamada, Hadamard matrices, sequences, and block designs, in: \emph{Contemporary Design Theory: A Collection of Surveys}, Wiley, 1992, 431--560.
+\bibitem{SY93} \add{J.~Seberry and M.~Yamada, On the multiplication theorems of Hadamard matrices of generalized quaternion type using M-structures, \emph{J. Combin. Math. Combin. Comput.} 13 (1993) 97--106.}
+\bibitem{r40} J.~Seberry and M.~Yamada, \emph{Hadamard Matrices: Constructions using Number Theory and Algebra}, Wiley, 2020.
+\bibitem{r41} E.~Spence, Hadamard matrices from relative difference sets, \emph{J. Combin. Theory Ser. A} 19 (1975) 287--300.
+\bibitem{SM22} \add{A.~B. Suksmono and Y.~Minato, Quantum computing formulation of some classical Hadamard matrix searching methods and its implementation on a quantum computer, \emph{Sci. Rep.} 12 (2022), doi:10.1038/s41598-021-03586-0.}
+\bibitem{Sz69a} \add{G.~Szekeres, Tournaments and Hadamard matrices, \emph{Enseign. Math.} 15 (1969) 269--278.}
+\bibitem{Sz69b} \add{G.~Szekeres, A skew Hadamard matrix of order 52, \emph{Canad. J. Math.} 21 (1969) 1319--1322.}
+\bibitem{r42} J.~S. Turner, I.~S. Kotsireas, D.~A. Bulutoglu and A.~J. Geyer, A Legendre pair of length 77 using complementary binary matrices with fixed marginals, \emph{Des. Codes Cryptogr.} 89 (2021) 1321--1333.
+\bibitem{r43} R.~J. Turyn, Character sums and difference sets, \emph{Pacific J. Math.} 15 (1965) 319--346.
+\bibitem{Turyn72} \add{R.~J. Turyn, An infinite class of Williamson matrices, \emph{J. Combin. Theory Ser. A} 12 (1972) 319--321.}
+\bibitem{r44} R.~J. Turyn, Hadamard matrices, Baumert--Hall units, four-symbol sequences, pulse compression, and surface wave encodings, \emph{J. Combin. Theory Ser. A} 16 (1974) 313--333.
+\bibitem{r45} J.~Wallis and A.~L. Whiteman, Some classes of Hadamard matrices with constant diagonal, \emph{Bull. Austral. Math. Soc.} 7 (1972) 233--249.
+\bibitem{r46} W.~D. Wallis, A.~P. Street and J.~S. Wallis, \emph{Combinatorics: Room Squares, Sum-Free Sets, Hadamard Matrices}, Lecture Notes in Math. 292, Springer, 1972.
+\bibitem{r47} A.~L. Whiteman, Hadamard matrices of order $4(2p+1)$, \emph{J. Number Theory} 8 (1976) 1--11.
+\bibitem{r48} G.~Williamson, O.~Yacobi and P.~Zinn-Justin, Generating Hadamard matrices with transformers, arXiv:2604.11101v2, 2026.
+\bibitem{r49} J.~Williamson, Hadamard's determinant theorem and the sum of four squares, \emph{Duke Math. J.} 11 (1944) 65--81.
+\bibitem{r50} M.~Xia, T.~Xia, J.~Seberry and H.~Qin, Construction of T-matrices of order $6m+1$, \emph{Far East J. Math. Sci.} 101 (2017), no.~8, 1731--1749.
+\bibitem{r51} M.~Yamada, Some new series of Hadamard matrices, \emph{J. Austral. Math. Soc. Ser. A} 46 (1989) 371--383.
+\bibitem{r52} Supplementary data for this paper (sequences, blocks, frames, matrices and scripts). Not publicly deposited.
+\end{thebibliography}
+
+\clearpage
+\appendix
+\section*{Appendix A. Defining data}
+\emph{Encoding of Table A2.} A block $a_f$ on $G=\Z_{m_1}\times\dots\times\Z_{m_r}$ is the bit string $(1\{a_f(x)=-1\})_{x\in G}$, with $x$ in lexicographic order of $(x_1,\dots,x_r)$, $0\le x_i<m_i$. It is written in hexadecimal, most significant bit first, zero-padded at the end to a multiple of four bits. The blocks are listed in the order $a_1,\dots,a_4$ in which they enter $K(a_1,\dots,a_4)$ in \eqref{eq:GS}, with $A_f$ and $R$ as in \S\ref{sec:notation}.
+
+For width $b=4$ the blocks are indexed cyclically ($\Z_{2w}\cong\Z_2\times\Z_w$ by the Chinese remainder theorem). The four sequences on $\Z_{2w}$ satisfy $\pf\PAF_{a_f}(s)=-4$ for $s\ne0$ with row sums $(2,0,0,0)$, and the matrix is that of Proposition~\ref{prop:WW}: the printed blocks go into it as they stand.
+
+For order $1916$ the blocks printed below are those of the released matrix, i.e.\ translates within $Q$ of $M$-invariant blocks, the translation being the move that fits them to the printed frame. The $M$-invariance statement of \S\ref{sec:1916} refers to the untranslated blocks, and the row sums are $(6,6,38,20)$. For order $1436$ the blocks are printed in the order $(-14,18,-30,4)$ of their sums (row sums $\tau_2$ of \S\ref{sec:1436}).
+
+For $b\ge12$ the quotient map $\pi\colon G\to Q$ is the projection to the first two coordinates ($Q=\Z_2^2$), to the first coordinate ($Q=\Z_6$), or $x\mapsto(x_1,x_2,x_3\bmod2)$ ($Q=\Z_2^3$, for $G=\Z_2\times\Z_2\times\Z_8\times\Z_{11}$). Rows $D$ and $E$ list the $b$ columns of $D_Q$ and the $b$ rows of $E_Q$, each a word of $4q$ bits (block position $f=1,\dots,4$ major, $Q$ in lexicographic order minor, bit $1$ for entry $-1$) in hexadecimal. The corner is $C=-E_QK_\beta^{\T}D_Q/(4q)$ and $H=\bigl(\begin{smallmatrix}C&E\\D&K\end{smallmatrix}\bigr)$ with $D$, $E$ the pull-backs along $\pi$ (Theorem~\ref{thm:border}).
+
+\renewcommand{\thetable}{A\arabic{table}}\renewcommand{\theHtable}{A\arabic{table}}
+\setcounter{table}{0}
+\begin{table}[ht]
+\caption{The sequences of the circulant constructions of \S\ref{sec:circ} (orders $892$, $1132$, $1244$, $1948$, $1964$): for each $a_f$ the value $e_0=a_f(0)$ followed by $\varepsilon_0\varepsilon_1\cdots\varepsilon_{2m-1}$, where $\varepsilon_j$ is the value of $a_f$ on $O_j=\{g^{j+2mu}\bmod v:0\le u<t\}$, with $v,t,g,m$ as in Table~\ref{tab:circ}: $(v,t,g)=(223,3,3)$, $(283,3,3)$, $(311,5,17)$, $(487,9,3)$, $(491,7,2)$, $2m=(v-1)/t$.}
+\centering\scriptsize\ttfamily
+\begin{tabular}{rll}
+892 & a1 & {-}\ {-}{-}{+}{-}{+}{+}{+}{-}{+}{+}{-}{-}{-}{-}{+}{+}{+}{+}{-}{-}{+}{-}{+}{-}{-}{+}{+}{+}{-}{+}{-}{+}{-}{-}{-}{+}{+}{-}{-}{+}{-}{-}{-}{+}{+}{+}{+}{+}{+}{-}{+}{+}{-}{-}{+}{-}{+}{-}{-}{-}{+}{-}{+}{-}{+}{-}{-}{-}{+}{+}{+}{+}{+}{+}\\
+ & a2 & {-}\ {-}{+}{-}{-}{-}{+}{-}{+}{+}{-}{-}{+}{+}{-}{+}{+}{-}{-}{+}{+}{+}{-}{+}{+}{+}{-}{+}{-}{+}{-}{+}{+}{+}{+}{-}{-}{+}{+}{-}{+}{-}{-}{-}{+}{-}{-}{-}{+}{-}{-}{-}{-}{+}{+}{-}{-}{+}{+}{+}{-}{+}{+}{-}{-}{+}{-}{-}{+}{+}{+}{-}{+}{+}{+}\\
+ & a3 & {-}\ {-}{-}{+}{-}{-}{+}{+}{-}{+}{+}{+}{+}{-}{+}{+}{-}{+}{+}{+}{+}{+}{-}{-}{+}{+}{-}{-}{+}{-}{+}{+}{-}{+}{+}{-}{+}{+}{-}{+}{-}{+}{-}{+}{+}{-}{-}{+}{+}{+}{-}{+}{-}{-}{+}{-}{-}{+}{-}{+}{+}{-}{-}{+}{-}{+}{-}{-}{-}{-}{-}{-}{+}{-}{+}\\
+ & a4 & {-}\ {+}{+}{+}{-}{+}{-}{-}{+}{-}{-}{-}{-}{-}{-}{-}{+}{-}{+}{+}{+}{-}{+}{+}{+}{+}{-}{-}{+}{-}{+}{-}{-}{-}{+}{+}{-}{-}{-}{-}{+}{+}{+}{+}{-}{-}{-}{+}{+}{+}{+}{+}{-}{+}{-}{+}{+}{+}{+}{-}{+}{-}{+}{-}{-}{+}{-}{+}{+}{+}{-}{+}{+}{+}{+}\\
+1132 & a1 & {+}\ {+}{+}{-}{-}{-}{+}{+}{+}{-}{+}{-}{+}{+}{-}{-}{+}{+}{-}{+}{-}{+}{-}{+}{+}{-}{+}{+}{-}{-}{-}{-}{+}{+}{-}{-}{-}{-}{-}{+}{-}{+}{+}{-}{+}{+}{-}{-}{+}{+}{+}{-}{+}{-}{+}{-}{-}{+}{+}{+}{+}{-}{+}{+}{-}{+}{-}{-}{+}{+}{+}{-}{-}{-}{+}{+}{+}{+}{-}{+}{+}{-}{-}{-}{+}{-}{-}{+}{+}{-}{+}{-}{-}{+}{+}\\
+ & a2 & {+}\ {+}{-}{+}{-}{+}{-}{-}{-}{-}{+}{-}{+}{+}{-}{+}{+}{+}{+}{-}{+}{+}{-}{-}{+}{-}{+}{-}{+}{+}{-}{+}{+}{-}{+}{-}{+}{+}{+}{-}{+}{+}{-}{+}{-}{+}{+}{-}{-}{-}{-}{+}{+}{-}{+}{-}{-}{+}{+}{+}{-}{+}{+}{-}{+}{-}{-}{-}{-}{+}{+}{+}{+}{-}{+}{+}{-}{+}{-}{+}{+}{-}{-}{-}{+}{-}{-}{-}{+}{-}{-}{+}{-}{+}{+}\\
+ & a3 & {+}\ {-}{-}{-}{+}{+}{-}{-}{+}{-}{+}{+}{+}{+}{+}{+}{+}{+}{+}{-}{+}{+}{+}{-}{+}{-}{+}{+}{+}{-}{-}{+}{+}{-}{+}{+}{+}{-}{-}{+}{+}{-}{+}{-}{+}{-}{+}{+}{+}{-}{-}{-}{+}{+}{+}{-}{-}{+}{+}{+}{+}{-}{-}{+}{-}{+}{+}{-}{-}{+}{-}{-}{-}{+}{-}{-}{-}{-}{-}{-}{-}{-}{+}{-}{-}{+}{-}{-}{+}{+}{+}{+}{-}{-}{+}\\
+ & a4 & {+}\ {-}{-}{-}{+}{-}{-}{-}{-}{+}{-}{-}{-}{+}{-}{-}{+}{+}{-}{+}{-}{+}{-}{-}{-}{+}{+}{-}{+}{+}{+}{+}{+}{-}{-}{+}{-}{+}{+}{+}{+}{+}{+}{+}{-}{-}{+}{+}{+}{-}{+}{-}{+}{+}{-}{+}{+}{-}{-}{-}{+}{+}{+}{-}{-}{-}{-}{+}{-}{-}{+}{-}{-}{+}{-}{-}{+}{+}{-}{+}{+}{-}{-}{+}{+}{+}{+}{+}{+}{-}{-}{-}{-}{+}{+}\\
+1244 & a1 & {+}\ {-}{-}{+}{+}{-}{+}{-}{+}{+}{-}{-}{-}{-}{-}{-}{+}{+}{+}{+}{-}{+}{+}{-}{+}{-}{-}{+}{+}{-}{+}{+}{-}{-}{+}{+}{-}{+}{-}{+}{-}{-}{+}{+}{-}{+}{-}{+}{+}{-}{-}{+}{+}{-}{+}{-}{+}{+}{+}{-}{+}{-}{+}\\
+ & a2 & {-}\ {-}{-}{-}{-}{-}{-}{+}{+}{+}{-}{-}{+}{-}{-}{-}{-}{+}{+}{+}{+}{+}{-}{-}{+}{+}{-}{-}{-}{+}{-}{+}{-}{-}{-}{-}{+}{+}{+}{+}{+}{+}{-}{+}{+}{+}{+}{+}{+}{+}{-}{+}{+}{-}{+}{+}{-}{+}{+}{-}{-}{+}{-}\\
+ & a3 & {+}\ {+}{+}{+}{+}{+}{+}{+}{-}{-}{-}{-}{-}{+}{-}{+}{-}{+}{-}{+}{-}{+}{-}{-}{+}{-}{+}{+}{-}{-}{-}{+}{-}{+}{+}{+}{+}{+}{+}{+}{-}{-}{+}{-}{+}{+}{+}{-}{-}{-}{-}{-}{-}{-}{-}{-}{+}{+}{+}{-}{+}{+}{+}\\
+ & a4 & {+}\ {+}{-}{-}{+}{+}{-}{-}{-}{+}{+}{-}{-}{-}{+}{-}{-}{+}{+}{+}{-}{-}{-}{-}{+}{+}{-}{-}{-}{+}{+}{-}{+}{-}{-}{-}{+}{-}{+}{-}{+}{-}{+}{-}{+}{-}{+}{-}{+}{-}{+}{+}{+}{+}{+}{-}{-}{+}{+}{-}{+}{+}{+}\\
+1948 & a1 & {-}\ {-}{+}{+}{-}{-}{+}{-}{-}{+}{-}{-}{+}{+}{-}{+}{-}{+}{+}{+}{+}{+}{-}{-}{+}{+}{-}{-}{-}{+}{+}{-}{+}{+}{-}{-}{-}{+}{+}{+}{+}{+}{+}{+}{-}{-}{+}{-}{-}{+}{-}{-}{-}{+}{-}\\
+ & a2 & {+}\ {+}{-}{+}{+}{-}{-}{+}{+}{-}{-}{+}{+}{-}{-}{+}{-}{+}{-}{+}{-}{+}{-}{+}{-}{+}{+}{-}{+}{+}{-}{+}{+}{+}{+}{-}{-}{-}{-}{-}{+}{-}{-}{-}{+}{-}{+}{-}{+}{-}{+}{+}{+}{-}{-}\\
+ & a3 & {-}\ {-}{-}{-}{-}{-}{+}{+}{-}{+}{+}{+}{-}{+}{+}{-}{-}{-}{+}{+}{-}{+}{+}{-}{+}{+}{-}{-}{-}{+}{-}{-}{+}{-}{+}{+}{+}{-}{-}{+}{+}{-}{+}{+}{+}{-}{-}{-}{+}{+}{-}{+}{+}{-}{+}\\
+ & a4 & {+}\ {+}{+}{-}{-}{-}{-}{-}{-}{+}{+}{+}{-}{+}{+}{-}{+}{+}{+}{+}{-}{-}{+}{-}{-}{+}{-}{+}{+}{+}{-}{-}{+}{-}{+}{-}{-}{-}{+}{-}{+}{-}{+}{+}{-}{+}{-}{+}{+}{+}{-}{+}{+}{-}{+}\\
+1964 & a1 & {+}\ {+}{+}{+}{+}{+}{+}{-}{-}{-}{-}{-}{-}{+}{+}{+}{-}{+}{+}{-}{+}{-}{+}{+}{-}{+}{-}{-}{+}{+}{-}{-}{+}{+}{-}{+}{+}{+}{+}{+}{-}{-}{-}{-}{+}{+}{-}{-}{+}{+}{-}{+}{-}{+}{-}{-}{-}{+}{+}{-}{-}{+}{-}{-}{+}{+}{+}{-}{-}{+}{-}\\
+ & a2 & {-}\ {-}{+}{+}{-}{+}{-}{+}{+}{-}{-}{+}{+}{+}{+}{-}{+}{-}{+}{-}{+}{+}{+}{-}{+}{-}{+}{+}{-}{-}{-}{+}{-}{+}{-}{+}{+}{+}{+}{-}{-}{-}{+}{-}{-}{-}{+}{+}{+}{-}{-}{+}{+}{+}{+}{+}{-}{-}{-}{+}{-}{-}{+}{+}{-}{-}{-}{-}{-}{+}{+}\\
+ & a3 & {+}\ {+}{+}{-}{+}{-}{-}{+}{+}{-}{+}{-}{-}{-}{+}{+}{+}{-}{+}{+}{-}{+}{+}{+}{-}{-}{-}{-}{+}{-}{+}{+}{+}{+}{-}{+}{+}{-}{+}{-}{+}{-}{+}{+}{-}{-}{-}{-}{+}{-}{+}{+}{+}{+}{-}{-}{-}{-}{-}{-}{+}{+}{+}{+}{-}{-}{-}{-}{+}{-}{+}\\
+ & a4 & {-}\ {+}{-}{+}{-}{-}{+}{+}{+}{-}{+}{+}{+}{-}{+}{-}{+}{+}{+}{-}{+}{-}{+}{-}{+}{+}{-}{-}{+}{+}{-}{-}{-}{-}{-}{+}{-}{+}{+}{+}{+}{-}{-}{+}{+}{-}{-}{+}{+}{+}{+}{-}{-}{+}{+}{+}{-}{+}{-}{-}{-}{-}{+}{-}{-}{-}{-}{+}{-}{-}{+}\\
+\end{tabular}
+\end{table}
+
+\begin{table}[p]
+\caption{Blocks and frames of the bordered constructions.}
+\centering\tiny\ttfamily
+\begin{tabular}{ll}
+\multicolumn{2}{l}{\normalfont $n=668$: $G=\Z_{166}$, $b=4$ (Proposition~\ref{prop:WW}; first row of Table~A3)}\\
+a1 & 155B13CDEF8E5C05AB2DBD549D86420DCB803565B4\\
+a2 & F11284B6FCD2BB559C1F01DDAD692052576AB383E0\\
+a3 & F53A7B8376405BBC8F38E158B08F91100B7791E71C\\
+a4 & 1D67B459F8C0B34ECEE6BC530974C0E01668D9DCD4\\
+\multicolumn{2}{l}{\normalfont $n=716$: $G=\Z_{178}$, $b=4$ (Proposition~\ref{prop:WW}; last row of Table~A3)}\\
+a1 & 6370A5D5F65EAF7C823604CE47AD9504D157BE511B024\\
+a2 & 1C3826C46D2311AC3EADBA71E3EC1DC96988D61F56DD0\\
+a3 & 7F530ED2DD2826F0F1CCBAC05678969162137878E65D4\\
+a4 & FFF4473346A7786A13B7920005DC665CAABC3509DBC90\\
+\multicolumn{2}{l}{\normalfont $n=1676$: $G=\Z_{418}$, $b=4$ (Proposition~\ref{prop:WW})}\\
+a1 & DCB638A4822E727FE1AEEC8746D1B15549B0D397FB5309E78AC7A97B7CB64C0BB83C60E70405AD280962BAE16A8CDDC920F6D8E24\\
+a2 & 167A05CAC249039F69A74484C435A7F20BFB539C666FE3F6E3A31DC3710E8ED91C8E82A95ED53EE12548FECB0A3D65C1CC2C5F064\\
+a3 & 561E0AAC220CD2BFE32E4684465BB3FF49B3FBBD57630147A2676951FC1CEE0B323ECAE9062DAF81294A1ACBCA0CFF498A74D8684\\
+a4 & 97A33AA8C102277FD1AA5DD74613839009B2D37CEA5385F4A693A94379073C0B78AEA5A50705E63C094EB9CDBE9CEFCDD1AED8224\\
+\multicolumn{2}{l}{\normalfont $n=1772$: $G=\Z_{442}$, $b=4$ (Proposition~\ref{prop:WW})}\\
+a1 & F719D88DBC2A31A127C276B6FF52AF8C3615C2E47D89E913D8446FE34A9CF717B2BE3A0C5236AAA094349769066A54B3D926CF1A28C82E4\\
+a2 & 4335D0D81D7C736764C5D216BD0CC3E50287C8FFD9C8FB916C043F477A866E5EDEFAEB0619B20A4E00349E7B164196E1D40EFB9A32855E4\\
+a3 & 206336D0CC11EE0712C79F54302AD1712BC74C3BE9969AD821919C05A8EBEA2F4D9B84039DB1D7FB5391CAFBFE8FB383A6DBA0D656826D0\\
+a4 & 8E4647FB6A39F634A1958753EA81D161424999730ACDBCF409513A1CAFC0222B47AB76516D753F537AE1E33DB7954194A54B8607F3F6490\\
+\multicolumn{2}{p{0.95\textwidth}}{\normalfont $n=668$: $G=\Z_2\times\Z_2\times\Z_{41}$, $q=4$, $b=12$ (Theorem~\ref{thm:border})}\\
+a1 & 00A3059FD76E4C22946CFE14C6E704348D0B6563C\\
+a2 & 807F63A73BF8D937C5EC292C743EFCAAAF9B9AE22\\
+a3 & A6626A87798B65C3B11D6D57A99212F0BEE975A11\\
+a4 & 52474B747DBC5A4699AFA1D87EE88DD5B247BCA2B\\
+D & 5A53 5AAC 5569 5596 363A 36C5 3935 39CA 6C5C 6CA3 6366 6399\\
+E & 55C9 5AC6 533C 5C33 3566 3A69 3393 3C9C 6655 66AA 695A 69A5\\
+\multicolumn{2}{p{0.95\textwidth}}{\normalfont $n=1916$: $G=\Z_2\times\Z_2\times\Z_{119}$, $q=4$, $b=12$ (Theorem~\ref{thm:border}); $a_2$, $a_3$ as printed are the $M$-invariant blocks translated by $(1,1,0)$, $(0,1,0)$}\\
+a1 & 4AC6F042629D39ABBC82574D87EC1723E623B6D3B401DB49F32B2903C39EA7C86FF901526334A6C544D5773B147FD28EC4228076FF219B88F037873\\
+a2 & 8CF934D01EF85868FE6CD984A4A15F1DF12B85E862983CC76EBEDCEB000B831155C941D185329F566695EEB93BA86F516D781DB882CA453792D09DC\\
+a3 & E2741AA6E0ACE53287A6042FD92E06A879D72A4E876688B2E34DC0A420F2EA0584842EF9209A597F42263ABC6C704C0296676AF3D354731A5C28EB0\\
+a4 & F1C7BA6D8B13A7993008335608D3B5EB1B965A1B3F6248923224E3B51F029DE3EAB298161849418A9B7C287AF6982902CD5E51BBD1CA552DD6808FC\\
+D & 5A53 5AAC 5569 5596 363A 36C5 3935 39CA 6C5C 6CA3 6366 6399\\
+E & 55C9 5AC6 533C 5C33 3566 3A69 3393 3C9C 6655 66AA 695A 69A5\\
+\multicolumn{2}{p{0.95\textwidth}}{\normalfont $n=1388$: $G=\Z_6\times\Z_{57}$, $q=6$, $b=20$ (Theorem~\ref{thm:border})}\\
+a1 & CB75096EA12DD4497A47D0345C95EB2BD8B60E302EB8B69914B7824CFA00BA3958CDB9F7FA12266EE31230\\
+a2 & 3A6E275CE0E90C63E4F188085CFCEA00E073E357E5CB3681ADBC816C98CA543CA398DBAD72DF43C8A39488\\
+a3 & 1E41D54A533D911C538AA4B325D8794BBC448CD75049EA1B2D4267A828C18FA7E93940D0C408BA6E345DE4\\
+a4 & F11B3EB04AC0DA71A98D908375EC032F7E1E0C842C6AEE9B849E4608A4509F115961BD575E98D3401707C4\\
+D & 6B8D34 4C79A6 68E4D3 4F169A 5B21CD 3691D6 58DA5C 356C9C 674A47 2E6378 64B70D 2D98E9 3A5D0B 393666\\
+ & 1EC6A5 1DAB13 71C3AA 723AB1 56AC6A 555571\\
+E & 6AC64E 4E52F1 6938CB 4DA719 59CCB2 35CA69 587B2C 34769A 67499C 2E6D23 64BC74 2D93A6 7326A5 729B13\\
+ & 1F2A56 1E9C8D 3AA1F8 395555 54E1C7 57156A\\
+\multicolumn{2}{p{0.95\textwidth}}{\normalfont $n=1436$: $G=\Z_2\times\Z_2\times\Z_8\times\Z_{11}$, $q=8$, $b=28$ (Theorem~\ref{thm:border})}\\
+a1 & 7FFB8A8EAE2A3BB8A006E2801B8B716E2DC5475FF91D800B8B7151DA3B475FFD1D801B8A8E91DDC5475FF91D\\
+a2 & DC5B89712E25C44757111D23B4757111DA3A4757111D23A47571400DC4B888EBFF23AB8A8E91D5C4475712E2\\
+a3 & DC54768ED1DDC5B8A8EEE2A3B4768ED1DA3BB8A8EEE2A3BB8A8ED1DDC5B8A8EEE2DC5B8B716E2A3B477712E2\\
+a4 & FFF4757111D8014748EAE2DC5B888EEE2DC44748EAE2DC44748E91DDC5B888ED1D5C4B8A8E91D23AB8B712E2\\
+D & 2EAA2DB8 4ECC56E4 36967293 4BC32B87 59995C9A 71F063E8 35A51DC5 6C63744B 3A5C394E 782D6A35 65564D36 471D2759 1B721E71 172B532E\\
+ & 72878E6A 5C93B174 56E8C953 2BC5D139 63B8B427 2D9ACA4D 1DE4A61E 66719A9C 5A36C58D 3C5987A3 692E93D2 0F35E8E2 334BE4D4 554EB8A9\\
+E & AC1D95A9 8EC94B87 D21747D1 9AA3B11B 6C272B4D 72593963 74E1C535 554EE18B 33B4598D 69B82793 C36A172D 99D4A365 0F3AC971 A5C61D53\\
+ & C6F0ACC9 3A668EA3 B4AA72E1 6ACCD259 B85A6C1D 4E967427 D43C9A17 C96578B1 598B9CC5 2753B295 E193CA2B 178D2E39 1D71564B A32DE447\\
+\end{tabular}
+\end{table}
+
+
+\begin{table}[ht]
+\caption{Feasible supports $(W_1,\dots,W_4)$ in $\Z_w$ carrying solutions of the decoupled conditions \eqref{eq:decoupled} (\S\ref{sec:decoupling}). Each $W_f$ is described by its size $|W_f|$ and its type: (arc) $[0,|W_f|)$; (h$x$) $[0,|W_f|+1)\setminus\{x\}$; (e$y$) $[0,|W_f|-1)\cup\{y\}$; (h$x$ e$y$) $[0,|W_f|)\setminus\{x\}\cup\{y\}$, up to a translation and reflection of each $W_f$ separately. The column $\sigma$ gives $(\sum_yT_f(y))_f$; in all cases $(\sum_yS_f(y))_f=(1,0,0,0)$. The last column gives the numbers of solutions on the $T$ side and on the $S$ side that were used to assemble the matrices in the data (each half-search was stopped after about two solutions; for the third row a second solution on each side was found and not used). $\dagger$: the systems of the matrices of orders $668$ and $716$ in Table~A2; the entries of Table~\ref{tab:thirteen} for these orders estimate the cost of their two half-searches.}
+\centering\footnotesize
+\begin{tabular}{rllll}
+\toprule
+$w$ & $(|W_1|,\dots,|W_4|)$ & types & $\sigma$ & solutions $T$, $S$\\\midrule
+$83^\dagger$ & $(44,39,41,43)$ & e61; h19 e41; h2; e60 & $(10,3,3,7)$ & 2, 3\\
+83 & $(42,41,41,43)$ & h10 e62; h2; h2; e52 & $(6,3,1,11)$ & 1, 1\\
+83 & $(42,41,41,43)$ & h1 e62; h1; h19; e61 & $(6,3,1,11)$ & 1, 1\\
+83 & $(40,41,43,43)$ & e41; h20 e51; h2; e52 & $(2,1,9,9)$ & 1, 1\\
+83 & $(42,41,41,43)$ & arc; arc; arc; e62 & $(6,3,1,11)$ & 1, 1\\
+$89^\dagger$ & $(46,43,45,45)$ & h22 e68; h20; h2; e46 & $(12,1,5,3)$ & 1, 1\\\bottomrule
+\end{tabular}
+\end{table}
+
+\clearpage
+\section*{Appendix B. Glossary}
+\emph{Cell} (\S\ref{sec:which}): the group $G$, the multiplier group $M$ and, for bordered arrays, the subgroup $N$. \emph{Core} (\S1.2): the four blocks of a bordered array\add{; a \emph{width-$b$ core} or \emph{width-$b$ matrix} is one whose border has width $b$}. \emph{Coset table} (\S\ref{sec:wide}): the coset sums $(\beta_f)$ modulo constants; \emph{admissible} (Appendix~C) if it meets the parity and spectral conditions. \emph{Word} (\S\ref{sec:wide}): a vector in $(\{\pm1\}^Q)^4$ with four balanced segments. \emph{Frame} (\S\ref{sec:wide}): a pair $(D_Q,E_Q)$ satisfying the hypotheses of Theorem~\ref{thm:border}. \add{\emph{Legendre quadruple} (\S\ref{sec:width4}, after \cite{EKLO}): four $\pm1$ sequences satisfying \eqref{eq:WW}. \emph{M-structure} (\S\ref{sec:decoupling}): an orthogonal matrix of order $4t$ divided into sixteen $t\times t$ blocks, in the terminology of Seberry and Yamada \cite{SY90}. \emph{Miyamoto's decomposition} (\S\ref{sec:decoupling}): $a(x,y)=S(y)+(-1)^xT(y)$ for a block $a$ on $\Z_2\times G'$, where $S$ and $T$ are the half-sum and the half-difference of the two halves $a(0,\cdot)$ and $a(1,\cdot)$ of the block.} \emph{Moves} (\S\ref{sec:frames}): negating, translating or inverting single blocks, and permuting blocks. \emph{Support system} (\S\ref{sec:decoupling}): the supports $(W_1,\dots,W_4)$ of the $T_f$; \emph{feasible} if $\nu(s)$ is even and at least $4$ for every $s\ne0$. \emph{$\theta$-part} (\S\ref{sec:decoupling}): $a^{(\theta)}=\frac12\sum_x\theta(x)a(x,\cdot)$. \emph{Fibre, mixed, pattern} (\S\ref{sec:668b}): the vector $a_f(\cdot,y)\in\{\pm1\}^Q$; a fibre with sum $\pm2$; a character or the label mixed for each fibre. \emph{Compressed solution} (\S\ref{sec:compression}): a quadruple of compressions satisfying \eqref{eq:compress}; two of them, on two quotients, are \emph{compatible} (\S\ref{sec:lifting}) if they are realised together by $M$-invariant blocks. \emph{Decompression} (\S\ref{sec:lifting}): an $M$-invariant $\pm1$ block with prescribed coset sums.
+
+\section*{Appendix C. The frame enumerations}
+An \emph{admissible} coset table is a quadruple of integer functions $\beta_f$ on $Q$, taken modulo constants, whose values all have the parity of $k=|N|$ (modulo constants, this says that the values of each $\beta_f$ have a common parity) and which satisfies $\pf|\hat\beta_f(\theta)|^2=4(q-1)$ for every $\theta\ne1$.
+\begin{itemize}[leftmargin=1.5em]
+\item \emph{Moves} (\S\ref{sec:frames}) change the core, and hence the matrix. To border every core it therefore suffices to frame one coset table in each class under the moves and to adjust the core within its class.
+\item \emph{Isomorphisms.} Call the frame problems of $\beta$ and $\beta'$ isomorphic if $K_{\beta'}=UK_\beta V$ for signed permutation matrices $U,V$ of the word coordinates that map words to words. Then $(D_Q,E_Q)\mapsto(UD_Q,E_QV)$ is a bijection between their frames. A common automorphism $\phi$ of $Q$ applied to all four segments gives such an isomorphism from $\beta$ to $\beta\circ\phi$, with $U=V^{-1}=I_4\otimes P_\phi$, where $P_\phi$ is the permutation matrix of the automorphism, and a common translation by an element of order $2$ gives one with $U=I$ and $V$ the corresponding permutation.
+\item \emph{Counting.} Frames are counted up to reordering and negating the columns of $D_Q$ and, independently, the rows of $E_Q$ (which changes only $C$), not up to the moves.
+\end{itemize}
+An isomorphism from $\beta$ to itself is a symmetry that can be imposed on a frame to shrink the search. We call a frame \emph{invariant} under such a symmetry if the symmetry maps each column of $D_Q$ to a column or to minus a column, and likewise each row of $E_Q$; that is, invariant up to sign.
+
+All frame searches below are depth-first searches over words, or over orbits of words under an imposed symmetry. They choose columns $d$ of $D_Q$ and rows $e$ of $E_Q$ alternately, keeping a new word if it is orthogonal to those already on its side and has $|eK_\beta^{\T}d|=4q$ against those on the other.
+
+\emph{$q=4$, width $12$.} For $Q=\Z_2^2$ the six balanced vectors are the non-trivial characters and their negatives, and parity forces $(|\hat\beta_f(\theta)|)_f$ to be the same arrangement of $(2,2,2,0)$ for all three non-trivial characters. Indeed, write $\beta_f=\mathrm{const}+2u_f$ with $u_f$ integer-valued. For $\theta\ne1$, $\hat\beta_f(\theta)=2\hat u_f(\theta)$, and $\hat u_f(\theta)\equiv\sum_cu_f(c)\pmod2$ whatever $\theta$ is; so each $\hat\beta_f(\theta)$ is even, $12=4+4+4+0$ is the only way to write $12$ as a sum of four even squares, and the block with the $0$ is the same for all three $\theta$. The four positions of the $0$ and the signs of the nine values $\pm2$ give $4\cdot2^9=2048$ admissible coset tables. Of the $115\,776$ sets of $12$ pairwise orthogonal words up to sign, exactly $9408$ occur as the columns of a frame for a given admissible coset table, each with exactly one set of rows. These counts and the classes of Table~C1 are results of our computer enumeration, on which independently written programs agree; Proposition~\ref{prop:frames} rests on them, and Theorem~\ref{thm:main} does not.
+
+\renewcommand{\thetable}{C\arabic{table}}\renewcommand{\theHtable}{C\arabic{table}}
+\setcounter{table}{0}
+\begin{table}[ht]
+\caption{Admissible coset tables and frames for the quotients $Q$ of order $4$, $6$, $8$. Columns: ordered admissible tables; classes under the moves; classes under the moves and common automorphisms of $Q$; frames found; adjustment of the core; orders using them.}
+\centering\footnotesize
+\begin{tabular}{lrrrp{0.3\textwidth}p{0.17\textwidth}l}
+\toprule
+$Q$ & tables & moves & with aut. & frames found & adjustment & used for\\\midrule
+$\Z_2^2$ & 2048 & 1 & --- & 9408 for each table & none & $668'$, 1916\\
+$\Z_4$ & 2048 & --- & --- & 9408 for each table & none & ---\\
+$\Z_6$ & 155\,520 & 9 & --- & one for a representative of each of the 6624 classes under common translation, inversion and negation & a common translation & 1388\\
+$\Z_2^3$ & 2\,097\,152 & 8 & 2 & one for a representative of each class of the preceding column & within its class under the moves & 1436\\
+$\Z_2\times\Z_4$ & 6\,815\,744 & 9 & 6 & the same & the same & ---\\
+$\Z_8$ & 13\,631\,488 & 9 & 8 & the same & the same & ---\\\bottomrule
+\end{tabular}
+\end{table}
+
+\emph{$q=6$, width $20$.} For $Q=\Z_6$ only $2$ of the $20$ balanced vectors are $\pm$characters. Since $\beta_f-k$ is even and constants do not matter, the coset tables to be framed are the same for every $k$. For a representative of each of the $6624$ classes under translation, inversion and negation applied to all four blocks at once there is a frame invariant under an involution of its frame problem, usually the half-turn $c\mapsto c+3$ on all four segments \cite{r52}. Common inversion, negation and translation by $3$ are isomorphisms of the frame problem, so every core whose coset table lies in such a class can be bordered after at most a common translation of its four blocks.
+
+\emph{$q=8$, width $28$.} For each of the three abelian groups of order $8$, $Q=\Z_2^3$, $\Z_2\times\Z_4$, $\Z_8$, a frame exists for a representative of each class under the moves and common automorphisms, $16$ classes in all, each exhibited in \cite{r52} with a core on $Q\times\Z_3$ and the resulting Hadamard matrix of order $124$. Call a coset table \emph{constant} if each $\beta_f$ is constant outside one common coset. The constant coset tables lie in a single class under the moves, for each $Q$. A Singer cycle of $\Z_2^3$ is an automorphism of order $7$ that permutes the seven non-zero elements cyclically. For the constant coset table over $\Z_2^3$ a depth-first search over orbits of a Singer cycle finds a frame within a few hundred nodes, and this is the frame of the matrix of order $1436$.
+
+\begin{addblock}
+
+\section*{Appendix D. Estimated cost of the counted operations}
+\renewcommand{\thetable}{D\arabic{table}}\renewcommand{\theHtable}{D\arabic{table}}\setcounter{table}{0}
+This appendix estimates what the operations counted in Table~\ref{tab:thirteen} cost in processor time and in money. It does not report what was spent. It was written without the search programs or their logs (\S\ref{sec:contributions}), and the hardware and the time actually used for the searches are not recorded in this paper.
+
+\emph{The counts.} The column $\log_2$~ops of Table~\ref{tab:thirteen} is the number of pair sums formed up to the first matrix (\S\ref{sec:matching}). Four entries are counts (orders $892$, $1132$, $1676$, $1964$); the others, marked $\approx$, are estimates from list sizes. The two largest, for orders $668$ and $716$, can be recomputed from \S\ref{sec:668} and Table~A3. For the system of order $668$, the lists of step~(1) have $2^{35.9}$ to $2^{40.9}$ members and the two sides of a half hold $2^{77.3}$ pairs together on the $T$ half and $2^{77.5}$ on the $S$ half. A count of the kind in step~(2) is the product of the four list sizes and, for each shift $s$, the probability that a sum of $\nu(s)$ random signs (of $\nu(s)-2$ for the $S$ half) takes the required value. One shift should be omitted, because the equations at the other shifts and the prescribed sums imply the equation there. This gives $2^{16}$--$2^{18}$ solutions per half, according to the shift omitted, in agreement with the $2^{17}$ of step~(2). A matching that visits its parts in random order therefore forms about $2^{60}$ pair sums for each solution of a half. For order $716$ the same computation gives $2^{83.5}$ pairs, $2^{15}$--$2^{18}$ solutions and about $2^{66}$ pair sums for each solution of a half. For the two halves together this is about $2^{61}$ and $2^{67}$, where Table~\ref{tab:thirteen} has $\approx59$ and $\approx66$ for a matching that visits the likeliest parts first. The two entries are thus uncertain by a factor of several.
+
+\emph{The rates.} To turn counts into time we timed the two inner loops of a matching. The timing program, \texttt{pairsum\_bench.c}, was written for this appendix and is appended to the \TeX\ source of this paper; it is not one of the search programs (\S\ref{sec:data}). Its data are autocorrelation vectors of random members of the first two lists of the $T$ half at order $668$, each stored as $41$ bytes padded to $64$. On one core of a $2.1$~GHz Intel Xeon processor with AVX-512, in a virtual machine, we measured the following.
+\begin{enumerate}[label=(\alph*)]
+\item Forming a pair sum and testing each of its coordinates against a threshold, as in step~(4) of \S\ref{sec:668}, takes $0.8$--$1.2$~ns: one $512$-bit addition and one comparison per pair. The time does not depend on the fraction of pairs that pass.
+\item Forming a pair sum, hashing it, and inserting it in or looking it up in a table that fits in the second-level cache takes $7$--$13$~ns when the table is made of $64$-byte buckets and $22$--$29$~ns with plain open addressing, for vectors of $48$ coordinates of $8$ or $16$ bits. With a table of $1$~GiB it takes $65$--$105$~ns, so the parts of \S\ref{sec:matching} should be small enough for the table to stay in the cache.
+\end{enumerate}
+With both cores of the machine busy the rates per core were the same. Table~\ref{tab:cost} accordingly allows $1$--$4$~ns per pair sum for orders $668$ and $716$, where every pair sum is filtered and only those that pass are hashed, and $7$--$30$~ns for the other orders, where every pair sum is hashed. The figure of $4$~ns corresponds to a tenth of the pair sums passing the filter. The fraction that passed in the searches is not recorded; for the order-$668$ system, a threshold that keeps two thirds of the solutions passes $6$ to $9$ per cent of the pair sums.
+
+\emph{The price.} We take the list price of a rented server of the present generation with AVX-512: $192$ cores for US\$$9.85$ per hour on demand, that is US\$$0.051$ per core-hour. The spot price of the same machine in the same week was about a quarter of this.\footnote{\add{Amazon EC2 instance type c7a.48xlarge (AMD EPYC 9R14, one thread per core), US East (N.~Virginia), Linux, as listed on 14 November 2026 at \url{https://cloudprice.net/aws/ec2/instances/c7a.48xlarge}; spot price about US\$$2.4$--$2.5$ per hour, averaged over the preceding seven days, at \url{https://go.runs-on.com/instances/ec2/c7a}. The rates above were not measured on this processor; we assume the same rates per core.}}
+
+\begin{table}[ht]\ifredline\color{addcol}\addlinks\fi
+\caption{Estimated cost of the pair sums counted in Table~\ref{tab:thirteen}, in decreasing order. The column \emph{ns} is the time allowed per pair sum on one core, and the last column is the cost at US\$$0.051$ per core-hour.}\label{tab:cost}
+\centering
+\begin{tabular}{lrrrll}
+\toprule
+order & $\log_2$ ops & pair sums & ns & core-hours & US\$ on demand\\
+\midrule
+716 & $\approx$66 & $7.4\cdot10^{19}$ & $1$--$4$ & $2.0\cdot10^{7}$--$8.2\cdot10^{7}$ & $1.1$--$4.2$ million\\
+668 & $\approx$59 & $5.8\cdot10^{17}$ & $1$--$4$ & $1.6\cdot10^{5}$--$6.4\cdot10^{5}$ & $8\,200$--$33\,000$\\
+1132 & 56 & $7.2\cdot10^{16}$ & $7$--$30$ & $1.4\cdot10^{5}$--$6.0\cdot10^{5}$ & $7\,200$--$31\,000$\\
+1964 & 55 & $3.6\cdot10^{16}$ & $7$--$30$ & $7.0\cdot10^{4}$--$3.0\cdot10^{5}$ & $3\,600$--$15\,000$\\
+892 & 49 & $5.6\cdot10^{14}$ & $7$--$30$ & $1\,100$--$4\,700$ & $56$--$240$\\
+$668'$ & $\approx$44 & $1.8\cdot10^{13}$ & $7$--$30$ & $34$--$150$ & $2$--$8$\\
+1676 & 42 & $4.4\cdot10^{12}$ & $7$--$30$ & $9$--$37$ & $0.4$--$2$\\
+1388 & $\approx$41 & $2.2\cdot10^{12}$ & $7$--$30$ & $4$--$18$ & under $1$\\
+1436 & $\approx$40 & $1.1\cdot10^{12}$ & $7$--$30$ & $2$--$9$ & under $1$\\
+1948 & $\approx$38 & $2.7\cdot10^{11}$ & $7$--$30$ & $0.5$--$2$ & under $1$\\
+1772 & $\approx$36 & $6.9\cdot10^{10}$ & $7$--$30$ & under $1$ & under $1$\\
+1916 & $\approx$35 & $3.4\cdot10^{10}$ & $7$--$30$ & under $1$ & under $1$\\
+1244 & $\approx$34 & $1.7\cdot10^{10}$ & $7$--$30$ & under $1$ & under $1$\\
+\midrule
+all & & & & $2.1\cdot10^{7}$--$8.4\cdot10^{7}$ & $1.1$--$4.3$ million\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\emph{What the table shows.} First, the search for order $716$ is in a class of its own: $2\cdot10^{7}$ to $8\cdot10^{7}$ core-hours, which is $12$ to $49$ years on one $192$-core machine or $4$ to $18$ days on a thousand of them, and about US\$$1$--$4$ million on demand. At the counts of Table~\ref{tab:thirteen} it is more than nine tenths of the total, and it remains the greater part if its count is too high by the factor of several allowed above. Second, three searches cost between $7\cdot10^{4}$ and $6\cdot10^{5}$ core-hours each, that is US\$$3\,600$ to US\$$33\,000$: order $668$ with the border of width $4$, and orders $1132$ and $1964$ by the circulant method. Third, the other nine searches together cost $1\,100$ to $4\,900$ core-hours, under US\$$300$, nearly all of it for order $892$, whose matching was run to completion. Each of the four searches with wide borders cost between a fraction of a core-hour and $150$ core-hours.
+
+The search of \S\ref{sec:668} does not scale. From $w=83$ to $w=89$ its count rises by a factor of $2^{7}$, so it roughly doubles with each unit of $w$.
+
+\emph{What the table leaves out.} The figures are for the counted operations alone, at rates measured on a reference kernel. They exclude the generation of the lists, which for orders $668$ and $716$ have up to $2^{43}$ members and cannot be held in memory; the four further support systems at $w=83$ of Table~A3 on which both halves were solved; the support systems and candidate sets that were searched without success, whose number is not recorded; and the preliminary screening mentioned in \S\ref{sec:contributions}. Nor are they lower bounds. A faster kernel or a better-organised matching would reduce them, and we have not timed the loops on graphics processors, to which loop~(a) is well suited.
+\end{addblock}
+
+\end{document}
+
+%%%% begin pairsum_bench.c
+/*
+ * pairsum_bench.c -- reference timing of the "pair sum" operation counted in
+ * Table 1 of "Hadamard matrices of orders 668, ..., 1964".
+ *
+ * It is NOT the search code behind the paper (that code is not public).  It
+ * implements the two inner loops that the paper describes, on real data for
+ * the T half of the order-668 search (support system of Table A3, first row):
+ *
+ *   filter : form p1+p2 for every pair in a block of list 1 x a block of
+ *            list 2 and discard the pair if any coordinate is larger in
+ *            absolute value than a threshold (step (4) of section 5.2);
+ *   hash   : form p1+p2, hash the vector and insert it in / probe an
+ *            open-addressing table (section 4.1), with the table either
+ *            inside the L2 cache or far larger than any cache.
+ *
+ * p_f is the vector (PAF_{T_f}(s))_{s=1..41} of a sign vector T_f on its
+ * support W_f in Z_83 with prescribed sum, stored as 41 int8 padded to 64
+ * bytes.  A second width (48 int16 = 96 bytes) stands in for the circulant
+ * searches, whose coordinates do not fit in a byte.
+ *
+ * Build:  gcc -O3 -march=native -fopenmp pairsum_bench.c -o pairsum_bench -lm
+ *         (macOS: cc -O3 -mcpu=native pairsum_bench.c -o pairsum_bench ; one thread)
+ * Run:    ./pairsum_bench [seconds per measurement]     (uses OMP_NUM_THREADS threads)
+ *
+ * With AVX-512BW the filter uses one 512-bit add and one unsigned compare per
+ * pair; otherwise the compiler vectorises the portable loop (NEON, AVX2).
+ *
+ * Measured on one core of a 2.1 GHz Intel Xeon with AVX-512 (KVM guest, gcc 13.3),
+ * 14 November 2026, three runs:
+ *   filter kernel                         0.8 - 1.2 ns per pair sum, at any pass rate
+ *   hash kernel, bucketed table in L2     7 - 13 ns per pair sum
+ *   hash kernel, open addressing in L2   22 - 29 ns per pair sum
+ *   hash kernel, 1 GiB table             65 - 105 ns per pair sum (18 November 2026, six runs)
+ * The same machine without AVX-512 (-mavx2): filter kernel about 3 ns per pair sum.
+ */
+#define _GNU_SOURCE
+#include <stdio.h>
+#include <stdlib.h>
+#include <stdint.h>
+#include <string.h>
+#include <math.h>
+#include <time.h>
+#ifdef _OPENMP
+#include <omp.h>
+#endif
+#if defined(__AVX512BW__)
+#include <immintrin.h>
+#define HAVE_AVX512 1
+#else
+#define HAVE_AVX512 0
+#endif
+
+#define W 83
+#define H 41            /* shifts 1..41 */
+#define VB 64           /* bytes per int8 vector (41 used) */
+
+static double now(void) {
+    struct timespec t; clock_gettime(CLOCK_MONOTONIC, &t);
+    return t.tv_sec + 1e-9 * t.tv_nsec;
+}
+static uint64_t rng_s[4];
+static inline uint64_t rotl(uint64_t x, int k) { return (x << k) | (x >> (64 - k)); }
+static uint64_t rnd(void) {            /* xoshiro256** */
+    uint64_t r = rotl(rng_s[1] * 5, 7) * 9, t = rng_s[1] << 17;
+    rng_s[2] ^= rng_s[0]; rng_s[3] ^= rng_s[1]; rng_s[1] ^= rng_s[2]; rng_s[0] ^= rng_s[3];
+    rng_s[2] ^= t; rng_s[3] = rotl(rng_s[3], 45); return r;
+}
+
+/* supports of the order-668 system: sizes (44,39,41,43), types e61; h19 e41; h2; e60 */
+static int supp[4][W], supp_n[4];
+static const int sigma[4] = {10, 3, 3, 7};
+static void make_supports(void) {
+    int L[4] = {43, 39, 42, 42};
+    int hole[4] = {-1, 19, 2, -1}, extra[4] = {61, 41, -1, 60};
+    for (int f = 0; f < 4; f++) {
+        int n = 0;
+        for (int y = 0; y < L[f]; y++) if (y != hole[f]) supp[f][n++] = y;
+        if (extra[f] >= 0) supp[f][n++] = extra[f];
+        supp_n[f] = n;
+    }
+}
+/* a uniformly random sign vector on W_f with sum sigma_f, and its PAF at shifts 1..41 */
+static void random_p(int f, int8_t *out) {
+    int n = supp_n[f], plus = (n + sigma[f]) / 2, T[W];
+    int idx[W];
+    memset(T, 0, sizeof T);
+    for (int i = 0; i < n; i++) idx[i] = supp[f][i];
+    for (int i = 0; i < n; i++) {                      /* Fisher-Yates */
+        int j = i + (int)(rnd() % (uint64_t)(n - i)), t = idx[i]; idx[i] = idx[j]; idx[j] = t;
+        T[idx[i]] = (i < plus) ? 1 : -1;
+    }
+    memset(out, 0, VB);
+    for (int s = 1; s <= H; s++) {
+        int acc = 0;
+        for (int y = 0; y < W; y++) acc += T[y] * T[(y + s) % W];
+        out[s - 1] = (int8_t)acc;
+    }
+}
+
+/* 64-bit hash of nq 64-bit words (multiply-fold, in the style of wyhash) */
+static inline uint64_t mum(uint64_t a, uint64_t b) {
+    __uint128_t m = (__uint128_t)a * b; return (uint64_t)m ^ (uint64_t)(m >> 64);
+}
+static inline uint64_t hash_words(const uint64_t *q, int nq) {
+    static const uint64_t K[12] = {
+        0xA0761D6478BD642Full, 0xE7037ED1A0B428DBull, 0x8EBC6AF09C88C6E3ull, 0x589965CC75374CC3ull,
+        0x1D8E4E27C47D124Full, 0xEB44ACCAB455D165ull, 0x9E3779B97F4A7C15ull, 0xC2B2AE3D27D4EB4Full,
+        0x165667B19E3779F9ull, 0x27D4EB2F165667C5ull, 0xD6E8FEB86659FD93ull, 0xFF51AFD7ED558CCDull};
+    uint64_t h = 0;
+    for (int i = 0; i + 1 < nq; i += 2)                 /* independent multiplies: no serial chain */
+        h ^= mum(q[i] ^ K[i], q[i + 1] ^ K[i + 1]);
+    h ^= h >> 29;
+    return h | 1;                                       /* never 0 (0 marks an empty slot) */
+}
+
+/* ---------- filter kernel: count pairs passing |p1+p2| <= thr in every coordinate ---------- */
+static uint64_t filter_block(const int8_t *A, int na, const int8_t *B, int nb, const uint8_t *thr,
+                             uint32_t *keep) {
+    uint64_t cnt = 0;
+#if HAVE_AVX512
+    __m512i t = _mm512_loadu_si512(thr), t2 = _mm512_add_epi8(t, t);
+    for (int i = 0; i < na; i++) {
+        __m512i a = _mm512_add_epi8(_mm512_loadu_si512(A + (size_t)i * VB), t);   /* a + thr */
+        for (int j = 0; j < nb; j++) {
+            __m512i s = _mm512_add_epi8(a, _mm512_loadu_si512(B + (size_t)j * VB));
+            /* pass iff 0 <= p1+p2+thr <= 2 thr in every coordinate; survivors are appended
+               without a branch (the slot is always written, the count advances on a pass) */
+            keep[cnt] = ((uint32_t)i << 16) | (uint32_t)j;
+            cnt += (_mm512_cmpgt_epu8_mask(s, t2) == 0);
+        }
+    }
+#else
+    uint8_t thr2[VB];
+    for (int k = 0; k < VB; k++) thr2[k] = (uint8_t)(2 * thr[k]);
+    for (int i = 0; i < na; i++) {
+        const int8_t *a = A + (size_t)i * VB;
+        for (int j = 0; j < nb; j++) {
+            const int8_t *b = B + (size_t)j * VB;
+            uint8_t bad = 0;                              /* byte accumulator: vectorises (NEON, AVX2) */
+            for (int k = 0; k < VB; k++) {
+                uint8_t s = (uint8_t)((uint8_t)a[k] + (uint8_t)b[k] + thr[k]);
+                bad |= (uint8_t)(s > thr2[k]);
+            }
+            keep[cnt] = ((uint32_t)i << 16) | (uint32_t)j; cnt += !bad;
+        }
+    }
+#endif
+    return cnt;
+}
+
+/* ---------- hash kernels ---------- */
+/* int8 vectors, 48 bytes hashed (41 used) */
+static inline uint64_t sum_hash8(const int8_t *a, const int8_t *b) {
+    uint64_t q[6];
+#if HAVE_AVX512
+    __m512i s = _mm512_add_epi8(_mm512_loadu_si512(a), _mm512_loadu_si512(b));
+    uint64_t buf[8]; _mm512_storeu_si512(buf, s); memcpy(q, buf, 48);
+#else
+    int8_t s[48]; for (int k = 0; k < 48; k++) s[k] = (int8_t)(a[k] + b[k]); memcpy(q, s, 48);
+#endif
+    return hash_words(q, 6);
+}
+/* int16 vectors, 48 coordinates = 96 bytes */
+static inline uint64_t sum_hash16(const int16_t *a, const int16_t *b) {
+    uint64_t q[12];
+#if HAVE_AVX512
+    __m512i s0 = _mm512_add_epi16(_mm512_loadu_si512(a), _mm512_loadu_si512(b));
+    __m256i s1 = _mm256_add_epi16(_mm256_loadu_si256((const __m256i *)(a + 32)),
+                                  _mm256_loadu_si256((const __m256i *)(b + 32)));
+    uint64_t buf[12]; _mm512_storeu_si512(buf, s0); _mm256_storeu_si256((__m256i *)(buf + 8), s1);
+    memcpy(q, buf, 96);
+#else
+    int16_t s[48]; for (int k = 0; k < 48; k++) s[k] = (int16_t)(a[k] + b[k]); memcpy(q, s, 96);
+#endif
+    return hash_words(q, 12);
+}
+static inline void tab_insert(uint64_t *tab, uint64_t mask, uint64_t h) {
+    uint64_t i = (h >> 7) & mask;
+    while (tab[i] != 0 && tab[i] != h) i = (i + 1) & mask;
+    tab[i] = h;
+}
+static inline int tab_probe(const uint64_t *tab, uint64_t mask, uint64_t h) {
+    uint64_t i = (h >> 7) & mask;
+    while (tab[i] != 0) { if (tab[i] == h) return 1; i = (i + 1) & mask; }
+    return 0;
+}
+
+/* bucketed table: one 64-byte line of 8 keys per bucket plus a fill count; an insert appends
+   to its bucket and a probe compares the key with the whole line, both without branches */
+static inline void bkt_insert(uint64_t *tab, uint8_t *fill, uint64_t bmask, uint64_t h) {
+    uint64_t b = (h >> 7) & bmask; unsigned c = fill[b];
+    tab[b * 8 + (c & 7)] = h; fill[b] = (uint8_t)(c + (c < 8));   /* a ninth key overwrites (rare) */
+}
+static inline int bkt_probe(const uint64_t *tab, uint64_t bmask, uint64_t h) {
+    uint64_t b = (h >> 7) & bmask;
+#if HAVE_AVX512
+    return _mm512_cmpeq_epi64_mask(_mm512_load_si512(tab + b * 8), _mm512_set1_epi64((long long)h)) != 0;
+#else
+    int hit = 0; for (int k = 0; k < 8; k++) hit |= (tab[b * 8 + k] == h); return hit;
+#endif
+}
+
+int main(int argc, char **argv) {
+    double secs = (argc > 1) ? atof(argv[1]) : 2.0;       /* seconds per measurement */
+    int nthreads = 1;
+#ifdef _OPENMP
+    nthreads = omp_get_max_threads();
+#endif
+    make_supports();
+    rng_s[0] = 0x243F6A8885A308D3ull; rng_s[1] = 0x13198A2E03707344ull;
+    rng_s[2] = 0xA4093822299F31D0ull; rng_s[3] = 0x082EFA98EC4E6C89ull;
+
+    /* blocks of list 1 and list 2 that fit in the L1 cache together: 256 + 256 vectors = 32 KiB */
+    enum { NA = 256, NB = 256, NBLK = 64 };
+    int8_t *L1 = aligned_alloc(64, (size_t)NA * NBLK * VB), *L2 = aligned_alloc(64, (size_t)NB * NBLK * VB);
+    for (int i = 0; i < NA * NBLK; i++) random_p(0, L1 + (size_t)i * VB);
+    for (int i = 0; i < NB * NBLK; i++) random_p(1, L2 + (size_t)i * VB);
+    /* int16 copies padded to 48 coordinates */
+    int16_t *M1 = aligned_alloc(64, (size_t)NA * NBLK * 96), *M2 = aligned_alloc(64, (size_t)NB * NBLK * 96);
+    for (int i = 0; i < NA * NBLK; i++) for (int k = 0; k < 48; k++) {
+        M1[(size_t)i * 48 + k] = (int16_t)(L1[(size_t)i * VB + (k % H)] * 3);
+        M2[(size_t)i * 48 + k] = (int16_t)(L2[(size_t)i * VB + (k % H)] * 3);
+    }
+
+    printf("pairsum_bench: %s kernel, %d thread(s), %.1f s per measurement\n",
+           HAVE_AVX512 ? "AVX-512BW" : "portable (compiler-vectorised)", nthreads, secs);
+
+    /* overlap counts nu_1(s)+nu_2(s): variance of a coordinate of p1+p2 */
+    double sd[H];
+    for (int s = 1; s <= H; s++) {
+        int nu = 0;
+        for (int f = 0; f < 2; f++) {
+            int in[W] = {0};
+            for (int i = 0; i < supp_n[f]; i++) in[supp[f][i]] = 1;
+            for (int y = 0; y < W; y++) nu += in[y] && in[(y + s) % W];
+        }
+        sd[s - 1] = sqrt((double)nu);
+    }
+
+    /* ---- filter kernel at several thresholds (c standard deviations per coordinate) ---- */
+    printf("\nfilter kernel (step (4) of section 5.2): pairs/s per thread, pass rate\n");
+    double cs[] = {0.0, 1.2, 1.5, 1.8, 2.2, 100.0};
+    for (unsigned ci = 0; ci < sizeof cs / sizeof cs[0]; ci++) {
+        uint8_t thr[VB];
+        for (int k = 0; k < VB; k++) thr[k] = 63;                         /* padding and partition shifts: no test */
+        for (int k = 0; k < 35; k++) {                                     /* shifts 1..35 are filtered */
+            double t = cs[ci] * sd[k]; thr[k] = (uint8_t)(t > 63 ? 63 : t);
+        }
+        uint64_t pairs = 0, pass = 0; double t0 = now(), el = 0;
+#pragma omp parallel reduction(+ : pairs, pass)
+        {
+            uint32_t *keep = malloc(sizeof(uint32_t) * (NA * NB + 1));
+            int tid = 0;
+#ifdef _OPENMP
+            tid = omp_get_thread_num();
+#endif
+            for (int rep = 0; now() - t0 < secs; rep++) {
+                int ba = (rep * 7 + tid * 13) % NBLK, bb = (rep * 11 + tid * 5) % NBLK;
+                pass += filter_block(L1 + (size_t)ba * NA * VB, NA, L2 + (size_t)bb * NB * VB, NB, thr, keep);
+                pairs += (uint64_t)NA * NB;
+            }
+            free(keep);
+        }
+        el = now() - t0;
+        printf("  threshold %5.1f sd: %8.3e pairs/s per thread = %5.2f ns/pair, pass rate %.2e\n",
+               cs[ci], pairs / el / nthreads, 1e9 * el * nthreads / pairs, (double)pass / pairs);
+    }
+
+    /* ---- hash kernels: every pair sum is hashed and inserted, then as many are probed ---- */
+    printf("\nhash kernel (section 4.1): every pair sum hashed and inserted or probed\n");
+    struct { const char *name; int log2slots; int wide; int bucketed; } cfg[] = {
+        {"open addressing, int8 x48,  table 1 MiB (in L2)", 17, 0, 0},
+        {"open addressing, int16 x48, table 1 MiB (in L2)", 17, 1, 0},
+        {"open addressing, int8 x48,  table 1 GiB        ", 27, 0, 0},
+        {"bucketed,        int8 x48,  table 1 MiB (in L2)", 17, 0, 1},
+        {"bucketed,        int16 x48, table 1 MiB (in L2)", 17, 1, 1},
+        {"bucketed,        int8 x48,  table 1 GiB        ", 27, 0, 1},
+        {"bucketed,        int16 x48, table 1 GiB        ", 27, 1, 1},
+    };
+    for (unsigned c = 0; c < sizeof cfg / sizeof cfg[0]; c++) {
+        uint64_t slots = 1ull << cfg[c].log2slots, mask = slots - 1;
+        uint64_t nb = slots / 8, bmask = nb - 1;                           /* buckets of 8 keys */
+        uint64_t per_part = cfg[c].bucketed ? slots / 4 : slots / 2;       /* 2 keys per bucket, or load 1/2 */
+        uint64_t ops = 0, hits = 0; double t0 = now(), el;
+#pragma omp parallel reduction(+ : ops, hits)
+        {
+            uint64_t *tab = aligned_alloc(64, slots * 8);
+            uint8_t *fill = malloc(nb);
+            int tid = 0;
+#ifdef _OPENMP
+            tid = omp_get_thread_num();
+#endif
+            for (int part = 0; now() - t0 < secs || part == 0; part++) {
+                memset(tab, 0, slots * 8); memset(fill, 0, nb);
+                /* insertion side: per_part pair sums from blocks of L1 x L2 */
+                uint64_t done = 0;
+                for (int rep = 0; done < per_part; rep++) {
+                    int ba = (part * 3 + rep + tid) % NBLK, bb = (part * 5 + rep * 7 + (rep / NBLK) * 5 + tid * 3) % NBLK;
+                    for (int i = 0; i < NA && done < per_part; i++)
+                        for (int j = 0; j < NB && done < per_part; j++, done++) {
+                            uint64_t h = cfg[c].wide
+                                ? sum_hash16(M1 + ((size_t)ba * NA + i) * 48, M2 + ((size_t)bb * NB + j) * 48)
+                                : sum_hash8(L1 + ((size_t)ba * NA + i) * VB, L2 + ((size_t)bb * NB + j) * VB);
+                            if (cfg[c].bucketed) bkt_insert(tab, fill, bmask, h); else tab_insert(tab, mask, h);
+                        }
+                }
+                /* probe side: as many pair sums again (different blocks, so almost all miss) */
+                done = 0;
+                for (int rep = 0; done < per_part; rep++) {
+                    int ba = (part * 3 + rep + tid + 31) % NBLK, bb = (part * 5 + rep * 7 + (rep / NBLK) * 5 + tid * 3 + 17) % NBLK;
+                    for (int i = 0; i < NA && done < per_part; i++)
+                        for (int j = 0; j < NB && done < per_part; j++, done++) {
+                            uint64_t h = cfg[c].wide
+                                ? sum_hash16(M2 + ((size_t)ba * NA + i) * 48, M1 + ((size_t)bb * NB + j) * 48)
+                                : sum_hash8(L2 + ((size_t)ba * NA + i) * VB, L1 + ((size_t)bb * NB + j) * VB);
+                            h ^= 0x5555555555555554ull;
+                            hits += cfg[c].bucketed ? bkt_probe(tab, bmask, h) : tab_probe(tab, mask, h);
+                        }
+                }
+                ops += 2 * per_part;
+            }
+            free(tab); free(fill);
+        }
+        el = now() - t0;
+        printf("  %s: %8.3e pair sums/s per thread = %6.2f ns each (false hits %llu)\n",
+               cfg[c].name, ops / el / nthreads, 1e9 * el * nthreads / ops, (unsigned long long)hits);
+    }
+    return 0;
+}
+%%%% end pairsum_bench.c

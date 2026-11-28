@@ -54,12 +54,21 @@ Use `docs/RESULTS_SCOPE.md` for the precise scope of a completed result.
 
 # Formalization status
 
-- The thirty-four announced orders and nine output families (eight Spence-source
+- The original thirty-four announced orders and nine output families (eight Spence-source
   families and the cubic family) have complete Lean existence proofs from
   literal finite witnesses. See
   `docs/FORMALIZATION.md` and the portable verification package for their
-  precise scope. Keep executable exact verification and proof-assistant
-  verification separately identified for subsequent results.
+  precise scope. The current paired-design extension adds twelve author-knowledge
+  new orders and three recovered known orders with exact executable proofs;
+  no additional Lean existence proofs are claimed. The current inventory has
+  86 distinct completed orders (49 author-knowledge new and 37 known) and
+  seventeen selected families (sixteen Spence specializations and one cubic).
+  The eight added Spence families have mathematical induction proofs and
+  independent exact executable replay; they do not expand the original
+  34-order/nine-family Lean scope. Nineteen fixed-q Spence recurrences are
+  verified; the uniform prime-power theorem is not counted as another family.
+  Keep executable exact verification and proof-assistant verification separately
+  identified.
 - Claim a theorem as kernel checked only after its actual successful
   check. Record the theorem, file, command and result, and retain the
   scope of any imported assumptions.

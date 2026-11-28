@@ -1,0 +1,47 @@
+{
+  "schema": "pender-41368-recipe-recovery-followup-v1",
+  "checked_utc": "2026-11-28T02:23:16.356382+00:00",
+  "claimed_real_order": 41368,
+  "literal_claim": "5171(3)",
+  "source": "https://www.ulethbridge.ca/sites/default/files/2020/12/pender_thesis.pdf#page=94",
+  "source_pdf_sha256": "b9a564173be74150904d97bb5f9d148cc28d12a1bfa520af26bf0dd4e8b7230c",
+  "automatic_BGWorders_checked": "2*n*q^m*(q^(2d)-1)/(q-1), q odd prime power, d>=1,m>=0",
+  "all_compatible_geometric_parameters": [
+    {
+      "q": 3,
+      "d": 1,
+      "geometric_factor": 4,
+      "q_power_exponent_available": 0,
+      "required_base_dimension": 5171
+    }
+  ],
+  "excluded_large_q_factors": {
+    "10341": {
+      "3": 3,
+      "383": 1
+    },
+    "20683": {
+      "13": 1,
+      "37": 1,
+      "43": 1
+    },
+    "41367": {
+      "3": 1,
+      "13789": 1
+    }
+  },
+  "interpretation": "Onlyq3,d1,m0 is dimension-compatible,requiringanadditional suitablefamilyofdimension5171.The displayed standard scalar/Paley recursions do not supplythatbase. This is a limitation oftheexplicitparameter route, not proof thatthetableclaimisfalse.",
+  "prior_literal_matrix_obtained": false,
+  "prior_construction_parameters_recovered": false,
+  "identity_or_inequivalence_comparison_performed": false,
+  "comparison_unavailable_reason": "The claim is an order table without an assigned theorem/parameter tuple or a literalmatrix in the inspected source. A qualified prior claim cannot supply a representative for modular-rankcomparison.",
+  "rank_scope": "For n8p,p5171, vp(n)=1 forces p-rank n/2; oddprimes notdividingn havefullrank. Do not reuse885924rank3comparison.",
+  "typo_hypothesis": "Unproveddiagnostic only:5171isprime,while5177=31*167resemblesothercompositeentries; no replacementmade.",
+  "author_primary_page": "https://www.sfu.ca/~tsp7/",
+  "author_source_repository": "https://github.com/thomas-pender/ex_generation",
+  "inspected_repository_commit": "4773c40e0851ec4aeb14988affdf952820827352",
+  "author_Hadamard_generator_formula": "bal_split_hadamard.in maps a supplied H(n) to order4n^2",
+  "target_not_of_generator_shape": true,
+  "literal_H41368_release_found": false,
+  "prior_representative_comparison_status": "notperformed:noactualpriorrepresentativeorverifiedtargetrecipeobtained"
+}

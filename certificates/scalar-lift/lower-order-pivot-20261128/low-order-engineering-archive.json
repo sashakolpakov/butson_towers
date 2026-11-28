@@ -1,0 +1,8 @@
+{
+  "path": "/tmp/low-order-engineering-bundle.tar.gz",
+  "sha256": "2b3a099cc5a14b84a1168796ce4ec81baed15c1cd46719d0dfb0563b11fe28bf",
+  "bytes": 4996814,
+  "manifest_files": 211,
+  "bundle_root": "/tmp/low-order-engineering-bundle",
+  "file_list": "/tmp/low-order-engineering-files.txt"
+}

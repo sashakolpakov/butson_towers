@@ -1,7 +1,7 @@
 # Constructive infinite families from the T631 design
 
 The complete T631 orthogonal design can be combined with Spence's recursive
-Williamson quadruples. The new
+Williamson quadruples. The original
 [`williamson_spence_family`](../experiments/scalar_lift/williamson_spence_family.py)
 executor gives literal entries for every integer `r>=0` in these families:
 
@@ -13,10 +13,12 @@ executor gives literal entries for every integer `r>=0` in these families:
 | 101 | `51*101^r` | `128724*101^r` |
 | 121 | `61*121^r` | `153964*121^r` |
 
-These are five of the eight Spence-source families in the current manuscript.
-The ninth stated output family is the [cubic family](TRIPLED_UNREAL_SCALAR_ENDPOINTS.md)
-`32812*3^r`. Each output family has a new base rank; the completed endpoint
-ledger records individually known ranks within the families.
+These are five of the sixteen selected Spence-source specializations in the
+current manuscript. Together with the [cubic family](TRIPLED_UNREAL_SCALAR_ENDPOINTS.md)
+`32812*3^r`, the manuscript lists seventeen selected output families. Nineteen
+fixed-q Spence recurrences are verified, including three construction controls.
+Each selected family has an initial order new to the best of the author's
+knowledge; individual finite orders keep their own known/new labels.
 
 The primary recurrence is Spence,
 [*An infinite family of Williamson matrices* (1977), Theorem 4, printed page 254](https://doi.org/10.1017/S1446788700020255).
@@ -44,6 +46,43 @@ three additional prime recurrences have formally proved existence too,
 but are retained as known-rank controls rather than claimed new families.
 The [additional source certificate](../certificates/scalar-lift/additional-spence-families.json)
 records every starter, all exact norms and the complete entry recipes.
+
+## Eight further fixed-q families and the uniform theorem
+
+The [extended executor](../experiments/scalar_lift/extended_spence_families.py)
+and [dated certificate](../certificates/scalar-lift/extended-spence-families-20261128.json)
+add the following eight sequences without changing the earlier records:
+
+| Parameter q | Output family, r>=0 | Completed r=1 order | Finite status |
+|---:|---|---:|---|
+| 25 | `32812*25^r` | 820300 | Known: Paley II, q=410149 |
+| 73 | `93388*73^r` | 6817324 | Known: Paley II, q=3408661 |
+| 157 | `199396*157^r` | 31305172 | New to the best of the author's knowledge |
+| 181 | `229684*181^r` | 41572804 | Known: Cooper–Wallis/Turyn, t=13, w=799477, q=1598953 |
+| 193 | `244828*193^r` | 47251804 | New to the best of the author's knowledge |
+| 233 | `295308*233^r` | 68806764 | New to the best of the author's knowledge |
+| 10301 | `13001124*10301^r` | Not materialized | All-parameter construction |
+| 30757 | `38816596*30757^r` | Not materialized | All-parameter construction |
+
+All eight have exact strong starters and character-core identities. Complete
+first-step group-source norms are additionally replayed for the six small
+parameters; the q10301/q30757 first sources are not materialized. The same
+mathematical induction below proves all r. These additions have independent
+exact executable audits, with no added Lean theorem. See the
+[extension proof and replay scopes](EXTENDED_SPENCE_FAMILIES.md).
+
+More generally, real Hadamard matrices exist at orders
+
+\[
+1262(q+1)q^r,\qquad q\equiv1\pmod4\text{ a prime power},\quad r\geq0.
+\]
+
+Turyn supplies symmetric circulant Williamson matrices `X+I,X-I,Y,Y` at
+width `(q+1)/2`; [Seberry–Balonin, Theorem 2 and Lemma 1, p.352](https://ajc.maths.uq.edu.au/pdf/69/ajc_v69_p349.pdf#page=4)
+states the needed form. Their norm gives `X^2+Y^2=qI`. Reordering as
+`Y,Y,X+I,X-I` gives the two strong identities below, and Spence's recurrence
+plus T631 proves the displayed uniform theorem. It subsumes the fixed-q
+Spence specializations and is not another counted family.
 
 ## Exact starters and induction
 

@@ -1,0 +1,1106 @@
+{
+  "T_source_length": 463,
+  "scope": "Conditional endpoint arithmetic until literal T463 verification; sufficient positive gates only, no novelty claim.",
+  "knownness_update": {
+    "old_gap_count": 81,
+    "current_removed_positive_orders": [
+      4792,
+      9260
+    ]
+  },
+  "all_product_orders": 53,
+  "candidates": [
+    {
+      "order": 20372,
+      "known_recipe": null,
+      "routes": [
+        {
+          "partner": "Williamson:11",
+          "partner_size": 11,
+          "base_order": 20372,
+          "tensor_H2_exponent": 0
+        }
+      ]
+    },
+    {
+      "order": 31484,
+      "known_recipe": null,
+      "routes": [
+        {
+          "partner": "Williamson:17",
+          "partner_size": 17,
+          "base_order": 31484,
+          "tensor_H2_exponent": 0
+        }
+      ]
+    },
+    {
+      "order": 35188,
+      "known_recipe": null,
+      "routes": [
+        {
+          "partner": "Williamson:19",
+          "partner_size": 19,
+          "base_order": 35188,
+          "tensor_H2_exponent": 0
+        }
+      ]
+    },
+    {
+      "order": 40744,
+      "known_recipe": null,
+      "routes": [
+        {
+          "partner": "Williamson:11",
+          "partner_size": 11,
+          "base_order": 20372,
+          "tensor_H2_exponent": 1
+        }
+      ]
+    },
+    {
+      "order": 42596,
+      "known_recipe": null,
+      "routes": [
+        {
+          "partner": "Williamson:23",
+          "partner_size": 23,
+          "base_order": 42596,
+          "tensor_H2_exponent": 0
+        }
+      ]
+    },
+    {
+      "order": 46300,
+      "known_recipe": null,
+      "routes": [
+        {
+          "partner": "Williamson:25",
+          "partner_size": 25,
+          "base_order": 46300,
+          "tensor_H2_exponent": 0
+        }
+      ]
+    },
+    {
+      "order": 53708,
+      "known_recipe": null,
+      "routes": [
+        {
+          "partner": "Williamson:29",
+          "partner_size": 29,
+          "base_order": 53708,
+          "tensor_H2_exponent": 0
+        }
+      ]
+    },
+    {
+      "order": 57412,
+      "known_recipe": null,
+      "routes": [
+        {
+          "partner": "Williamson:31",
+          "partner_size": 31,
+          "base_order": 57412,
+          "tensor_H2_exponent": 0
+        }
+      ]
+    },
+    {
+      "order": 62968,
+      "known_recipe": null,
+      "routes": [
+        {
+          "partner": "Williamson:17",
+          "partner_size": 17,
+          "base_order": 31484,
+          "tensor_H2_exponent": 1
+        }
+      ]
+    },
+    {
+      "order": 70376,
+      "known_recipe": null,
+      "routes": [
+        {
+          "partner": "Williamson:19",
+          "partner_size": 19,
+          "base_order": 35188,
+          "tensor_H2_exponent": 1
+        }
+      ]
+    },
+    {
+      "order": 79636,
+      "known_recipe": null,
+      "routes": [
+        {
+          "partner": "Williamson:43",
+          "partner_size": 43,
+          "base_order": 79636,
+          "tensor_H2_exponent": 0
+        }
+      ]
+    },
+    {
+      "order": 85192,
+      "known_recipe": null,
+      "routes": [
+        {
+          "partner": "Williamson:23",
+          "partner_size": 23,
+          "base_order": 42596,
+          "tensor_H2_exponent": 1
+        }
+      ]
+    },
+    {
+      "order": 87044,
+      "known_recipe": null,
+      "routes": [
+        {
+          "partner": "near-Williamson:47",
+          "partner_size": 47,
+          "base_order": 87044,
+          "tensor_H2_exponent": 0
+        }
+      ]
+    },
+    {
+      "order": 92600,
+      "known_recipe": null,
+      "routes": [
+        {
+          "partner": "Williamson:25",
+          "partner_size": 25,
+          "base_order": 46300,
+          "tensor_H2_exponent": 1
+        }
+      ]
+    },
+    {
+      "order": 98156,
+      "known_recipe": null,
+      "routes": [
+        {
+          "partner": "near-Williamson:53",
+          "partner_size": 53,
+          "base_order": 98156,
+          "tensor_H2_exponent": 0
+        }
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "order": 1852,
+      "known_recipe": {
+        "construction": "Explorer-v61-positive-table"
+      },
+      "routes": [
+        {
+          "partner": "Williamson:1",
+          "partner_size": 1,
+          "base_order": 1852,
+          "tensor_H2_exponent": 0
+        }
+      ]
+    },
+    {
+      "order": 3704,
+      "known_recipe": {
+        "construction": "Explorer-v61-positive-table"
+      },
+      "routes": [
+        {
+          "partner": "Williamson:1",
+          "partner_size": 1,
+          "base_order": 1852,
+          "tensor_H2_exponent": 1
+        }
+      ]
+    },
+    {
+      "order": 5556,
+      "known_recipe": {
+        "construction": "Explorer-v61-positive-table"
+      },
+      "routes": [
+        {
+          "partner": "Williamson:3",
+          "partner_size": 3,
+          "base_order": 5556,
+          "tensor_H2_exponent": 0
+        },
+        {
+          "partner": "unreal-sixth:3",
+          "partner_size": 3,
+          "base_order": 5556,
+          "tensor_H2_exponent": 0
+        }
+      ]
+    },
+    {
+      "order": 7408,
+      "known_recipe": {
+        "construction": "Explorer-v61-positive-table"
+      },
+      "routes": [
+        {
+          "partner": "Williamson:1",
+          "partner_size": 1,
+          "base_order": 1852,
+          "tensor_H2_exponent": 2
+        }
+      ]
+    },
+    {
+      "order": 9260,
+      "known_recipe": {
+        "construction": "Explorer-v61-positive-table"
+      },
+      "routes": [
+        {
+          "partner": "Williamson:5",
+          "partner_size": 5,
+          "base_order": 9260,
+          "tensor_H2_exponent": 0
+        }
+      ]
+    },
+    {
+      "order": 11112,
+      "known_recipe": {
+        "construction": "Kronecker",
+        "factors": [
+          2,
+          5556
+        ]
+      },
+      "routes": [
+        {
+          "partner": "Williamson:3",
+          "partner_size": 3,
+          "base_order": 5556,
+          "tensor_H2_exponent": 1
+        },
+        {
+          "partner": "unreal-sixth:3",
+          "partner_size": 3,
+          "base_order": 5556,
+          "tensor_H2_exponent": 1
+        }
+      ]
+    },
+    {
+      "order": 12964,
+      "known_recipe": {
+        "construction": "Paley-II",
+        "q": 6481,
+        "prime": 6481,
+        "exponent": 1
+      },
+      "routes": [
+        {
+          "partner": "Williamson:7",
+          "partner_size": 7,
+          "base_order": 12964,
+          "tensor_H2_exponent": 0
+        },
+        {
+          "partner": "unreal-sixth:7",
+          "partner_size": 7,
+          "base_order": 12964,
+          "tensor_H2_exponent": 0
+        }
+      ]
+    },
+    {
+      "order": 14816,
+      "known_recipe": {
+        "construction": "Kronecker",
+        "factors": [
+          2,
+          7408
+        ]
+      },
+      "routes": [
+        {
+          "partner": "Williamson:1",
+          "partner_size": 1,
+          "base_order": 1852,
+          "tensor_H2_exponent": 3
+        }
+      ]
+    },
+    {
+      "order": 16668,
+      "known_recipe": {
+        "construction": "known-T-times-Turyn-Williamson",
+        "t": 3,
+        "s": 1389
+      },
+      "routes": [
+        {
+          "partner": "Williamson:9",
+          "partner_size": 9,
+          "base_order": 16668,
+          "tensor_H2_exponent": 0
+        },
+        {
+          "partner": "unreal-sixth:9",
+          "partner_size": 9,
+          "base_order": 16668,
+          "tensor_H2_exponent": 0
+        }
+      ]
+    },
+    {
+      "order": 18520,
+      "known_recipe": {
+        "construction": "Kronecker",
+        "factors": [
+          2,
+          9260
+        ]
+      },
+      "routes": [
+        {
+          "partner": "Williamson:5",
+          "partner_size": 5,
+          "base_order": 9260,
+          "tensor_H2_exponent": 1
+        }
+      ]
+    },
+    {
+      "order": 20372,
+      "known_recipe": null,
+      "routes": [
+        {
+          "partner": "Williamson:11",
+          "partner_size": 11,
+          "base_order": 20372,
+          "tensor_H2_exponent": 0
+        }
+      ]
+    },
+    {
+      "order": 22224,
+      "known_recipe": {
+        "construction": "Kronecker",
+        "factors": [
+          2,
+          11112
+        ]
+      },
+      "routes": [
+        {
+          "partner": "Williamson:3",
+          "partner_size": 3,
+          "base_order": 5556,
+          "tensor_H2_exponent": 2
+        },
+        {
+          "partner": "unreal-sixth:3",
+          "partner_size": 3,
+          "base_order": 5556,
+          "tensor_H2_exponent": 2
+        }
+      ]
+    },
+    {
+      "order": 24076,
+      "known_recipe": {
+        "construction": "Paley-II",
+        "q": 12037,
+        "prime": 12037,
+        "exponent": 1
+      },
+      "routes": [
+        {
+          "partner": "Williamson:13",
+          "partner_size": 13,
+          "base_order": 24076,
+          "tensor_H2_exponent": 0
+        },
+        {
+          "partner": "unreal-sixth:13",
+          "partner_size": 13,
+          "base_order": 24076,
+          "tensor_H2_exponent": 0
+        }
+      ]
+    },
+    {
+      "order": 25928,
+      "known_recipe": {
+        "construction": "Kronecker",
+        "factors": [
+          2,
+          12964
+        ]
+      },
+      "routes": [
+        {
+          "partner": "Williamson:7",
+          "partner_size": 7,
+          "base_order": 12964,
+          "tensor_H2_exponent": 1
+        },
+        {
+          "partner": "unreal-sixth:7",
+          "partner_size": 7,
+          "base_order": 12964,
+          "tensor_H2_exponent": 1
+        }
+      ]
+    },
+    {
+      "order": 27780,
+      "known_recipe": {
+        "construction": "Paley-I",
+        "q": 27779,
+        "prime": 27779,
+        "exponent": 1
+      },
+      "routes": [
+        {
+          "partner": "Williamson:15",
+          "partner_size": 15,
+          "base_order": 27780,
+          "tensor_H2_exponent": 0
+        }
+      ]
+    },
+    {
+      "order": 29632,
+      "known_recipe": {
+        "construction": "Kronecker",
+        "factors": [
+          2,
+          14816
+        ]
+      },
+      "routes": [
+        {
+          "partner": "Williamson:1",
+          "partner_size": 1,
+          "base_order": 1852,
+          "tensor_H2_exponent": 4
+        }
+      ]
+    },
+    {
+      "order": 31484,
+      "known_recipe": null,
+      "routes": [
+        {
+          "partner": "Williamson:17",
+          "partner_size": 17,
+          "base_order": 31484,
+          "tensor_H2_exponent": 0
+        }
+      ]
+    },
+    {
+      "order": 33336,
+      "known_recipe": {
+        "construction": "known-T-times-Turyn-Williamson",
+        "t": 6,
+        "s": 1389
+      },
+      "routes": [
+        {
+          "partner": "Williamson:9",
+          "partner_size": 9,
+          "base_order": 16668,
+          "tensor_H2_exponent": 1
+        },
+        {
+          "partner": "unreal-sixth:9",
+          "partner_size": 9,
+          "base_order": 16668,
+          "tensor_H2_exponent": 1
+        }
+      ]
+    },
+    {
+      "order": 35188,
+      "known_recipe": null,
+      "routes": [
+        {
+          "partner": "Williamson:19",
+          "partner_size": 19,
+          "base_order": 35188,
+          "tensor_H2_exponent": 0
+        }
+      ]
+    },
+    {
+      "order": 37040,
+      "known_recipe": {
+        "construction": "Paley-I",
+        "q": 37039,
+        "prime": 37039,
+        "exponent": 1
+      },
+      "routes": [
+        {
+          "partner": "Williamson:5",
+          "partner_size": 5,
+          "base_order": 9260,
+          "tensor_H2_exponent": 2
+        }
+      ]
+    },
+    {
+      "order": 38892,
+      "known_recipe": {
+        "construction": "Paley-I",
+        "q": 38891,
+        "prime": 38891,
+        "exponent": 1
+      },
+      "routes": [
+        {
+          "partner": "Williamson:21",
+          "partner_size": 21,
+          "base_order": 38892,
+          "tensor_H2_exponent": 0
+        }
+      ]
+    },
+    {
+      "order": 40744,
+      "known_recipe": null,
+      "routes": [
+        {
+          "partner": "Williamson:11",
+          "partner_size": 11,
+          "base_order": 20372,
+          "tensor_H2_exponent": 1
+        }
+      ]
+    },
+    {
+      "order": 42596,
+      "known_recipe": null,
+      "routes": [
+        {
+          "partner": "Williamson:23",
+          "partner_size": 23,
+          "base_order": 42596,
+          "tensor_H2_exponent": 0
+        }
+      ]
+    },
+    {
+      "order": 44448,
+      "known_recipe": {
+        "construction": "Kronecker",
+        "factors": [
+          2,
+          22224
+        ]
+      },
+      "routes": [
+        {
+          "partner": "Williamson:3",
+          "partner_size": 3,
+          "base_order": 5556,
+          "tensor_H2_exponent": 3
+        },
+        {
+          "partner": "unreal-sixth:3",
+          "partner_size": 3,
+          "base_order": 5556,
+          "tensor_H2_exponent": 3
+        }
+      ]
+    },
+    {
+      "order": 46300,
+      "known_recipe": null,
+      "routes": [
+        {
+          "partner": "Williamson:25",
+          "partner_size": 25,
+          "base_order": 46300,
+          "tensor_H2_exponent": 0
+        }
+      ]
+    },
+    {
+      "order": 48152,
+      "known_recipe": {
+        "construction": "Kronecker",
+        "factors": [
+          2,
+          24076
+        ]
+      },
+      "routes": [
+        {
+          "partner": "Williamson:13",
+          "partner_size": 13,
+          "base_order": 24076,
+          "tensor_H2_exponent": 1
+        },
+        {
+          "partner": "unreal-sixth:13",
+          "partner_size": 13,
+          "base_order": 24076,
+          "tensor_H2_exponent": 1
+        }
+      ]
+    },
+    {
+      "order": 50004,
+      "known_recipe": {
+        "construction": "known-T-times-Turyn-Williamson",
+        "t": 9,
+        "s": 1389
+      },
+      "routes": [
+        {
+          "partner": "Williamson:27",
+          "partner_size": 27,
+          "base_order": 50004,
+          "tensor_H2_exponent": 0
+        }
+      ]
+    },
+    {
+      "order": 51856,
+      "known_recipe": {
+        "construction": "Kronecker",
+        "factors": [
+          2,
+          25928
+        ]
+      },
+      "routes": [
+        {
+          "partner": "Williamson:7",
+          "partner_size": 7,
+          "base_order": 12964,
+          "tensor_H2_exponent": 2
+        },
+        {
+          "partner": "unreal-sixth:7",
+          "partner_size": 7,
+          "base_order": 12964,
+          "tensor_H2_exponent": 2
+        }
+      ]
+    },
+    {
+      "order": 53708,
+      "known_recipe": null,
+      "routes": [
+        {
+          "partner": "Williamson:29",
+          "partner_size": 29,
+          "base_order": 53708,
+          "tensor_H2_exponent": 0
+        }
+      ]
+    },
+    {
+      "order": 55560,
+      "known_recipe": {
+        "construction": "Kronecker",
+        "factors": [
+          2,
+          27780
+        ]
+      },
+      "routes": [
+        {
+          "partner": "Williamson:15",
+          "partner_size": 15,
+          "base_order": 27780,
+          "tensor_H2_exponent": 1
+        }
+      ]
+    },
+    {
+      "order": 57412,
+      "known_recipe": null,
+      "routes": [
+        {
+          "partner": "Williamson:31",
+          "partner_size": 31,
+          "base_order": 57412,
+          "tensor_H2_exponent": 0
+        }
+      ]
+    },
+    {
+      "order": 59264,
+      "known_recipe": {
+        "construction": "Paley-I",
+        "q": 59263,
+        "prime": 59263,
+        "exponent": 1
+      },
+      "routes": [
+        {
+          "partner": "Williamson:1",
+          "partner_size": 1,
+          "base_order": 1852,
+          "tensor_H2_exponent": 5
+        }
+      ]
+    },
+    {
+      "order": 61116,
+      "known_recipe": {
+        "construction": "Paley-II",
+        "q": 30557,
+        "prime": 30557,
+        "exponent": 1
+      },
+      "routes": [
+        {
+          "partner": "Williamson:33",
+          "partner_size": 33,
+          "base_order": 61116,
+          "tensor_H2_exponent": 0
+        }
+      ]
+    },
+    {
+      "order": 62968,
+      "known_recipe": null,
+      "routes": [
+        {
+          "partner": "Williamson:17",
+          "partner_size": 17,
+          "base_order": 31484,
+          "tensor_H2_exponent": 1
+        }
+      ]
+    },
+    {
+      "order": 64820,
+      "known_recipe": {
+        "construction": "known-T-times-Turyn-Williamson",
+        "t": 5,
+        "s": 3241
+      },
+      "routes": [
+        {
+          "partner": "near-Williamson:35",
+          "partner_size": 35,
+          "base_order": 64820,
+          "tensor_H2_exponent": 0
+        }
+      ]
+    },
+    {
+      "order": 66672,
+      "known_recipe": {
+        "construction": "Kronecker",
+        "factors": [
+          12,
+          5556
+        ]
+      },
+      "routes": [
+        {
+          "partner": "Williamson:9",
+          "partner_size": 9,
+          "base_order": 16668,
+          "tensor_H2_exponent": 2
+        },
+        {
+          "partner": "unreal-sixth:9",
+          "partner_size": 9,
+          "base_order": 16668,
+          "tensor_H2_exponent": 2
+        }
+      ]
+    },
+    {
+      "order": 68524,
+      "known_recipe": {
+        "construction": "Paley-II",
+        "q": 34261,
+        "prime": 34261,
+        "exponent": 1
+      },
+      "routes": [
+        {
+          "partner": "Williamson:37",
+          "partner_size": 37,
+          "base_order": 68524,
+          "tensor_H2_exponent": 0
+        }
+      ]
+    },
+    {
+      "order": 70376,
+      "known_recipe": null,
+      "routes": [
+        {
+          "partner": "Williamson:19",
+          "partner_size": 19,
+          "base_order": 35188,
+          "tensor_H2_exponent": 1
+        }
+      ]
+    },
+    {
+      "order": 72228,
+      "known_recipe": {
+        "construction": "Paley-I",
+        "q": 72227,
+        "prime": 72227,
+        "exponent": 1
+      },
+      "routes": [
+        {
+          "partner": "Williamson:39",
+          "partner_size": 39,
+          "base_order": 72228,
+          "tensor_H2_exponent": 0
+        },
+        {
+          "partner": "unreal-sixth:39",
+          "partner_size": 39,
+          "base_order": 72228,
+          "tensor_H2_exponent": 0
+        }
+      ]
+    },
+    {
+      "order": 74080,
+      "known_recipe": {
+        "construction": "Kronecker",
+        "factors": [
+          2,
+          37040
+        ]
+      },
+      "routes": [
+        {
+          "partner": "Williamson:5",
+          "partner_size": 5,
+          "base_order": 9260,
+          "tensor_H2_exponent": 3
+        }
+      ]
+    },
+    {
+      "order": 75932,
+      "known_recipe": {
+        "construction": "Paley-I",
+        "q": 75931,
+        "prime": 75931,
+        "exponent": 1
+      },
+      "routes": [
+        {
+          "partner": "Williamson:41",
+          "partner_size": 41,
+          "base_order": 75932,
+          "tensor_H2_exponent": 0
+        }
+      ]
+    },
+    {
+      "order": 77784,
+      "known_recipe": {
+        "construction": "Paley-I",
+        "q": 77783,
+        "prime": 77783,
+        "exponent": 1
+      },
+      "routes": [
+        {
+          "partner": "Williamson:21",
+          "partner_size": 21,
+          "base_order": 38892,
+          "tensor_H2_exponent": 1
+        }
+      ]
+    },
+    {
+      "order": 79636,
+      "known_recipe": null,
+      "routes": [
+        {
+          "partner": "Williamson:43",
+          "partner_size": 43,
+          "base_order": 79636,
+          "tensor_H2_exponent": 0
+        }
+      ]
+    },
+    {
+      "order": 81488,
+      "known_recipe": {
+        "construction": "Kronecker",
+        "factors": [
+          44,
+          1852
+        ]
+      },
+      "routes": [
+        {
+          "partner": "Williamson:11",
+          "partner_size": 11,
+          "base_order": 20372,
+          "tensor_H2_exponent": 2
+        }
+      ]
+    },
+    {
+      "order": 83340,
+      "known_recipe": {
+        "construction": "Paley-II",
+        "q": 41669,
+        "prime": 41669,
+        "exponent": 1
+      },
+      "routes": [
+        {
+          "partner": "near-Williamson:45",
+          "partner_size": 45,
+          "base_order": 83340,
+          "tensor_H2_exponent": 0
+        }
+      ]
+    },
+    {
+      "order": 85192,
+      "known_recipe": null,
+      "routes": [
+        {
+          "partner": "Williamson:23",
+          "partner_size": 23,
+          "base_order": 42596,
+          "tensor_H2_exponent": 1
+        }
+      ]
+    },
+    {
+      "order": 87044,
+      "known_recipe": null,
+      "routes": [
+        {
+          "partner": "near-Williamson:47",
+          "partner_size": 47,
+          "base_order": 87044,
+          "tensor_H2_exponent": 0
+        }
+      ]
+    },
+    {
+      "order": 88896,
+      "known_recipe": {
+        "construction": "Kronecker",
+        "factors": [
+          2,
+          44448
+        ]
+      },
+      "routes": [
+        {
+          "partner": "Williamson:3",
+          "partner_size": 3,
+          "base_order": 5556,
+          "tensor_H2_exponent": 4
+        },
+        {
+          "partner": "unreal-sixth:3",
+          "partner_size": 3,
+          "base_order": 5556,
+          "tensor_H2_exponent": 4
+        }
+      ]
+    },
+    {
+      "order": 90748,
+      "known_recipe": {
+        "construction": "known-T-times-Turyn-Williamson",
+        "t": 7,
+        "s": 3241
+      },
+      "routes": [
+        {
+          "partner": "Williamson:49",
+          "partner_size": 49,
+          "base_order": 90748,
+          "tensor_H2_exponent": 0
+        }
+      ]
+    },
+    {
+      "order": 92600,
+      "known_recipe": null,
+      "routes": [
+        {
+          "partner": "Williamson:25",
+          "partner_size": 25,
+          "base_order": 46300,
+          "tensor_H2_exponent": 1
+        }
+      ]
+    },
+    {
+      "order": 94452,
+      "known_recipe": {
+        "construction": "known-T-times-Turyn-Williamson",
+        "t": 17,
+        "s": 1389
+      },
+      "routes": [
+        {
+          "partner": "Williamson:51",
+          "partner_size": 51,
+          "base_order": 94452,
+          "tensor_H2_exponent": 0
+        }
+      ]
+    },
+    {
+      "order": 96304,
+      "known_recipe": {
+        "construction": "Kronecker",
+        "factors": [
+          2,
+          48152
+        ]
+      },
+      "routes": [
+        {
+          "partner": "Williamson:13",
+          "partner_size": 13,
+          "base_order": 24076,
+          "tensor_H2_exponent": 2
+        },
+        {
+          "partner": "unreal-sixth:13",
+          "partner_size": 13,
+          "base_order": 24076,
+          "tensor_H2_exponent": 2
+        }
+      ]
+    },
+    {
+      "order": 98156,
+      "known_recipe": null,
+      "routes": [
+        {
+          "partner": "near-Williamson:53",
+          "partner_size": 53,
+          "base_order": 98156,
+          "tensor_H2_exponent": 0
+        }
+      ]
+    }
+  ]
+}

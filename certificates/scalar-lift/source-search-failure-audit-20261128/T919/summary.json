@@ -1,0 +1,36 @@
+{
+  "records": 512,
+  "compressed_shifts": 17,
+  "literal_replay_records": 8,
+  "all_correlations_divisible_by_8": true,
+  "all_compressed_correlation_sums_zero": true,
+  "all_zero_residual_records": 0,
+  "nonzero_coordinate_histogram": {
+    "8": 2,
+    "9": 5,
+    "10": 24,
+    "11": 48,
+    "12": 101,
+    "13": 119,
+    "14": 117,
+    "15": 61,
+    "16": 32,
+    "17": 3
+  },
+  "squared_residual_energy_min": 896,
+  "squared_residual_energy_median": 3328.0,
+  "squared_residual_energy_max": 9600,
+  "entry_gcd": 8,
+  "all_zero_modulus_record_counts": {
+    "3": 0,
+    "5": 0,
+    "16": 0,
+    "32": 0
+  },
+  "C_div_8_mod_2_sample_affine_dimension": 16,
+  "zero_in_C_div_8_mod_2_sample_affine_hull": true,
+  "raw_sha256": "9989ad3a95fc974e8d45cde1adf6af8b8d5023c05273f63ac9dc8b04c4031418",
+  "sampling_scope": "Sequential exact-DC survivors from a bounded seeded run; signs within an axis are dependent. Empirical diagnostics, not random independent source trials.",
+  "diagnostic_seconds": 0.6139906659955159,
+  "native_returncode": 1
+}

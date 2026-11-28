@@ -128,6 +128,7 @@ static State load_state(const std::filesystem::path& output,uint64_t seed,const 
  in>>s.patterns>>s.row_pass>>s.zeros>>s.witnesses>>s.accepted>>s.elapsed>>s.best;size_t n;in>>n;s.current.resize(n);for(int&v:s.current)in>>v;in>>n;s.best_axes.resize(n);for(int&v:s.best_axes)in>>v;in>>s.rng;require(bool(in),"truncated native state");return s;
 }
 
+#ifndef WILLIAMSON_AXIS_NO_MAIN
 int main(int argc,char**argv){
  std::filesystem::path output=argc>2?argv[2]:".";
  int reported_p=0,reported_m=0;
@@ -170,3 +171,4 @@ int main(int argc,char**argv){
   checkpoint(final);std::cout<<"{\"phase\":"<<quote(final)<<",\"patterns\":"<<state.patterns<<",\"witnesses\":"<<state.witnesses<<"}\n";return 0;
  }catch(const std::exception&e){if(owns_output)try{std::string failure="{\"schema\":\"dense-williamson-axis-search-v1\",\"phase\":\"failed\",\"pid\":"+std::to_string(getpid())+",\"p\":"+std::to_string(reported_p)+",\"m\":"+std::to_string(reported_m)+",\"updated_utc\":"+quote(utc())+",\"error\":"+quote(e.what())+"}\n";atomic_write(output/"failure.json",failure);atomic_write(output/"status.json",failure);}catch(...){}std::cerr<<e.what()<<'\n';return 1;}
 }
+#endif

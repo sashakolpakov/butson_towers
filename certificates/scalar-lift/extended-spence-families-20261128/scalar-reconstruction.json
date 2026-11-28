@@ -1,0 +1,1837 @@
+{
+  "schema": "extended-Spence-scalar-reconstruction-v1",
+  "all_parameter_range": "Every retained q=p^e and every integer r>=0",
+  "all_parameter_group": "G=C_w0 x (C_p)^(e*r), w0=(q+1)/2",
+  "all_parameter_field_factors": [
+    {
+      "conductor": "d for every d|w0",
+      "degree": "phi(d)",
+      "multiplicity": 1
+    },
+    {
+      "conductor": "d*p for every d|w0",
+      "degree": "phi(d)*(p-1)",
+      "multiplicity": "(q^r-1)/(p-1); omit zero multiplicity at r=0"
+    }
+  ],
+  "all_parameter_dimension": "sum phi(d)*(1+(p-1)*(q^r-1)/(p-1))=w0*q^r",
+  "involution": "g -> -g, complex conjugation in each cyclotomic factor",
+  "trace": "tau(a)=[identity]a=(1/|G|)*sum of all field traces with their full multiplicities",
+  "metric": "I_|G| in the inverse-group basis; cyclotomic factor power-basis blocks have entries RamanujanSum_d(j-i)/|G|",
+  "reconstruction": "Full rational group algebra, Fourier evaluation into all cyclotomic factors, and inverse Fourier reconstruction; no component is projected away.",
+  "multiplication": "rho(f)[i,j]=f[j-i] with componentwise group subtraction",
+  "adjoint": "rho(conjugate(f))=rho(f)^T",
+  "flatness": "Disjoint signed coefficient supports and the four sign group-circulant images give signs in every final entry.",
+  "zero_policy": "Retain zeros in field factors; only the complete group-basis reconstruction is asserted sign-flat.",
+  "finite_parameter_examples": [
+    {
+      "q": 25,
+      "p": 5,
+      "field_degree": 2,
+      "r": 0,
+      "scalar_algebra": {
+        "algebra": "Q[G]",
+        "group": "C_13",
+        "group_dimensions": [
+          13
+        ],
+        "rational_dimension": 13,
+        "group_exponent": 13,
+        "cyclotomic_field_factors": [
+          {
+            "conductor": 1,
+            "field_degree": 1,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 13,
+            "field_degree": 12,
+            "multiplicity": 1
+          }
+        ],
+        "conjugation": "g -> -g in the additive group",
+        "coordinate_basis": "beta_g=c^(-g), indexed by the recorded mixed-radix group coordinates",
+        "trace_functional": "tau(a)=[identity]a=(1/|G|)*sum_all_field_factors Tr(a_factor)",
+        "trace_metric": "I_13",
+        "multiplication_action": "rho(f)[r,s]=f_coefficients[s-r], with componentwise group subtraction",
+        "adjoint_identity": "rho(conjugate(f))=rho(f)^T",
+        "endpoint_frame_Gram_scale": 1
+      },
+      "weighted_source_order": 2524,
+      "weighted_source_Gram_scale": 32812,
+      "weighted_source_entry_alphabet": "signed copies of the four recorded group polynomials",
+      "weighted_source_is_Butson": false,
+      "endpoint_order": 32812,
+      "endpoint_Gram_scale": 32812,
+      "endpoint_alphabet": [
+        -1,
+        1
+      ],
+      "dense_endpoint_materialized": false
+    },
+    {
+      "q": 25,
+      "p": 5,
+      "field_degree": 2,
+      "r": 1,
+      "scalar_algebra": {
+        "algebra": "Q[G]",
+        "group": "C_13 x C_5 x C_5",
+        "group_dimensions": [
+          13,
+          5,
+          5
+        ],
+        "rational_dimension": 325,
+        "group_exponent": 65,
+        "cyclotomic_field_factors": [
+          {
+            "conductor": 1,
+            "field_degree": 1,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 5,
+            "field_degree": 4,
+            "multiplicity": 6
+          },
+          {
+            "conductor": 13,
+            "field_degree": 12,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 65,
+            "field_degree": 48,
+            "multiplicity": 6
+          }
+        ],
+        "conjugation": "g -> -g in the additive group",
+        "coordinate_basis": "beta_g=c^(-g), indexed by the recorded mixed-radix group coordinates",
+        "trace_functional": "tau(a)=[identity]a=(1/|G|)*sum_all_field_factors Tr(a_factor)",
+        "trace_metric": "I_325",
+        "multiplication_action": "rho(f)[r,s]=f_coefficients[s-r], with componentwise group subtraction",
+        "adjoint_identity": "rho(conjugate(f))=rho(f)^T",
+        "endpoint_frame_Gram_scale": 1
+      },
+      "weighted_source_order": 2524,
+      "weighted_source_Gram_scale": 820300,
+      "weighted_source_entry_alphabet": "signed copies of the four recorded group polynomials",
+      "weighted_source_is_Butson": false,
+      "endpoint_order": 820300,
+      "endpoint_Gram_scale": 820300,
+      "endpoint_alphabet": [
+        -1,
+        1
+      ],
+      "dense_endpoint_materialized": false
+    },
+    {
+      "q": 25,
+      "p": 5,
+      "field_degree": 2,
+      "r": 12,
+      "scalar_algebra": {
+        "algebra": "Q[G]",
+        "group": "C_13 x C_5 x C_5 x C_5 x C_5 x C_5 x C_5 x C_5 x C_5 x C_5 x C_5 x C_5 x C_5 x C_5 x C_5 x C_5 x C_5 x C_5 x C_5 x C_5 x C_5 x C_5 x C_5 x C_5 x C_5",
+        "group_dimensions": [
+          13,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "rational_dimension": 774860382080078125,
+        "group_exponent": 65,
+        "cyclotomic_field_factors": [
+          {
+            "conductor": 1,
+            "field_degree": 1,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 5,
+            "field_degree": 4,
+            "multiplicity": 14901161193847656
+          },
+          {
+            "conductor": 13,
+            "field_degree": 12,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 65,
+            "field_degree": 48,
+            "multiplicity": 14901161193847656
+          }
+        ],
+        "conjugation": "g -> -g in the additive group",
+        "coordinate_basis": "beta_g=c^(-g), indexed by the recorded mixed-radix group coordinates",
+        "trace_functional": "tau(a)=[identity]a=(1/|G|)*sum_all_field_factors Tr(a_factor)",
+        "trace_metric": "I_774860382080078125",
+        "multiplication_action": "rho(f)[r,s]=f_coefficients[s-r], with componentwise group subtraction",
+        "adjoint_identity": "rho(conjugate(f))=rho(f)^T",
+        "endpoint_frame_Gram_scale": 1
+      },
+      "weighted_source_order": 2524,
+      "weighted_source_Gram_scale": 1955747604370117187500,
+      "weighted_source_entry_alphabet": "signed copies of the four recorded group polynomials",
+      "weighted_source_is_Butson": false,
+      "endpoint_order": 1955747604370117187500,
+      "endpoint_Gram_scale": 1955747604370117187500,
+      "endpoint_alphabet": [
+        -1,
+        1
+      ],
+      "dense_endpoint_materialized": false
+    },
+    {
+      "q": 73,
+      "p": 73,
+      "field_degree": 1,
+      "r": 0,
+      "scalar_algebra": {
+        "algebra": "Q[G]",
+        "group": "C_37",
+        "group_dimensions": [
+          37
+        ],
+        "rational_dimension": 37,
+        "group_exponent": 37,
+        "cyclotomic_field_factors": [
+          {
+            "conductor": 1,
+            "field_degree": 1,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 37,
+            "field_degree": 36,
+            "multiplicity": 1
+          }
+        ],
+        "conjugation": "g -> -g in the additive group",
+        "coordinate_basis": "beta_g=c^(-g), indexed by the recorded mixed-radix group coordinates",
+        "trace_functional": "tau(a)=[identity]a=(1/|G|)*sum_all_field_factors Tr(a_factor)",
+        "trace_metric": "I_37",
+        "multiplication_action": "rho(f)[r,s]=f_coefficients[s-r], with componentwise group subtraction",
+        "adjoint_identity": "rho(conjugate(f))=rho(f)^T",
+        "endpoint_frame_Gram_scale": 1
+      },
+      "weighted_source_order": 2524,
+      "weighted_source_Gram_scale": 93388,
+      "weighted_source_entry_alphabet": "signed copies of the four recorded group polynomials",
+      "weighted_source_is_Butson": false,
+      "endpoint_order": 93388,
+      "endpoint_Gram_scale": 93388,
+      "endpoint_alphabet": [
+        -1,
+        1
+      ],
+      "dense_endpoint_materialized": false
+    },
+    {
+      "q": 73,
+      "p": 73,
+      "field_degree": 1,
+      "r": 1,
+      "scalar_algebra": {
+        "algebra": "Q[G]",
+        "group": "C_37 x C_73",
+        "group_dimensions": [
+          37,
+          73
+        ],
+        "rational_dimension": 2701,
+        "group_exponent": 2701,
+        "cyclotomic_field_factors": [
+          {
+            "conductor": 1,
+            "field_degree": 1,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 37,
+            "field_degree": 36,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 73,
+            "field_degree": 72,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 2701,
+            "field_degree": 2592,
+            "multiplicity": 1
+          }
+        ],
+        "conjugation": "g -> -g in the additive group",
+        "coordinate_basis": "beta_g=c^(-g), indexed by the recorded mixed-radix group coordinates",
+        "trace_functional": "tau(a)=[identity]a=(1/|G|)*sum_all_field_factors Tr(a_factor)",
+        "trace_metric": "I_2701",
+        "multiplication_action": "rho(f)[r,s]=f_coefficients[s-r], with componentwise group subtraction",
+        "adjoint_identity": "rho(conjugate(f))=rho(f)^T",
+        "endpoint_frame_Gram_scale": 1
+      },
+      "weighted_source_order": 2524,
+      "weighted_source_Gram_scale": 6817324,
+      "weighted_source_entry_alphabet": "signed copies of the four recorded group polynomials",
+      "weighted_source_is_Butson": false,
+      "endpoint_order": 6817324,
+      "endpoint_Gram_scale": 6817324,
+      "endpoint_alphabet": [
+        -1,
+        1
+      ],
+      "dense_endpoint_materialized": false
+    },
+    {
+      "q": 73,
+      "p": 73,
+      "field_degree": 1,
+      "r": 12,
+      "scalar_algebra": {
+        "algebra": "Q[G]",
+        "group": "C_37 x C_73 x C_73 x C_73 x C_73 x C_73 x C_73 x C_73 x C_73 x C_73 x C_73 x C_73 x C_73",
+        "group_dimensions": [
+          37,
+          73,
+          73,
+          73,
+          73,
+          73,
+          73,
+          73,
+          73,
+          73,
+          73,
+          73,
+          73
+        ],
+        "rational_dimension": 847375777720139572326277,
+        "group_exponent": 2701,
+        "cyclotomic_field_factors": [
+          {
+            "conductor": 1,
+            "field_degree": 1,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 37,
+            "field_degree": 36,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 73,
+            "field_degree": 72,
+            "multiplicity": 318084000645698037660
+          },
+          {
+            "conductor": 2701,
+            "field_degree": 2592,
+            "multiplicity": 318084000645698037660
+          }
+        ],
+        "conjugation": "g -> -g in the additive group",
+        "coordinate_basis": "beta_g=c^(-g), indexed by the recorded mixed-radix group coordinates",
+        "trace_functional": "tau(a)=[identity]a=(1/|G|)*sum_all_field_factors Tr(a_factor)",
+        "trace_metric": "I_847375777720139572326277",
+        "multiplication_action": "rho(f)[r,s]=f_coefficients[s-r], with componentwise group subtraction",
+        "adjoint_identity": "rho(conjugate(f))=rho(f)^T",
+        "endpoint_frame_Gram_scale": 1
+      },
+      "weighted_source_order": 2524,
+      "weighted_source_Gram_scale": 2138776462965632280551523148,
+      "weighted_source_entry_alphabet": "signed copies of the four recorded group polynomials",
+      "weighted_source_is_Butson": false,
+      "endpoint_order": 2138776462965632280551523148,
+      "endpoint_Gram_scale": 2138776462965632280551523148,
+      "endpoint_alphabet": [
+        -1,
+        1
+      ],
+      "dense_endpoint_materialized": false
+    },
+    {
+      "q": 157,
+      "p": 157,
+      "field_degree": 1,
+      "r": 0,
+      "scalar_algebra": {
+        "algebra": "Q[G]",
+        "group": "C_79",
+        "group_dimensions": [
+          79
+        ],
+        "rational_dimension": 79,
+        "group_exponent": 79,
+        "cyclotomic_field_factors": [
+          {
+            "conductor": 1,
+            "field_degree": 1,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 79,
+            "field_degree": 78,
+            "multiplicity": 1
+          }
+        ],
+        "conjugation": "g -> -g in the additive group",
+        "coordinate_basis": "beta_g=c^(-g), indexed by the recorded mixed-radix group coordinates",
+        "trace_functional": "tau(a)=[identity]a=(1/|G|)*sum_all_field_factors Tr(a_factor)",
+        "trace_metric": "I_79",
+        "multiplication_action": "rho(f)[r,s]=f_coefficients[s-r], with componentwise group subtraction",
+        "adjoint_identity": "rho(conjugate(f))=rho(f)^T",
+        "endpoint_frame_Gram_scale": 1
+      },
+      "weighted_source_order": 2524,
+      "weighted_source_Gram_scale": 199396,
+      "weighted_source_entry_alphabet": "signed copies of the four recorded group polynomials",
+      "weighted_source_is_Butson": false,
+      "endpoint_order": 199396,
+      "endpoint_Gram_scale": 199396,
+      "endpoint_alphabet": [
+        -1,
+        1
+      ],
+      "dense_endpoint_materialized": false
+    },
+    {
+      "q": 157,
+      "p": 157,
+      "field_degree": 1,
+      "r": 1,
+      "scalar_algebra": {
+        "algebra": "Q[G]",
+        "group": "C_79 x C_157",
+        "group_dimensions": [
+          79,
+          157
+        ],
+        "rational_dimension": 12403,
+        "group_exponent": 12403,
+        "cyclotomic_field_factors": [
+          {
+            "conductor": 1,
+            "field_degree": 1,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 79,
+            "field_degree": 78,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 157,
+            "field_degree": 156,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 12403,
+            "field_degree": 12168,
+            "multiplicity": 1
+          }
+        ],
+        "conjugation": "g -> -g in the additive group",
+        "coordinate_basis": "beta_g=c^(-g), indexed by the recorded mixed-radix group coordinates",
+        "trace_functional": "tau(a)=[identity]a=(1/|G|)*sum_all_field_factors Tr(a_factor)",
+        "trace_metric": "I_12403",
+        "multiplication_action": "rho(f)[r,s]=f_coefficients[s-r], with componentwise group subtraction",
+        "adjoint_identity": "rho(conjugate(f))=rho(f)^T",
+        "endpoint_frame_Gram_scale": 1
+      },
+      "weighted_source_order": 2524,
+      "weighted_source_Gram_scale": 31305172,
+      "weighted_source_entry_alphabet": "signed copies of the four recorded group polynomials",
+      "weighted_source_is_Butson": false,
+      "endpoint_order": 31305172,
+      "endpoint_Gram_scale": 31305172,
+      "endpoint_alphabet": [
+        -1,
+        1
+      ],
+      "dense_endpoint_materialized": false
+    },
+    {
+      "q": 157,
+      "p": 157,
+      "field_degree": 1,
+      "r": 12,
+      "scalar_algebra": {
+        "algebra": "Q[G]",
+        "group": "C_79 x C_157 x C_157 x C_157 x C_157 x C_157 x C_157 x C_157 x C_157 x C_157 x C_157 x C_157 x C_157",
+        "group_dimensions": [
+          79,
+          157,
+          157,
+          157,
+          157,
+          157,
+          157,
+          157,
+          157,
+          157,
+          157,
+          157,
+          157
+        ],
+        "rational_dimension": 17718335472556896200169728479,
+        "group_exponent": 12403,
+        "cyclotomic_field_factors": [
+          {
+            "conductor": 1,
+            "field_degree": 1,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 79,
+            "field_degree": 78,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 157,
+            "field_degree": 156,
+            "multiplicity": 1437709791671283365804100
+          },
+          {
+            "conductor": 12403,
+            "field_degree": 12168,
+            "multiplicity": 1437709791671283365804100
+          }
+        ],
+        "conjugation": "g -> -g in the additive group",
+        "coordinate_basis": "beta_g=c^(-g), indexed by the recorded mixed-radix group coordinates",
+        "trace_functional": "tau(a)=[identity]a=(1/|G|)*sum_all_field_factors Tr(a_factor)",
+        "trace_metric": "I_17718335472556896200169728479",
+        "multiplication_action": "rho(f)[r,s]=f_coefficients[s-r], with componentwise group subtraction",
+        "adjoint_identity": "rho(conjugate(f))=rho(f)^T",
+        "endpoint_frame_Gram_scale": 1
+      },
+      "weighted_source_order": 2524,
+      "weighted_source_Gram_scale": 44721078732733606009228394680996,
+      "weighted_source_entry_alphabet": "signed copies of the four recorded group polynomials",
+      "weighted_source_is_Butson": false,
+      "endpoint_order": 44721078732733606009228394680996,
+      "endpoint_Gram_scale": 44721078732733606009228394680996,
+      "endpoint_alphabet": [
+        -1,
+        1
+      ],
+      "dense_endpoint_materialized": false
+    },
+    {
+      "q": 181,
+      "p": 181,
+      "field_degree": 1,
+      "r": 0,
+      "scalar_algebra": {
+        "algebra": "Q[G]",
+        "group": "C_91",
+        "group_dimensions": [
+          91
+        ],
+        "rational_dimension": 91,
+        "group_exponent": 91,
+        "cyclotomic_field_factors": [
+          {
+            "conductor": 1,
+            "field_degree": 1,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 7,
+            "field_degree": 6,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 13,
+            "field_degree": 12,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 91,
+            "field_degree": 72,
+            "multiplicity": 1
+          }
+        ],
+        "conjugation": "g -> -g in the additive group",
+        "coordinate_basis": "beta_g=c^(-g), indexed by the recorded mixed-radix group coordinates",
+        "trace_functional": "tau(a)=[identity]a=(1/|G|)*sum_all_field_factors Tr(a_factor)",
+        "trace_metric": "I_91",
+        "multiplication_action": "rho(f)[r,s]=f_coefficients[s-r], with componentwise group subtraction",
+        "adjoint_identity": "rho(conjugate(f))=rho(f)^T",
+        "endpoint_frame_Gram_scale": 1
+      },
+      "weighted_source_order": 2524,
+      "weighted_source_Gram_scale": 229684,
+      "weighted_source_entry_alphabet": "signed copies of the four recorded group polynomials",
+      "weighted_source_is_Butson": false,
+      "endpoint_order": 229684,
+      "endpoint_Gram_scale": 229684,
+      "endpoint_alphabet": [
+        -1,
+        1
+      ],
+      "dense_endpoint_materialized": false
+    },
+    {
+      "q": 181,
+      "p": 181,
+      "field_degree": 1,
+      "r": 1,
+      "scalar_algebra": {
+        "algebra": "Q[G]",
+        "group": "C_91 x C_181",
+        "group_dimensions": [
+          91,
+          181
+        ],
+        "rational_dimension": 16471,
+        "group_exponent": 16471,
+        "cyclotomic_field_factors": [
+          {
+            "conductor": 1,
+            "field_degree": 1,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 7,
+            "field_degree": 6,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 13,
+            "field_degree": 12,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 91,
+            "field_degree": 72,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 181,
+            "field_degree": 180,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 1267,
+            "field_degree": 1080,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 2353,
+            "field_degree": 2160,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 16471,
+            "field_degree": 12960,
+            "multiplicity": 1
+          }
+        ],
+        "conjugation": "g -> -g in the additive group",
+        "coordinate_basis": "beta_g=c^(-g), indexed by the recorded mixed-radix group coordinates",
+        "trace_functional": "tau(a)=[identity]a=(1/|G|)*sum_all_field_factors Tr(a_factor)",
+        "trace_metric": "I_16471",
+        "multiplication_action": "rho(f)[r,s]=f_coefficients[s-r], with componentwise group subtraction",
+        "adjoint_identity": "rho(conjugate(f))=rho(f)^T",
+        "endpoint_frame_Gram_scale": 1
+      },
+      "weighted_source_order": 2524,
+      "weighted_source_Gram_scale": 41572804,
+      "weighted_source_entry_alphabet": "signed copies of the four recorded group polynomials",
+      "weighted_source_is_Butson": false,
+      "endpoint_order": 41572804,
+      "endpoint_Gram_scale": 41572804,
+      "endpoint_alphabet": [
+        -1,
+        1
+      ],
+      "dense_endpoint_materialized": false
+    },
+    {
+      "q": 181,
+      "p": 181,
+      "field_degree": 1,
+      "r": 12,
+      "scalar_algebra": {
+        "algebra": "Q[G]",
+        "group": "C_91 x C_181 x C_181 x C_181 x C_181 x C_181 x C_181 x C_181 x C_181 x C_181 x C_181 x C_181 x C_181",
+        "group_dimensions": [
+          91,
+          181,
+          181,
+          181,
+          181,
+          181,
+          181,
+          181,
+          181,
+          181,
+          181,
+          181,
+          181
+        ],
+        "rational_dimension": 112508229588583540995736231051,
+        "group_exponent": 16471,
+        "cyclotomic_field_factors": [
+          {
+            "conductor": 1,
+            "field_degree": 1,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 7,
+            "field_degree": 6,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 13,
+            "field_degree": 12,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 91,
+            "field_degree": 72,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 181,
+            "field_degree": 180,
+            "multiplicity": 6868634285017310195099892
+          },
+          {
+            "conductor": 1267,
+            "field_degree": 1080,
+            "multiplicity": 6868634285017310195099892
+          },
+          {
+            "conductor": 2353,
+            "field_degree": 2160,
+            "multiplicity": 6868634285017310195099892
+          },
+          {
+            "conductor": 16471,
+            "field_degree": 12960,
+            "multiplicity": 6868634285017310195099892
+          }
+        ],
+        "conjugation": "g -> -g in the additive group",
+        "coordinate_basis": "beta_g=c^(-g), indexed by the recorded mixed-radix group coordinates",
+        "trace_functional": "tau(a)=[identity]a=(1/|G|)*sum_all_field_factors Tr(a_factor)",
+        "trace_metric": "I_112508229588583540995736231051",
+        "multiplication_action": "rho(f)[r,s]=f_coefficients[s-r], with componentwise group subtraction",
+        "adjoint_identity": "rho(conjugate(f))=rho(f)^T",
+        "endpoint_frame_Gram_scale": 1
+      },
+      "weighted_source_order": 2524,
+      "weighted_source_Gram_scale": 283970771481584857473238247172724,
+      "weighted_source_entry_alphabet": "signed copies of the four recorded group polynomials",
+      "weighted_source_is_Butson": false,
+      "endpoint_order": 283970771481584857473238247172724,
+      "endpoint_Gram_scale": 283970771481584857473238247172724,
+      "endpoint_alphabet": [
+        -1,
+        1
+      ],
+      "dense_endpoint_materialized": false
+    },
+    {
+      "q": 193,
+      "p": 193,
+      "field_degree": 1,
+      "r": 0,
+      "scalar_algebra": {
+        "algebra": "Q[G]",
+        "group": "C_97",
+        "group_dimensions": [
+          97
+        ],
+        "rational_dimension": 97,
+        "group_exponent": 97,
+        "cyclotomic_field_factors": [
+          {
+            "conductor": 1,
+            "field_degree": 1,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 97,
+            "field_degree": 96,
+            "multiplicity": 1
+          }
+        ],
+        "conjugation": "g -> -g in the additive group",
+        "coordinate_basis": "beta_g=c^(-g), indexed by the recorded mixed-radix group coordinates",
+        "trace_functional": "tau(a)=[identity]a=(1/|G|)*sum_all_field_factors Tr(a_factor)",
+        "trace_metric": "I_97",
+        "multiplication_action": "rho(f)[r,s]=f_coefficients[s-r], with componentwise group subtraction",
+        "adjoint_identity": "rho(conjugate(f))=rho(f)^T",
+        "endpoint_frame_Gram_scale": 1
+      },
+      "weighted_source_order": 2524,
+      "weighted_source_Gram_scale": 244828,
+      "weighted_source_entry_alphabet": "signed copies of the four recorded group polynomials",
+      "weighted_source_is_Butson": false,
+      "endpoint_order": 244828,
+      "endpoint_Gram_scale": 244828,
+      "endpoint_alphabet": [
+        -1,
+        1
+      ],
+      "dense_endpoint_materialized": false
+    },
+    {
+      "q": 193,
+      "p": 193,
+      "field_degree": 1,
+      "r": 1,
+      "scalar_algebra": {
+        "algebra": "Q[G]",
+        "group": "C_97 x C_193",
+        "group_dimensions": [
+          97,
+          193
+        ],
+        "rational_dimension": 18721,
+        "group_exponent": 18721,
+        "cyclotomic_field_factors": [
+          {
+            "conductor": 1,
+            "field_degree": 1,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 97,
+            "field_degree": 96,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 193,
+            "field_degree": 192,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 18721,
+            "field_degree": 18432,
+            "multiplicity": 1
+          }
+        ],
+        "conjugation": "g -> -g in the additive group",
+        "coordinate_basis": "beta_g=c^(-g), indexed by the recorded mixed-radix group coordinates",
+        "trace_functional": "tau(a)=[identity]a=(1/|G|)*sum_all_field_factors Tr(a_factor)",
+        "trace_metric": "I_18721",
+        "multiplication_action": "rho(f)[r,s]=f_coefficients[s-r], with componentwise group subtraction",
+        "adjoint_identity": "rho(conjugate(f))=rho(f)^T",
+        "endpoint_frame_Gram_scale": 1
+      },
+      "weighted_source_order": 2524,
+      "weighted_source_Gram_scale": 47251804,
+      "weighted_source_entry_alphabet": "signed copies of the four recorded group polynomials",
+      "weighted_source_is_Butson": false,
+      "endpoint_order": 47251804,
+      "endpoint_Gram_scale": 47251804,
+      "endpoint_alphabet": [
+        -1,
+        1
+      ],
+      "dense_endpoint_materialized": false
+    },
+    {
+      "q": 193,
+      "p": 193,
+      "field_degree": 1,
+      "r": 12,
+      "scalar_algebra": {
+        "algebra": "Q[G]",
+        "group": "C_97 x C_193 x C_193 x C_193 x C_193 x C_193 x C_193 x C_193 x C_193 x C_193 x C_193 x C_193 x C_193",
+        "group_dimensions": [
+          97,
+          193,
+          193,
+          193,
+          193,
+          193,
+          193,
+          193,
+          193,
+          193,
+          193,
+          193,
+          193
+        ],
+        "rational_dimension": 259095244769602411279663008097,
+        "group_exponent": 18721,
+        "cyclotomic_field_factors": [
+          {
+            "conductor": 1,
+            "field_degree": 1,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 97,
+            "field_degree": 96,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 193,
+            "field_degree": 192,
+            "multiplicity": 13911901029295662117679500
+          },
+          {
+            "conductor": 18721,
+            "field_degree": 18432,
+            "multiplicity": 13911901029295662117679500
+          }
+        ],
+        "conjugation": "g -> -g in the additive group",
+        "coordinate_basis": "beta_g=c^(-g), indexed by the recorded mixed-radix group coordinates",
+        "trace_functional": "tau(a)=[identity]a=(1/|G|)*sum_all_field_factors Tr(a_factor)",
+        "trace_metric": "I_259095244769602411279663008097",
+        "multiplication_action": "rho(f)[r,s]=f_coefficients[s-r], with componentwise group subtraction",
+        "adjoint_identity": "rho(conjugate(f))=rho(f)^T",
+        "endpoint_frame_Gram_scale": 1
+      },
+      "weighted_source_order": 2524,
+      "weighted_source_Gram_scale": 653956397798476486069869432436828,
+      "weighted_source_entry_alphabet": "signed copies of the four recorded group polynomials",
+      "weighted_source_is_Butson": false,
+      "endpoint_order": 653956397798476486069869432436828,
+      "endpoint_Gram_scale": 653956397798476486069869432436828,
+      "endpoint_alphabet": [
+        -1,
+        1
+      ],
+      "dense_endpoint_materialized": false
+    },
+    {
+      "q": 233,
+      "p": 233,
+      "field_degree": 1,
+      "r": 0,
+      "scalar_algebra": {
+        "algebra": "Q[G]",
+        "group": "C_117",
+        "group_dimensions": [
+          117
+        ],
+        "rational_dimension": 117,
+        "group_exponent": 117,
+        "cyclotomic_field_factors": [
+          {
+            "conductor": 1,
+            "field_degree": 1,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 3,
+            "field_degree": 2,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 9,
+            "field_degree": 6,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 13,
+            "field_degree": 12,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 39,
+            "field_degree": 24,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 117,
+            "field_degree": 72,
+            "multiplicity": 1
+          }
+        ],
+        "conjugation": "g -> -g in the additive group",
+        "coordinate_basis": "beta_g=c^(-g), indexed by the recorded mixed-radix group coordinates",
+        "trace_functional": "tau(a)=[identity]a=(1/|G|)*sum_all_field_factors Tr(a_factor)",
+        "trace_metric": "I_117",
+        "multiplication_action": "rho(f)[r,s]=f_coefficients[s-r], with componentwise group subtraction",
+        "adjoint_identity": "rho(conjugate(f))=rho(f)^T",
+        "endpoint_frame_Gram_scale": 1
+      },
+      "weighted_source_order": 2524,
+      "weighted_source_Gram_scale": 295308,
+      "weighted_source_entry_alphabet": "signed copies of the four recorded group polynomials",
+      "weighted_source_is_Butson": false,
+      "endpoint_order": 295308,
+      "endpoint_Gram_scale": 295308,
+      "endpoint_alphabet": [
+        -1,
+        1
+      ],
+      "dense_endpoint_materialized": false
+    },
+    {
+      "q": 233,
+      "p": 233,
+      "field_degree": 1,
+      "r": 1,
+      "scalar_algebra": {
+        "algebra": "Q[G]",
+        "group": "C_117 x C_233",
+        "group_dimensions": [
+          117,
+          233
+        ],
+        "rational_dimension": 27261,
+        "group_exponent": 27261,
+        "cyclotomic_field_factors": [
+          {
+            "conductor": 1,
+            "field_degree": 1,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 3,
+            "field_degree": 2,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 9,
+            "field_degree": 6,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 13,
+            "field_degree": 12,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 39,
+            "field_degree": 24,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 117,
+            "field_degree": 72,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 233,
+            "field_degree": 232,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 699,
+            "field_degree": 464,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 2097,
+            "field_degree": 1392,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 3029,
+            "field_degree": 2784,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 9087,
+            "field_degree": 5568,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 27261,
+            "field_degree": 16704,
+            "multiplicity": 1
+          }
+        ],
+        "conjugation": "g -> -g in the additive group",
+        "coordinate_basis": "beta_g=c^(-g), indexed by the recorded mixed-radix group coordinates",
+        "trace_functional": "tau(a)=[identity]a=(1/|G|)*sum_all_field_factors Tr(a_factor)",
+        "trace_metric": "I_27261",
+        "multiplication_action": "rho(f)[r,s]=f_coefficients[s-r], with componentwise group subtraction",
+        "adjoint_identity": "rho(conjugate(f))=rho(f)^T",
+        "endpoint_frame_Gram_scale": 1
+      },
+      "weighted_source_order": 2524,
+      "weighted_source_Gram_scale": 68806764,
+      "weighted_source_entry_alphabet": "signed copies of the four recorded group polynomials",
+      "weighted_source_is_Butson": false,
+      "endpoint_order": 68806764,
+      "endpoint_Gram_scale": 68806764,
+      "endpoint_alphabet": [
+        -1,
+        1
+      ],
+      "dense_endpoint_materialized": false
+    },
+    {
+      "q": 233,
+      "p": 233,
+      "field_degree": 1,
+      "r": 12,
+      "scalar_algebra": {
+        "algebra": "Q[G]",
+        "group": "C_117 x C_233 x C_233 x C_233 x C_233 x C_233 x C_233 x C_233 x C_233 x C_233 x C_233 x C_233 x C_233",
+        "group_dimensions": [
+          117,
+          233,
+          233,
+          233,
+          233,
+          233,
+          233,
+          233,
+          233,
+          233,
+          233,
+          233,
+          233
+        ],
+        "rational_dimension": 2995414405478274245932756574037,
+        "group_exponent": 27261,
+        "cyclotomic_field_factors": [
+          {
+            "conductor": 1,
+            "field_degree": 1,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 3,
+            "field_degree": 2,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 9,
+            "field_degree": 6,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 13,
+            "field_degree": 12,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 39,
+            "field_degree": 24,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 117,
+            "field_degree": 72,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 233,
+            "field_degree": 232,
+            "multiplicity": 110352726402824721703977180
+          },
+          {
+            "conductor": 699,
+            "field_degree": 464,
+            "multiplicity": 110352726402824721703977180
+          },
+          {
+            "conductor": 2097,
+            "field_degree": 1392,
+            "multiplicity": 110352726402824721703977180
+          },
+          {
+            "conductor": 3029,
+            "field_degree": 2784,
+            "multiplicity": 110352726402824721703977180
+          },
+          {
+            "conductor": 9087,
+            "field_degree": 5568,
+            "multiplicity": 110352726402824721703977180
+          },
+          {
+            "conductor": 27261,
+            "field_degree": 16704,
+            "multiplicity": 110352726402824721703977180
+          }
+        ],
+        "conjugation": "g -> -g in the additive group",
+        "coordinate_basis": "beta_g=c^(-g), indexed by the recorded mixed-radix group coordinates",
+        "trace_functional": "tau(a)=[identity]a=(1/|G|)*sum_all_field_factors Tr(a_factor)",
+        "trace_metric": "I_2995414405478274245932756574037",
+        "multiplication_action": "rho(f)[r,s]=f_coefficients[s-r], with componentwise group subtraction",
+        "adjoint_identity": "rho(conjugate(f))=rho(f)^T",
+        "endpoint_frame_Gram_scale": 1
+      },
+      "weighted_source_order": 2524,
+      "weighted_source_Gram_scale": 7560425959427164196734277592869388,
+      "weighted_source_entry_alphabet": "signed copies of the four recorded group polynomials",
+      "weighted_source_is_Butson": false,
+      "endpoint_order": 7560425959427164196734277592869388,
+      "endpoint_Gram_scale": 7560425959427164196734277592869388,
+      "endpoint_alphabet": [
+        -1,
+        1
+      ],
+      "dense_endpoint_materialized": false
+    },
+    {
+      "q": 10301,
+      "p": 10301,
+      "field_degree": 1,
+      "r": 0,
+      "scalar_algebra": {
+        "algebra": "Q[G]",
+        "group": "C_5151",
+        "group_dimensions": [
+          5151
+        ],
+        "rational_dimension": 5151,
+        "group_exponent": 5151,
+        "cyclotomic_field_factors": [
+          {
+            "conductor": 1,
+            "field_degree": 1,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 3,
+            "field_degree": 2,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 17,
+            "field_degree": 16,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 51,
+            "field_degree": 32,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 101,
+            "field_degree": 100,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 303,
+            "field_degree": 200,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 1717,
+            "field_degree": 1600,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 5151,
+            "field_degree": 3200,
+            "multiplicity": 1
+          }
+        ],
+        "conjugation": "g -> -g in the additive group",
+        "coordinate_basis": "beta_g=c^(-g), indexed by the recorded mixed-radix group coordinates",
+        "trace_functional": "tau(a)=[identity]a=(1/|G|)*sum_all_field_factors Tr(a_factor)",
+        "trace_metric": "I_5151",
+        "multiplication_action": "rho(f)[r,s]=f_coefficients[s-r], with componentwise group subtraction",
+        "adjoint_identity": "rho(conjugate(f))=rho(f)^T",
+        "endpoint_frame_Gram_scale": 1
+      },
+      "weighted_source_order": 2524,
+      "weighted_source_Gram_scale": 13001124,
+      "weighted_source_entry_alphabet": "signed copies of the four recorded group polynomials",
+      "weighted_source_is_Butson": false,
+      "endpoint_order": 13001124,
+      "endpoint_Gram_scale": 13001124,
+      "endpoint_alphabet": [
+        -1,
+        1
+      ],
+      "dense_endpoint_materialized": false
+    },
+    {
+      "q": 10301,
+      "p": 10301,
+      "field_degree": 1,
+      "r": 1,
+      "scalar_algebra": {
+        "algebra": "Q[G]",
+        "group": "C_5151 x C_10301",
+        "group_dimensions": [
+          5151,
+          10301
+        ],
+        "rational_dimension": 53060451,
+        "group_exponent": 53060451,
+        "cyclotomic_field_factors": [
+          {
+            "conductor": 1,
+            "field_degree": 1,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 3,
+            "field_degree": 2,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 17,
+            "field_degree": 16,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 51,
+            "field_degree": 32,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 101,
+            "field_degree": 100,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 303,
+            "field_degree": 200,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 1717,
+            "field_degree": 1600,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 5151,
+            "field_degree": 3200,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 10301,
+            "field_degree": 10300,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 30903,
+            "field_degree": 20600,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 175117,
+            "field_degree": 164800,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 525351,
+            "field_degree": 329600,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 1040401,
+            "field_degree": 1030000,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 3121203,
+            "field_degree": 2060000,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 17686817,
+            "field_degree": 16480000,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 53060451,
+            "field_degree": 32960000,
+            "multiplicity": 1
+          }
+        ],
+        "conjugation": "g -> -g in the additive group",
+        "coordinate_basis": "beta_g=c^(-g), indexed by the recorded mixed-radix group coordinates",
+        "trace_functional": "tau(a)=[identity]a=(1/|G|)*sum_all_field_factors Tr(a_factor)",
+        "trace_metric": "I_53060451",
+        "multiplication_action": "rho(f)[r,s]=f_coefficients[s-r], with componentwise group subtraction",
+        "adjoint_identity": "rho(conjugate(f))=rho(f)^T",
+        "endpoint_frame_Gram_scale": 1
+      },
+      "weighted_source_order": 2524,
+      "weighted_source_Gram_scale": 133924578324,
+      "weighted_source_entry_alphabet": "signed copies of the four recorded group polynomials",
+      "weighted_source_is_Butson": false,
+      "endpoint_order": 133924578324,
+      "endpoint_Gram_scale": 133924578324,
+      "endpoint_alphabet": [
+        -1,
+        1
+      ],
+      "dense_endpoint_materialized": false
+    },
+    {
+      "q": 10301,
+      "p": 10301,
+      "field_degree": 1,
+      "r": 12,
+      "scalar_algebra": {
+        "algebra": "Q[G]",
+        "group": "C_5151 x C_10301 x C_10301 x C_10301 x C_10301 x C_10301 x C_10301 x C_10301 x C_10301 x C_10301 x C_10301 x C_10301 x C_10301",
+        "group_dimensions": [
+          5151,
+          10301,
+          10301,
+          10301,
+          10301,
+          10301,
+          10301,
+          10301,
+          10301,
+          10301,
+          10301,
+          10301,
+          10301
+        ],
+        "rational_dimension": 7352655124884066003673350706233519647708253069608751,
+        "group_exponent": 53060451,
+        "cyclotomic_field_factors": [
+          {
+            "conductor": 1,
+            "field_degree": 1,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 3,
+            "field_degree": 2,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 17,
+            "field_degree": 16,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 51,
+            "field_degree": 32,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 101,
+            "field_degree": 100,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 303,
+            "field_degree": 200,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 1717,
+            "field_degree": 1600,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 5151,
+            "field_degree": 3200,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 10301,
+            "field_degree": 10300,
+            "multiplicity": 138584743180871015783029229996504018405479812
+          },
+          {
+            "conductor": 30903,
+            "field_degree": 20600,
+            "multiplicity": 138584743180871015783029229996504018405479812
+          },
+          {
+            "conductor": 175117,
+            "field_degree": 164800,
+            "multiplicity": 138584743180871015783029229996504018405479812
+          },
+          {
+            "conductor": 525351,
+            "field_degree": 329600,
+            "multiplicity": 138584743180871015783029229996504018405479812
+          },
+          {
+            "conductor": 1040401,
+            "field_degree": 1030000,
+            "multiplicity": 138584743180871015783029229996504018405479812
+          },
+          {
+            "conductor": 3121203,
+            "field_degree": 2060000,
+            "multiplicity": 138584743180871015783029229996504018405479812
+          },
+          {
+            "conductor": 17686817,
+            "field_degree": 16480000,
+            "multiplicity": 138584743180871015783029229996504018405479812
+          },
+          {
+            "conductor": 53060451,
+            "field_degree": 32960000,
+            "multiplicity": 138584743180871015783029229996504018405479812
+          }
+        ],
+        "conjugation": "g -> -g in the additive group",
+        "coordinate_basis": "beta_g=c^(-g), indexed by the recorded mixed-radix group coordinates",
+        "trace_functional": "tau(a)=[identity]a=(1/|G|)*sum_all_field_factors Tr(a_factor)",
+        "trace_metric": "I_7352655124884066003673350706233519647708253069608751",
+        "multiplication_action": "rho(f)[r,s]=f_coefficients[s-r], with componentwise group subtraction",
+        "adjoint_identity": "rho(conjugate(f))=rho(f)^T",
+        "endpoint_frame_Gram_scale": 1
+      },
+      "weighted_source_order": 2524,
+      "weighted_source_Gram_scale": 18558101535207382593271537182533403590815630747692487524,
+      "weighted_source_entry_alphabet": "signed copies of the four recorded group polynomials",
+      "weighted_source_is_Butson": false,
+      "endpoint_order": 18558101535207382593271537182533403590815630747692487524,
+      "endpoint_Gram_scale": 18558101535207382593271537182533403590815630747692487524,
+      "endpoint_alphabet": [
+        -1,
+        1
+      ],
+      "dense_endpoint_materialized": false
+    },
+    {
+      "q": 30757,
+      "p": 30757,
+      "field_degree": 1,
+      "r": 0,
+      "scalar_algebra": {
+        "algebra": "Q[G]",
+        "group": "C_15379",
+        "group_dimensions": [
+          15379
+        ],
+        "rational_dimension": 15379,
+        "group_exponent": 15379,
+        "cyclotomic_field_factors": [
+          {
+            "conductor": 1,
+            "field_degree": 1,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 7,
+            "field_degree": 6,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 13,
+            "field_degree": 12,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 91,
+            "field_degree": 72,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 169,
+            "field_degree": 156,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 1183,
+            "field_degree": 936,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 2197,
+            "field_degree": 2028,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 15379,
+            "field_degree": 12168,
+            "multiplicity": 1
+          }
+        ],
+        "conjugation": "g -> -g in the additive group",
+        "coordinate_basis": "beta_g=c^(-g), indexed by the recorded mixed-radix group coordinates",
+        "trace_functional": "tau(a)=[identity]a=(1/|G|)*sum_all_field_factors Tr(a_factor)",
+        "trace_metric": "I_15379",
+        "multiplication_action": "rho(f)[r,s]=f_coefficients[s-r], with componentwise group subtraction",
+        "adjoint_identity": "rho(conjugate(f))=rho(f)^T",
+        "endpoint_frame_Gram_scale": 1
+      },
+      "weighted_source_order": 2524,
+      "weighted_source_Gram_scale": 38816596,
+      "weighted_source_entry_alphabet": "signed copies of the four recorded group polynomials",
+      "weighted_source_is_Butson": false,
+      "endpoint_order": 38816596,
+      "endpoint_Gram_scale": 38816596,
+      "endpoint_alphabet": [
+        -1,
+        1
+      ],
+      "dense_endpoint_materialized": false
+    },
+    {
+      "q": 30757,
+      "p": 30757,
+      "field_degree": 1,
+      "r": 1,
+      "scalar_algebra": {
+        "algebra": "Q[G]",
+        "group": "C_15379 x C_30757",
+        "group_dimensions": [
+          15379,
+          30757
+        ],
+        "rational_dimension": 473011903,
+        "group_exponent": 473011903,
+        "cyclotomic_field_factors": [
+          {
+            "conductor": 1,
+            "field_degree": 1,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 7,
+            "field_degree": 6,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 13,
+            "field_degree": 12,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 91,
+            "field_degree": 72,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 169,
+            "field_degree": 156,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 1183,
+            "field_degree": 936,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 2197,
+            "field_degree": 2028,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 15379,
+            "field_degree": 12168,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 30757,
+            "field_degree": 30756,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 215299,
+            "field_degree": 184536,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 399841,
+            "field_degree": 369072,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 2798887,
+            "field_degree": 2214432,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 5197933,
+            "field_degree": 4797936,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 36385531,
+            "field_degree": 28787616,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 67573129,
+            "field_degree": 62373168,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 473011903,
+            "field_degree": 374239008,
+            "multiplicity": 1
+          }
+        ],
+        "conjugation": "g -> -g in the additive group",
+        "coordinate_basis": "beta_g=c^(-g), indexed by the recorded mixed-radix group coordinates",
+        "trace_functional": "tau(a)=[identity]a=(1/|G|)*sum_all_field_factors Tr(a_factor)",
+        "trace_metric": "I_473011903",
+        "multiplication_action": "rho(f)[r,s]=f_coefficients[s-r], with componentwise group subtraction",
+        "adjoint_identity": "rho(conjugate(f))=rho(f)^T",
+        "endpoint_frame_Gram_scale": 1
+      },
+      "weighted_source_order": 2524,
+      "weighted_source_Gram_scale": 1193882043172,
+      "weighted_source_entry_alphabet": "signed copies of the four recorded group polynomials",
+      "weighted_source_is_Butson": false,
+      "endpoint_order": 1193882043172,
+      "endpoint_Gram_scale": 1193882043172,
+      "endpoint_alphabet": [
+        -1,
+        1
+      ],
+      "dense_endpoint_materialized": false
+    },
+    {
+      "q": 30757,
+      "p": 30757,
+      "field_degree": 1,
+      "r": 12,
+      "scalar_algebra": {
+        "algebra": "Q[G]",
+        "group": "C_15379 x C_30757 x C_30757 x C_30757 x C_30757 x C_30757 x C_30757 x C_30757 x C_30757 x C_30757 x C_30757 x C_30757 x C_30757",
+        "group_dimensions": [
+          15379,
+          30757,
+          30757,
+          30757,
+          30757,
+          30757,
+          30757,
+          30757,
+          30757,
+          30757,
+          30757,
+          30757,
+          30757
+        ],
+        "rational_dimension": 11021882291978168048164773938420928617694625025042633282179,
+        "group_exponent": 473011903,
+        "cyclotomic_field_factors": [
+          {
+            "conductor": 1,
+            "field_degree": 1,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 7,
+            "field_degree": 6,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 13,
+            "field_degree": 12,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 91,
+            "field_degree": 72,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 169,
+            "field_degree": 156,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 1183,
+            "field_degree": 936,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 2197,
+            "field_degree": 2028,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 15379,
+            "field_degree": 12168,
+            "multiplicity": 1
+          },
+          {
+            "conductor": 30757,
+            "field_degree": 30756,
+            "multiplicity": 23302247971653525403422994158030913177904506175700
+          },
+          {
+            "conductor": 215299,
+            "field_degree": 184536,
+            "multiplicity": 23302247971653525403422994158030913177904506175700
+          },
+          {
+            "conductor": 399841,
+            "field_degree": 369072,
+            "multiplicity": 23302247971653525403422994158030913177904506175700
+          },
+          {
+            "conductor": 2798887,
+            "field_degree": 2214432,
+            "multiplicity": 23302247971653525403422994158030913177904506175700
+          },
+          {
+            "conductor": 5197933,
+            "field_degree": 4797936,
+            "multiplicity": 23302247971653525403422994158030913177904506175700
+          },
+          {
+            "conductor": 36385531,
+            "field_degree": 28787616,
+            "multiplicity": 23302247971653525403422994158030913177904506175700
+          },
+          {
+            "conductor": 67573129,
+            "field_degree": 62373168,
+            "multiplicity": 23302247971653525403422994158030913177904506175700
+          },
+          {
+            "conductor": 473011903,
+            "field_degree": 374239008,
+            "multiplicity": 23302247971653525403422994158030913177904506175700
+          }
+        ],
+        "conjugation": "g -> -g in the additive group",
+        "coordinate_basis": "beta_g=c^(-g), indexed by the recorded mixed-radix group coordinates",
+        "trace_functional": "tau(a)=[identity]a=(1/|G|)*sum_all_field_factors Tr(a_factor)",
+        "trace_metric": "I_11021882291978168048164773938420928617694625025042633282179",
+        "multiplication_action": "rho(f)[r,s]=f_coefficients[s-r], with componentwise group subtraction",
+        "adjoint_identity": "rho(conjugate(f))=rho(f)^T",
+        "endpoint_frame_Gram_scale": 1
+      },
+      "weighted_source_order": 2524,
+      "weighted_source_Gram_scale": 27819230904952896153567889420574423831061233563207606404219796,
+      "weighted_source_entry_alphabet": "signed copies of the four recorded group polynomials",
+      "weighted_source_is_Butson": false,
+      "endpoint_order": 27819230904952896153567889420574423831061233563207606404219796,
+      "endpoint_Gram_scale": 27819230904952896153567889420574423831061233563207606404219796,
+      "endpoint_alphabet": [
+        -1,
+        1
+      ],
+      "dense_endpoint_materialized": false
+    }
+  ],
+  "all_parameters_covered_by_mathematical_formula": true,
+  "proof_assistant_checked": false
+}

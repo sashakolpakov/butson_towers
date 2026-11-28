@@ -1,0 +1,10 @@
+{
+  "schema": "q6-2876-profile1-frame-independent-int64-replay-v1",
+  "frame_sha256": "ec3b5059f1cffa18b5326dbcc92419b7c990d839cbbb8c77d749524fb037f251",
+  "all_frame_entries_signs": true,
+  "all_four_segments_balanced": true,
+  "integer_frame_Grams_exact": true,
+  "forced_corner_equation_exact": true,
+  "corner_Gram_exact": true,
+  "scope": "Quotient frame only; no lifted core and no H2876 existence assertion."
+}
