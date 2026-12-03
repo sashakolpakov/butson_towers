@@ -9,6 +9,8 @@ Lean proofs.** This repository accompanies Alexander Kolpakov's manuscript
 [Current manuscript-only revision](release/hexagon_2611_01070_manuscript/README.md) ·
 [Lean proofs and scope](docs/FORMALIZATION.md)
 
+[Research notes on Paley matrices and random pair tests](theory/README.md)
+
 [Sphinx manual](https://sashakolpakov.github.io/butson_towers/) ·
 [Manual PDF](https://sashakolpakov.github.io/butson_towers/butson-towers-manual.pdf) ·
 [Build the HTML and PDF](docs/sphinx/contributing.md)
