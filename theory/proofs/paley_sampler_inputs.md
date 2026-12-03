@@ -2,7 +2,7 @@
 
 ## Real support in a prime-field Paley matrix
 
-Let $q$ be a prime congruent to three modulo four, and let $F$ be the order-$(q+1)$ Paley matrix in its cyclic convention.
+Let $q$ be a prime congruent to three modulo four, and let $F$ be the order-$`(q+1)`$ Paley matrix in its cyclic convention.
 Row and column permutations or sign changes preserve the support
 sizes in the argument. Write the finite part of a real input vector
 $x$ as $f$ and the finite part of $Fx$ as $g$, reversing the output
@@ -27,8 +27,8 @@ that the support sizes of any nonzero function and its Fourier
 transform sum to at least $q+1$. Applying it to $h$ gives
 
 ```math
-|\operatorname{supp}f|+|\operatorname{supp}g|
-        \ \ge\ |\operatorname{supp}h|\ \ge\ (q+1)/2 .
+|\mathop{\mathrm{supp}}f|+|\mathop{\mathrm{supp}}g|
+        \ \ge\ |\mathop{\mathrm{supp}}h|\ \ge\ (q+1)/2 .
 ```
 
 [Tao, Theorem 1.1](https://arxiv.org/pdf/math/0308286#page=2)

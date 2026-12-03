@@ -14,7 +14,7 @@ clean columns. Every output satisfies
 ```math
 p_{\rm row}(A)\le\varepsilon,\qquad
  p_{\rm col}(A)\le\frac{C_\varepsilon}{n-1},\qquad
- \operatorname{rank}_{\mathbb R}(A)=n-3r\ge(1-\varepsilon)n .
+ \mathop{\mathrm{rank}}_{\mathbb R}(A)=n-3r\ge(1-\varepsilon)n .
 ```
 
 The prescribed columns come from matching signed source rows in each of
@@ -165,7 +165,7 @@ only its target coordinate. After elimination of $`B`$ the Schur
 complement has the form
 
 ```math
-C+\operatorname{diag}(t_1,\ldots,t_{s-3r}),\qquad t_j\in\{-1,1\},
+C+\mathop{\mathrm{diag}}(t_1,\ldots,t_{s-3r}),\qquad t_j\in\{-1,1\},
 ```
 
 with $`C`$ independent of all the signs. Choose them in order,
@@ -242,7 +242,7 @@ of prime-field Paley panels gives ordinary sign matrices satisfying
 p_{\rm row}(A)\le n^{-1/2+o(1)},\qquad
  p_{\rm col}(A)\ll n^{-1/2},\qquad
  r=\lfloor\sqrt n/32\rfloor,\qquad
- \operatorname{rank}_{\mathbb R}(A)=n-3r .
+ \mathop{\mathrm{rank}}_{\mathbb R}(A)=n-3r .
 ```
 
 Every choice of the matched signed rows works. The fraction of

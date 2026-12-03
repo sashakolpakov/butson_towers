@@ -6,9 +6,9 @@ $2^tq$ for every $t\ge 16s+1$.
 
 For each odd $q>1$ we can take $s=O(\log q/\log\log q)$. Thus for every sufficiently
 large $L$ there is a symmetric Hadamard order $h$ satisfying
-$$
- L<h\le L+\exp\!\bigl(O(\log L/\log\log L)\bigr).
-$$
+```math
+ L\lt h\le L+\exp\!\bigl(O(\log L/\log\log L)\bigr).
+```
 After normalization, delete $h-L$ common row and column indices,
 including the border. The resulting symmetric sign matrix of order $L$
 has all row sums and distinct row inner products bounded in absolute
@@ -51,42 +51,42 @@ every $P_i$ commutes with every $Q_j$.
 
 ## The cyclic construction
 
-Work over $\mathbb R[z]/(z^{2q}-1)$, with $z^*=z^{-1}$.
+Work over $\mathbb R[z]/(z^{2q}-1)$, with $`z^*=z^{-1}`$.
 A cyclic sequence stands for its circulant matrix, and the involution
 is matrix transposition. Partition $1,\ldots,(q-1)/2$ into consecutive
 intervals of the given Golay lengths. For a binary Golay pair of length
 $\ell$ put its first sequence $U$ on its interval and its second
 sequence $V$ in the corresponding reflected positions. Fill other
 entries with zeros. Aperiodic complementarity, translation and reflection
-give $UU^*+VV^*=2\ell$.
+give $`UU^*+VV^*=2\ell`$.
 
 Use the two channels $C=U+V$ and $D=z^q(U-V)$. Their supports are
 invariant under reflection, and
-$$
+```math
  CC^*+DD^*=2(UU^*+VV^*)=4\ell .
-$$
+```
 The intervals, their reflections, and their translates by $q$ partition
 the cyclic indices except $0,q$. Add singleton channels $1,z^q$.
 The resulting $2s+2$ channels have disjoint supports covering every
-cyclic position, with $\sum C_iC_i^*=2q$. Craigen uses supplementary
+cyclic position, with $`\sum C_iC_i^*=2q`$. Craigen uses supplementary
 circulants with reflection-invariant supports to construct ordinary
 Hadamard matrices. The support and correlation calculations above supply
 the inputs explicitly. [Livinskyi, Chapter 3, especially Theorem 3.10](https://mspace.lib.umanitoba.ca/server/api/core/bitstreams/46d98169-d70f-4d13-b3c7-a657d0ce68e2/content)
 
-Split each channel into $A=(C+C^*)/2$ and $B=(C-C^*)/2$.
+Split each channel into $`A=(C+C^*)/2`$ and $`B=(C-C^*)/2`$.
 At each occupied position exactly one part is $+1$ or $-1$.
 All the nonempty parts still partition the cyclic indices.
 Write $p,b$ for the numbers of nonempty even and odd parts. The two
 singletons are even, so $p\le2s+2$ and $b\le2s$.
 Both are positive, since each pair assigns opposite relative signs in
 its two channels. The circulant algebra is commutative, so
-$$
+```math
  \sum_i A_i^2-\sum_j B_j^2=2qI.
-$$
+```
 Form
-$$
+```math
  T=\sum_i A_i\otimes P_i+\sum_j B_j\otimes Q_j.
-$$
+```
 Every entry is a sign. In $TT^T$, two even terms give a multiple
 of $P_iP_j+P_jP_i$, and two odd terms give a multiple of
 $-Q_iQ_j-Q_jQ_i$. Both vanish for distinct indices. An even term

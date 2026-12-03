@@ -4,7 +4,7 @@ Fix $`0<\varepsilon<13/30`$. At each sufficiently large $`4\mid n`$, choose
 Hadamard orders $`a,b`$ with
 
 ```math
-n=a+b,\qquad n/3-O_\varepsilon(n^{17/30+\varepsilon})\le a<n/3,
+n=a+b,\qquad n/3-O_\varepsilon(n^{17/30+\varepsilon})\le a\lt n/3,
  \qquad b=p+1
 ```
 

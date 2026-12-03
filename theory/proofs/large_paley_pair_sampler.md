@@ -37,7 +37,7 @@ The method can extend a smaller set of lines already exposed in the same draw. L
 
 ## Removing the modular dependencies
 
-For a prime $`q\mid b`$, use the row-rank test over $`\mathbb F_q`$ on the augmented incidence matrix $`V`$ of the Paley array. A set of labels passes every such test precisely when its sign columns generate the entire integer lattice of vectors of common coordinate parity. Write $`\nu_q(T)=|T|-\operatorname{rank}_{\mathbb F_q} V_{T,:}`$ for the number of deletions needed at one prime. [Integer lattice and the tests at two](random_paley_row_lattice.md#the-finite-field-tests-for-the-integer-lattice)
+For a prime $`q\mid b`$, use the row-rank test over $`\mathbb F_q`$ on the augmented incidence matrix $`V`$ of the Paley array. A set of labels passes every such test precisely when its sign columns generate the entire integer lattice of vectors of common coordinate parity. Write $`\nu_q(T)=|T|-\mathop{\mathrm{rank}}_{\mathbb F_q} V_{T,:}`$ for the number of deletions needed at one prime. [Integer lattice and the tests at two](random_paley_row_lattice.md#the-finite-field-tests-for-the-integer-lattice)
 
 In each self-dual case, let $`h_q(t)`$ be the probability that the vector at a given label lies in the span of the other labels selected independently with probability $`t`$. Double transitivity and duality give $`h_q(1/2)=1/2`$ and
 

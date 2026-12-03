@@ -17,7 +17,7 @@ Reveal the other $`r-s+1`$ rows one at a time. No more than $`r`$ labels of pane
 The chance that some $`S`$ has deficient rank is at most
 
 ```math
-\sum_{1\le s<L}\binom ns\binom r{s-1}(7/8)^{r-s+1}.
+\sum_{1\le s\lt L}\binom ns\binom r{s-1}(7/8)^{r-s+1}.
 ```
 
 For small enough fixed $`\eta`$ this is at most $`\exp(-cn)`$. For example, the logarithm of the product of the two binomial factors is at most $`2\eta n\log(e/\eta)+o(n)`$; the last factor contributes at most $`-(\rho-\eta)n\log(8/7)+O(1)`$. This proves the support claim.
@@ -48,7 +48,7 @@ In particular, at fixed panel proportions it suffices to show $`q_r=o(1)`$ and $
 Indeed, the same support conclusion holds after deleting any $`d=\lfloor\tau r\rfloor`$ rows of $`P`$, even if the deletion depends on the completed square. For a fixed set of $`d`$ deletions the remaining $`r-d`$ labels in each panel are still uniform without replacement. The preceding union bound is thus replaced by
 
 ```math
-\binom rd\sum_{1\le s<L}\binom ns\binom{r-d}{s-1}
+\binom rd\sum_{1\le s\lt L}\binom ns\binom{r-d}{s-1}
                  (7/8)^{r-d-s+1}.
 ```
 
@@ -60,7 +60,7 @@ $`\tau\log(e/\tau)<(1-\tau)\log(8/7)/2`$. The binomial factor for the deletions 
 Consider the $`b`$ physical rows belonging to one panel. Call a length-$`b`$ piece of a column *native* if it equals a signed row of the source $`F`$, written vertically. If $`m_i`$ counts use of its $`i`$-th row, then orthogonality of these $`b`$ physical rows requires the matrix $`U`$ of all the other pieces to satisfy
 
 ```math
-UU^{\mathsf T}=nI_b-F^{\mathsf T}\operatorname{diag}(m_i)F .
+UU^{\mathsf T}=nI_b-F^{\mathsf T}\mathop{\mathrm{diag}}(m_i)F .
 ```
 
 The eigenvalues on the right are $`n-bm_i`$. When $`b\nmid n`$, positive semidefiniteness and integrality of $`m_i`$ make all $`b`$ eigenvalues strictly positive. At least $`b`$ nonnative pieces are then necessary. Using only native pieces forces $`m_i=n/b`$ for every $`i`$.

@@ -6,10 +6,10 @@ choice of integer parameters after its exterior has been drawn. There
 are absolute constants $\kappa,c>0$ such that, for **any** rule for
 choosing these parameters,
 
-$$
- \Pr(Y\text{ is a Hadamard matrix})\ \ge\
-               1-e^{-cn}-p_n/\kappa .
-$$
+```math
+ \Pr(Y\text{ is a Hadamard matrix})\ \ge
+               \ 1-e^{-cn}-p_n/\kappa .
+```
 
 Here $p_n$ is the probability of a nonzero dot product between two
 uniformly chosen distinct rows, two uniformly chosen distinct columns,
@@ -27,12 +27,12 @@ order, and $a/b\to\theta$. For example, use the dyadic grid $Q$ from
 the integral construction. Take a prime congruent to $n-1\bmod Q$ in
 $(n/(1+\theta),n/(1+\theta)+n^{3/5}]$. The short-interval estimate
 applies as $Q=n^{o(1)}$ and $3/5>17/30$. The same grid covers $a$,
-which is a fixed positive fraction of $n$. Fix any order-$a$ Hadamard
+which is a fixed positive fraction of $n$. Fix any order-$`a`$ Hadamard
 $A$. [Source orders](integral_paley_join.md#source-orders-and-the-choice-of-paley-rows) ·
 [Chen, Gupta and Li, Corollary 1.5](https://arxiv.org/html/2507.08296v2#S1)
 
 Take $B,C$ to be two independent uniformly selected sets of $a$ rows
-of the normalized order-$b$ Paley matrix $F$. Redraw if either
+of the normalized order-$`b`$ Paley matrix $F$. Redraw if either
 integer column lattice fails to equal the set of vectors in
 $\mathbb Z^a$ of common parity. This equality is decidable by Smith
 normal form. The probability that a trial passes tends to one.
@@ -51,9 +51,9 @@ The free block in Smith coordinates is an arbitrary integer matrix
 of order $b-a$. Its distribution may depend on all the preceding data.
 This produces a full square
 
-$$
+```math
                   Y=\begin{pmatrix}A&B\\C^{\mathsf T}&Z\end{pmatrix}
-$$
+```
 
 whose first $a$ rows and first $a$ columns have the prescribed squared
 norm $n$ and are orthogonal to all other lines on their axis.
@@ -87,10 +87,10 @@ The probability that all $a$ sampled rows land among those zeros is
 at most $(1/2+s/b)^a$ by sampling without replacement. A union bound
 over supports and spanning rows gives, before the lattice check,
 
-$$
- \Pr\{\exists\,0\ne x\in\ker B:\ |\operatorname{supp}x|\le\eta b\}
+```math
+ \Pr\{\exists\,0\ne x\in\ker B:\ |\mathop{\mathrm{supp}}x|\le\eta b\}
  \le\sum_{1\le s\le\eta b}\binom bs\binom b{s-1}(1/2+s/b)^a .
-$$
+```
 
 Write $H(t)=-t\log t-(1-t)\log(1-t)$. For small enough fixed
 $\eta>0$, $2H(\eta)+\theta\log(1/2+\eta)<0$. The sum is then
@@ -150,13 +150,13 @@ homogeneous corner change is available as $uv^{\mathsf T}$ with $u\in\ker C$ and
 $v\in\ker B$. One omitted Paley row on each side supplies such vectors
 with every coordinate nonzero. This change is a real direction in the
 Smith free block. Its quadratic contribution to the inner product of
-distinct rows $i,j$ is $u_i u_j\|v\|^2\ne0$. The same reasoning holds
+distinct rows $i,j$ is $`u_i u_j\|v\|^2\ne0`$. The same reasoning holds
 on columns. The elementary polynomial zero bound on a product grid gives
 
-$$
+```math
  \left(1-\frac2k\right)\frac{b(b-1)}{n(n-1)}
        \ \le\ p_n\ \le\ \frac{b(b-1)}{n(n-1)} .
-$$
+```
 
 Thus increasing the range of independent integer draws makes almost
 all pairs within the corner fail. Obtaining the required upper bound
