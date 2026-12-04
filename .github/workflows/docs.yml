@@ -57,7 +57,7 @@ jobs:
           sudo apt-get update
           sudo apt-get install --no-install-recommends -y \
             texlive-xetex texlive-latex-extra texlive-fonts-recommended \
-            latexmk fonts-lmodern fonts-dejavu-core cm-super-minimal
+            latexmk fonts-lmodern fonts-dejavu-core cm-super
       - name: Check the manuscript's finite inputs and Lean literal bindings
         run: |
           python scripts/verify_manuscript_data.py
