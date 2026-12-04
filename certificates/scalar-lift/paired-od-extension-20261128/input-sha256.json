@@ -1,0 +1,9 @@
+{
+  "experiments/scalar_lift/paired_od.py": "9eac094aaa1c06ec4233c6c21b2517f15c4ced8b1afcccc10c8833cea575b828",
+  "experiments/scalar_lift/williamson_inputs.json": "242f554cf113c68ab882e147c3b2702b7bb62e68b66ad36b16c92b6c194f8560",
+  "experiments/scalar_lift/near_williamson_inputs.json": "be3da66fbf0517cde1e326e6a60c26acaeb03c0a1948b74bff78bcadad00957f",
+  "certificates/scalar-lift/echelon-preflight-v2.json": "13d3127ee0916bdbabe6abb43c29e157a5291f0e8bb0a695a661565e9dc3747d",
+  "certificates/scalar-lift/completed-order-inventory.json": "b138418bf7418e0a807f93cfe99eba4db176f87ca24bffaff4437bcac718f782",
+  "certificates/scalar-lift/explorer-v63-primary-20261128.json": "ca995e924a105ed8dd2c2c5a3da314ceadeb52862a9c2c2507536b55a0ffb86a",
+  "certificates/scalar-lift/paired-od-pilot-20261128/compact/H26968-compact.npz": "cff9b21dccd7c55f3f5be1d762843c5ca98d832c73e4e96003583d6b82053c99"
+}

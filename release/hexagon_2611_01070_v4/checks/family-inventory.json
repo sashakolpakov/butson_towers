@@ -1,0 +1,18 @@
+{
+  "all_checks_passed": true,
+  "completed_orders": 86,
+  "new_orders_to_best_of_authors_knowledge": 49,
+  "known_orders": 37,
+  "explicit_families": 17,
+  "additional_families": 8,
+  "additional_finite_orders": [
+    820300,
+    6817324,
+    31305172,
+    41572804,
+    47251804,
+    68806764
+  ],
+  "Lean_finite_orders": 34,
+  "Lean_families": 9
+}

@@ -1,0 +1,33 @@
+{
+  "schema": "bounded-product-gate-redundancy-v1",
+  "all_checks_passed": true,
+  "ceiling": 100000,
+  "scope": "No gain from adding the four- and twelve-input rules to an Agaian/Kronecker-closed baseline that contains the indicated known prefix. This compares sufficient existence gates, not all actual Hadamard orders.",
+  "baseline_capture_sha256": "cc32e6fc8b139a1d4ecf2d5814f541c262b261a09045c2879e9b9fe645229264",
+  "baseline_prefix_confirmed_through_order": 780,
+  "four_input_argument": "For16*a*b*c*d<=ceiling, sort a<=b<=c<=d. Then ab<=floor(sqrt(ceiling/16)), whose H(4ab) is already known. Apply binary product to H(4ab),H(4c), then H(4d), obtaining the same order16abcd.",
+  "four_input_sorted_factor_tuples_checked": 66838,
+  "largest_smallest_pair_seen": 72,
+  "twelve_input_argument": "Every order512*m<=ceiling has m<=floor(ceiling/512). The known H(4m) tensor H128 gives the same order. Strong induction handles nested product trees.",
+  "twelve_input_multiplier_controls": 195,
+  "newly_supplied_orders_within_ceiling": 0,
+  "current_source_candidate_count": 327,
+  "current_source_candidate_multiples16": [
+    52912,
+    56656,
+    57136,
+    62512,
+    91216
+  ],
+  "their_prime_odd_parameters": [
+    3307,
+    3541,
+    3571,
+    3907,
+    5701
+  ],
+  "current_source_candidates_divisible512": [],
+  "dated_source_gap_count": 79,
+  "dated_source_gaps_divisible16": [],
+  "new_global_priority_claimed": false
+}

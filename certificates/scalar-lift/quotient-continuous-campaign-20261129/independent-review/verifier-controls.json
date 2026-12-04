@@ -1,0 +1,95 @@
+{
+  "success": true,
+  "positive_control": {
+    "order": 1388,
+    "literal_core_shifts": 342,
+    "source_valid": true,
+    "border_checked_here": false
+  },
+  "damaged_control": {
+    "coarse_unchanged": true,
+    "mismatches": 235,
+    "source_rejected": true
+  },
+  "field_models_checked": [
+    {
+      "order": 9,
+      "characteristic": 3,
+      "degree": 2,
+      "monic_polynomial_constant_coefficient_first": [
+        1,
+        0,
+        1
+      ],
+      "element_encoding": "base-characteristic polynomial coefficients, constant coefficient first"
+    },
+    {
+      "order": 27,
+      "characteristic": 3,
+      "degree": 3,
+      "monic_polynomial_constant_coefficient_first": [
+        1,
+        2,
+        0,
+        1
+      ],
+      "element_encoding": "base-characteristic polynomial coefficients, constant coefficient first"
+    },
+    {
+      "order": 25,
+      "characteristic": 5,
+      "degree": 2,
+      "monic_polynomial_constant_coefficient_first": [
+        1,
+        1,
+        1
+      ],
+      "element_encoding": "base-characteristic polynomial coefficients, constant coefficient first"
+    },
+    {
+      "order": 49,
+      "characteristic": 7,
+      "degree": 2,
+      "monic_polynomial_constant_coefficient_first": [
+        1,
+        0,
+        1
+      ],
+      "element_encoding": "base-characteristic polynomial coefficients, constant coefficient first"
+    },
+    {
+      "order": 81,
+      "characteristic": 3,
+      "degree": 4,
+      "monic_polynomial_constant_coefficient_first": [
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "element_encoding": "base-characteristic polynomial coefficients, constant coefficient first"
+    }
+  ],
+  "native_encoding_diagnostics": [
+    {
+      "p": 9,
+      "r": 11,
+      "shifts_checked": 594,
+      "correct_permutation_coarse_matches": true,
+      "wrong_permutation_rejected": true,
+      "source_valid": false
+    },
+    {
+      "p": 27,
+      "r": 11,
+      "shifts_checked": 1782,
+      "correct_permutation_coarse_matches": true,
+      "wrong_permutation_rejected": true,
+      "source_valid": false
+    }
+  ],
+  "verifier_sha256": "4cd015171952ea07fe85427d43129b77be3330f203307b9c1d3e13db0d002efc",
+  "finitefield_helpers_sha256": "310f8f3c1fcb9ba409d2ccdba990426069fa72a7015830db578330b771f8053d",
+  "hadamard_existence_claimed": false
+}

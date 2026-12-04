@@ -1,0 +1,54 @@
+{
+  "schema": "Paley-quaternary-signed-Mobius-positive-controls-v1",
+  "controls": [
+    {
+      "Paley_parameter": 3,
+      "quaternary_order": 2,
+      "all_entries_gaussian_units": true,
+      "full_Gaussian_integer_Gram_verified": true,
+      "signed_Mobius_commutation_verified": true,
+      "literal_real_imag_sha256": "6ab060fe31d23793152e2208a1169f2d5ff85a701bea523567b2f9a5d1530225"
+    },
+    {
+      "Paley_parameter": 7,
+      "quaternary_order": 4,
+      "all_entries_gaussian_units": true,
+      "full_Gaussian_integer_Gram_verified": true,
+      "signed_Mobius_commutation_verified": true,
+      "literal_real_imag_sha256": "04767d107b17cb820900e188082300fc952dc4e66ccad722d346607c66379537"
+    },
+    {
+      "Paley_parameter": 11,
+      "quaternary_order": 6,
+      "all_entries_gaussian_units": true,
+      "full_Gaussian_integer_Gram_verified": true,
+      "signed_Mobius_commutation_verified": true,
+      "literal_real_imag_sha256": "b794153f54c2d295a6d4c410923b5501309535140b63945b1965b8120b65cc28"
+    },
+    {
+      "Paley_parameter": 19,
+      "quaternary_order": 10,
+      "all_entries_gaussian_units": true,
+      "full_Gaussian_integer_Gram_verified": true,
+      "signed_Mobius_commutation_verified": true,
+      "literal_real_imag_sha256": "71052270b61c110f477874cb593deaecf6e1648583f67504c8f22f15c27bf392"
+    },
+    {
+      "Paley_parameter": 43,
+      "quaternary_order": 22,
+      "all_entries_gaussian_units": true,
+      "full_Gaussian_integer_Gram_verified": true,
+      "signed_Mobius_commutation_verified": true,
+      "literal_real_imag_sha256": "eaaf92b8552cf4e60a58a4b4d49c8989e85622d8395f2e1fdc47084dcaee2170"
+    },
+    {
+      "Paley_parameter": 59,
+      "quaternary_order": 30,
+      "all_entries_gaussian_units": true,
+      "full_Gaussian_integer_Gram_verified": true,
+      "signed_Mobius_commutation_verified": true,
+      "literal_real_imag_sha256": "f1cac20e08c2a374b02f0171dea0780804b86a0a27437779c6884cb8f48bea30"
+    }
+  ],
+  "scope": "Known classical construction controls; no new order or general theorem priority claim."
+}

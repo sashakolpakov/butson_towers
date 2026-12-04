@@ -1,0 +1,59 @@
+{
+  "scope": "quotient profiles only; no endpoint or border assertion",
+  "records": [
+    {
+      "s": 1,
+      "candidate_scale_requires_border": 44,
+      "profiles": 2,
+      "complete_sets_agree": true
+    },
+    {
+      "s": 2,
+      "candidate_scale_requires_border": 68,
+      "profiles": 10,
+      "complete_sets_agree": true
+    },
+    {
+      "s": 3,
+      "candidate_scale_requires_border": 92,
+      "profiles": 11,
+      "complete_sets_agree": true
+    },
+    {
+      "s": 4,
+      "candidate_scale_requires_border": 116,
+      "profiles": 15,
+      "complete_sets_agree": true
+    },
+    {
+      "s": 5,
+      "candidate_scale_requires_border": 140,
+      "profiles": 15,
+      "complete_sets_agree": true
+    },
+    {
+      "s": 6,
+      "candidate_scale_requires_border": 164,
+      "profiles": 26,
+      "complete_sets_agree": true
+    },
+    {
+      "s": 194,
+      "candidate_scale_requires_border": 4676,
+      "profiles": 380,
+      "complete_sets_agree": true
+    },
+    {
+      "s": 361,
+      "candidate_scale_requires_border": 8684,
+      "profiles": 573,
+      "complete_sets_agree": true
+    },
+    {
+      "s": 387,
+      "candidate_scale_requires_border": 9308,
+      "profiles": 609,
+      "complete_sets_agree": true
+    }
+  ]
+}

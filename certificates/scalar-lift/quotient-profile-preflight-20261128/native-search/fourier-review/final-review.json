@@ -1,0 +1,103 @@
+{
+  "schema": "final-independent-q6-Fourier-and-mode-review-v1",
+  "success": true,
+  "scope": "Diagnostic row Fourier identities, coupled-action charts, projected-energy filters and existence-preserving PSD key equivalence. No exhaustive search replay, binary core, border, matrix/order existence or Lean kernel check claimed.",
+  "all_exact_native_full_transform_norm_comparisons_passed": true,
+  "native_frequency_cases": 288,
+  "native_twist_all_mask_cases": 1536,
+  "independent_diagnostic_rows": {
+    "reflected": 10,
+    "full_Q": 12,
+    "twisted": 15,
+    "total": 37
+  },
+  "literal_PAF_shifts": {
+    "reflected": 10092,
+    "full_Q": 10272,
+    "twisted": 15138,
+    "total": 35502
+  },
+  "largest_literal_group_order": 1782,
+  "field_pairs_covered": [
+    [
+      3,
+      5
+    ],
+    [
+      7,
+      17
+    ],
+    [
+      9,
+      13
+    ],
+    [
+      11,
+      9
+    ],
+    [
+      11,
+      19
+    ],
+    [
+      27,
+      11
+    ]
+  ],
+  "prime_power_cases_use_actual_finite_fields": [
+    9,
+    27
+  ],
+  "projected_energy_all_mask_cases": 7680,
+  "twisted_fixed_mask_counts": {
+    "P": 64,
+    "S": 64,
+    "B": 32
+  },
+  "twisted_row_free_bits": {
+    "P": 30,
+    "S": 30,
+    "B": 28
+  },
+  "cross_mode_dedup_approved": true,
+  "cross_mode_conditions": [
+    "fixed actual coarse row and field pair",
+    "same full PSD key coordinates for all R/P/S/B modes",
+    "actual reconstructible representative word and valid mode retained",
+    "no single-free W-zero prefilter",
+    "all relevant mode generators complete before claiming union completion"
+  ],
+  "original_full_Q_comparison_report_hash_preserved": true,
+  "subreceipts": [
+    {
+      "path": "review.json",
+      "sha256": "463693640dc5f33efd1212fe1108006425ade58e2c10b71014279708d5f055c1"
+    },
+    {
+      "path": "native-full-comparison.json",
+      "sha256": "d271a45435db0b978c7673c5d3889d4e32de9676238eb686a2fac820b7ee502f"
+    },
+    {
+      "path": "psd-dedup-math-review.json",
+      "sha256": "dbbf72f0b302472d51119579306ffc722a86fafb24c87f59970e5e2bb9b85ca9"
+    },
+    {
+      "path": "twisted-math-review.json",
+      "sha256": "5014eb2e5e18d17d7a12808e2698bdf96ba152080172cc38fcdb0dcbe7df03ad"
+    }
+  ],
+  "notes": [
+    {
+      "path": "REVIEW.md",
+      "sha256": "dcf8587156db733f66d087949c1c719f9eb30bd39c0ccd12bf3a68d6a1d2c374"
+    },
+    {
+      "path": "PSD_DEDUP.md",
+      "sha256": "f2d7cee39a903dacffaa364eddb40739ffab5a05e35f2ebe10b099f6c3d98b6a"
+    },
+    {
+      "path": "CROSS_MODE_DEDUP.md",
+      "sha256": "4e965e1b9c7ddb94ba6b44acdaf7e33569e3025b770b35d3240271e8eb3cf444"
+    }
+  ]
+}

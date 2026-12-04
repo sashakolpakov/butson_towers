@@ -1,0 +1,841 @@
+--- before.tex
++++ after.tex
+@@ -22,10 +22,9 @@
+ \maketitle
+ 
+ \begin{abstract}
+-We construct real Hadamard matrices of forty-nine new orders and give seventeen
+-new infinite families.
+-We give explicit recipes and prove their Gram identities, together with
+-the condition that every final entry is $1$ or $-1$.
++We construct real Hadamard matrices of forty-nine new orders and obtain
++seventeen new infinite families. The constructions are explicit: we prove
++the Gram identities and show that every final entry is $1$ or $-1$.
+ \end{abstract}
+ 
+ \section{Results and conventions}
+@@ -67,24 +66,24 @@
+ \]
+ \end{theorem}
+ 
+-A bar denotes complex
+-conjugation, and $A^*=\overline A^{\mathsf T}$ is the conjugate transpose
+-of a matrix. A square complex matrix of order $n$ is \emph{flat} in this
+-paper if every entry has absolute value $1$. A Butson matrix
++A bar denotes complex conjugation, and $A^*=\overline A^{\mathsf T}$ is the conjugate transpose
++of a matrix. We call a square complex matrix of order $n$ \emph{flat} if every
++entry has absolute value $1$. A Butson matrix
+ $\mathrm{BH}(n,k)$ is a flat matrix $B$ whose entries are $k$th roots of
+ unity and for which $BB^*=nI_n$.
+ For an arbitrary matrix satisfying $BB^*=wI_n$, we call $w$ its
+-\emph{Gram scale}; the equality $w=n$ is a separate assertion.
++\emph{Gram scale}. When constructing a Hadamard matrix, we also
++prove $w=n$.
+ Matrices and vectors are indexed starting at $0$.
+ The symbol $\delta_{x,y}$ is $1$ if $x=y$ and $0$ otherwise.
+ For a prime $p$, $\F_p=\mathbb Z/p\mathbb Z$ is represented by
+ $0,\ldots,p-1$, with arithmetic reduced modulo $p$.
+ 
+ We use \emph{Butson tower} as a descriptive name for a finite chain of
+-restrictions of scalars applied to a matrix with a proved Gram identity,
++restrictions of scalars applied to a matrix satisfying a Gram identity,
+ starting with a Butson matrix or one of the explicitly defined weighted
+-sources below. At each step we keep track of the scalar action, involution and trace
+-form. A tower may consist of a single restriction. We allow nonflat
++sources below. At each step we keep track of the scalar action,
++involution and trace form. A tower may consist of a single restriction. We allow nonflat
+ intermediate matrices, but prove flatness for the final matrix directly
+ from its entries. Restriction of scalars and Butson morphisms are
+ classical; our starting point was Egan and \'{O}~Cath\'ain's recent
+@@ -99,16 +98,15 @@
+ Sixteen of the listed families follow by combining this construction
+ with Spence's classical recurrence for the source matrices. They are
+ special cases of a uniform prime-power theorem. The remaining family
+-uses classical tripling of a sixth-root source. The main text develops
+-these constructions and their proofs. The appendices supply the finite
+-inputs, expanded calculations and verification programs.
++uses classical tripling of a sixth-root source. The appendices contain
++the finite inputs, expanded calculations and verification programs.
+ 
+ \section{The common coefficient construction}\label{sec:construction-main}\label{sec:design}
+ 
+ \subsection{The finite T-matrix ingredient}\label{sec:finite-main}
+ 
+ Let $e_0,e_1,e_2,e_3$ be the standard basis of $\mathbb Z^4$.
+-The common finite ingredient is a function
++We use a function
+ \[
+  b:\F_p\longrightarrow\{\pm e_0,\pm e_1,\pm e_2,\pm e_3\},
+  \qquad p\in\{631,127\},
+@@ -124,9 +122,7 @@
+ the new periodic T-matrices of order $127$, as well as the length-$631$
+ input used for the Hadamard orders below.
+ 
+-We first explain how the correlation identity produces a coefficient
+-design. The tables and finite checks can be read independently of this
+-argument.
++We now derive the coefficient design from this correlation identity.
+ 
+ \subsection{Circulants and reversal}
+ Let $G$ be a finite abelian group, written additively. For a function
+@@ -241,13 +237,10 @@
+ that entry is $1$ or $-1$. Their supports are therefore disjoint and
+ cover all matrix positions.
+ 
+-The coefficient identities control inner products, while the support
+-partition controls individual entries. After substitution, the mixed
+-Gram terms cancel by the pairwise relations on the inputs, and the
+-diagonal terms add to the required norm. At each position the support
+-partition leaves a single signed input entry. This is why the same
+-coefficient design can accept many different inputs while preserving
+-both orthogonality and sign entries.
++The Gram identities control inner products; the support partition
++ensures that each final entry is a single signed entry from an input
++matrix. The next proposition combines these two facts, reducing the
++Hadamard condition to relations among the four inputs.
+ 
+ \begin{proposition}\label{prop:substitution}
+ Suppose $A_0,A_1,A_2,A_3$ are sign matrices of order $w$ satisfying
+@@ -461,8 +454,8 @@
+ identities, and compares this realization with the regular representation
+ in the basis $(1,\zeta)$.
+ 
+-The four scalars $1,\zeta,-1,-\zeta$ have sign images
+-$P,Q,-P,-Q$ after multiplication by $P$. In particular, take
++The four scalars $1,\zeta,-1,-\zeta$ give sign blocks
++$P,Q,-P,-Q$ when their representations are multiplied by $P$. In particular, take
+ \[
+  M=\begin{pmatrix}-1&\zeta&\zeta\\
+                    \zeta&-1&\zeta\\
+@@ -474,16 +467,15 @@
+ therefore gives $HH^{\mathsf T}=7572I_{7572}$.
+ More generally, any order-$n$ source with entries in
+ $\{1,\zeta,-1,-\zeta\}$ and Gram $nI_n$ gives a Hadamard matrix of
+-order $2524n$. The entry condition depends on this palette:
++order $2524n$. The restriction to this four-element alphabet matters:
+ $\rho(\zeta^2)P=Q-P$ has zeros and entries of absolute value $2$,
+ as shown in Appendix~\ref{app:scalar-details}.
+ 
+-We now use the coefficient construction in three ways. A finite list of
+-commuting quadruples gives individual orders. Spence's recurrence and
+-sixth-root tripling supply the two kinds of infinite families. The
+-paired-design construction then uses a different coefficient design and
+-a conference-matrix transfer. Thus the first three routes share the
+-length-$631$ ingredient; the fourth has an additional input requirement.
++The next three sections apply the length-$631$ construction to finite
++commuting quadruples, Spence's recurrence and sixth-root tripling. These
++give the individual orders and the two family constructions. We then
++turn to the paired construction, which uses a different coefficient
++design and also requires a conference matrix.
+ 
+ \section{Finite commuting sources}\label{sec:commuting-main}
+ 
+@@ -516,10 +508,10 @@
+ In the noncyclic cases it is a product of totally real fields, acting
+ with the module multiplicities recorded in
+ Appendix~\ref{app:commuting-details}. All field factors and
+-multiplicities enter the normalized trace. A change to field coordinates
+-transports the Euclidean metric to $B^{\mathsf T}B$; the return to the
+-original rational basis gives the sign matrices used in the
+-substitution. The appendix includes the field degrees, multiplicities
++multiplicities enter the normalized trace. If the columns of $B$ form
++the chosen rational basis adapted to the field decomposition, the
++transported Euclidean metric is $B^{\mathsf T}B$. Returning to the
++original basis recovers the sign matrices used in the substitution. The appendix includes the field degrees, multiplicities
+ and rational reconstruction.
+ 
+ \section{Infinite families from Spence's recurrence}\label{sec:spence-main}
+@@ -551,7 +543,8 @@
+ \]
+ 
+ Let $\chi_q$ be the quadratic character on $\F_q$, extended by zero
+-at zero, and put $(K_q)_{x,y}=\chi_q(y-x)$. Let $J_q$ be the all-one matrix. Since $q\equiv1\pmod4$, the Paley identities are
++at zero, and put $(K_q)_{x,y}=\chi_q(y-x)$. Let $J_q$ be the all-one matrix. Since $q\equiv1\pmod4$, the Paley
++identities are
+ \[
+  K_q^{\mathsf T}=K_q,\quad K_q^2=qI_q-J_q,\quad
+  K_qJ_q=J_qK_q=0,\quad J_q^2=qJ_q.
+@@ -572,8 +565,8 @@
+ \end{equation}
+ Apply this to $(D_r,E_r)$ and $(F_r,G_r)$ at each step. The half-sum
+ and half-difference have disjoint entry supports. Both $K_q+I_q$ and
+-$K_q-I_q$ have sign entries, so the new entries are signs. Symmetry and commutativity are preserved because the old
+-matrices commute and the second factors lie in the commutative algebra
++$K_q-I_q$ have sign entries, so the new entries are signs. Symmetry and
++commutativity are preserved because the old matrices commute and the second factors lie in the commutative algebra
+ generated by $I_q,J_q,K_q$.
+ 
+ To track the norm, write
+@@ -592,12 +585,11 @@
+  M_{r+1}=N_r\otimes I_q,\qquad
+  N_{r+1}=qN_r\otimes I_q+(qM_r-N_r)\otimes J_q.
+ \]
+-The additional term involving the all-one matrix explains why the usual
+-summed norm is not enough for this iteration. The two strong norms track
+-the difference and sum of each pair separately. Their initial scales
+-make that term vanish, and the recurrence preserves this balance. Each
+-step therefore multiplies the component width and the summed Gram scale
+-by the same factor, allowing indefinite iteration.
++The term involving the all-one matrix explains why the summed Williamson
++norm alone does not suffice. We need separate identities for the sums
++and differences in each pair: their initial scales make that term vanish,
++and the recurrence preserves the relation. Consequently the component
++width and the summed Gram scale grow by the same factor at every step.
+ 
+ From $M_0=4I$ and $N_0=4qI$, induction gives
+ $M_r=4q^rI$ and $N_r=4q^{r+1}I$. Thus, with $w_r=w_0q^r$,
+@@ -630,8 +622,7 @@
+ Each sequence contains infinitely many orders outside the other sixteen.
+ For sequences $a p^{er}$ and $b\ell^{fs}$ with distinct primes
+ $p,\ell$, comparison of their $p$- and $\ell$-valuations fixes $r,s$,
+-so they have at most one common term. The only shared growth prime is
+-$5$, in the multipliers $5$ and $25$. Their initial terms have quotient
++so they have at most one common term. The only repeated growth prime is $5$, in the multipliers $5$ and $25$. Their initial terms have quotient
+ $32812/7572=13/3$, so those two sequences are disjoint. Some families
+ nevertheless share an initial order; for example,
+ $295308=32812\cdot3^2$.
+@@ -639,21 +630,22 @@
+ Appendix~\ref{app:spence-details} gives the explicit starters,
+ finite-field arithmetic and full recurrence calculations. Its listed
+ starters may be used in place of Turyn's source, since they satisfy the
+-same strong norm identities. The source
+-group is $C_{w_0}\times(\F_q,+)^r$; for $q=p^e$, each additive field
++same strong norm identities. The source group is $C_{w_0}\times(\F_q,+)^r$; for $q=p^e$, each additive field
+ factor is $(C_p)^e$. In particular the field-of-order-$25$ construction
+ uses two coordinates modulo $5$, not one coordinate modulo $25$.
+ The group-algebra interpretation and normalized trace are those of
+ Section~\ref{sec:group-algebra}.
+ 
+-The individually checked first expansions for $q=157,193,233$ give the
+-new orders $31305172$, $47251804$ and $68806764$.
+-The same checks at $q=25,73,181$ recover the known orders $820300$,
++Computing the first recurrence step at $q=157,193,233$ gives the new
++orders $31305172$, $47251804$ and $68806764$.
++The same computation at $q=25,73,181$ gives the known orders $820300$,
+ $6817324$ and $41572804$. The first-step coefficient rows at
+-$q=10301,30757$ were not computed or added to the finite inventory;
+-their existence at every step follows from the theorem. Appendix~\ref{app:extended-spence-integer}
+-contains the independent integer checks. The formalization scopes are
+-recorded in Section~\ref{sec:verification-main}.
++$q=10301,30757$ were not computed, so we omit those first-step orders
++from the finite inventory. Existence at every step follows from the
++theorem. Appendix~\ref{app:extended-spence-integer} contains the
++independent integer checks. Section~\ref{sec:verification-main}
++describes which results also have Lean proofs.
++
+ \section{The cubic family}\label{sec:cubic-main}
+ 
+ The remaining family comes from classical sixth-root tripling
+@@ -726,8 +718,8 @@
+  E_iE_j^{\mathsf T}+E_jE_i^{\mathsf T}=0\quad(i\ne j).
+ \]
+ It is obtained from the length-five T-rows in
+-Appendix~\ref{app:paired-details}. That appendix gives row and column
+-pairings with this additional property: in every paired coefficient
++Appendix~\ref{app:paired-details}. The appendix gives row and column
++pairings with the following property: in every paired coefficient
+ block the product of signs is $-1$, and, after identifying the first
+ two variables, each variable occurs an even number of times.
+ 
+@@ -801,19 +793,18 @@
+ give all seventeen families.
+ \end{proof}
+ 
+-The individually checked constructions also recover thirty-seven known
+-orders, giving eighty-six distinct orders in the finite inventory.
++The individually checked examples include thirty-seven known orders,
++bringing the finite total to eighty-six distinct orders.
+ Appendix~\ref{app:comparisons} lists the earlier construction at each
+-known order and gives its parameters. Some members of the infinite
+-families are known as well: for example, the cubic family gives the
+-Paley order $885924$, and the $q=121$ Spence family gives the Paley
++known order and gives its parameters. The known orders include members
++of the infinite families: for example, the cubic family gives the Paley order $885924$, and the $q=121$ Spence family gives the Paley
+ order $18629644$ at its first expansion.
+ 
+ The paired method also constructs order $41368$, which Pender had
+ already claimed~\cite[p.~79; PDF p.~94]{pender}. We exclude it from
+-the new-order list. The matrix or individual recipe underlying that
+-earlier claim has not been recovered, so equality or Hadamard
+-equivalence with our matrix remains unresolved.
++the new-order list. We have not recovered Pender's matrix or its
++parameters, so equality or Hadamard equivalence with our matrix remains
++unresolved.
+ 
+ Order existence and matrix equivalence are separate questions. Two
+ Hadamard matrices are equivalent if independent row and column
+@@ -832,7 +823,7 @@
+ rank of a $702\times702$ matrix, whose exact rank is $195$.
+ For a skew Hadamard matrix of order $h$ divisible by $3$, the
+ identities $KK^{\mathsf T}=hI_h$ and $K+K^{\mathsf T}=2I_h$ give
+-opposite rank bounds, both equal to $h/2$.
++matching upper and lower rank bounds of $h/2$.
+ Appendix~\ref{app:comparisons} gives the full proof and the finite
+ rank calculation.
+ \end{proof}
+@@ -843,22 +834,21 @@
+ 
+ \section{Verification and availability}\label{sec:verification-main}
+ 
+-The finite inputs, reconstruction programs and independent integer
+-checks are available in the public repository~\cite{butson-towers}.
+-The appendices contain the complete data and proofs used here, including
+-the programs for checking the finite correlations. The constructions
+-prove their Gram and sign identities without storing the largest
+-matrices.
++The public repository~\cite{butson-towers} contains the finite inputs,
++reconstruction programs and independent integer checks. The appendices
++give the finite data, expanded calculations and verification programs.
++The source identities allow the largest matrices to be verified without
++storing them in full.
+ 
+ Lean proofs cover the original thirty-four finite existence statements
+ and nine families. The fifteen paired-design orders and the eight added
+ Spence families, including their six individually checked first
+-expansions, have mathematical proofs and independent exact computation;
++expansions, have mathematical proofs supported by independent exact
++computations;
+ they have not been formalized in Lean. The matrix-inequivalence proof
+ is also outside the Lean development. Appendix~\ref{app:verification-details}
+ records the precise formalization scope, software versions and
+-reproduction instructions. Literature novelty is assessed separately
+-from existence.
++reproduction instructions.
+ 
+ \paragraph{Computational assistance.}
+ The author proposed the scalar-reduction viewpoint and projective-flatness
+@@ -902,7 +892,7 @@
+ Indeed, a proper divisor of $21$ divides $7$ or $3$, and a proper divisor
+ of $9$ divides $3$. None of the displayed smaller powers is $1$.
+ Both $631$ and $127$ are prime, as trial division by the primes up to
+-their square roots shows. The appendix includes these divisions.
++their square roots shows. The program below includes these divisions.
+ 
+ For $r\ne0$, write
+ $\mathcal O(r)=\{r,\mu r,\ldots,\mu^{m-1}r\}$.
+@@ -979,9 +969,9 @@
+ \begin{equation}\label{eq:T}
+  c(s)=p\delta_{s,0}\qquad(s\in\F_p).
+ \end{equation}
+-The appendix gives an integer program that reconstructs the functions
+-from the two tables and checks all shifts. It uses only the data printed
+-here, independently of the search that produced them.
++The integer program below reconstructs both functions from the tables
++and checks every shift. It uses only the printed data, independently
++of the search that produced them.
+ 
+ \subsection{Expanded coefficient calculations}\label{app:coefficient-expansions}
+ 
+@@ -999,8 +989,7 @@
+ \]
+ All six vanish; the lower blocks are their transposes. This proves \eqref{eq:GS-Gram}.
+ 
+-For the matrix $M(x)$ in the same section, the column calculation is as follows.
+-Each column has squared length $\sum_jx_j^2$. The dot products of column
++For the matrix $M(x)$ in the same section, each column has squared length $\sum_jx_j^2$. The dot products of column
+ $0$ with columns $1,2,3$ are respectively
+ \[
+  -x_0x_1+x_1x_0-x_2x_3+x_3x_2,\quad
+@@ -1020,8 +1009,8 @@
+ The following Python program checks \eqref{eq:T} using only the standard
+ library and the finite inputs below. In the input pairs $(r,t)$, the nonzero integer $t$
+ stands for $\operatorname{sign}(t)e_{|t|-1}$ at representative $r$.
+-This encodes the two tables in Section~\ref{sec:finite}. The variable \texttt{a} in the program is a
+-coordinate index in $\{0,1,2,3\}$, and \texttt{b[u]} is the four-entry
++This encodes the two tables in Section~\ref{sec:finite}. In the program,
++\texttt{a} is a coordinate index in $\{0,1,2,3\}$, and \texttt{b[u]} is the four-entry
+ tuple representing $b(u)$. The inner loops in the final sum are exactly
+ the two finite sums in \eqref{eq:c-def}.
+ \begin{verbatim}
+@@ -1062,8 +1051,8 @@
+         assert c == (p if s == 0 else 0)
+ \end{verbatim}
+ The first assertions check the multiplier orders. In the orbit loop,
+-the assertion that each value is unassigned proves that the listed orbits
+-are disjoint; the next assertion checks that they cover all residues.
++the check for an unassigned value proves that the listed orbits are
++disjoint; the following assertion checks that they cover all residues.
+ The tuple formula implements $\Pi^k$.
+ The final loop checks the correlation at every shift, including zero,
+ without reducing the shifts to orbits.
+@@ -1181,8 +1170,8 @@
+ \end{proof}
+ 
+ For a number field $K\subset\mathbb C$ stable under complex
+-conjugation, one may take $\tau=\Tr_{K/\Q}$, the trace of the rational
+-linear map $x\mapsto zx$ when evaluated at $z$. The same lemma applies
++conjugation, one may take $\tau=\Tr_{K/\Q}$: the trace of the rational
++linear map $x\mapsto zx$ gives its value at $z$. The same lemma applies
+ to products of number fields and to other explicitly specified trace
+ normalizations, provided that the displayed $G$ is invertible.
+ 
+@@ -1210,9 +1199,8 @@
+ For a square matrix $N$ with $NN^*=wI$ and $w\ne0$, the right inverse
+ $N^*/w$ is also its inverse, so $N^*N=wI$.
+ The column form lets us carry a Hermitian form through successive
+-restrictions. If an intermediate form is not the identity, we transfer
+-its full matrix. Given a
+-Hermitian matrix $E=(E_{ij})\in M_n(L)$, use the $L/K$ basis
++restrictions. If an intermediate form is not the identity, we transfer its full
++matrix. Given a Hermitian matrix $E=(E_{ij})\in M_n(L)$, use the $L/K$ basis
+ $(\gamma_b)$ above to define a matrix over $K$ by
+ \[
+  \widehat E_{(i,b),(j,d)}
+@@ -1285,15 +1273,13 @@
+ \end{proof}
+ 
+ For each scalar $z$ occurring in $N$, the entry condition is the
+-finite system
++finite system of polynomial equations
+ \[
+  \bigl(\rho(z)F\bigr)_{ab}^{2}=1
+        \qquad(0\leq a,b<d).
+ \]
+ Over $\Q$ each of these equations is equivalent to the corresponding
+-entry being $1$ or $-1$, since $t^2-1=(t-1)(t+1)$. Thus the condition that the final entries are
+-signs is a system of
+-polynomial equations.
++entry being $1$ or $-1$, since $t^2-1=(t-1)(t+1)$.
+ 
+ \subsection{The sixth-root action from the \texorpdfstring{length-$631$}{length-631} construction}
+ \label{sec:sixth-root-action}
+@@ -1315,11 +1301,11 @@
+ \[
+  R=\frac1d QP^{\mathsf T}.
+ \]
+-Every entry is rational, explicitly
++Its rational entries are given by
+ \[
+  R_{ij}=\frac1d\sum_{k=0}^{d-1}Q_{ik}P_{jk}.
+ \]
+-Thus the two sign matrices determine the scalar action entry by entry.
++This determines the scalar action from the two sign matrices.
+ 
+ \begin{lemma}\label{lem:sixth-root-action}
+ The formula $\rho(a+b\zeta)=aI_d+bR$ defines an injective unital
+@@ -1368,8 +1354,8 @@
+ vector space over $K$ by $z\cdot v=\rho(z)v$. The dimension formula
+ $\dim_\Q\Q^d=[K:\Q]\dim_K\Q^d$ gives $\dim_K\Q^d=1262$.
+ 
+-We can describe the trace metric in these
+-$2524$ rational coordinates. Put $S=2R-I_d$. The identities above give
++We now compute the trace metric in the
++$2524$ rational coordinates of this representation. Put $S=2R-I_d$. The identities above give
+ \[
+  S^{\mathsf T}=-S,\qquad
+  S^2=4R^2-4R+I_d=-3I_d,
+@@ -1564,8 +1550,8 @@
+         c = sum(h[x] * h[(x+s) % w] for h in rows for x in range(w))
+         assert c == (4*w if s == 0 else 0)
+ \end{verbatim}
+-The standalone checker in the public repository includes the table
+-as a literal assignment. The thirteen quadruples therefore give the
++The standalone checker in the public repository includes all the table
++entries. The thirteen quadruples therefore give the
+ following Hadamard orders:
+ \[
+ \begin{array}{r|r@{\qquad}r|r@{\qquad}r|r}
+@@ -1588,7 +1574,7 @@
+ also applies when the first matrix is a symmetric back-circulant. We use
+ published near-Williamson data~\cite{near-williamson} and a
+ Williamson quadruple of order $69$~\cite{williamson69} as twelve
+-further inputs. All twelve source quadruples are known.
++further inputs. All twelve quadruples were previously known.
+ 
+ For each row $a$ below, put $C(a)_{i,j}=a(j-i)$, reducing arguments
+ modulo its displayed width $w$. Let $R_w$ be the reversal matrix, defined
+@@ -1734,7 +1720,8 @@
+ $A_j=p_j(T)$ for four rational polynomials. Since $T\in\mathcal A$, this proves
+ $\mathcal A=\Q[T]$. The fields $K_\nu$ are therefore
+ $\Q[t]/(f_\nu)$ for the distinct monic irreducible factors $f_\nu$ of
+-$\det(tI_w-T)$. The table gives their degrees and module multiplicities. Each pair is $([K_\nu:\Q],m_\nu)$; a repeated pair denotes
++$\det(tI_w-T)$. The table gives their degrees and module multiplicities. Each pair
++is $([K_\nu:\Q],m_\nu)$; a repeated pair denotes
+ a separate factor, not a further power of one factor.
+ \[
+ \begin{array}{r|r|l}
+@@ -1767,13 +1754,12 @@
+ products vanish. Applying them to
+ standard basis columns of $V$, and retaining linearly independent strings
+ $v,Tv,\ldots,T^{\deg f_\nu-1}v$, supplies every copy of $K_\nu$.
+-The accompanying computation carries out this rational reconstruction.
++The accompanying program carries out this rational reconstruction.
+ In the resulting basis $B$ of $V$, the transported metric is
+-$B^{\mathsf T}B$, and the scalar action is $B^{-1}A_jB$. The
+-intertwining and metric identities are checked exactly, with the
+-transported metric retained throughout.
++$B^{\mathsf T}B$, and the scalar action is $B^{-1}A_jB$. The program checks
++both the intertwining and metric identities over the rationals.
+ In the original standard basis the metric is $I_w$ and the scalar images
+-are the literal sign matrices above. Applying this action to the weighted
++are the sign matrices specified above. Applying this action to the weighted
+ source $\sum_jX_jA_j$ gives $\sum_jX_j\otimes A_j$, of order and Gram
+ scale $2524w$. The individual field components may therefore be nonflat before
+ rational reconstruction. The construction does not require these
+@@ -1782,8 +1768,8 @@
+ 
+ \section{Spence starters, character fields and finite checks}\label{app:spence-details}
+ 
+-This appendix gives the literal starters and their finite checks,
+-including the field models used for the saved representatives. The
++This appendix gives the starter rows, their finite checks and the field
++models for the explicit matrices. The
+ uniform proof in Section~\ref{sec:spence-main} may start from Turyn's
+ classical source; the rows below specify particular representatives.
+ For $q=p^e$ and $w_0=(q+1)/2$, the full scalar algebra at stage $r$ is
+@@ -1828,8 +1814,8 @@
+  \operatorname{Circ}(h)_{i,j}=h(j-i)
+  \qquad(i,j\in\mathbb Z/w\mathbb Z).
+ \]
+-All row arguments in the following starter table are reduced modulo $w$.
+-The following table gives the first rows $d,e,f,g$ of
++In the table below, row arguments are reduced modulo $w$.
++The table gives the first rows $d,e,f,g$ of
+ $D_0,E_0,F_0,G_0$. A $+$ means $1$, a $-$ means $-1$, and each word lists
+ the entries at $0,1,\ldots,w_0-1$, in that order.
+ 
+@@ -1997,8 +1983,8 @@
+ 
+ \subsubsection{The character matrices used in the recurrence}
+ 
+-For each of the eight values of $q$, we now define the field
+-$\mathbb F_q$ and its character matrix $K_q$.
++For each of the eight values of $q$, define the field
++$\mathbb F_q$ and its character matrix $K_q$ as follows.
+ 
+ For $q=5,13,17,61,101,109,137$, take
+ $\mathbb F_q=\mathbb Z/q\mathbb Z$. For $q=121$, take
+@@ -2169,8 +2155,8 @@
+ diagonal it is $1$ or $-1$, respectively. Thus both new entries are signs in either case, and all four new
+ matrices are sign matrices.
+ 
+-The transpose of a Kronecker product is the product of the transposes of
+-its two factors. All factors in \eqref{eq:spence-pair-step} are symmetric,
++The transpose of a Kronecker product is the Kronecker product of the
++transposes of its factors. All factors in \eqref{eq:spence-pair-step} are symmetric,
+ so the new matrices are symmetric. For commutativity, use
+ \[
+  (A\otimes B)(C\otimes D)=AC\otimes BD.
+@@ -2242,8 +2228,10 @@
+  X_iX_i^{\mathsf T}=pI_{4p},\qquad
+  X_iX_j^{\mathsf T}+X_jX_i^{\mathsf T}=0\quad(i\ne j),
+ \]
+-and that at each matrix position exactly one $X_i$ is nonzero, with value
+-$1$ or $-1$. Put $(A_0,A_1,A_2,A_3)=(D_r,E_r,F_r,G_r)$ and define
++and at each matrix position exactly one $X_i$ is nonzero, with value
++$1$ or $-1$.
++
++Put $(A_0,A_1,A_2,A_3)=(D_r,E_r,F_r,G_r)$ and define
+ \[
+  H_{q,r}=\sum_{i=0}^3X_i\otimes A_i.
+ \]
+@@ -2324,9 +2312,9 @@
+ \end{proof}
+ 
+ The following eight choices give the remaining Spence families in
+-Theorem~\ref{thm:main}. The theorem lists sixteen specializations of the
+-uniform construction and one cubic family; the uniform statement is
+-not counted separately.
++Theorem~\ref{thm:main}. Its seventeen families comprise sixteen
++specializations of the uniform construction and the cubic family.
++The uniform statement is not counted separately.
+ \[
+ \begin{array}{r|r|l}
+ q&w_0&1262(q+1)q^r\\\hline
+@@ -2423,7 +2411,7 @@
+ Here ``New'' follows the convention in Section~1. On 28 November 2026
+ we checked classical construction criteria, thirteen Hexagon source
+ archives, the announcement concerning Alp\"oge's constructions and the
+-subsequent work~\cite{alpoge-primary,survey}, and searched for the
++survey~\cite{alpoge-primary,survey}, and searched for the
+ individual orders. We found no earlier construction for the three orders
+ marked New. The known orders follow from the constructions in
+ Table~\ref{tab:known-orders}.
+@@ -2445,7 +2433,8 @@
+ shift of each prime core and starter and constructs the six smaller
+ first recurrence sources in full.
+ 
+-The bitset calculation checks the full Gram as follows.
++The bitset calculation recovers every Gram entry from the following
++autocorrelations.
+ For a ternary row, let $P,N$ be the bitsets of its positive and negative
+ supports. For a group shift, let $P_s,N_s$ be the corresponding shifted
+ bitsets. Its autocorrelation is
+@@ -2699,8 +2688,8 @@
+ each $+$ means the integer $1$ and each $-$ means the integer $-1$.
+ The corresponding sixth-root source is the known order-$13$ example
+ $M_{13A}^{(0)}$ up to multiplication of rows and columns by sixth roots of
+-unity~\cite{catalogue}. The displayed integer entries suffice to check
+-the two identities. For the last column, let $L$ be the symmetric matrix
++unity~\cite{catalogue}. We check the two identities directly from these integer entries.
++In the last column, $L$ denotes the symmetric matrix
+ with zero diagonal whose entries above the diagonal are $1$ at the
+ listed indices and $0$ at the unlisted indices.
+ 
+@@ -2752,17 +2741,17 @@
+ minus signs, whereas row $0$ of $B_0$ consists entirely of plus signs.
+ For distinct indices, the first two right sides give respectively
+ $(9,-3)$ when $E_{ij}=1$ and $(-3,1)$ when $E_{ij}=0$.
+-The last right side has off-diagonal entry $-3$ precisely at the
+-pairs listed in the last column of the table, and $1$ at all other
+-pairs. This accounts for all row products.
++The last matrix has off-diagonal entry $-3$ at the pairs listed in
++the table's last column, and $1$ at the other pairs. These cases cover
++all row products.
+ In particular \eqref{eq:seed-ab-gram} is symmetric. Adding
+ \eqref{eq:seed-a-gram} and three times \eqref{eq:seed-b-gram} cancels
+ both $E$ and $J_{13}$ and leaves $(16+36)I_{13}=52I_{13}$.
+ This proves \eqref{eq:cubic-pair}.
+ 
+-The calculation can also be checked by the following integer loop.
+-Let \texttt{A} and \texttt{B} be the arrays of rows in the table. The loop
+-checks all $169$ entries of both identities:
++The following integer loop checks the same calculation.
++Let \texttt{A} and \texttt{B} be the arrays of rows in the table;
++the loop checks all $169$ entries of both identities:
+ \begin{verbatim}
+ def dot(x, y):
+     return sum(a*b for a, b in zip(x, y))
+@@ -2860,17 +2849,17 @@
+ \]
+ These identities give real Hadamard matrices directly.
+ The quadruple $(A_r,B_r,B_r,B_r)$ satisfies the hypotheses of
+-Proposition~\ref{prop:substitution}: its norm is the displayed weighted
+-norm, its distinct mixed products are either the proved equality
+-$A_rB_r^{\mathsf T}=B_rA_r^{\mathsf T}$ or an equality with both sides
++Proposition~\ref{prop:substitution}: its summed norm is the weighted
++norm above, and the mixed-product relations reduce to
++$A_rB_r^{\mathsf T}=B_rA_r^{\mathsf T}$ or have both sides equal to
+ $B_rB_r^{\mathsf T}$. Hence
+ \[
+  \widetilde H_r=X_0\otimes A_r+(X_1+X_2+X_3)\otimes B_r
+ \]
+ is a real Hadamard matrix of order $2524n_r=32812\cdot3^r$.
+-This is the construction formalized in the Lean existence proof.
+-The following sixth-root description gives the same existence statement
+-without identifying the two representatives.
++The Lean existence proof formalizes this construction.
++We can obtain matrices of the same orders from sixth-root sources,
++although the two constructions need not give the same matrices.
+ 
+ For the scalar interpretation of $A_r,B_r$, put
+ \[
+@@ -2899,8 +2888,8 @@
+ \[
+  d n_r=2524\cdot13\cdot3^r=32812\cdot3^r.
+ \]
+-This proves the cubic infinite family for every $r\geq0$, and gives
+-the individual orders $32812$, $98436$ and $295308$ at $r=0,1,2$.
++Thus the cubic family exists for every $r\geq0$, with orders
++$32812$, $98436$ and $295308$ at $r=0,1,2$.
+ 
+ 
+ 
+@@ -2909,12 +2898,11 @@
+ \subsection{A conditional paired-design construction}\label{sec:paired-design}
+ 
+ A coefficient design of order 20 gives the fifteen Hadamard orders in
+-the table below. Twelve are new and three are known. This construction
+-takes place over the reals. We call a real
++the table below. Twelve are new and three are known. We call a real
+ Hadamard matrix \emph{paired} if its rows and columns have partitions into
+ pairs for which every resulting $2\times2$ block is Hadamard. The
+ partitions for rows and columns may differ, and block determinants may
+-have either sign. We use Kline's constructive paired-transfer theorem
++have either sign. We use Kline's paired-transfer theorem
+ \cite[Theorem~1]{kline-paired}: for odd $m\geq3$, a paired real Hadamard
+ matrix of order $2(m-1)$ and a symmetric or skew-symmetric conference
+ matrix of order $m+1$ give a real Hadamard matrix of order $8m$.
+@@ -2977,10 +2965,10 @@
+ \]
+ Pair rows $(\mathcal R_i(0),u),(\mathcal R_i(1),u)$ for every internal
+ index $u$, and pair columns $(\mathcal C_j(0),v),(\mathcal C_j(1),v)$
+-for every $v$. In a resulting sign block, equal variable labels have
+-identical internal indices, so the preceding even-multiplicity test
+-makes their contribution to the product $1$. Its four-entry product is
+-therefore $-1$. A $2\times2$ sign matrix with product $-1$ has orthogonal
++for every $v$. In each sign block, equal variable labels have the same internal
++indices. Each substituted variable therefore occurs to an even power
++and contributes $1$ to the product. The product of all four entries is
++then $-1$. A $2\times2$ sign matrix with product $-1$ has orthogonal
+ rows, proving that $H$ is paired.
+ 
+ \subsubsection{Explicit repeated-member inputs}
+@@ -3027,16 +3015,16 @@
+ \begin{equation}\label{eq:paired-WT-rows}
+  (s,s,h+e,h-e).
+ \end{equation}
+-For each row of the table, the program in the appendix checks that these
++For each row of the table, the program below checks that these
+ are symmetric sign rows and that all $w$ coefficients of their summed
+ cyclic Gram equal $4w\delta_{s,0}$. Symmetric circulants commute, so the
+ amicability relations follow. The program in
+ Appendix~\ref{app:paired-integer} also checks every generator order and
+ nonsquare, and proves primality for every $r$ and $m$.
+ 
+-For every parameter row, the paired input order is $20w=2(m-1)$.
+-The listed primes $m$ are $3$ modulo $4$, so Paley's skew conference
+-construction supplies order $m+1$. Kline's theorem now gives all fifteen
++In each case the paired input has order $20w=2(m-1)$.
++The primes $m$ are $3$ modulo $4$, so Paley's construction gives a
++skew conference matrix of order $m+1$. Kline's theorem now gives all fifteen
+ real Hadamard orders $8m$ in the table. The twelve entries marked New
+ contribute to Theorem~\ref{thm:main}; the other three also follow from
+ the earlier constructions in Section~\ref{sec:known-orders}. The Gram and sign
+@@ -3231,8 +3219,8 @@
+ For example, $32812\cdot3^3=885924$ is known by Paley's first construction,
+ with prime parameter $885923$, and
+ $153964\cdot121=18629644$ is known by Paley's second construction,
+-with prime parameter $9314821$. We recall the short proofs for these
+-two constructions and check their prime parameters in the appendix.
++with prime parameter $9314821$. We recall both constructions below;
++the integer checker verifies their prime parameters.
+ 
+ For an odd prime $t$, let $K_{x,y}=\chi_t(y-x)$ on $\F_t$, and let
+ $J_t$ be the all-one matrix. The character-sum proof in
+@@ -3276,8 +3264,7 @@
+ is $(C+I)^2+(C-I)^2=2(t+1)I$, and an off-diagonal block is
+ $(C+I)(C-I)-(C-I)(C+I)=0$. This proves Paley's second construction~\cite{paley}.
+ The value $t=9314821$ gives order $2(t+1)=18629644$.
+-The appendix includes the finite trial divisions proving the primality
+-of both parameters.
++The trial-division code proves that both parameters are prime.
+ 
+ The length-$127$ construction gives a separate T-matrix result, not a
+ new Hadamard order. For example, the order-$3$ quadruple in
+@@ -3323,8 +3310,8 @@
+ Here $q$ is prime and $q\equiv3\pmod4$, so Paley supplies that input.
+ Turyn supplies the quadruple of order $w=(p+1)/2=(q-1)/2$ because
+ $p=q-2$ is prime and $p\equiv1\pmod4$. The three pairs $(q,p)$ are
+-$(6871,6869)$, $(11071,11069)$ and $(11491,11489)$. The appendix's
+-integer verifier checks all six primes and all three order formulas.
++$(6871,6869)$, $(11071,11069)$ and $(11491,11489)$. The integer
++verifier checks all six primes and all three order formulas.
+ 
+ All T-matrix lengths $t\leq19$ used in the table are classical
+ \cite{cooperwallis}. For $t=113$, Best et al., Corollary~5.1
+@@ -3393,10 +3380,10 @@
+ 
+ The verification programs in the repository check the integer order
+ formulas, prime parameters and congruences in this table, and link each
+-order to its construction certificate. Separate dated records cover the
+-original thirty-one orders, the three paired-design examples and the
+-three added Spence members. These constructions establish prior existence
+-at the same orders; equivalence with our matrices is a separate question.
++order to its construction certificate. The dated verification records cover the original thirty-one orders,
++the three paired-design examples and the three added Spence members.
++These earlier constructions establish existence at the same orders;
++whether their matrices are equivalent to ours is a separate question.
+ 
+ \subsubsection{Comparing the three paired-design examples}
+ 
+@@ -3458,8 +3445,8 @@
+ 
+ \begin{proof}
+ Keep the integral sign matrices $P,Q$ and $d=2524$ from
+-\eqref{eq:frame}. In the next calculation, rational matrices whose
+-denominators are not divisible by $3$ can be reduced modulo $3$.
++\eqref{eq:frame}. Rational matrices whose denominators are not divisible
++by $3$ can be reduced modulo $3$.
+ The identity $PP^{\mathsf T}=dI$ implies that $P$ is invertible over
+ $\F_3$, since $3$ does not divide $d$. Put $M=P+Q$.
+ Equation~\eqref{eq:frame} gives
+@@ -3560,10 +3547,16 @@
+ \subsection{Running the verification programs}
+ \label{app:running-checks}
+ 
+-The repository~\cite{butson-towers} contains both the current construction
+-programs and a frozen, independently usable Lean package. The following
+-commands distinguish their scopes. Run the repository commands from its
+-root directory, using Python 3.11 or later.
++The repository~\cite{butson-towers} contains the current construction
++programs and a frozen portable Lean package. The following commands use
++the source snapshot tagged \texttt{hexagon-2611.01070-v4-code}.
++Obtain that snapshot with
++\begin{verbatim}
++git clone --branch hexagon-2611.01070-v4-code \
++  https://github.com/sashakolpakov/butson_towers.git
++cd butson_towers
++\end{verbatim}
++Then use Python 3.11 or later for the repository programs.
+ 
+ \paragraph{Finite inputs and current constructions.}
+ The quickest check uses only Python's standard library:
+@@ -3588,13 +3581,14 @@
+   --output /tmp/extended-spence.json
+ \end{verbatim}
+ The inventory check reports 86 distinct orders, comprising 49 new and
+-37 known orders, and 17 listed families. The next command checks all
+-fifteen paired inputs and transfers. The last reconstructs the eight
+-added Spence starters, verifies their core identities and six first
+-expansions, and writes a new certificate. The two larger first
+-expansions remain implicit. These checks verify the sources and block identities from which the
+-high-order Gram identities follow; they do not form
+-the dense final Hadamard matrices. Installing dependencies may require
++37 known orders, and 17 listed families. The paired-design command
++checks all fifteen inputs and transfers. The Spence command reconstructs
++the eight added starters,
++verifies their core identities and six first expansions, and writes a
++new certificate. For the two larger parameters, the first-step
++coefficient rows are not computed. The source and block identities
++checked here prove the high-order Gram identities without forming the
++dense final Hadamard matrices. Installing dependencies may require
+ network access; the checks themselves use local data.
+ 
+ \paragraph{The portable Lean package.}
+@@ -3619,7 +3613,7 @@
+ the Lean literals. It reports \texttt{success: true} and
+ \texttt{kernel\_checked: false}; this is not a proof compilation.
+ 
+-The full command additionally requires Git and elan/Lake with
++Full verification requires Git and elan/Lake with
+ \texttt{leanprover/lean4:v4.32.0}. It builds the project proofs and runs
+ the three axiom audits, reporting 143 checked statements, including
+ 48 additional-source statements. The pinned dependencies and their
+@@ -3636,8 +3630,7 @@
+ and nine families. The current repository supplies exact source and construction checks
+ for the later paired constructions and eight added Spence families.
+ Their existence proofs are given in the main text; these extensions
+-are outside the frozen Lean package's scope. The further formalization
+-details below record the exact theorem sets and assumptions.
++are outside the frozen Lean package's scope. The next subsection lists the formal statements and their assumptions.
+ 
+ \subsection{Verification and availability}\label{sec:verification}
+ 
+@@ -3651,7 +3644,7 @@
+ The public repository~\cite{butson-towers} contains the integer
+ checker \texttt{scripts/verify\_manuscript\_data.py}, reconstruction programs,
+ finite data, literature comparisons and independent verification programs.
+-All paths below are relative to its root.
++All paths in this subsection are relative to the repository root.
+ For the saved order-$7572$ matrix, a separate integer calculation checked all
+ $\binom{7572}{2}=28\,663\,806$ distinct row pairs and found zero inner
+ products. The matrix and its hashes are
+@@ -3661,11 +3654,11 @@
+ 
+ The formal development uses Lean~4.32.0. Its pinned mathlib revision is
+ \begin{center}\small\texttt{81a5d257c8e410db227a6665ed08f64fea08e997}.\end{center}
+-It proves the original thirty-four existence statements and the original
+-nine families for every nonnegative integer parameter, from explicit finite
+-witnesses. These include T127 and T631, $27$ Williamson
+-quadruples, twelve additional symmetric amicable quadruples, the eight
+-original strong starters and the order-$13$ pair. The proofs establish
++It proves the original thirty-four existence statements and nine
++families for every nonnegative integer parameter, from explicit finite
++witnesses. The finite inputs include T127 and T631, $27$ Williamson
++quadruples, twelve additional symmetric amicable quadruples, eight
++strong starters and the order-$13$ pair. The proofs establish
+ the Gram identities and sign entries.
+ 
+ The fifteen paired-design orders are proved in Section~\ref{sec:paired-design}
+@@ -3707,8 +3700,8 @@
+ \setlength{\itemsep}{0pt}\setlength{\parsep}{0pt}
+ \bibitem{butson-towers}
+ A.~Kolpakov, \emph{Butson Towers: source code, finite data and verification},
+-public repository, 2026.
+-\url{https://github.com/sashakolpakov/butson_towers}.
++source snapshot \texttt{hexagon-2611.01070-v4-code}, 2026.
++\url{https://github.com/sashakolpakov/butson_towers/tree/hexagon-2611.01070-v4-code}.
+ \bibitem{paley}
+ R.~E.~A.~C.~Paley, \emph{On Orthogonal Matrices},
+ J. Math. Phys.\ 12 (1933), 311--320.

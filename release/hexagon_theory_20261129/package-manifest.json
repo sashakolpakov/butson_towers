@@ -1,0 +1,73 @@
+{
+  "schema": "hexagon-theory-local-release-v1",
+  "identifier": "2611.01381",
+  "version_id": "2611.01381v1",
+  "recorded_at_utc": "2026-11-29T18:21:12.183486+00:00",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 1842,
+      "sha256": "16f97c4ed03242434612d619eff20ac7e60f278f809b855d863fb9ddb0ee6b22"
+    },
+    {
+      "path": "__pycache__/submit_theory.cpython-314.pyc",
+      "bytes": 23500,
+      "sha256": "bd8fe14e72948970f8c663be543e474bb985a152a856472c908d49e476d5fabd"
+    },
+    {
+      "path": "author-service-projection.json",
+      "bytes": 467,
+      "sha256": "5e31235d4c175130241b5491c8dca887d4465479367de5f19fbedf8bcddafb48"
+    },
+    {
+      "path": "extracted-replay-results.json",
+      "bytes": 1617,
+      "sha256": "d1ff0a0b9b99c5bca5d9f60ce94dfde3fdc08e4617932517edc54129419bd9c8"
+    },
+    {
+      "path": "main.tex",
+      "bytes": 59433,
+      "sha256": "c79f9d3d73a81c9ab1e0bb6707cb2a6bc03ba6400209effef00f4ecc1b8e87c3"
+    },
+    {
+      "path": "manuscript.pdf",
+      "bytes": 478996,
+      "sha256": "836a1f8804437400cce91d6b0b6c2a14dce1defe8b31f5072dfb68f1bb72fcef"
+    },
+    {
+      "path": "metadata.json",
+      "bytes": 2485,
+      "sha256": "210267c17d9bc5fbc9cfca68c2cc8201748830346cd527712511b4bff01a6c00"
+    },
+    {
+      "path": "replay-validation.json",
+      "bytes": 1069,
+      "sha256": "33934c3dd503746a4aa91a156d4414573d20452aeb69ca981c9e9d8d0ff8effc"
+    },
+    {
+      "path": "source.zip",
+      "bytes": 224356,
+      "sha256": "ed64c7dfa87d1bd0fd700a534750feb1ccc541413cbfac4b8750997db536dbda"
+    },
+    {
+      "path": "submission-manifest.json",
+      "bytes": 13156,
+      "sha256": "b7483a38dfe7b10d3b644aa0daf774faeaef6337a7bcea2d2a5215c67ec3e28e"
+    },
+    {
+      "path": "submission-status.json",
+      "bytes": 670,
+      "sha256": "4f49ccdae5f3b2a381e1381845b12a36d6111a413dffb3f0abebd0625e74279b"
+    },
+    {
+      "path": "submit_theory.py",
+      "bytes": 13554,
+      "sha256": "80a15d37249f1f09af063258e9d7da349005a527d1d2103acc6d5661ec8464d7"
+    },
+    {
+      "path": "validation.json",
+      "bytes": 1837,
+      "sha256": "a5b767c9e7ed2ecc051a5b6e642c836e52bb15e81d30ec88d3a828db9d188d89"
+    }
+  ]
+}

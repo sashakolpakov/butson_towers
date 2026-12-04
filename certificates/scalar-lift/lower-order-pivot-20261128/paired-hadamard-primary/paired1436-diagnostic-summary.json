@@ -1,0 +1,25 @@
+{
+  "profile_scope_templates": 23789568,
+  "profile_automorphisms": 32,
+  "nontrivial_profile_automorphisms_with_matches": 0,
+  "identity_profile_matches": 2112,
+  "identity_profile_columns_previously_all_excluded": true,
+  "prescribed_same_alpha_same_GS_block_pair_family_excluded": true,
+  "global_H1436_pairing_classification_complete": false,
+  "H5752_constructed": false,
+  "new_order_claimed": false,
+  "inputs_sha256": {
+    "structured_pairing_probe.py": "71f7bf73cc527521df6aee839377f7476f8870cc3a298478ab8ee0d27cdc229f",
+    "gs-profile-literal-controls.json": "51a24913ee690ee46a7754e317721ad087657acb6cb3e72c0315c47c486ba20a",
+    "H1436.npy": "6adfe818960fd93b64549cb7ddfebb38e11253e3285cd17ceea9179633969a29",
+    "check_gs_profiles_literal.py": "3e73b6178207dee35dffa6d8c1c8ef8f8be931121c14cef3a250bc2ec7b3a930",
+    "initial-pairing-proof.json": "67d5aebbeb641b89b9502b603a8a1f1e4c38e35ae0cd3fd82b09b7487326f572",
+    "H1436-tableA2.npy": "6adfe818960fd93b64549cb7ddfebb38e11253e3285cd17ceea9179633969a29",
+    "pairing_probe.py": "ba46c863009caab4746422bf5a059f79eee073b96f75f13036a4e6daddd24647",
+    "gs-profile-proof.json": "2781704602d336830e0d687abea74418985e6b8eb73d437069c74603bb606f48",
+    "structured-pairing-proof.json": "a13ef08cb1040981c96f9eb640ecbfc51119d34e811ee318c8fd884af489ae26",
+    "gs_profile_probe.py": "b4e7983d31d290350d6b61bacb55beb7845da03ce6367388ef4cbbbf826970e3",
+    "F1196.npy": "4c8d58fb9df3e0b9babfe696127a9a66fa0b784861b40f5365e67c49e2433a2d",
+    "H1436.png": "9f3cfa3380bc635dc4bf612946dd8dac4b17785191a2feaff07151706f40c335"
+  }
+}

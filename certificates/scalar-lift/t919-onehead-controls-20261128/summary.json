@@ -1,0 +1,267 @@
+{
+  "parity_audits": {
+    "T919": {
+      "color_map_rank": 68,
+      "determinant_map_rank": 17,
+      "full_quadratic_coefficients_checked": 2347,
+      "exact_identity": "Cabs mod2=L(p*b1+q*b0+1), L invertible"
+    },
+    "T7": {
+      "color_map_rank": 4,
+      "determinant_map_rank": 1,
+      "full_quadratic_coefficients_checked": 11,
+      "exact_identity": "Cabs mod2=L(p*b1+q*b0+1), L invertible"
+    }
+  },
+  "complete_T7_sources": 3,
+  "complete_T7_axis_words": 3,
+  "full_H84_integer_Gram_verified": true,
+  "pair_checks": [
+    {
+      "schema": "onehead-complete-pair-check-v1",
+      "p_field": 0,
+      "q_field": 1,
+      "all_w_checked": 131072,
+      "first_axis_rank": 2,
+      "first_axis_nullity": 15,
+      "first_axis_inconsistent": false,
+      "first_axis_affine_space_size": 32768,
+      "onehead_w_count": 4,
+      "complete_w_sets_equal": true,
+      "naive_seconds": 0.00233308,
+      "conditional_seconds": 3.0584e-05,
+      "points": [
+        {
+          "w": 2500,
+          "color_bits": 200281119830975078076
+        },
+        {
+          "w": 56665,
+          "color_bits": 118604946007050268280
+        },
+        {
+          "w": 104780,
+          "color_bits": 123055189059791399668
+        },
+        {
+          "w": 103833,
+          "color_bits": 201431222615003590268
+        }
+      ],
+      "new_order_claimed": false
+    },
+    {
+      "schema": "onehead-complete-pair-check-v1",
+      "p_field": 1,
+      "q_field": 0,
+      "all_w_checked": 131072,
+      "first_axis_rank": 2,
+      "first_axis_nullity": 15,
+      "first_axis_inconsistent": false,
+      "first_axis_affine_space_size": 32768,
+      "onehead_w_count": 4,
+      "complete_w_sets_equal": true,
+      "naive_seconds": 0.00408642,
+      "conditional_seconds": 3.325e-05,
+      "points": [
+        {
+          "w": 2501,
+          "color_bits": 105415730053837093224
+        },
+        {
+          "w": 56664,
+          "color_bits": 255635529502903982564
+        },
+        {
+          "w": 104781,
+          "color_bits": 246033536498662200748
+        },
+        {
+          "w": 103832,
+          "color_bits": 103102858365760887272
+        }
+      ],
+      "new_order_claimed": false
+    },
+    {
+      "schema": "onehead-complete-pair-check-v1",
+      "p_field": 1,
+      "q_field": 2,
+      "all_w_checked": 131072,
+      "first_axis_rank": 2,
+      "first_axis_nullity": 15,
+      "first_axis_inconsistent": false,
+      "first_axis_affine_space_size": 32768,
+      "onehead_w_count": 5,
+      "complete_w_sets_equal": true,
+      "naive_seconds": 0.00405442,
+      "conditional_seconds": 3.1583e-05,
+      "points": [
+        {
+          "w": 28966,
+          "color_bits": 142950350595623049076
+        },
+        {
+          "w": 41067,
+          "color_bits": 193362043049595993852
+        },
+        {
+          "w": 37234,
+          "color_bits": 200490117550298782324
+        },
+        {
+          "w": 120836,
+          "color_bits": 248429090308734958236
+        },
+        {
+          "w": 73316,
+          "color_bits": 288778405274236925684
+        }
+      ],
+      "new_order_claimed": false
+    },
+    {
+      "schema": "onehead-complete-pair-check-v1",
+      "p_field": 1,
+      "q_field": 44642,
+      "all_w_checked": 131072,
+      "first_axis_rank": 1,
+      "first_axis_nullity": 16,
+      "first_axis_inconsistent": true,
+      "first_axis_affine_space_size": 0,
+      "onehead_w_count": 0,
+      "complete_w_sets_equal": true,
+      "naive_seconds": 0.00312162,
+      "conditional_seconds": 2.125e-06,
+      "points": [],
+      "new_order_claimed": false
+    },
+    {
+      "schema": "onehead-complete-pair-check-v1",
+      "p_field": 2,
+      "q_field": 72539,
+      "all_w_checked": 131072,
+      "first_axis_rank": 1,
+      "first_axis_nullity": 16,
+      "first_axis_inconsistent": false,
+      "first_axis_affine_space_size": 65536,
+      "onehead_w_count": 13,
+      "complete_w_sets_equal": true,
+      "naive_seconds": 0.00490113,
+      "conditional_seconds": 5.5834e-05,
+      "points": [
+        {
+          "w": 14060,
+          "color_bits": 172756955147124006572
+        },
+        {
+          "w": 29729,
+          "color_bits": 183866730908365778616
+        },
+        {
+          "w": 49586,
+          "color_bits": 200132540743950985688
+        },
+        {
+          "w": 62819,
+          "color_bits": 275397050942710848924
+        },
+        {
+          "w": 46370,
+          "color_bits": 122171950536515346284
+        },
+        {
+          "w": 99362,
+          "color_bits": 174000704013330939628
+        },
+        {
+          "w": 102299,
+          "color_bits": 283501014511955408632
+        },
+        {
+          "w": 112273,
+          "color_bits": 269629940691113995772
+        },
+        {
+          "w": 119601,
+          "color_bits": 142883980629168323028
+        },
+        {
+          "w": 82446,
+          "color_bits": 136467782985901332972
+        },
+        {
+          "w": 76990,
+          "color_bits": 105661976574646001372
+        },
+        {
+          "w": 81237,
+          "color_bits": 284031712286246524248
+        },
+        {
+          "w": 67525,
+          "color_bits": 179567095111498055596
+        }
+      ],
+      "new_order_claimed": false
+    },
+    {
+      "schema": "onehead-complete-pair-check-v1",
+      "p_field": 1,
+      "q_field": 128134,
+      "all_w_checked": 131072,
+      "first_axis_rank": 1,
+      "first_axis_nullity": 16,
+      "first_axis_inconsistent": false,
+      "first_axis_affine_space_size": 65536,
+      "onehead_w_count": 10,
+      "complete_w_sets_equal": true,
+      "naive_seconds": 0.00460267,
+      "conditional_seconds": 5.55e-05,
+      "points": [
+        {
+          "w": 43212,
+          "color_bits": 103594427008744668908
+        },
+        {
+          "w": 46848,
+          "color_bits": 126707061789669686872
+        },
+        {
+          "w": 112841,
+          "color_bits": 284188916544694089208
+        },
+        {
+          "w": 130738,
+          "color_bits": 293993692532799041428
+        },
+        {
+          "w": 119391,
+          "color_bits": 195634774987222251892
+        },
+        {
+          "w": 119966,
+          "color_bits": 269736790573772880472
+        },
+        {
+          "w": 115123,
+          "color_bits": 193075930000087953272
+        },
+        {
+          "w": 83663,
+          "color_bits": 202750465244467715484
+        },
+        {
+          "w": 92470,
+          "color_bits": 292722363121228770004
+        },
+        {
+          "w": 71739,
+          "color_bits": 246612321009912370520
+        }
+      ],
+      "new_order_claimed": false
+    }
+  ],
+  "independence_scope": "Native full-w versus packed controls; additional external Python full-set and literal-parity controls are retained in test_onehead_search.py."
+}

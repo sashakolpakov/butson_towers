@@ -1,0 +1,52 @@
+\section{The cubic family}\label{sec:cubic-main}
+
+The remaining family comes from classical sixth-root tripling
+\cite{unreal}. We start with sign matrices $A_0,B_0$ of order $13$ such
+that
+\[
+ A_0B_0^{\mathsf T}=B_0A_0^{\mathsf T},\qquad
+ A_0A_0^{\mathsf T}+3B_0B_0^{\mathsf T}=52I_{13}.
+\]
+The explicit rows and their finite verification are given in
+Appendix~\ref{app:cubic-details}.
+
+More generally, suppose $A,B$ are sign matrices of order $n$ satisfying
+$AB^{\mathsf T}=BA^{\mathsf T}$ and
+$AA^{\mathsf T}+3BB^{\mathsf T}=4nI_n$. Let $J_3$ be the all-one
+matrix of order $3$ and put
+\[
+ C=\begin{pmatrix}0&1&-1\\-1&0&1\\1&-1&0\end{pmatrix},
+ \qquad A'=B\otimes J_3,\qquad
+ B'=A\otimes I_3+B\otimes C.
+\]
+The diagonal and off-diagonal supports in $B'$ are disjoint, so both
+new matrices are sign matrices. The identities
+$C^{\mathsf T}=-C$, $CC^{\mathsf T}=3I_3-J_3$ and $CJ_3=J_3C=0$
+give
+\[
+ A'B'^{\mathsf T}=B'A'^{\mathsf T},\qquad
+ A'A'^{\mathsf T}+3B'B'^{\mathsf T}
+ =3(AA^{\mathsf T}+3BB^{\mathsf T})\otimes I_3
+ =12nI_{3n}.
+\]
+Thus iteration gives sign pairs $A_r,B_r$ of order $n_r=13\cdot3^r$
+with the same two identities. The quadruple $(A_r,B_r,B_r,B_r)$
+therefore satisfies Proposition~\ref{prop:substitution}, giving Hadamard
+matrices of order
+\[
+ 2524n_r=32812\cdot3^r,\qquad r\geq0.
+\]
+
+There is also a sixth-root realization, which will matter for the
+matrix comparison below. With $\xi,\zeta,\rho,P$ as in
+Section~\ref{sec:scalar-overview}, define
+\begin{equation}\label{eq:cubic-representative-main}
+ N_r=\zeta^{-1}\frac{A_r+\xi B_r}{2},\qquad
+ H^{(r)}=\rho(N_r)(I_{n_r}\otimes P).
+\end{equation}
+The two pair identities give $N_rN_r^*=n_rI_{n_r}$, and its entries lie
+in $\{1,\zeta,-1,-\zeta\}$, so the scalar-frame proposition gives the
+same orders. Appendix~\ref{app:cubic-details} proves these assertions
+and the tripling identities in full. The sixth-root and real
+quadruple constructions need not give identical labelled matrices.
+

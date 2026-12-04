@@ -1,0 +1,27 @@
+{
+  "title": "New Hadamard orders via multiplicative functions",
+  "identifier": "2611.01381",
+  "version_id": "2611.01381v1",
+  "status": "under_review",
+  "received_at": "2026-11-29 18:19:11",
+  "checked_at_utc": "2026-11-29T18:21:03.525562+00:00",
+  "committed": true,
+  "server_preview_verified": true,
+  "server_preview_pages": 20,
+  "expanded_files_verified": 69,
+  "source_tree_sha256": "96e8dda51fab0449f4b14980b45cf02c6049d6c1757d9a63ac5d3366df0fd51b",
+  "jobs": [
+    {
+      "kind": "screen",
+      "status": "complete"
+    },
+    {
+      "kind": "compile",
+      "status": "complete"
+    },
+    {
+      "kind": "screen",
+      "status": "queued"
+    }
+  ]
+}

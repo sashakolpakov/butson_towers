@@ -1,0 +1,16 @@
+{
+  "command": [
+    "/private/tmp/hadamard-failure-analysis-20261128-v1/engine",
+    "headless",
+    "/private/tmp/hadamard-failure-analysis-20261128-v1/T1453-headless/table.bin",
+    "/private/tmp/hadamard-failure-analysis-20261128-v1/T1453-headless/columns.bin",
+    "/private/tmp/hadamard-failure-analysis-20261128-v1/T1453-headless/native.json",
+    "60",
+    "20261128001204",
+    "search"
+  ],
+  "environment": {
+    "HADAMARD_RESIDUAL_LIMIT": "512",
+    "HADAMARD_RESIDUAL_OUTPUT": "/private/tmp/hadamard-failure-analysis-20261128-v1/T1453-headless/residuals.jsonl"
+  }
+}

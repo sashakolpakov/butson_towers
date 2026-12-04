@@ -1,0 +1,191 @@
+{
+  "scope": "Read-only live campaign audit, with isolated diagnostic benchmarks under /tmp. No live source, plan, process or stop control changed.",
+  "snapshot_completed_jobs": 110,
+  "snapshot_totals": {
+    "drawn_per_row": 76255887,
+    "accepted_per_row": 868459,
+    "pool_sizes": 842885,
+    "CD_pairs_total": 365770000,
+    "CD_pairs_checked": 365770000,
+    "CD_pairs_eligible": 16424910,
+    "CD_pairs_stored": 16424910,
+    "AB_pairs_total": 432000000,
+    "AB_pairs_checked": 432000000,
+    "AB_pairs_eligible": 34217876,
+    "coordinate_hash_hits": 0,
+    "exact_matches": 0,
+    "seconds": 116.763637
+  },
+  "all_snapshot_seeds_distinct": true,
+  "all_snapshot_fingerprint_tuples_distinct": true,
+  "nonclosure_joins_all_complete": true,
+  "native_elapsed_time_is_not_CPU_time": true,
+  "benchmark_CPU_seconds": 22.985778,
+  "benchmark_quartet_proxy": "AB_pairs_checked multiplied by retained CD pairs; includes PSD restrictions, not matrix count or independent global coverage.",
+  "capacity_results": [
+    {
+      "p": 9,
+      "r": 11,
+      "pool_sizes_6000": [
+        6000,
+        5837,
+        6000,
+        6000
+      ],
+      "CPU_seconds_2000": 0.921933,
+      "CPU_seconds_6000": 7.1080689999999995,
+      "retained_CD_pairs_2000": 37953,
+      "retained_CD_pairs_6000": 357339,
+      "quartet_proxy_2000": 151812000000,
+      "quartet_proxy_6000": 12864204000000,
+      "quartet_proxy_per_CPU_gain": 10.990679467531042,
+      "both_join_complete": true,
+      "pair_reservoir_used": false
+    },
+    {
+      "p": 11,
+      "r": 13,
+      "pool_sizes_6000": [
+        6000,
+        6000,
+        6000,
+        6000
+      ],
+      "CPU_seconds_2000": 1.050717,
+      "CPU_seconds_6000": 7.8995890000000015,
+      "retained_CD_pairs_2000": 175512,
+      "retained_CD_pairs_6000": 1645389,
+      "quartet_proxy_2000": 702048000000,
+      "quartet_proxy_6000": 59234004000000,
+      "quartet_proxy_per_CPU_gain": 11.222394889455012,
+      "both_join_complete": true,
+      "pair_reservoir_used": false
+    }
+  ],
+  "assessment": "The current campaign generates fresh accepted PAF keys and does substantial complete joins on every nonclosure batch. It is not zero-pair churn. A versioned 6000-key successor is supported by the measured 11-fold gain in implicit quartet coverage per CPU on two representative cheap profiles. Keep the 1M draw and 2M stored-pair caps; monitor draw-limited H5036 separately. Cache completely enumerated nonempty row pools in a later kernel version if useful; current reuse is safe.",
+  "cross_seed_overlap": [
+    {
+      "model": "H2396-p9-r11-full-c0",
+      "rows": [
+        {
+          "row": 0,
+          "keys_a": 2000,
+          "keys_b": 2000,
+          "common_PAF_keys": 12,
+          "fraction_b_repeated": 0.006,
+          "raw_population_fully_sampled_a": false,
+          "raw_population": 11943936
+        },
+        {
+          "row": 1,
+          "keys_a": 2000,
+          "keys_b": 2000,
+          "common_PAF_keys": 135,
+          "fraction_b_repeated": 0.0675,
+          "raw_population_fully_sampled_a": false,
+          "raw_population": 5832000
+        },
+        {
+          "row": 2,
+          "keys_a": 2000,
+          "keys_b": 2000,
+          "common_PAF_keys": 29,
+          "fraction_b_repeated": 0.0145,
+          "raw_population_fully_sampled_a": false,
+          "raw_population": 29160000
+        },
+        {
+          "row": 3,
+          "keys_a": 2000,
+          "keys_b": 2000,
+          "common_PAF_keys": 2,
+          "fraction_b_repeated": 0.001,
+          "raw_population_fully_sampled_a": false,
+          "raw_population": 729000000
+        }
+      ]
+    },
+    {
+      "model": "H3452-p11-r13-full-c0",
+      "rows": [
+        {
+          "row": 0,
+          "keys_a": 2000,
+          "keys_b": 2000,
+          "common_PAF_keys": 345,
+          "fraction_b_repeated": 0.1725,
+          "raw_population_fully_sampled_a": false,
+          "raw_population": 2985984
+        },
+        {
+          "row": 1,
+          "keys_a": 2000,
+          "keys_b": 2000,
+          "common_PAF_keys": 5,
+          "fraction_b_repeated": 0.0025,
+          "raw_population_fully_sampled_a": false,
+          "raw_population": 729000000
+        },
+        {
+          "row": 2,
+          "keys_a": 2000,
+          "keys_b": 2000,
+          "common_PAF_keys": 0,
+          "fraction_b_repeated": 0.0,
+          "raw_population_fully_sampled_a": false,
+          "raw_population": 729000000
+        },
+        {
+          "row": 3,
+          "keys_a": 2000,
+          "keys_b": 2000,
+          "common_PAF_keys": 0,
+          "fraction_b_repeated": 0.0,
+          "raw_population_fully_sampled_a": false,
+          "raw_population": 729000000
+        }
+      ]
+    },
+    {
+      "model": "H5036-p11-r19-full-c0",
+      "rows": [
+        {
+          "row": 0,
+          "keys_a": 2000,
+          "keys_b": 2000,
+          "common_PAF_keys": 134,
+          "fraction_b_repeated": 0.067,
+          "raw_population_fully_sampled_a": false,
+          "raw_population": 34012224
+        },
+        {
+          "row": 1,
+          "keys_a": 348,
+          "keys_b": 348,
+          "common_PAF_keys": 348,
+          "fraction_b_repeated": 1.0,
+          "raw_population_fully_sampled_a": true,
+          "raw_population": 419904
+        },
+        {
+          "row": 2,
+          "keys_a": 2000,
+          "keys_b": 2000,
+          "common_PAF_keys": 1,
+          "fraction_b_repeated": 0.0005,
+          "raw_population_fully_sampled_a": false,
+          "raw_population": 191102976
+        },
+        {
+          "row": 3,
+          "keys_a": 2000,
+          "keys_b": 2000,
+          "common_PAF_keys": 2,
+          "fraction_b_repeated": 0.001,
+          "raw_population_fully_sampled_a": false,
+          "raw_population": 191102976
+        }
+      ]
+    }
+  ]
+}

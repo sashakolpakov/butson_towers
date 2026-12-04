@@ -1,0 +1,18 @@
+{
+  "scope": "Exact necessary quotient/orbit-sum/projected-energy chart selection only; no binary matching or matrix claim.",
+  "C6_cells": 23,
+  "C6_source_listed_compatible_orders": 44,
+  "C6_targets_surviving": [
+    2396,
+    3452,
+    4124,
+    5036
+  ],
+  "V4_cells": 18,
+  "V4_source_listed_compatible_orders": 68,
+  "V4_targets_surviving": [],
+  "script_sha256": {
+    "select_v4.py": "fdf979aadec35c9d0377f9f2f1a6e959058a7b01186b7c5e3006b581974f0831",
+    "select.py": "08ab724e2120fc78f5370fb519a069af53508800671c0eae860b0ba6f5fe3915"
+  }
+}

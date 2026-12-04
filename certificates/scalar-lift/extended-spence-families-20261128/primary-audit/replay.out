@@ -1,0 +1,195 @@
+{
+  "eight_families": [
+    [
+      32812,
+      25
+    ],
+    [
+      93388,
+      73
+    ],
+    [
+      199396,
+      157
+    ],
+    [
+      229684,
+      181
+    ],
+    [
+      244828,
+      193
+    ],
+    [
+      295308,
+      233
+    ],
+    [
+      13001124,
+      10301
+    ],
+    [
+      38816596,
+      30757
+    ]
+  ],
+  "r1_positive_recipes": [
+    {
+      "order": 820300,
+      "positive_recipes": [
+        {
+          "construction": "Paley-II",
+          "q": 410149
+        },
+        {
+          "construction": "Cooper-Wallis-Turyn-Spence",
+          "t": 1,
+          "s": 205075,
+          "q": 410149,
+          "r": 0
+        },
+        {
+          "construction": "Paley-sixteen-block-T-product",
+          "t": 65,
+          "s": 3155,
+          "q": 12619
+        }
+      ]
+    },
+    {
+      "order": 6817324,
+      "positive_recipes": [
+        {
+          "construction": "Paley-II",
+          "q": 3408661
+        },
+        {
+          "construction": "Cooper-Wallis-Turyn-Spence",
+          "t": 1,
+          "s": 1704331,
+          "q": 3408661,
+          "r": 0
+        },
+        {
+          "construction": "Spence-quadratic-shape-needs-condition",
+          "q": 1305
+        }
+      ]
+    },
+    {
+      "order": 31305172,
+      "positive_recipes": []
+    },
+    {
+      "order": 41572804,
+      "positive_recipes": [
+        {
+          "construction": "Cooper-Wallis-Turyn-Spence",
+          "t": 13,
+          "s": 799477,
+          "q": 1598953,
+          "r": 0
+        },
+        {
+          "construction": "Cooper-Wallis-Turyn-Spence",
+          "t": 91,
+          "s": 114211,
+          "q": 228421,
+          "r": 0
+        }
+      ]
+    },
+    {
+      "order": 47251804,
+      "positive_recipes": []
+    },
+    {
+      "order": 68806764,
+      "positive_recipes": []
+    }
+  ],
+  "old_family_intersections": [
+    {
+      "new": [
+        32812,
+        25
+      ],
+      "old": [
+        32812,
+        3
+      ],
+      "intersection": {
+        "kind": "one_intersection",
+        "r": 0,
+        "s": 0,
+        "order": 32812
+      }
+    },
+    {
+      "new": [
+        229684,
+        181
+      ],
+      "old": [
+        17668,
+        13
+      ],
+      "intersection": {
+        "kind": "one_intersection",
+        "r": 0,
+        "s": 1,
+        "order": 229684
+      }
+    },
+    {
+      "new": [
+        295308,
+        233
+      ],
+      "old": [
+        32812,
+        3
+      ],
+      "intersection": {
+        "kind": "one_intersection",
+        "r": 0,
+        "s": 2,
+        "order": 295308
+      }
+    },
+    {
+      "new": [
+        13001124,
+        10301
+      ],
+      "old": [
+        128724,
+        101
+      ],
+      "intersection": {
+        "kind": "one_intersection",
+        "r": 0,
+        "s": 1,
+        "order": 13001124
+      }
+    },
+    {
+      "new": [
+        38816596,
+        30757
+      ],
+      "old": [
+        17668,
+        13
+      ],
+      "intersection": {
+        "kind": "one_intersection",
+        "r": 0,
+        "s": 3,
+        "order": 38816596
+      }
+    }
+  ],
+  "source_archives_checked": 13,
+  "target_hits": []
+}

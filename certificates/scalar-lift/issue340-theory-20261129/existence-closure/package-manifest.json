@@ -1,0 +1,45 @@
+{
+  "schema": "issue340-existence-coverage-artifacts-v1",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "8802b970e01ba240875ec60cadd515dec3ffd19aa831c027711cca7005b90d42",
+      "bytes": 6385
+    },
+    {
+      "path": "bounded-gate-audit.json",
+      "sha256": "bec5faf4f77098ff3b158f6ccb096dd13968fdd12031c4d16716673aac9b9bc1",
+      "bytes": 1435
+    },
+    {
+      "path": "bounded_gate_audit.py",
+      "sha256": "668231b47e81319f8261ae794f54d58361fa42c980cd248ca14108efa25b4632",
+      "bytes": 3670
+    },
+    {
+      "path": "existence_product_closure.py",
+      "sha256": "eb81cf8695464fada4df45dd81c0bdfd63e81ca4b903422c7963c4124a5092c7",
+      "bytes": 10811
+    },
+    {
+      "path": "product-closure-1-control.json",
+      "sha256": "bbe2570d9d86f52383044292e5afcae3a1d66fab0cfd4858804fce186e2a6100",
+      "bytes": 11299
+    },
+    {
+      "path": "product-closure-64.json",
+      "sha256": "1694a8d0fbda129d57bf49569af89353eb7c3fc3129ed5edc15595bfc8dbce43",
+      "bytes": 34399
+    },
+    {
+      "path": "source-provenance.json",
+      "sha256": "97a54a793c21cf6a4d3895ae5edc2d29cfd5ff169be7c8f001858e633f5732c4",
+      "bytes": 2155
+    },
+    {
+      "path": "test_existence_product_closure.py",
+      "sha256": "cc3dc918a59abf023a3c32c302e5d941d08b3bc24db6caf9d6e136d55e7e2579",
+      "bytes": 2514
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "staged_fragment": "/tmp/hadamard-restructure/repro-guide.tex",
+  "sha256": "db3c046e7df8d40a5cb05d6b4beb870e1fb8b01efd17d0e279ed5d59c27717b3",
+  "source_words": 475,
+  "portable_archive_sha256": "6ff9f98c20fa577dcb9c756e0c904d85b4c57c23f62238450cd3fe7e0f69f1e5",
+  "validated": [
+    {
+      "command": "python3 verify.py --check-only --report /tmp/hadamard-repro-payload-check.json",
+      "context": "fresh extraction of the frozen archive under /tmp",
+      "exit_code": 0,
+      "success": true,
+      "kernel_checked": false
+    },
+    {
+      "command": ".venv/bin/python -m experiments.scalar_lift.extended_family_inventory",
+      "exit_code": 0,
+      "completed_orders": 86,
+      "new_orders": 49,
+      "known_orders": 37,
+      "families": 17,
+      "Lean_finite": 34,
+      "Lean_families": 9
+    },
+    {
+      "commands": [
+        "extended_spence_families --help",
+        "paired_completed_orders --help",
+        "portable verify.py --help"
+      ],
+      "exit_code": 0,
+      "CLI_syntax_checked": true
+    },
+    {
+      "check": "standalone fragment with actual manuscript preamble",
+      "exit_code": 0,
+      "PDF_pages": 2,
+      "overfull_boxes": false,
+      "typeset_extent_note": "One full page and a short continuation; end pagetotal707.3pt versus664.9pt textheight before final page breaking."
+    }
+  ],
+  "not_run": [
+    "pip dependency installation",
+    "Lean toolchain installation",
+    "full Lean build"
+  ],
+  "instructions_sources": [
+    "README.md",
+    "pyproject.toml",
+    "release/additional_source_verification/README.md",
+    "release/additional_source_verification/source/README.md",
+    "release/additional_source_verification/source/verify.py",
+    "scripts/check_formal.sh"
+  ]
+}

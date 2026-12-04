@@ -1,3 +1,6 @@
+import json
+import subprocess
+import sys
 import unittest
 
 import numpy as np
@@ -24,6 +27,55 @@ class SymmetricOrderTests(unittest.TestCase):
             self.assertTrue(any(x == -seq[-i] and x for i, x in enumerate(seq)))
         with self.assertRaisesRegex(ValueError, "Golay"):
             orders.golay_circulants([((1, 1), (1, 1))])
+
+    def test_compact_words_have_the_two_required_commutation_patterns(self):
+        for even in range(13):
+            for odd in range(13):
+                words = orders._channel_words(even, odd, compact=True)
+                self.assertEqual(len(words), even + odd)
+                if not words:
+                    continue
+                separate_slots = max(0, even - 1) + max(0, odd - 1)
+                odd_cover_slots = even // 2 + odd // 2 + 1
+                self.assertEqual({len(w) for w in words}, {min(odd_cover_slots, separate_slots)})
+                for i, left in enumerate(words):
+                    for j, right in enumerate(words[:i]):
+                        fg = sum((a, b) in (("F", "G"), ("G", "F"))
+                                 for a, b in zip(left, right, strict=True))
+                        self.assertEqual(fg % 2, (i < even) == (j < even), (even, odd, i, j))
+
+    def test_compact_preserves_legacy_words_if_no_shorter(self):
+        expected = ((1, "FE"), (1, "GG"), (-1, "EE"), (1, "GF"), (1, "EE"), (1, "GG"))
+        self.assertEqual(orders.construct(3).words, expected)
+        self.assertEqual(orders.construct(3, compact=True).words, expected)
+        self.assertEqual(orders.construct(1, compact=True), orders.construct(1))
+        # Four even and two odd channels use four slots under both constructions.
+        channels = orders.golay_circulants([orders.GOLAY_TWO])
+        self.assertEqual(orders.blocks(channels, compact=True), orders.blocks(channels))
+
+    def test_compact_greedy_construction_reaches_a_lower_exponent(self):
+        for q, legacy, compact in ((25, 33, 25), (47, 41, 25)):
+            standard = orders.construct(q)
+            self.assertEqual(standard.base_exponent, legacy)
+            with self.assertRaisesRegex(ValueError, "at least"):
+                orders.construct(q, compact)
+            matrix = orders.construct(q, compact, compact=True)
+            self.assertEqual(matrix.base_exponent, compact)
+            self.assertEqual(matrix.order, q * 2**compact)
+            source_count = len(standard.lengths)
+            self.assertLessEqual(compact, min(16 * source_count + 1, 8 * source_count + 9))
+            matrix.verify()
+            with self.assertRaisesRegex(ValueError, f"at least {compact}"):
+                orders.construct(q, compact - 1, compact=True)
+
+    def test_compact_cli(self):
+        result = subprocess.run([sys.executable, "-m", "theory.code.symmetric_hadamard_orders",
+                                 "--q", "47", "--compact", "--verify", "--entry", "7", "11"],
+                                capture_output=True, check=True, text=True)
+        report = json.loads(result.stdout)
+        self.assertEqual(report["base_exponent"], 25)
+        self.assertTrue(report["all_cyclic_gram_blocks_checked"])
+        self.assertEqual(report["entries"][0]["value"], orders.construct(47, compact=True).entry(7, 11))
 
     def test_literal_order_1536(self):
         entries = orders.blocks(orders.golay_circulants([((1,), (1,))]))

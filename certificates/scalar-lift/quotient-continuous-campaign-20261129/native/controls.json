@@ -1,0 +1,186 @@
+{
+  "success": true,
+  "scope": "Sampler and matcher diagnostics only; planted positive target is not a Hadamard source.",
+  "kernel_sha256": "a1b862f577acfc4aad3de19d187b4ee3f0725afaa6505222032b008ce2b2eca6",
+  "audited_model_source_sha256": "fe0adf1aec77cd80b9b0ccbbf32e36b3247a1520b4fe6718b2da6f7775a74886",
+  "model_math_unchanged": true,
+  "same_seed_results_equal_except_elapsed_seconds": true,
+  "same_seed_pools_byte_identical": true,
+  "same_seed_pool_sha256": "3271ac7ae36e6d97d8cdedc6632a36faa4193a70f8380c0930c6a4dab11eb82c",
+  "positive_words_unpermuted_to_literal_fixtures": true,
+  "matcher_controls": {
+    "diagnostic_only": true,
+    "cases": [
+      {
+        "label": "positive-1",
+        "hash_hits": 81,
+        "matches": 1
+      },
+      {
+        "label": "negative-1",
+        "hash_hits": 81,
+        "matches": 0
+      },
+      {
+        "label": "positive-64",
+        "hash_hits": 1,
+        "matches": 1
+      },
+      {
+        "label": "negative-64",
+        "hash_hits": 0,
+        "matches": 0
+      }
+    ]
+  },
+  "smoke_result": {
+    "sample_pool_logging": true,
+    "p": 9,
+    "r": 11,
+    "order": 2396,
+    "seed": 918273645,
+    "modes": "FFFF",
+    "sampled": true,
+    "whole_model_complete": false,
+    "cell_exhausted": false,
+    "empty_complete_row_excludes_model": true,
+    "sampling_method": "uniform online sparse Fisher-Yates without replacement within each row and batch",
+    "raw_population_per_row": [
+      5971968,
+      46656,
+      29160000,
+      145800000
+    ],
+    "drawn_per_row": [
+      11160,
+      46656,
+      59389,
+      21870
+    ],
+    "accepted_per_row": [
+      500,
+      0,
+      500,
+      500
+    ],
+    "pool_sizes": [
+      500,
+      0,
+      500,
+      500
+    ],
+    "raw_index_fingerprint_per_row": [
+      16550856000839927317,
+      16898004455638711711,
+      18016416350660010395,
+      18082604242731623295
+    ],
+    "raw_population_fully_sampled_per_row": [
+      false,
+      true,
+      false,
+      false
+    ],
+    "join_pool_permutation": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "key_dimensions": 26,
+    "CD_pairs_total": 0,
+    "CD_pairs_checked": 0,
+    "CD_pairs_eligible": 0,
+    "CD_pairs_stored": 0,
+    "CD_pair_reservoir_sampled": false,
+    "CD_generation_complete": false,
+    "AB_pairs_total": 0,
+    "AB_pairs_checked": 0,
+    "AB_pairs_eligible": 0,
+    "AB_matching_complete": false,
+    "coordinate_hash_hits": 0,
+    "exact_matches": 0,
+    "stop": "empty_complete_row",
+    "seconds": 0.0469148,
+    "pool_cap": 500,
+    "draw_cap_per_row": 100000,
+    "stored_pair_cap": 2000000,
+    "hash_bits": 64,
+    "new_matrix_claimed": false
+  },
+  "logging_disabled_smoke": {
+    "sample_pool_logging": false,
+    "p": 9,
+    "r": 11,
+    "order": 2396,
+    "seed": 771,
+    "modes": "FFFF",
+    "sampled": true,
+    "whole_model_complete": false,
+    "cell_exhausted": false,
+    "empty_complete_row_excludes_model": false,
+    "sampling_method": "uniform online sparse Fisher-Yates without replacement within each row and batch",
+    "raw_population_per_row": [
+      5971968,
+      46656,
+      29160000,
+      145800000
+    ],
+    "drawn_per_row": [
+      2374,
+      10000,
+      10000,
+      5265
+    ],
+    "accepted_per_row": [
+      100,
+      0,
+      76,
+      100
+    ],
+    "pool_sizes": [
+      100,
+      0,
+      76,
+      100
+    ],
+    "raw_index_fingerprint_per_row": [
+      1781690582823695992,
+      1163269326422422684,
+      13579621079367391678,
+      9954158860590825948
+    ],
+    "raw_population_fully_sampled_per_row": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "join_pool_permutation": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "key_dimensions": 26,
+    "CD_pairs_total": 0,
+    "CD_pairs_checked": 0,
+    "CD_pairs_eligible": 0,
+    "CD_pairs_stored": 0,
+    "CD_pair_reservoir_sampled": false,
+    "CD_generation_complete": false,
+    "AB_pairs_total": 0,
+    "AB_pairs_checked": 0,
+    "AB_pairs_eligible": 0,
+    "AB_matching_complete": false,
+    "coordinate_hash_hits": 0,
+    "exact_matches": 0,
+    "stop": "sampled_empty_row",
+    "seconds": 0.0084665,
+    "pool_cap": 100,
+    "draw_cap_per_row": 10000,
+    "stored_pair_cap": 2000000,
+    "hash_bits": 64,
+    "new_matrix_claimed": false
+  }
+}

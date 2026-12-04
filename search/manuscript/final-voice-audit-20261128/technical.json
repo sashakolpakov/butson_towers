@@ -1,0 +1,110 @@
+{
+  "original_chunk_sha256": "9835562e329c8439f069f1f3ab8c9c60a61909045e4dd858091b78031ef71bfe",
+  "edited_chunk_sha256": "74971605b31d2bdba18de8fe571598658368f933044c134587c4b38428822aef",
+  "prose_replacements": 25,
+  "math_fragments_byte_identical_in_order": 939,
+  "verbatim_blocks_byte_identical_in_order": 6,
+  "all_display_equations_tables_and_reference_commands_preserved": true,
+  "changes": [
+    {
+      "before": "Both $631$ and $127$ are prime, as trial division by the primes up to\ntheir square roots shows. The appendix includes these divisions.",
+      "after": "Both $631$ and $127$ are prime, as trial division by the primes up to\ntheir square roots shows. The program below includes these divisions."
+    },
+    {
+      "before": "The appendix gives an integer program that reconstructs the functions\nfrom the two tables and checks all shifts. It uses only the data printed\nhere, independently of the search that produced them.",
+      "after": "The integer program below reconstructs both functions from the tables\nand checks every shift. It uses only the printed data, independently\nof the search that produced them."
+    },
+    {
+      "before": "For the matrix $M(x)$ in the same section, the column calculation is as follows.\nEach column has squared length",
+      "after": "For the matrix $M(x)$ in the same section, each column has squared length"
+    },
+    {
+      "before": "This encodes the two tables in Section~\\ref{sec:finite}. The variable \\texttt{a} in the program is a\ncoordinate index in",
+      "after": "This encodes the two tables in Section~\\ref{sec:finite}. In the program,\n\\texttt{a} is a coordinate index in"
+    },
+    {
+      "before": "The first assertions check the multiplier orders. In the orbit loop,\nthe assertion that each value is unassigned proves that the listed orbits\nare disjoint; the next assertion checks that they cover all residues.",
+      "after": "The first assertions check the multiplier orders. In the orbit loop,\nthe check for an unassigned value proves that the listed orbits are\ndisjoint; the following assertion checks that they cover all residues."
+    },
+    {
+      "before": "For a number field $K\\subset\\mathbb C$ stable under complex\nconjugation, one may take $\\tau=\\Tr_{K/\\Q}$, the trace of the rational\nlinear map $x\\mapsto zx$ when evaluated at $z$. The same lemma applies",
+      "after": "For a number field $K\\subset\\mathbb C$ stable under complex\nconjugation, one may take $\\tau=\\Tr_{K/\\Q}$: the trace of the rational\nlinear map $x\\mapsto zx$ gives its value at $z$. The same lemma applies"
+    },
+    {
+      "before": "If an intermediate form is not the identity, we transfer\nits full matrix. Given a\nHermitian matrix",
+      "after": "If an intermediate form is not the identity, we transfer its full\nmatrix. Given a Hermitian matrix"
+    },
+    {
+      "before": "For each scalar $z$ occurring in $N$, the entry condition is the\nfinite system",
+      "after": "For each scalar $z$ occurring in $N$, the entry condition is the\nfinite system of polynomial equations"
+    },
+    {
+      "before": "entry being $1$ or $-1$, since $t^2-1=(t-1)(t+1)$. Thus the condition that the final entries are\nsigns is a system of\npolynomial equations.",
+      "after": "entry being $1$ or $-1$, since $t^2-1=(t-1)(t+1)$."
+    },
+    {
+      "before": "Every entry is rational, explicitly",
+      "after": "Its rational entries are given by"
+    },
+    {
+      "before": "Thus the two sign matrices determine the scalar action entry by entry.",
+      "after": "This determines the scalar action from the two sign matrices."
+    },
+    {
+      "before": "We can describe the trace metric in these\n$2524$ rational coordinates.",
+      "after": "We now compute the trace metric in the\n$2524$ rational coordinates of this representation."
+    },
+    {
+      "before": "The standalone checker in the public repository includes the table\nas a literal assignment.",
+      "after": "The standalone checker in the public repository includes all the table\nentries."
+    },
+    {
+      "before": "All twelve source quadruples are known.",
+      "after": "All twelve quadruples were previously known."
+    },
+    {
+      "before": "The table gives their degrees and module multiplicities. Each pair is $([K_\\nu:\\Q],m_\\nu)$; a repeated pair denotes",
+      "after": "The table gives their degrees and module multiplicities. Each pair\nis $([K_\\nu:\\Q],m_\\nu)$; a repeated pair denotes"
+    },
+    {
+      "before": "The accompanying computation carries out this rational reconstruction.\nIn the resulting basis $B$ of $V$, the transported metric is\n$B^{\\mathsf T}B$, and the scalar action is $B^{-1}A_jB$. The\nintertwining and metric identities are checked exactly, with the\ntransported metric retained throughout.",
+      "after": "The accompanying program carries out this rational reconstruction.\nIn the resulting basis $B$ of $V$, the transported metric is\n$B^{\\mathsf T}B$, and the scalar action is $B^{-1}A_jB$. The program checks\nboth the intertwining and metric identities over the rationals."
+    },
+    {
+      "before": "are the literal sign matrices above.",
+      "after": "are the sign matrices specified above."
+    },
+    {
+      "before": "This appendix gives the literal starters and their finite checks,\nincluding the field models used for the saved representatives.",
+      "after": "This appendix gives the starter rows, their finite checks and the field\nmodels for the explicit matrices."
+    },
+    {
+      "before": "All row arguments in the following starter table are reduced modulo $w$.\nThe following table gives the first rows",
+      "after": "In the table below, row arguments are reduced modulo $w$.\nThe table gives the first rows"
+    },
+    {
+      "before": "For each of the eight values of $q$, we now define the field\n$\\mathbb F_q$ and its character matrix $K_q$.",
+      "after": "For each of the eight values of $q$, define the field\n$\\mathbb F_q$ and its character matrix $K_q$ as follows."
+    },
+    {
+      "before": "The transpose of a Kronecker product is the product of the transposes of\nits two factors.",
+      "after": "The transpose of a Kronecker product is the Kronecker product of the\ntransposes of its factors."
+    },
+    {
+      "before": "and that at each matrix position exactly one $X_i$ is nonzero, with value",
+      "after": "and at each matrix position exactly one $X_i$ is nonzero, with value"
+    },
+    {
+      "before": "Theorem~\\ref{thm:main}. The theorem lists sixteen specializations of the\nuniform construction and one cubic family; the uniform statement is\nnot counted separately.",
+      "after": "Theorem~\\ref{thm:main}. Its seventeen families comprise sixteen\nspecializations of the uniform construction and the cubic family.\nThe uniform statement is not counted separately."
+    },
+    {
+      "before": "the announcement concerning Alp\\\"oge's constructions and the\nsubsequent work~\\cite{alpoge-primary,survey}, and searched for the",
+      "after": "the announcement concerning Alp\\\"oge's constructions and the\nsurvey~\\cite{alpoge-primary,survey}, and searched for the"
+    },
+    {
+      "before": "The bitset calculation checks the full Gram as follows.",
+      "after": "The bitset calculation recovers every Gram entry from the following\nautocorrelations."
+    }
+  ]
+}

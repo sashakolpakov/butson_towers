@@ -1,0 +1,433 @@
+{
+  "schema": "exact-four-row-quotient-profiles-v1",
+  "quotient_moduli": [
+    6
+  ],
+  "quotient_order": 6,
+  "fibre_size": 119,
+  "defect": 5,
+  "target_combined_correlations": [
+    496,
+    476,
+    476,
+    476,
+    476,
+    476
+  ],
+  "target_squared_row_sum_total": 2876,
+  "alphabet": {
+    "parity": 1,
+    "absolute_bound": 119,
+    "orbit_weights": [
+      1,
+      8,
+      8,
+      3,
+      24,
+      24,
+      3,
+      24,
+      24
+    ],
+    "allowed_fibre_sums": [
+      -119,
+      -117,
+      -113,
+      -111,
+      -107,
+      -105,
+      -103,
+      -101,
+      -97,
+      -95,
+      -91,
+      -89,
+      -87,
+      -85,
+      -81,
+      -79,
+      -75,
+      -73,
+      -71,
+      -69,
+      -65,
+      -63,
+      -59,
+      -57,
+      -55,
+      -53,
+      -49,
+      -47,
+      -43,
+      -41,
+      -39,
+      -37,
+      -33,
+      -31,
+      -27,
+      -25,
+      -23,
+      -21,
+      -17,
+      -15,
+      -11,
+      -9,
+      -7,
+      -5,
+      -1,
+      1,
+      5,
+      7,
+      9,
+      11,
+      15,
+      17,
+      21,
+      23,
+      25,
+      27,
+      31,
+      33,
+      37,
+      39,
+      41,
+      43,
+      47,
+      49,
+      53,
+      55,
+      57,
+      59,
+      63,
+      65,
+      69,
+      71,
+      73,
+      75,
+      79,
+      81,
+      85,
+      87,
+      89,
+      91,
+      95,
+      97,
+      101,
+      103,
+      105,
+      107,
+      111,
+      113,
+      117,
+      119
+    ]
+  },
+  "equivalence": "independent quotient translations, independent row negations, row permutations",
+  "additional_domain_automorphisms_quotiented": false,
+  "canonical_profile_payload_sha256": "8ffac09e86f4af53e0407f643494d4f7248242a94af7f27336db7b96cac2d060",
+  "catalogue_complete": true,
+  "all_shifts_replayed": true,
+  "binary_lifts_enumerated": false,
+  "hadamard_existence_claimed": false,
+  "variance_budget": 25,
+  "relative_row_range_bound": 2,
+  "necessary_variance_patterns": [
+    [
+      0,
+      0,
+      5,
+      20
+    ],
+    [
+      0,
+      0,
+      8,
+      17
+    ],
+    [
+      0,
+      5,
+      8,
+      12
+    ],
+    [
+      0,
+      8,
+      8,
+      9
+    ]
+  ],
+  "statistics": {
+    "raw_relative_box_words": 729,
+    "relative_shapes": 52,
+    "canonical_rows": 92,
+    "retained_row_pairs": 492,
+    "pair_signature_buckets": 333,
+    "profiles": 4,
+    "all_rows_vertex_reflective": 2,
+    "all_rows_some_reflective": 2,
+    "variance_pattern_counts": [
+      {
+        "variances": [
+          0,
+          0,
+          5,
+          20
+        ],
+        "profiles": 1
+      },
+      {
+        "variances": [
+          0,
+          0,
+          8,
+          17
+        ],
+        "profiles": 3
+      }
+    ],
+    "seconds": 0.010161207988858223
+  },
+  "profiles": [
+    {
+      "rows": [
+        [
+          -9,
+          -9,
+          -9,
+          -9,
+          -9,
+          -7
+        ],
+        [
+          -5,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "variance_multiset": [
+        0,
+        0,
+        5,
+        20
+      ],
+      "row_sums": [
+        -52,
+        -10,
+        -6,
+        -6
+      ],
+      "vertex_reflective_rows": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "any_reflective_rows": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "rows": [
+        [
+          -9,
+          -9,
+          -7,
+          -7,
+          -7,
+          -5
+        ],
+        [
+          -5,
+          -5,
+          -5,
+          -5,
+          -5,
+          -5
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          1,
+          -1,
+          1
+        ]
+      ],
+      "variance_multiset": [
+        0,
+        0,
+        8,
+        17
+      ],
+      "row_sums": [
+        -44,
+        -30,
+        -6,
+        -2
+      ],
+      "vertex_reflective_rows": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "any_reflective_rows": [
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "rows": [
+        [
+          -9,
+          -9,
+          -5,
+          -7,
+          -7,
+          -7
+        ],
+        [
+          -5,
+          -5,
+          -5,
+          -5,
+          -5,
+          -5
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          1,
+          -1,
+          1
+        ]
+      ],
+      "variance_multiset": [
+        0,
+        0,
+        8,
+        17
+      ],
+      "row_sums": [
+        -44,
+        -30,
+        -6,
+        -2
+      ],
+      "vertex_reflective_rows": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "any_reflective_rows": [
+        false,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "rows": [
+        [
+          -9,
+          -7,
+          -9,
+          -7,
+          -5,
+          -7
+        ],
+        [
+          -5,
+          -5,
+          -5,
+          -5,
+          -5,
+          -5
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          1,
+          -1,
+          1
+        ]
+      ],
+      "variance_multiset": [
+        0,
+        0,
+        8,
+        17
+      ],
+      "row_sums": [
+        -44,
+        -30,
+        -6,
+        -2
+      ],
+      "vertex_reflective_rows": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "any_reflective_rows": [
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ]
+}

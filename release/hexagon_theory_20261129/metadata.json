@@ -1,0 +1,39 @@
+{
+  "submittingContributorIndex": 0,
+  "sponsorName": "Alexander Kolpakov",
+  "submittingOrganizationId": null,
+  "license": "CC BY-SA 4.0",
+  "authorshipMode": "mixed",
+  "humanUnderstanding": "some",
+  "provenance": "The author reviewed this manuscript to the extent expected of a referee. Ideas supplied by the author have known provenance; for ideas originating with the AI, the author cannot always trace how the model arrived at them. The human-understanding declaration is therefore some; the review is not a guarantee of correctness.\n\nThe mathematical arguments, initial prose and exact replay programs were developed with OpenAI Codex and automated collaborators. The analytic counting arguments use the cited prime-counting, sieve and multiplicative-function theorems. Finite executable controls and all-parameter mathematical proofs have separately stated scopes; this article makes no additional proof-assistant verification claim.",
+  "correctnessConfirmed": true,
+  "communityInterestConfirmed": true,
+  "citationsConfirmed": true,
+  "rightsConfirmed": true,
+  "authors": [
+    {
+      "name": "Alexander Kolpakov",
+      "orcid": "0000-0002-6764-8894",
+      "affiliation": null
+    }
+  ],
+  "title": "New Hadamard orders via multiplicative functions",
+  "abstract": "A fixed system of periodic T-matrices of length 631 gives Hadamard matrices of orders 1262(q+1)q^r for prime powers q congruent to 1 modulo 4 and r >= 0, and 631(q+1) for prime powers q congruent to 3 modulo 4. We combine these constructions with classical products, using the fixed design only once. We determine the leading interval counts for the two base families and their doublings. Two independent source parameters already give more than any fixed multiple of N/log N distinct orders in [N, lambda N], for fixed lambda > 1. Adding Paley factors gives the larger counting scale supplied by Ford's theorem on multiplicative-function values.",
+  "subject": "math.CO",
+  "crossListSubjects": [
+    "math.NT"
+  ],
+  "mscCodes": [
+    "05B20",
+    "11N37",
+    "15B34"
+  ],
+  "tags": [
+    "Hadamard matrices",
+    "orthogonal designs",
+    "multiplicative functions",
+    "asymptotic counting",
+    "finite fields"
+  ],
+  "comments": "20 pages, with main text through page 11 and six appendices. Includes a self-contained ancillary finite replay package with exact source data, four control commands and 69 tests. Companion to Butson towers and high-rank Hadamard matrices, Hexagon 2611.01070."
+}

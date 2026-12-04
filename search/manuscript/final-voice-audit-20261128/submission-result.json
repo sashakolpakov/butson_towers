@@ -1,0 +1,10 @@
+{
+  "identifier": "2611.01070",
+  "version_id": "2611.01070v4",
+  "status": "under_review",
+  "source_sha256": "7c831cee0439fd7f84e4d13c4598731123874f497486762bb18addf559b8d53d",
+  "server_preview_pages": 45,
+  "code_snapshot_tag": "hexagon-2611.01070-v4-code",
+  "public_code_verified": true,
+  "receipt": "../../release/hexagon_2611_01070_v4/submission-status.json"
+}

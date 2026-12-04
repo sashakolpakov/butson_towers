@@ -56,7 +56,7 @@ It follows that $`B\mathbb Z^b=\Lambda_a`$. Make the same choices
 independently for $`C`$. Both matrices satisfy $`BB^{\mathsf T}
 =CC^{\mathsf T}=bI_a`$. The argument also permits row switches
 and permutations of either matrix after choosing the intervals.
-[Square Paley panel and its projections](paley_sampler_inputs.md#the-half-width-integer-basis) ·
+[Square Paley panel and its projections](paley_sampler_inputs.md#the-half-width-integer-basis) · [Cropped Paley panels](paley_panel_completion.md#cropping-the-paley-rows-while-retaining-a-half-width-panel) ·
 [Chapman, Theorem 5](https://www.impan.pl/shop/publication/transaction/download/product/83684#page=9)
 
 ## Solving the two integer equations together

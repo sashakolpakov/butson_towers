@@ -1,0 +1,20 @@
+{
+  "checked_at_utc": "2026-12-04T15:08:20.905871+00:00",
+  "title": "Hadamard orders in short intervals",
+  "new_article_created": false,
+  "same_work_identifier": true,
+  "original_reserved_version": "2612.00445v1",
+  "staged_draft_version": "2612.00445v1",
+  "committed_version": null,
+  "recovery_staged": true,
+  "recovery_committed": false,
+  "status": "uploading",
+  "preview_status": "failed",
+  "server_preview_verified": false,
+  "server_preview_pages": null,
+  "commit_gate": null,
+  "jobs": [],
+  "source_sha256": "35a46fc93c9a1dbca2f889cddf3d4c33a0c37148c2bcb98742b00857b3f58db2",
+  "local_pdf_sha256": "cbf898d07b890e95d530222fd5986a289884d93a6fa44b9093f7560e7af354d2",
+  "metadata_sha256": "2163194beb69d0be4c104960a716a1861da203ed3157a57eb9d465bd7bedc8c1"
+}

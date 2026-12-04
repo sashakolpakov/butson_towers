@@ -1,0 +1,673 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{microtype}
+\usepackage{hyperref}
+\hypersetup{pdftitle={Hadamard orders in short intervals},
+  pdfauthor={Alexander Kolpakov},colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\PP}{\mathcal P}
+\title{Hadamard orders in short intervals}
+\author{Alexander Kolpakov}
+\date{4 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+For every sufficiently large $x$, the interval $(x,x+2^{C3^{\log^*x}}]$
+contains the order of a real Hadamard matrix. Here $C$ is absolute and
+$\log^*x$ counts the base-two logarithms needed to reach two or less.
+The interval length grows more slowly than every fixed iterated
+logarithm of $x$. We prove that every positive odd integer $q$ is
+the odd part of a Hadamard order $2^e q$ with $e\le C'3^{\log^*q}$.
+The proof uses a theorem of Drappeau and Shao on sums of three integers
+with small prime factors. Multiplying polynomial matrices for these
+factors introduces extra powers of two in their length. We recover
+the prescribed length by matching its low binary digits.
+\end{abstract}
+
+\section{How much doubling suffices?}
+
+A real Hadamard matrix of order $n$ is an $n$-by-$n$ matrix with entries
+$1$ and $-1$ whose rows are pairwise orthogonal. Equivalently,
+$HH^{\mathsf T}=nI_n$. How far above a given real number $x$ must one
+go to find a Hadamard order? We approach this question by fixing the
+odd part of the order. Given one such matrix, its tensor product with
+$\left(\begin{smallmatrix}1&1\\1&-1\end{smallmatrix}\right)$ gives one
+of twice the order. For odd $q$, write $\tau(q)$ for the least
+nonnegative integer $e$ for which there is a Hadamard matrix of order
+$2^e q$, with $\tau(q)=\infty$ if no such matrix exists. For $n>2$,
+make the first row all ones by changing column
+signs. The second row splits the columns into equal halves. Orthogonality
+to both rows forces the third row to have equally many signs of each
+kind in each half, so $4\mid n$. The Hadamard conjecture would therefore
+give $\tau(q)=2$ for every odd $q>1$.
+
+Livinskyi~\cite{Livinskyi} constructs Hadamard matrices from
+complementary sign sequences. Du and Jiang~\cite{DuJiang} use
+sets of complementary sequences to obtain the explicit exponent
+$6\lfloor(\log_2 q)/40\rfloor+10$. Mark~\cite{Mark} represents an integer
+as a sum of lengths of binary Golay pairs, whose autocorrelations cancel
+at every nonzero shift. He obtains $\tau(q)=O(\log q/\log\log q)$
+and bounds the gap to the next Hadamard order above $x$ by
+$\exp(O(\log x/\log\log x))$.
+Our building blocks are square polynomial matrices. Their width gives
+the power of two in the final order, and their length gives the other
+factor. We can multiply many blocks at the same width.
+
+All logarithms are to base two unless stated otherwise. Write
+$\log^{(r)}x$ for the $r$-fold iterated logarithm, and $\log^* x$
+for the least $r\ge0$ with $\log^{(r)} x\le2$.
+
+\begin{theorem}\label{thm:orders}
+There is an absolute constant $C$ such that, for every positive odd
+integer $q$,
+\[
+                           \tau(q)\le C\,3^{\log^*q}.
+\]
+Every integer exponent at least $\tau(q)$ gives a Hadamard order
+with odd part $q$.
+\end{theorem}
+
+\begin{samepage}
+\begin{corollary}\label{cor:gap}
+For an absolute constant $C_1$ and every sufficiently large real $x$
+there is a Hadamard order $h$ with
+\[
+                         0<h-x\le 2^{C_1 3^{\log^*x}} .
+\]
+In particular, for every fixed integer $r\ge1$ and every $\epsilon>0$,
+one may take $h-x\le(\log^{(r)}x)^\epsilon$ for all sufficiently large $x$.
+\end{corollary}
+\end{samepage}
+
+\begin{proof}
+Take $E=\lceil C3^{\log^*x}\rceil$ and $u=\lfloor x/2^E\rfloor+1$.
+Write $u=2^vq$ with $q$ odd. For large $x$ we have $q\le x$, hence
+$\tau(q)\le E$. Doubling gives a matrix of order $2^{E+v}q=2^E u$,
+the first multiple of $2^E$ above $x$.
+
+To compare this gap with iterated logarithms, first note that
+$3^{\log^*y}=o(y)$ as $y\to\infty$. Indeed $\log^*y\le
+2+\log\log y$ for large $y$, so $3^{\log^*y}=O((\log y)^{\log 3})$.
+For fixed $r$, put $y=\log^{(r+1)}x$. Eventually $\log^*x=r+1+\log^*y$.
+It follows that $E=o(\log^{(r+1)}x)$, as required.
+\end{proof}
+
+\begin{corollary}\label{cor:count}
+Let $\mathcal H$ be the set of real Hadamard orders. There is an
+absolute constant $C_2$ such that for each fixed $c>1$ and all
+sufficiently large $x$,
+\[
+            \#\bigl(\mathcal H\cap[x,cx]\bigr)
+                        \ge \frac{x}{2^{C_2 3^{\log^* x}}}.
+\]
+\end{corollary}
+
+\begin{proof}
+Use $E=\lceil C3^{\log^*(cx)}\rceil$ for every odd part through $cx$.
+Every multiple of $2^E$ in $[x,cx]$ is a Hadamard order, and there
+are at least $(c-1)x/2^E-1$ such multiples. For fixed $c$ we have
+$cx\le2^x$ eventually, so $\log^*(cx)\le 1+\log^*x$.
+Taking, for instance, $C_2=3C+3$ absorbs the fixed factor $c-1$
+once $x$ is sufficiently large in terms of $c$.
+\end{proof}
+
+De~Launey and Gordon used Ford's theorem to bound the number of Hadamard
+orders through $x$ from below~\cite{Ford,DG}. For a fixed Hadamard seed,
+our earlier paper counted $x/(\log x)^{1+o(1)}$ distinct orders in
+$[x,cx]$ arising from products of shifted primes~\cite[Theorem~4.5]{Orders}.
+Corollary~\ref{cor:count} gives a larger lower bound for all Hadamard
+orders in the same interval. The earlier theorem also identifies the
+seed and the prime factors that produce its orders.
+
+The polynomial matrices we use will be called packets. A packet of
+length $q$ and width $2^w$ gives a Hadamard matrix of order $2^w q$.
+At a common width, packets of lengths $a$ and $b$ multiply to a packet
+of length $2ab$. This accounts for the main difficulty in using the
+three-summand theorem. The sum of the integers is exact, yet the
+packet built from their prime factors may have length $2^f q$.
+
+The other construction places a packet of length $b$ between two
+pieces of length $a$, giving length $2a+b$. To use it, choose $b<q$
+with the same last $R$ binary digits as $q$. Then $q-b=2^R M$ for
+some integer $M$. The length we need on either side is $2^{R-1}M$,
+so up to $R-1$ extra doublings in the packet for $M$ are harmless.
+The proof below makes this choice while keeping the width small.
+We then ask two further questions. How much doubling suffices if the
+matrix must be symmetric? Can we choose an order in the same short
+interval that admits many inequivalent matrices?
+
+\section{Two operations on polynomial matrices}
+
+For a real polynomial matrix write $V^*(z)=V(z^{-1})^{\mathsf T}$.
+Fix a power of two $k\ge2$ and divide the $k$ indices into two equal
+colour classes, used on both axes. We say that $V(z)=\sum_{i=0}^{a-1}
+V_i z^i$ is a \emph{packet} of length $a$ and width $k$ if
+$V^*V=2aI_k$ and each coefficient has the following form. In every
+row there is one sign in a column of each colour, and in every column
+there is one sign in a row of each colour. All other entries are zero.
+Comparing coefficients in $V^*V$ gives
+\[
+ \sum_i V_i^{\mathsf T}V_i=2aI_k,\qquad
+ \sum_{i=0}^{a-1-t} V_i^{\mathsf T}V_{i+t}=0\quad(1\le t<a).
+\]
+Thus one polynomial identity expresses orthogonality at every shift.
+Squareness gives $VV^*=2aI_k$ as well, by inversion over
+$\mathbb R(z)$. Let $\PP_k$ be the set of lengths at width $k$.
+Polynomial matrix products with diagonal delays also occur in the
+construction of complete complementary codes~\cite{Wang}.
+
+The two-by-two Hadamard matrix is a packet of length one. Direct sums
+of copies of a packet raise its width to any larger power of two.
+Simultaneously permuting rows and columns lets us match any prescribed
+balanced colouring $\chi$, whose values we denote by $0$ and $1$.
+
+\begin{lemma}\label{lem:operations}
+If $a,b\in\PP_k$, then $2ab\in\PP_k$. If $a\in\PP_k$ and
+$b\in\PP_l$, then $2a+b\in\PP_{2kl}$.
+\end{lemma}
+
+\begin{proof}
+For the first assertion take packets $A,B$ with common colouring
+$\chi$. Form
+\[
+       A(z^{2b})\operatorname{diag}\bigl(z^{b\chi(j)}\bigr)B(z).
+\]
+The diagonal factor has Gram $I_k$, so the product has Gram $4abI_k$.
+Every exponent in $[0,2ab)$ has a unique
+expression $2bi+b\delta+j$ with $0\le i<a$, $\delta\in\{0,1\}$
+and $0\le j<b$. The coefficient there is $A_iD_\delta B_j$, where
+$D_\delta$ is the diagonal projection onto colour $\delta$.
+A row of $A_i$ selects one intermediate index of
+colour $\delta$. The corresponding row of $B_j$ supplies one sign
+of each colour. Starting from a column of $B_j$ gives the same count
+on the other axis. For example, with both inputs equal to the
+two-by-two Hadamard matrix the product is
+\[
+ \begin{pmatrix}1+z&1-z\\1-z&1+z\end{pmatrix},
+\]
+of length two and width two.
+
+For the second assertion take packets $V,W$ of lengths $a,b$, respectively,
+and set $N=2a+b$. Choose a length-one packet $C$ of width $k$ with
+the colouring of $V$. Put
+\[
+       E=C\operatorname{diag}\bigl(z^{(a+b)\chi(j)}\bigr)V(z),
+       \qquad A=E\otimes I_l,\qquad B=I_k\otimes z^a W(z).
+\]
+The two intervals of $E$ are $[0,a)$ and $[a+b,N)$, and $E^*E=4aI_k$.
+On either interval the intermediate-index argument just used gives
+the required row and column supports of $E$. The middle interval
+$[a,a+b)$ supports $B$. With $T^\#=z^{N-1}T^*$, take
+\[
+                  \begin{pmatrix}A&B\\-B^\#&A^\#\end{pmatrix}.
+\]
+The operators on distinct tensor factors commute, also after taking
+adjoints. Hence the off-diagonal Gram block $A^*B-BA^*$ vanishes,
+and both diagonal blocks are $(4a+2b)I_{kl}$. Reversal interchanges
+the exterior intervals and preserves the middle interval. At each
+time, only the diagonal blocks or only the off-diagonal blocks are
+active. Colour the index $(u,i,j)$ by the sum modulo two of the
+colours of $i$ and $j$, independently of the block index $u$. On the
+exterior intervals the two signs have opposite $i$-colours, and on
+the middle interval they have opposite $j$-colours. This applies to
+columns as well as rows.
+\end{proof}
+
+We will often double a packet at its current width. This is the first
+operation with a length-one packet, which is available at every width.
+Every positive integer is also a packet length at some width. We have
+lengths one and two, and the second operation sends $b$ to $b+2$.
+
+\begin{lemma}\label{lem:spread}
+A packet of length $a$ and width $k$ gives a real Hadamard matrix of
+order $ka$.
+\end{lemma}
+
+\begin{proof}
+On each colour class put the Walsh matrix of order $k/2$, a tensor
+power of the two-by-two Hadamard matrix (with the order-one matrix
+also allowed). Let $D$ be their direct sum. Each row of a coefficient
+of $V$ selects one signed row from each Walsh block. Their supports
+are disjoint and together fill the row, so every coefficient $H_i$
+of $H(z)=V(z)D$ consists of signs. Also
+$H^*H=2aD^{\mathsf T}D=kaI_k$. For the cyclic permutation matrix $S$ of order $a$,
+the real matrix $\sum_{i=0}^{a-1} H_i\otimes S^i$ has Gram $kaI_{ka}$,
+since $S^{\mathsf T}=S^{-1}$. The powers $S^i$ have disjoint supports
+covering the whole $a\times a$ square, so all entries are signs.
+\end{proof}
+
+\section{Three smooth summands}
+
+A product of $g$ packets of lengths $v_1,\ldots,v_g$ has length
+$2^{g-1}v_1\cdots v_g$ at their common width. We first allow a packet
+for $n$ to have length $2^e n$ and record the exponent $e$. We need
+room for the $g-1$ doublings incurred by multiplication, but we will
+later have to remove them. For a positive integer $n$, put
+\[
+                 E(n)=\max\{0,\lfloor(\log n)/16\rfloor-2\}.
+\]
+For an integer $t\ge1$, let $W(t)$ be the least $w$ such that every $1\le n<2^t$
+has a packet of width $2^w$ and length $2^e n$ for some
+$0\le e\le E(n)$. Write $F(t)$ for the corresponding least $w$
+when the length must equal $n$. Both quantities are finite by
+Lemma~\ref{lem:operations}. Direct sums let us use the same width
+for different inputs.
+
+Call a positive integer $y$-smooth if all its prime factors are at most
+$y$, with $1$ included. For example, $60=2^2\cdot3\cdot5$ and every
+power of $60$ are $5$-smooth. Even a large smooth summand can therefore
+be built by multiplying packets for small factors, all at the same
+width. We use the following consequence of Drappeau and
+Shao's theorem. There are absolute constants $\kappa,M_0$ such that
+every integer $n\ge M_0$ has a representation
+\[
+            n=u_1+u_2+u_3,\qquad u_i\ge1,\qquad
+                u_i\text{ is }(\log n)^\kappa\text{-smooth}.
+\]
+To see the specialization, let $\Psi(n,y)$ count the $y$-smooth
+positive integers up to $n$. With $k=1$, $s=3$, $x=n$ and
+$y=(\log n)^\kappa$, their Theorem~2.4 gives the number of ordered
+representations in the form
+\[
+       \frac{\Psi(n,y)^3}{n}
+       \left(\beta_\infty\prod_p\beta_p+o(1)\right).
+\]
+Here $\beta_\infty$ is the real density and the $\beta_p$ are the
+local densities at primes. Their saddle-point parameter $\alpha$
+tends to $1-1/\kappa$. Choose $\kappa$ large enough that the theorem
+applies and this limit exceeds $2/3$. Propositions~8.2 and~8.4
+of~\cite{DS} then bound $\beta_\infty$ and $\prod_p\beta_p$ away from
+zero, so the count is positive for every sufficiently large $n$.
+
+\begin{lemma}\label{lem:pack}
+For a sufficiently large absolute $C_0$, put
+$B=\lceil C_0\log(2t)\rceil$. For all sufficiently large $t$,
+\[
+                         W(t)\le 3W(B)+2 .
+\]
+\end{lemma}
+
+\begin{proof}
+Let $n<2^t$ have $s$ bits. We may assume $s$ exceeds any fixed
+threshold needed below. Once $t$ is large, all smaller $s$ satisfy
+$s\le B$, and $W(B)$ already covers their targets.
+
+Write $n$ as the sum of three smooth integers. We group small prime
+factors so that the cost of multiplying their packets fits within
+$E(n)$. In each summand $u$, list the primes with multiplicity and close a group whenever
+its product reaches $2^{64}$. If a shorter group remains, merge it
+into the preceding group, or keep it alone if it is the only group.
+For $u=1$ take the single factor $1$. Each completed group crossed
+the threshold with a prime at most $s^\kappa$. Even after merging a
+short final group, each group product $v_i$ is below $2^{128}s^\kappa$.
+Thus every $v_i$ has at most $B$ bits. If there are $g\ge2$ groups,
+all of them have product at least $2^{64}$.
+
+Use $W(B)$ to build lengths $2^{e_i}v_i$, with $e_i\le E(v_i)$.
+When $g\ge2$, the group sizes ensure
+$E(v_i)=\lfloor(\log v_i)/16\rfloor-2$. The product of their packets
+has length $2^f u$ with
+\[
+ f=g-1+\sum_i e_i
+       \le \lfloor(\log u)/16\rfloor-g-1
+       \le E(n)-1 .
+\]
+When $g=1$, the bound $u<2^{128}s^\kappa$ gives
+$f\le E(u)=O(1+\log s)$, whereas $E(n)\ge(s-1)/16-3$.
+Thus $f\le E(n)-1$ for all sufficiently large $s$, also in this case.
+
+At width $2^{W(B)}$ we may now double each summand packet up to
+length $2^{E(n)-1}u_i$. Double the first once more. Starting at that
+length, apply the $2a+b$ operation twice, using the other summands
+as the two exterior lengths $a$. The result has length
+\[
+        2^{E(n)}u_1+2\bigl(2^{E(n)-1}u_2\bigr)
+                     +2\bigl(2^{E(n)-1}u_3\bigr)=2^{E(n)}n .
+\]
+The exponent of the width is at most $W(B)+2(W(B)+1)=3W(B)+2$.
+\end{proof}
+
+\section{Recovering the exact length}
+
+We will reduce the excess exponent in two steps. First we construct a
+packet of length $2^e h$ whose excess $e$ is at most the logarithm of
+the number of bits of $h$. Then an exact packet for a short remainder
+will remove that last power of two.
+
+\subsection{Matching the low binary digits}
+
+The three-summand theorem already applies to $h$ itself once $h$ is
+large enough. The difficulty is that the packets built from those
+summands can have length $2^f h$ when we want length $h$. Suppose we
+can build a smaller $P$ with the same last $R$ bits as $h$. Then
+$h-P=2^R M$ for a positive integer $M$. Even a packet of length
+$2^f M$ will do for the exterior part, provided $f<R$. We double it
+until it has length $2^{R-1}M$. Inserting it around an exact packet
+for $P$ would give $2\cdot2^{R-1}M+P=h$. The least positive residue of
+$h$ modulo $2^R$ has the right digits, but building a packet for it
+poses the same length problem on up to $R$ bits. Instead we build $P$
+as a product. Each factor matches another block of digits and has an
+exact packet at the same width. We then pay one doubling per multiplication.
+
+Fix an odd $h$ of $s\le t$ bits. For $s<8$ we have $E(h)=0$, so
+$W(t)$ already gives its exact length. For $s\ge8$ let $R$ be
+the largest power of two at most $s/4$. Thus $s/8<R\le s/4$.
+Start with $P=1$, matching $h$ modulo two. For $a=1,2,4,\ldots,R/2$,
+suppose $P\equiv h\pmod{2^a}$. Take the least positive residue $z$
+of $hP^{-1}$ modulo $2^{2a}$. If $z=1$, the next block of digits
+already matches. Otherwise write
+\[
+              z=1+2^jQ,\qquad a\le j<2a,\qquad
+              Q\text{ odd},\quad \log Q<2a-j\le a\le j .
+\]
+A packet for $Q$ supplied by $W(t)$ has excess at most $E(Q)\le j-1$.
+Double its length to $2^{j-1}Q$, then insert it around a length-one
+packet of width two. This gives $z$ exactly, with log-width at most
+$W(t)+2$. Replace the ordinary integer $P$ by $Pz$. It now agrees
+with $h$ modulo $2^{2a}$.
+
+All the nontrivial factors $z$ can use the same width. Their ordinary
+product is $P$, and their packet product has length $2^eP$. For a
+nonempty list $e$ is one less than the number of factors. For the
+empty list take $P=1$, $e=0$. There are at most $\log R$ stages, and
+each multiplier at stage $a$ is less than $2^{2a}$. Since the endpoints
+$2a$ sum to $2R-2$, we have
+\[
+         P\equiv h\pmod{2^R},\qquad \log P<2R\le s/2,
+                          \qquad 0\le e\le\log R .
+\]
+Now $h\ge2^{s-1}$, so $M=(h-P)/2^R$ is a positive integer.
+As $\log M<s<8R$, we have $E(M)\le R-1$. Use $W(t)$ for $M$,
+double to length $2^{e+R-1}M$, and insert this packet around
+the length $2^eP$. The new length is
+\[
+                       2^eP+2^{e+R}M=2^e h ,
+\]
+at log-width at most $(W(t)+2)+W(t)+1=2W(t)+3$.
+
+For a small example, take $621=1+4\cdot155$. We can use convenient
+block sizes here to see the arithmetic. A packet of length $2\cdot155$
+would suffice, since inserting it around length one gives $621$. Match
+the last four bits of $155$. The first multiplier is $3$, which matches $155$
+modulo four. The next is $9$, since $3\cdot9\equiv155\pmod{16}$.
+Their ordinary product is $27$ and their packet product has length
+$54$. Now $155-27=16\cdot8$. Double a length-eight packet four times
+to reach $128$. The two insertions now give $2\cdot128+54=310$
+and $2\cdot310+1=621$.
+
+\subsection{Removing the last power of two}
+
+For an odd target $q<2^t$, put $K=1+\lceil\log t\rceil\le B$, with
+$B$ as in Lemma~\ref{lem:pack}. Let $b$ be the least positive residue
+of $q$ modulo $2^K$. It has an exact packet at width $2^{F(B)}$.
+This settles $q=b$. Otherwise write $q-b=2^a h$ with $h$ odd and
+$a\ge K$. The construction just given has length $2^e h$ with
+$e\le\lceil\log t\rceil\le a-1$. Double up to length $2^{a-1}h$,
+then insert it around $b$. The result has length exactly $q$.
+For an even target $2^v q$ with $q$ odd, double the length-$q$ packet
+$v$ times at unchanged width.
+Together with Lemma~\ref{lem:pack}, this gives
+\begin{equation}\label{eq:rec}
+          W(t)\le 3W(B)+2,\qquad F(t)\le 2W(t)+F(B)+4 .
+\end{equation}
+
+To count the recursive steps, set $t_0=t$ and
+$t_{i+1}=\lceil C_0\log(2t_i)\rceil$, stopping below a fixed large
+constant. Choose $C_3>2C_0+2$. Whenever $t_i\le C_3 y$ and $y$
+exceeds a sufficiently large fixed threshold,
+\[
+               t_{i+1}\le C_0\log(2C_3y)+1\le C_3\log y .
+\]
+Apply this inequality with $y=t,\log t,\log\log t,\ldots$ until $y$
+reaches that threshold. Then $t_i$ is bounded. Taking the stopping
+constant large enough, the depth $d$ is at most $\log^*t+O(1)$.
+The first recurrence in~\eqref{eq:rec} gives $W(t_i)=O(3^{d-i})$
+by backward induction. Summing the second over the same levels gives
+\begin{equation}\label{eq:width}
+                 F(t)\le F(t_d)+\sum_{i<d}(2W(t_i)+4)
+                     =O(3^d)=O(3^{\log^*t}) .
+\end{equation}
+Taking $t=1+\lfloor\log q\rfloor$ gives an exact packet of length $q$.
+Lemma~\ref{lem:spread} now gives Theorem~\ref{thm:orders}.
+
+\section{Symmetric matrices}
+
+\begin{corollary}\label{cor:symmetric}
+As $q$ tends to infinity through the odd integers, there is a real
+symmetric Hadamard matrix of order $2^e q$ with
+\[
+                       e\le 2^{O(3^{\log^* q})}.
+\]
+Symmetric Walsh doubling gives all larger exponents.
+\end{corollary}
+
+For a sign word $(w_0,\ldots,w_{a-1})$ write
+$w(z)=\sum_{j=0}^{a-1}w_jz^j$. The coefficient of $z^t$ in $ww^*$
+is its autocorrelation at shift $t$. To obtain a symmetric matrix,
+take one row of the polynomial matrix $H(z)$ in Lemma~\ref{lem:spread}.
+The entries of this row are $k$ sign words of length $a$, and
+$\sum_w ww^*=ka$ because $HH^*=kaI_k$.
+Group the words two at a time. They will occupy $k/2$ intervals of
+length $a$ in the construction below. The sum over the whole row
+supplies the required autocorrelation identity.
+We place each interval and its reflection on a cycle using the circulant
+construction described by Livinskyi~\cite[Chapter~3]{Livinskyi}.
+
+\begin{lemma}\label{lem:symmetric}
+Put $x=(q-1)/2>0$. Suppose that $x=\sum_{i=1}^s a_i$ and that for
+each $i$ we have two sign words $u_i,v_i$ of length $a_i$ satisfying
+\[
+         \sum_{i=1}^s (u_i u_i^*+v_i v_i^*)=2x .
+\]
+There is a symmetric Hadamard matrix of order $2^e q$ with
+\[
+                         e\le\min(16s+1,\,8s+9).
+\]
+\end{lemma}
+
+\begin{proof}
+Partition $1,\ldots,x$ into consecutive intervals of lengths $a_i$.
+Work in $\mathbb R[z]/(z^{2q}-1)$, identifying polynomials with
+circulants and $^*$ with transpose. Place $u_i$ on its interval
+as $U_i$, and $v_i$ on the reflection of that interval as $V_i$,
+reading outwards from zero on both sides. Translation and reversal
+preserve each word's autocorrelation. Form the circulants
+\[
+            U_i+V_i,\qquad z^q(U_i-V_i)\quad (1\le i\le s),
+            \qquad 1,\quad z^q .
+\]
+Their supports partition the $2q$ positions, and each support is
+invariant under $j\mapsto-j$. For each $i$, adding the Grams of
+the two displayed matrices cancels the cross terms and gives
+$2(U_iU_i^*+V_iV_i^*)$. The two singletons each contribute $I$, so
+the full sum is $(4x+2)I=2qI$. For each circulant $C$ take its symmetric and
+skew-symmetric parts $(C+C^*)/2$ and $(C-C^*)/2$. At each occupied
+position exactly one part has a sign. List the nonzero symmetric
+parts as $A_1,\ldots,A_p$ and the nonzero skew parts as
+$B_1,\ldots,B_b$. The singletons are symmetric, hence $p\le2s+2$
+and $b\le2s$. Also $b\ge1$, since at reflected positions the two
+circulants from any interval have opposite relative signs.
+Commutativity of circulants gives
+$\sum A_i^2-\sum B_j^2=2qI$.
+
+We need two families of symmetric sign matrices whose members
+anticommute within each family and commute across the families.
+For explicit coefficients, index three matrices $E,F,G$ by
+$x,y\in\mathbb F_2^4$. The entry at $(x,y)$ is
+$(-1)^{Q(x)+x^{\mathsf T}My+Q(y)}$. In the table write
+$x=(a,b,c,d)^{\mathsf T}$.
+\[
+\begin{array}{c|c|c}
+ &\text{rows of }M&Q(x)\\ \hline
+ E&1000,\ 0100,\ 0010,\ 0001&0\\
+ F&0011,\ 0111,\ 1100,\ 1101&b+ab+bd+cd\\
+ G&1011,\ 0111,\ 1110,\ 1101&ab+ac+bd+cd
+\end{array}
+\]
+The three matrices $M$ in the table are symmetric and invertible.
+Character orthogonality gives $E^2=F^2=G^2=16I$. For clarity, the
+entry at $(x,y)$ of a product of two table matrices, with data
+$(M,Q)$ and $(N,P)$ respectively, is
+\[
+ (-1)^{Q(x)+P(y)}
+ \sum_{z\in\mathbb F_2^4}(-1)^{Q(z)+P(z)+z^{\mathsf T}(Mx+Ny)}.
+\]
+Substitution from the three rows gives $EF=FE$, $EG=GE$ and $FG=-GF$.
+
+In $p-1$ tensor slots take the $p$ words
+$G^{\otimes i}\otimes F\otimes E^{\otimes(p-2-i)}$
+for $0\le i\le p-2$, and $G^{\otimes(p-1)}$.
+Two different words anticommute because $F$ meets $G$ in exactly
+one slot. Build $b$ words the same way in a disjoint set of $b-1$
+slots. Fill all unused slots with $E$, using the scalar $1$ for
+an empty tensor product. This uses at most $4s$ slots.
+
+We can also fit both families into $\lfloor p/2\rfloor+
+\lfloor b/2\rfloor+1\le2s+2$ slots. The reason is that
+two tensor words anticommute whenever $F$ meets $G$ an \emph{odd}
+number of times. This is an odd cover of the edges of two disjoint
+complete graphs by complete bipartite graphs~\cite[Theorem~12]{OddCovers}.
+Here is an explicit choice of words. In each family reserve one
+label, adding a spare label first if the family size is even. Pair
+the remaining labels within each family. Use one slot per pair and
+one final slot. A reserved label uses $G$ in the slots of its own
+family and $E$ elsewhere.
+
+Number the pairs. For $i\ne j$, put $c_{ij}=1$ if $i<j$ and
+pairs $i,j$ belong to the same family, and put $c_{ij}=0$
+otherwise. Label the members of pair $i$ by bits $u=0,1$. Each
+gets $F$ in its own slot. In another slot $j$ it gets $G$ when
+$u=c_{ji}$ and $E$ otherwise. Its final letter is $F$ for $u=0$
+and $G$ for $u=1$. Two members of the same pair anticommute in
+the final slot alone. For members $(i,u),(j,v)$ of different
+pairs, only slots $i,j$ and the final slot can contribute. The
+parities there sum to
+$[v=c_{ij}]+[u=c_{ji}]+[u\ne v]\equiv c_{ij}+c_{ji}\pmod2$.
+A reserved label anticommutes with each paired member of its own
+family in that member's slot alone. The two reserved labels commute.
+Discard any spare labels.
+
+Choose the shorter construction and call its tensor matrices
+$P_i,Q_j$. With $h$ slots their common order is $d=16^h$, and
+each has square $dI$.
+Now put $T=\sum A_i\otimes P_i+\sum B_j\otimes Q_j$.
+The support partition makes $T$ a sign matrix. Within each family
+the mixed terms of $TT^{\mathsf T}$ cancel by anticommutation. Across
+families they cancel because $B_j^{\mathsf T}=-B_j$ and
+$P_i Q_j=Q_j P_i$. Hence $TT^{\mathsf T}=2qdI$. Right multiplication
+by $R\otimes I_d$, where $Re_j=e_{-j\bmod 2q}$, makes $T$ symmetric.
+Indeed $R C^{\mathsf T}R=C$ for any circulant $C$, so $CR$ is
+symmetric. The resulting matrix has order $2qd$, with exponent
+$1+4h\le1+4\min(4s,2s+2)$.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:symmetric}]
+Let $x=(q-1)/2>0$ have $t$ bits and put $k=2^{F(t)}$. Divide $x$ by
+$k/2$, writing $x=(k/2)a+r$ with $0\le r<k/2$. If $a>0$, then
+$a\le x$, so we have an exact packet of length $a$ at width $k$.
+A row of the sign polynomial matrix in Lemma~\ref{lem:spread}
+supplies $k/2$ pairs of words of length $a$ with total Laurent norm
+$ka$. For each nonzero bit $2^j$ of $r$, add one binary Golay
+pair of length $2^j$. Starting from $(1,1)$, a pair $(u,v)$ of
+length $l$ gives the pair $(u+z^l v,u-z^l v)$ of length $2l$,
+so all these lengths are available. When $a=0$ only the remainder
+pairs are needed. The intervals have total length $x$ and the
+words have total norm $2x$. Since $r<k/2$, the number of pairs
+is at most $k/2+\log k-1$. Lemma~\ref{lem:symmetric} now gives
+an exponent at most $4k+8\log k+1$.
+The claim follows from~\eqref{eq:width}.
+\end{proof}
+
+\section{Inequivalent matrices in a short interval}
+
+The order in Corollary~\ref{cor:gap} can also be chosen to support
+many inequivalent matrices. Allow independent signed row and column
+permutations and transposition, and write $K(n)$ for the number of
+classes of real Hadamard matrices of order $n$.
+
+\begin{corollary}
+For some absolute $C_4$ and every sufficiently large $x$ there is an
+order $n$ in $(x,x+2^{C_4 3^{\log^*x}}]$ such that, with natural logarithms,
+\[
+                     \log K(n)\ge \tfrac12 n\log n-O(n).
+\]
+\end{corollary}
+
+\begin{proof}
+Apply Corollary~\ref{cor:gap} at $x/8$ and call the resulting order $4u$.
+For large $x$ we have $u>2$.
+Change row and column signs to make the first row and column all ones.
+Delete them, take the remaining columns as points, and let the plus
+signs in each row specify a block. Each block contains $2u-1$ of the
+$4u-1$ points. Orthogonality gives $u-1$ common blocks for each pair
+of points. This is a Hadamard design of order $u$. Conversely its
+incidence table recovers the sign matrix by reinstating the border.
+
+Merchant's Theorem~5.2~\cite{Merchant} gives at least
+$(16u-2)!/(2^{10}u^3)$ nonisomorphic Hadamard designs of order $8u$
+from the existence of one design of order $u>2$. They yield matrices
+of order $n=32u$. For a given matrix, choose one row and one column
+as its border. The sign changes that make this border positive give a
+unique normalized matrix for that choice. Permuting the remaining
+rows or columns just relabels the blocks or points. Thus each matrix
+class, allowing transposition, gives at most $2n^2$ design
+classes per matrix class. Since $16u-2=n/2-2$, Stirling's formula gives
+$\log((16u-2)!)=\tfrac12 n\log n-O(n)$. The two polynomial divisors
+contribute only $O(\log n)$ to the logarithm. Finally,
+$0<n-x\le8\cdot 2^{C_1 3^{\log^*(x/8)}}\le 2^{C_4 3^{\log^*x}}$.
+\end{proof}
+
+\clearpage
+\begin{thebibliography}{99}
+\small
+\setlength{\itemsep}{2pt}
+\bibitem{OddCovers}
+C.~Buchanan, A.~Clifton, E.~Culver, P.~Frankl, J.~Nie,
+K.~Ozeki, P.~Rombach and M.~Yin,
+\emph{On odd covers of cliques and disjoint unions}, J. Graph Theory
+(2026).
+\href{https://doi.org/10.1002/jgt.70091}{doi:10.1002/jgt.70091}.
+\bibitem{DS}
+S.~Drappeau and X.~Shao,
+\emph{Weyl sums, mean value estimates, and Waring's problem with
+friable numbers}, Acta Arith. \textbf{176} (2016), 249--299.
+\href{https://doi.org/10.4064/aa8448-7-2016}{doi:10.4064/aa8448-7-2016}.
+\bibitem{DuJiang}
+C.~Du and Y.~Jiang, \emph{Golay complementary sequences of arbitrary
+length and asymptotic existence of Hadamard matrices}, 2024.
+\href{https://arxiv.org/abs/2401.15381}{arXiv:2401.15381}.
+\bibitem{DG}
+W.~de~Launey and D.~M.~Gordon, \emph{On the density of the set of
+known Hadamard orders}, Cryptogr. Commun. \textbf{2} (2010), 233--246.
+\href{https://arxiv.org/abs/1004.4872}{arXiv:1004.4872}.
+\bibitem{Ford}
+K.~Ford, \emph{The distribution of totients}, Ramanujan J.
+\textbf{2} (1998), 67--151.
+\href{https://arxiv.org/abs/1104.3264}{arXiv:1104.3264}.
+\bibitem{Orders}
+A.~Kolpakov, \emph{New Hadamard orders via multiplicative functions},
+2026. \href{https://hexagonmath.org/2611.01381}{Hexagon 2611.01381v1}.
+\bibitem{Merchant}
+E.~Merchant, \emph{Structure and automorphism groups of Hadamard
+designs}, J. Algebraic Combin. \textbf{24} (2006), 137--155.
+\href{https://doi.org/10.1007/s10801-006-0012-9}{doi:10.1007/s10801-006-0012-9}.
+\bibitem{Livinskyi}
+I.~Livinskyi, \emph{Asymptotic existence of Hadamard matrices},
+M.Sc. thesis, University of Manitoba, 2012.
+\href{https://hdl.handle.net/1993/8915}{hdl:1993/8915}.
+\bibitem{Mark}
+J.~Mark, \emph{Sparse multi-base representations and asymptotic
+existence of Hadamard matrices}, 2026.
+\href{https://aixiv.online/pdf/2611.00465}{aiXiv:2611.00465}.
+\bibitem{Wang}
+Z.~Wang, D.~Ma, G.~Gong and E.~Xue,
+\emph{New construction of complementary sequence (or array) sets
+and complete complementary codes}, 2020.
+\href{https://arxiv.org/abs/2001.04898}{arXiv:2001.04898}.
+\end{thebibliography}
+\end{document}

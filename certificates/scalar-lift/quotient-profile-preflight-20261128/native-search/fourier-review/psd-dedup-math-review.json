@@ -1,0 +1,25 @@
+{
+  "schema": "independent-GS-row-PSD-dedup-math-review-v1",
+  "approved": true,
+  "scope": "Existence within fixed independent four-row GS source chart, fixed coarse row and R/F pool; not matrix or row-phase classification.",
+  "proof_steps": [
+    "whole exact key equality implies every N-nontrivial individual PSD agrees",
+    "fixed coarse row supplies the omitted N-trivial PSD",
+    "C6 frequencies4/5 follow real-row conjugation with all N-character labels retained",
+    "finite abelian Fourier inversion implies equal literal PAF",
+    "independent row replacement preserves summed core Gram and fixed-coarse border cross action"
+  ],
+  "dependent_Gauss_roots_safe": true,
+  "keep_actual_candidate_word_required": true,
+  "whole_key_equality_required_not_hash_only": true,
+  "raw_and_distinct_counters_required": true,
+  "mixed_conditions_outside_scope": [
+    "one-hot support partition",
+    "coupled row actions",
+    "Williamson amicability",
+    "other mixed-row correlations"
+  ],
+  "code_variant_reviewed": false,
+  "native_collision_control_claimed": false,
+  "proof_sha256": "f2d7cee39a903dacffaa364eddb40739ffab5a05e35f2ebe10b099f6c3d98b6a"
+}

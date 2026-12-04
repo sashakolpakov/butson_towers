@@ -1,0 +1,78 @@
+{
+  "schema": "paired-extension-WT-gate-correction-v1",
+  "checked_utc": "2026-11-28T02:30:55.166571+00:00",
+  "omitted_gate": "Seberry-Yamada H(8q) from an actual Williamson-type input of width(q-1)/2; classical Turyn supplies the input when q-2 is a prime power congruent1mod4.",
+  "primary_url": "https://arxiv.org/html/2610.27175v2#S4.T4",
+  "effect": "All exact matrix identities remain valid. Three provisional author-knowledge labels are corrected to known controls before publication or completed-ledger admission.",
+  "known_controls": [
+    {
+      "r": 1373,
+      "w": 687,
+      "q": 6871,
+      "order": 54968,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Seberry-Yamada H8q from Williamson-type input",
+        "WT_input": {
+          "construction": "classical Turyn equal-member WT",
+          "width": 3435,
+          "prime_power": 6869
+        },
+        "q": 6871,
+        "primary": "https://arxiv.org/html/2610.27175v2#S4.T4"
+      }
+    },
+    {
+      "r": 2213,
+      "w": 1107,
+      "q": 11071,
+      "order": 88568,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Seberry-Yamada H8q from Williamson-type input",
+        "WT_input": {
+          "construction": "classical Turyn equal-member WT",
+          "width": 5535,
+          "prime_power": 11069
+        },
+        "q": 11071,
+        "primary": "https://arxiv.org/html/2610.27175v2#S4.T4"
+      }
+    },
+    {
+      "r": 2297,
+      "w": 1149,
+      "q": 11491,
+      "order": 91928,
+      "state": "positive prior/retained construction",
+      "positive_exclusion": {
+        "construction": "Seberry-Yamada H8q from Williamson-type input",
+        "WT_input": {
+          "construction": "classical Turyn equal-member WT",
+          "width": 5745,
+          "prime_power": 11489
+        },
+        "q": 11491,
+        "primary": "https://arxiv.org/html/2610.27175v2#S4.T4"
+      }
+    }
+  ],
+  "qualified_new_orders": [
+    26168,
+    44728,
+    55288,
+    66328,
+    75128,
+    80728,
+    82168,
+    86168,
+    91288,
+    91768
+  ],
+  "initial_preflight_exclusions": 73,
+  "corrected_preflight_exclusions": 76,
+  "initial_candidates": 13,
+  "corrected_novelty_candidates": 10,
+  "original_partial_records": "historical-before-WT-gate-correction/",
+  "production_modified": false
+}

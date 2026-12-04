@@ -42,8 +42,8 @@ def check_quad(path, name, values):
 
 
 def main():
-    old = json.loads((ROOT / "experiments/scalar_lift/williamson_inputs.json").read_text())
-    near = json.loads((ROOT / "experiments/scalar_lift/near_williamson_inputs.json").read_text())
+    old = json.loads((ROOT / "search/code/williamson_inputs.json").read_text())
+    near = json.loads((ROOT / "search/code/near_williamson_inputs.json").read_text())
     records = near.get("entries", near.get("records", []))
     by_width = {record.get("width", record.get("order")): record for record in records}
     old_by_width = {record["order"]: record for record in old["entries"]}

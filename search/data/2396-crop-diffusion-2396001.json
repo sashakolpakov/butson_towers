@@ -1,0 +1,85 @@
+{
+  "schema": "paley-crop-rectangle-diffusion-v1",
+  "order": 2396,
+  "core_size": 2395,
+  "margin": 1197,
+  "paley_source_order": 2400,
+  "seed": 2396001,
+  "requested_steps": 20000,
+  "completed_steps": 20000,
+  "candidates_per_step": 24,
+  "candidates_scored": 102444,
+  "diffusion_excursions": 6522,
+  "returned_to_start": 3213,
+  "moved_to_other_vertex": 3309,
+  "diffusion": "deterministic travel to midpoint; exact unbiased Brownian exit from [0,1]; downhill edges selected by exact vertex energy",
+  "energy_definition": "ordered sum of squared off-diagonal binary row intersection errors",
+  "source_crop_edits": 4410,
+  "initial_rows": {
+    "energy": 6700024,
+    "failed_pairs": 1841145,
+    "max_absolute_intersection_defect": 4
+  },
+  "history": [
+    {
+      "step": 0,
+      "energy": 6700024
+    },
+    {
+      "step": 2000,
+      "energy": 6589124
+    },
+    {
+      "step": 4000,
+      "energy": 6522392
+    },
+    {
+      "step": 6000,
+      "energy": 6485676
+    },
+    {
+      "step": 8000,
+      "energy": 6459796
+    },
+    {
+      "step": 10000,
+      "energy": 6439772
+    },
+    {
+      "step": 12000,
+      "energy": 6424524
+    },
+    {
+      "step": 14000,
+      "energy": 6401652
+    },
+    {
+      "step": 16000,
+      "energy": 6379676
+    },
+    {
+      "step": 18000,
+      "energy": 6358660
+    },
+    {
+      "step": 20000,
+      "energy": 6335436
+    }
+  ],
+  "final_rows": {
+    "energy": 6335436,
+    "failed_pairs": 1806824,
+    "max_absolute_intersection_defect": 4
+  },
+  "final_columns": {
+    "energy": 6335436,
+    "failed_pairs": 1789766,
+    "max_absolute_intersection_defect": 5
+  },
+  "final_sign_gram_energy": 101366976,
+  "margins_verified": true,
+  "zero_energy": false,
+  "numpy_version": "2.4.4",
+  "final_core_sha256": "15d4797e4a885b4467d49b214def80a40751abcc734510de038694d67080f30c",
+  "final_binary_rows_hex": null
+}

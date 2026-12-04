@@ -1,0 +1,43 @@
+{
+  "schema": "new-nonreflective-C6-two-free-D-independent-replay-v1",
+  "success": true,
+  "scope": "Complete raw and retained D-pool replay for its fixed N multipliers/coarse profile. Literal714-shift replay is the separately counted sample only. No source or matrix existence claim.",
+  "beta": [
+    -9,
+    -9,
+    -7,
+    -7,
+    -7,
+    -5
+  ],
+  "N_orbit_weights": [
+    1,
+    8,
+    8,
+    3,
+    24,
+    24,
+    3,
+    24,
+    24
+  ],
+  "distinct_N_words": 30,
+  "N_cross_entries_checked": 8100,
+  "raw_D_words_checked": 746496,
+  "retained_D_records_checked": 45232,
+  "all20_even_and6_odd_coordinates_compared": true,
+  "zero_odd_retained_records": 24,
+  "odd_convention": "literal PAF(Qshift,C7NQR,C17class)-PAF(Qshift,C7QR,C17class); Qshifts1,2; C17classes0,QR,NQR",
+  "literal714_records_replayed": 1026,
+  "all_cyclic_shifts_per_literal_record": 714,
+  "retained_C_pool_byte_identical_to_prior_pool": null,
+  "prior_C_pool_hash": null,
+  "old_C_pool_comparison_requested": false,
+  "pool_C_sha256": "8d9066931695ed7c2e595bc494dfec4cd53e72d7de7445383be10eeb665fbc0e",
+  "pool_D_sha256": "189f32452cd462bf6996d49acb45b9e5ee241471f50daaa24ed9083331a5d6d1",
+  "native_generator_source_sha256": "2d8cbfdec0224b7c012536d9ab7c10cc1b56b06ca013b44e9d3919bdc9bfc383",
+  "matcher_source_sha256": "bd51fe513bf45b8fe32c2ba5058b3820b21724d158afbc773d641af369eb4e5c",
+  "independent_checker_source_sha256": "1bc186f41cce3e30031b0176ecb85807d5d8428c704857beff7c6efe9bf3ae6d",
+  "complete_raw_enumeration_seconds": 1.654496041010134,
+  "total_seconds": 2.0487199160270393
+}

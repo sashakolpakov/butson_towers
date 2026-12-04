@@ -1,0 +1,138 @@
+{
+  "schema": "source-matched-final-quotient-profile-math-review-v1",
+  "success": true,
+  "reviewed_source_sha256": "16e89bbd03bf0f619d67ecdb4666be66f7c4783b8e8dc3fd8e2f65b1b262a22c",
+  "previous_reviewed_source_sha256": "36339dd4f842e38788e8bbcdc11081f12a0113f6b24bce536a4a994ee532f217",
+  "scope": "Exact necessary compressed four-row correlation profiles only. No binary-lift enumeration, finite flat-border theorem, new matrix existence, novelty claim or Lean kernel check.",
+  "delta_review": {
+    "core_relative_enumeration_unchanged": true,
+    "canonicalization_unchanged": true,
+    "new_literal_validation_guards_safe": true,
+    "early_row_growth_cap_raises_only": true,
+    "profile_cap_raises_only": true,
+    "stable_profile_payload_hash_addition_does_not_change_profiles": true
+  },
+  "independent_fresh_source_records": [
+    {
+      "moduli": [
+        6
+      ],
+      "s": 57,
+      "defect": 5,
+      "profiles": 92,
+      "matches_no_import_replay": true,
+      "canonical_profile_payload_sha256": "efbb73cfbc91309792809f56df55cb7f55d487377749defe1a84ced0a224c29a",
+      "seconds_including_independent_replay": 0.19893958291504532
+    },
+    {
+      "moduli": [
+        6
+      ],
+      "s": 119,
+      "defect": 5,
+      "profiles": 184,
+      "matches_no_import_replay": true,
+      "canonical_profile_payload_sha256": "60041bdff4736eaf66139af8bac0fbb77e51c8a9eb5c0f3f447907c6abd1faaa",
+      "seconds_including_independent_replay": 0.4711824170080945
+    },
+    {
+      "moduli": [
+        6
+      ],
+      "s": 194,
+      "defect": 5,
+      "profiles": 380,
+      "matches_no_import_replay": true,
+      "canonical_profile_payload_sha256": "28539ea894e4a2e2d2318d81a1885059f82bc7af70c4dad8b5215fe4c26c9a84",
+      "seconds_including_independent_replay": 1.061866958043538
+    },
+    {
+      "moduli": [
+        6
+      ],
+      "s": 361,
+      "defect": 5,
+      "profiles": 573,
+      "matches_no_import_replay": true,
+      "canonical_profile_payload_sha256": "14248ff07203e6cf1e9715e1b080f625b29dbc29f65aa3f21250914a7f119681",
+      "seconds_including_independent_replay": 2.5142689580097795
+    },
+    {
+      "moduli": [
+        6
+      ],
+      "s": 387,
+      "defect": 5,
+      "profiles": 609,
+      "matches_no_import_replay": true,
+      "canonical_profile_payload_sha256": "203bd67289c01b2fee7961bf61e93333697b33369205c229a8df42e2b7f12ddc",
+      "seconds_including_independent_replay": 2.5147564579965547
+    },
+    {
+      "moduli": [
+        6
+      ],
+      "s": 119,
+      "defect": 5,
+      "orbit_weights": [
+        1,
+        8,
+        8,
+        3,
+        24,
+        24,
+        3,
+        24,
+        24
+      ],
+      "profiles": 4,
+      "matches_no_import_replay": true,
+      "all_rows_vertex_reflective": 2,
+      "common_inversion_orbits": 3,
+      "canonical_profile_payload_sha256": "8ffac09e86f4af53e0407f643494d4f7248242a94af7f27336db7b96cac2d060"
+    },
+    {
+      "moduli": [
+        4
+      ],
+      "s": 149,
+      "defect": 3,
+      "profiles": 14,
+      "matches_independent_normalized_baseline_enumeration": true,
+      "canonical_profile_payload_sha256": "2c45570e752c0035aa03d08aeed40b9b34a9f914ed5e010f62099e70446f99f9"
+    },
+    {
+      "moduli": [
+        2,
+        2
+      ],
+      "s": 149,
+      "defect": 3,
+      "profiles": 14,
+      "matches_independent_normalized_baseline_enumeration": true,
+      "canonical_profile_payload_sha256": "103c6a122d7f96d26dac6fbc72bcb37558bd6e2c46100cf046cb40b9c0f30b71"
+    }
+  ],
+  "defect_aware_C2_C3_projections_verified": true,
+  "q8_nonconstant_counterexample_verified": true,
+  "explicit_error_guards_verified": [
+    "nonuniform_parity",
+    "empty_variance_row",
+    "zero_quotient_modulus",
+    "quotient_cardinality_cap",
+    "relative_word_cap",
+    "early_row_pair_cap",
+    "profile_count_cap",
+    "nonpositive_cap"
+  ],
+  "mathematical_proof_review": {
+    "path": "/tmp/solved-conjectures-upstream-pr/research/hadamard-conjecture/quotient-profiles/PROOF.md",
+    "sha256_at_review": "8466f79730585e480f185eebaeb08e66620b35b9584c7e0b9eff3d70045c99b5",
+    "derivation_and_completeness_correct": true,
+    "one_requested_wording_correction": "Variance lists depend on q and delta, rather than q alone, in the general parameterization."
+  },
+  "prior_review_preserved": "independent-math-review.json",
+  "full_H1388_control_reviewed_in_this_delta_audit": false,
+  "Lean_kernel_check_claimed": false,
+  "reviewer_kind": "Independent OpenAI Codex collaborator; internal mathematical and executable review, not external refereeing"
+}

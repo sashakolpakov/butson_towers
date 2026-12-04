@@ -1,0 +1,23 @@
+\section{The finite T-matrix ingredient}\label{sec:finite-main}
+
+Let $e_0,e_1,e_2,e_3$ be the standard basis of $\mathbb Z^4$.
+The common finite ingredient is a function
+\[
+ b:\F_p\longrightarrow\{\pm e_0,\pm e_1,\pm e_2,\pm e_3\},
+ \qquad p\in\{631,127\},
+\]
+whose coordinates satisfy
+\begin{equation}\label{eq:T-main}
+ \sum_{j=0}^3\sum_{x\in\F_p}b_j(x)b_j(x+s)=p\delta_{s,0}.
+\end{equation}
+Appendix~\ref{app:t-data} specifies both functions by short orbit tables
+and proves this identity by integer calculation at every shift.
+The four coordinate functions have disjoint supports covering $\F_p$,
+so their circulants are periodic T-matrices. In particular this gives
+the new periodic T-matrices of order $127$, as well as the length-$631$
+input used for the Hadamard orders below.
+
+We first explain how the correlation identity produces a coefficient
+design. The tables and finite checks can be read independently of this
+argument.
+

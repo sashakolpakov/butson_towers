@@ -1,0 +1,26 @@
+{
+  "schema": "continuous-quotient-source-campaign-v1",
+  "phase": "bounded_control_finished",
+  "updated_utc": "2026-11-29T04:22:05.082280+00:00",
+  "supervisor_pid": 82907,
+  "active_workers": 0,
+  "configured_workers": 2,
+  "candidate_orders": [
+    2396,
+    3452,
+    4124,
+    5036
+  ],
+  "model_counts": {
+    "active": 22,
+    "excluded": 7
+  },
+  "job_counts": {
+    "bounded": 3
+  },
+  "candidate_counts": {},
+  "active_searches": [],
+  "continue_after_source": true,
+  "new_matrix_claimed": false,
+  "scope": "C6 x additive(F_p) x additive(F_r), independent QR multipliers, all six quotient fibres free in every row."
+}

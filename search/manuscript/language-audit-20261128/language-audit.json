@@ -1,0 +1,22 @@
+{
+  "source_sha256": "b19a9983561f3041f4ee3b93656bfca5b72cdd1701d0953378479958306a5999",
+  "edited_sha256": "16207e2d66618fa7ed52c03334e10ad01535815eb8e47d5a61d33741ecb6a74c",
+  "changes_scope": "Mathematical prose only; editorial terminology and section title adjustments.",
+  "protected_math_fragments": 1602,
+  "protected_verbatim_blocks": 8,
+  "unchanged_math_fragment_multiset": true,
+  "unchanged_math_displays_and_tables": true,
+  "unchanged_executable_code": true,
+  "unchanged_bibliography": true,
+  "unchanged_reference_targets": true,
+  "unchanged_main_theorem_orders_and_families": true,
+  "before_source_words": 15658,
+  "after_source_words": 15002,
+  "manuscript_claim_counts": {
+    "new_orders": 49,
+    "known_orders": 37,
+    "explicit_families": 17,
+    "Lean_finite_orders": 34,
+    "Lean_families": 9
+  }
+}

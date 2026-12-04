@@ -1,0 +1,40 @@
+{
+  "success": true,
+  "scope": "Path-parameter portability only; selection mathematics and complete D-pool replay results retained.",
+  "checks": [
+    {
+      "file": "selection.json",
+      "non_timing_result_equal": true
+    },
+    {
+      "file": "q4-selection.json",
+      "non_timing_result_equal": true
+    },
+    {
+      "file": "mixed-selection.json",
+      "non_timing_result_equal": true
+    },
+    {
+      "file": "q4-order3-obstruction.json",
+      "non_timing_result_equal": true
+    },
+    {
+      "file": "independent-D-replay.json",
+      "all_count_payload_and_C_comparison_fields_equal": true
+    },
+    {
+      "file": "independent-D-replay-no-old-C.json",
+      "optional_historical_C_path_omitted_successfully": true,
+      "raw_D_words_checked": 746496,
+      "retained_D_records_checked": 45232,
+      "literal714_records_replayed": 1026
+    }
+  ],
+  "portable_source_sha256": {
+    "select_mixed.py": "4568652a43f7cd8187c4820cea3b927db0ec4cb40f01af68d75637b1c2234485",
+    "select_v4.py": "ab000f6fb1d020c60ad09a62bb4b44a3d7424d12ba017610fc36371f9cec9a82",
+    "q4_order3_regression.py": "b9208ad154582c1685136d1d90c055bfe820ebd1897d6b5acf60dd3a94a6d4f0",
+    "select.py": "6080d05a2d237c9c88550e28a08c5c02dfacaa2ce406cb9d1f9b154f24cb97f5",
+    "audit_new_twofree_D.py": "1bc186f41cce3e30031b0176ecb85807d5d8428c704857beff7c6efe9bf3ae6d"
+  }
+}

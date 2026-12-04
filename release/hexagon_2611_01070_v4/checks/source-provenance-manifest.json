@@ -1,0 +1,75 @@
+{
+  "audit_kind": "read-only missing ignored source-data dependency audit",
+  "local_root": "/Users/sasha/butson_towers",
+  "snapshot_root": "/tmp/butson-v4-code-snapshot-final/checkout",
+  "files": [
+    {
+      "path": "artifacts/published-t463/source.json",
+      "bytes": 21999,
+      "sha256": "8a9b585b6e11b4407bc8e651fef4bf97fdfae4e1ceab20c54fb5c8da2bcf4919",
+      "required_for_full_tests": true,
+      "role": "Required by current_source_preflight and its tests; literal periodic T463 rows and source provenance."
+    },
+    {
+      "path": "artifacts/published-t463/README.md",
+      "bytes": 1968,
+      "sha256": "29f7ca82ac2711bc3bedd8cdd5720042aedc6ccd10f7ceecb58ac1cf9c957cea",
+      "required_for_full_tests": false,
+      "role": "Source attribution, scope, and standalone decoder replay instructions."
+    },
+    {
+      "path": "artifacts/published-t463/extract.py",
+      "bytes": 3393,
+      "sha256": "428bf17128aabf03c53ece69cd280d40a5a4047b23c15bbfa7e461cb58baadaf",
+      "required_for_full_tests": false,
+      "role": "Independent exact PNG decoder and integer cyclic-correlation verifier."
+    },
+    {
+      "path": "artifacts/published-t463/orthogonal-design-proof.json",
+      "bytes": 2235,
+      "sha256": "bbff95815fa8490a65ed713f0b471af8dd5aa60590919d7632049a63b961b54a",
+      "required_for_full_tests": false,
+      "role": "Published-source orthogonal-design verification record."
+    },
+    {
+      "path": "artifacts/published-t463/Hadamard_9260.png",
+      "bytes": 261807,
+      "sha256": "7dbbafda50757c0bb8d6afe8201987f809b1bc082e9ee7c4b4b67de1d1c60fdc",
+      "required_for_full_tests": false,
+      "role": "Public source matrix image consumed by README decoder replay; matches recorded source SHA256."
+    }
+  ],
+  "total_bytes": 291402,
+  "test_minimum": [
+    "artifacts/published-t463/source.json"
+  ],
+  "self_contained_provenance_recommendation": [
+    "artifacts/published-t463/source.json",
+    "artifacts/published-t463/README.md",
+    "artifacts/published-t463/extract.py",
+    "artifacts/published-t463/orthogonal-design-proof.json",
+    "artifacts/published-t463/Hadamard_9260.png"
+  ],
+  "source_image_url": "https://www.math74.com/Hadamard/09/Hadamard_9260.png",
+  "primary_table_url": "https://www.math74.com/Hadamard/09/",
+  "independent_decoder_replay": {
+    "output": "/tmp/published-t463-public-audit-replay.json",
+    "byte_identical_to_source_json": true,
+    "sha256": "8a9b585b6e11b4407bc8e651fef4bf97fdfae4e1ceab20c54fb5c8da2bcf4919"
+  },
+  "references": [
+    "experiments/scalar_lift/current_source_preflight.py:20",
+    "experiments/scalar_lift/current_source_preflight.py:82",
+    "experiments/scalar_lift/current_source_preflight.py:117",
+    "tests/test_current_source_preflight.py:8",
+    "tests/test_current_source_preflight.py:27",
+    "certificates/scalar-lift/extended-spence-families-20261128/historical/current_source_preflight-v2.py:20"
+  ],
+  "scope_notes": [
+    "No other missing ignored artifact input was found in direct Python runtime/test references or their simple dynamically composed artifacts paths.",
+    "Historical certificate strings also refer to old research/download/search artifacts. These are not additional requirements of current tests or manuscript replay commands and should not be bulk-added.",
+    "The five files are not in the working git index; the root artifacts ignore rule excludes the directory.",
+    "PNG contains IHDR, PLTE, IDAT, IEND chunks only; no textual metadata. Its hash matches source.json. This is an integrity/privacy check, not a license determination.",
+    "README decoder requires PNG; omitting PNG would require changing README to describe external acquisition."
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "schema": "checked-additional-source-payload-v1",
+  "success": true,
+  "kernel_checked": false,
+  "scope": "payload hashes, exact source/import set and literal data bindings only",
+  "expected_additional_theorems": 48,
+  "dependency_pins": null
+}

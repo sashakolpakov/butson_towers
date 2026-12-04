@@ -1,0 +1,23 @@
+{
+  "all_group_automorphisms_enumerated": 3840,
+  "all_group_involutions_checked": 176,
+  "diagonal_same_involution_template_scope": 130842624,
+  "nonidentity_profile_matches": 0,
+  "identity_profile_matches": 2112,
+  "identity_partial_column_pairings_all_previously_excluded": true,
+  "mixed_GS_matching_odd_factor_obstruction_verified": true,
+  "literal_mixed_rectangle_controls": 192,
+  "arbitrary_pairing_classification_complete": false,
+  "H5752_constructed": false,
+  "new_order_claimed": false,
+  "inputs_sha256": {
+    "gs_all_involution_profiles.py": "01d5843419dea821c2c7508d238584a5019c68eadcc3dd567d729a4f9077971c",
+    "gs-all-involution-profile-proof.json": "2a477d28e8d840e8af9065057a1ea061e1c30863d8982fe31c9a542dcf4ae611",
+    "C11-fibre-nonperiodicity.json": "208b634d76829ec078bcb587289e47d2ea6686390887fd8043f69143c3f9cd33",
+    "check_mixed_GS_factorization.py": "59946287454a8be289ec37cc9fb2083eeb8d45ffdbb07690b77f34790c0c1363",
+    "mixed-GS-factorization-controls.json": "294b133907076f714088789a0d4d67514024000a84e8c6112b9ccbb7c8584fe5",
+    "PAIRING_EXTENDED_DIAGNOSTICS.md": "3fd5ba0319b84a0454647f7c8ff2a6e73cec08052e37637c76d0a87abd4f890e",
+    "H1436-tableA2.npy": "6adfe818960fd93b64549cb7ddfebb38e11253e3285cd17ceea9179633969a29",
+    "structured-pairing-proof.json": "a13ef08cb1040981c96f9eb640ecbfc51119d34e811ee318c8fd884af489ae26"
+  }
+}

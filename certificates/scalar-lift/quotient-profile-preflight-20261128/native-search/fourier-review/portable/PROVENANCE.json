@@ -1,0 +1,47 @@
+{
+  "schema": "portable-q6-diagnostics-derivation-v1",
+  "originals_and_original_receipts_unchanged": true,
+  "transformations": "Guard Python main routines; make report output explicit under --workdir; parameterize C++ includes. Mathematical helper functions and C++ probe main bodies are unchanged.",
+  "derived_files": [
+    {
+      "path": "check_fourier_keys.py",
+      "original_sha256": "e095d5efb012853bbae622e2b032974a059ed3b40e24f7bfa98dce8fb09a6410",
+      "portable_sha256": "c3ee68b97392a29e83556a8cacabbd27f3a782422fe90bb590d1b73e3b44ddfa",
+      "mathematical_helper_ASTs_unchanged": true
+    },
+    {
+      "path": "check_full_q_fourier.py",
+      "original_sha256": "19c4c6956fe97f3a1cc8734010fc5c5a5d913d8bc7245121fd09f2ed99967ac3",
+      "portable_sha256": "d483948bc0f973b00fba619310ff10cc3dc25c77c2077193ff2549ef7274df0e",
+      "mathematical_helper_ASTs_unchanged": true
+    },
+    {
+      "path": "check_twisted_rows.py",
+      "original_sha256": "9a39cbb87c5209de5798ee687fe5fd8f2bb591a2d4515da26eafc603228fe0f5",
+      "portable_sha256": "4bb68a71f44a6b89142527f3db6e445f06389311b365cac747fe8ffca888fe94",
+      "mathematical_helper_ASTs_unchanged": true
+    },
+    {
+      "path": "native_full_probe.cpp",
+      "original_sha256": "dd2f4a16bc7b66783ccab505612ccd0944b6dcf5dfa0a8974ce229e129f0bd59",
+      "portable_sha256": "38b3ae8811c19edbc839218fd8611d7e7eaa95e293b6f458c8435adc969d2ffd",
+      "probe_main_body_unchanged": true
+    },
+    {
+      "path": "native_twist_probe.cpp",
+      "original_sha256": "4b6cbb91736ef418782b9ba68ceaa5ace617acb29c7e508a2853a8c165c53a1f",
+      "portable_sha256": "20b4fd677bd70b5b62b197a45d112f0718d84f97770105f4ba8cc21eb39708d3",
+      "probe_main_body_unchanged": true
+    }
+  ],
+  "engine_bindings": {
+    "full": {
+      "default_relative_path": "../../search_full.cpp",
+      "sha256": "fe0adf1aec77cd80b9b0ccbbf32e36b3247a1520b4fe6718b2da6f7775a74886"
+    },
+    "twisted": {
+      "default_relative_path": "../search_twisted_reviewed.cpp",
+      "sha256": "2c20dfa7bf81f6667e7a07038212ae047f1ea7cef50c5b9ef2aeef9062a7d2d0"
+    }
+  }
+}

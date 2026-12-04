@@ -1,0 +1,146 @@
+{
+  "success": true,
+  "scope": "Entire fixed QR7 x QR17 invariant four-row source chart, all Q fibers free; no global H2876 nonexistence claim.",
+  "fixed_N_action_excluded": true,
+  "catalogue_sha256": "c4d0fc2d43a5d0fdfd976f9256d939ae4f1c41b681ba00fc55ae5eae6ff57e27",
+  "checker_sha256": "ff55bf0f51270e538966a75f08f78f743504aa6a8e2aa2727f8435080d54fd71",
+  "records": [
+    {
+      "profile": 0,
+      "factors": [
+        {
+          "compressed_factor": 7,
+          "energy_target": 2736,
+          "all_six_Q_fibers_independent": true,
+          "reachable": false,
+          "reachable_energies_not_exceeding_target": [
+            720,
+            1104,
+            1296,
+            1488,
+            1680,
+            1872,
+            2064,
+            2256,
+            2448,
+            2640
+          ]
+        },
+        {
+          "compressed_factor": 17,
+          "energy_target": 2536,
+          "all_six_Q_fibers_independent": true,
+          "reachable": false,
+          "reachable_energies_not_exceeding_target": [
+            1288
+          ]
+        }
+      ]
+    },
+    {
+      "profile": 1,
+      "factors": [
+        {
+          "compressed_factor": 7,
+          "energy_target": 2736,
+          "all_six_Q_fibers_independent": true,
+          "reachable": true,
+          "reachable_energies_not_exceeding_target": [
+            816,
+            1200,
+            1392,
+            1584,
+            1776,
+            1968,
+            2160,
+            2352,
+            2544,
+            2736
+          ]
+        },
+        {
+          "compressed_factor": 17,
+          "energy_target": 2536,
+          "all_six_Q_fibers_independent": true,
+          "reachable": false,
+          "reachable_energies_not_exceeding_target": [
+            616,
+            1960,
+            2152,
+            2344
+          ]
+        }
+      ]
+    },
+    {
+      "profile": 2,
+      "factors": [
+        {
+          "compressed_factor": 7,
+          "energy_target": 2736,
+          "all_six_Q_fibers_independent": true,
+          "reachable": true,
+          "reachable_energies_not_exceeding_target": [
+            816,
+            1200,
+            1392,
+            1584,
+            1776,
+            1968,
+            2160,
+            2352,
+            2544,
+            2736
+          ]
+        },
+        {
+          "compressed_factor": 17,
+          "energy_target": 2536,
+          "all_six_Q_fibers_independent": true,
+          "reachable": false,
+          "reachable_energies_not_exceeding_target": [
+            616,
+            1960,
+            2152,
+            2344
+          ]
+        }
+      ]
+    },
+    {
+      "profile": 3,
+      "factors": [
+        {
+          "compressed_factor": 7,
+          "energy_target": 2736,
+          "all_six_Q_fibers_independent": true,
+          "reachable": true,
+          "reachable_energies_not_exceeding_target": [
+            816,
+            1200,
+            1392,
+            1584,
+            1776,
+            1968,
+            2160,
+            2352,
+            2544,
+            2736
+          ]
+        },
+        {
+          "compressed_factor": 17,
+          "energy_target": 2536,
+          "all_six_Q_fibers_independent": true,
+          "reachable": false,
+          "reachable_energies_not_exceeding_target": [
+            616,
+            1960,
+            2152,
+            2344
+          ]
+        }
+      ]
+    }
+  ]
+}

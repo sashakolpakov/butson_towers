@@ -1,0 +1,63 @@
+{
+  "counts": {
+    "complete_mixed_coarse_models": 115,
+    "models_not_selected_by_raw_work_cap": 95,
+    "models_selected_for_exact_binary_pool_generation": 4,
+    "models_excluded_by_projected_energy": 16
+  },
+  "seconds": 0.14561324997339398,
+  "selected": [
+    {
+      "order": 2396,
+      "p": 9,
+      "r": 11,
+      "free_row_count": 1,
+      "raw_row_pool_sizes": [
+        41472,
+        46656,
+        32400,
+        162000
+      ],
+      "total_raw_rows": 282528
+    },
+    {
+      "order": 5036,
+      "p": 11,
+      "r": 19,
+      "free_row_count": 1,
+      "raw_row_pool_sizes": [
+        104976,
+        419904,
+        331776,
+        331776
+      ],
+      "total_raw_rows": 1188432
+    },
+    {
+      "order": 5036,
+      "p": 11,
+      "r": 19,
+      "free_row_count": 1,
+      "raw_row_pool_sizes": [
+        104976,
+        419904,
+        331776,
+        331776
+      ],
+      "total_raw_rows": 1188432
+    },
+    {
+      "order": 4124,
+      "p": 9,
+      "r": 19,
+      "free_row_count": 1,
+      "raw_row_pool_sizes": [
+        1492992,
+        31104,
+        331776,
+        331776
+      ],
+      "total_raw_rows": 2187648
+    }
+  ]
+}

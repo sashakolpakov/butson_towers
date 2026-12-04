@@ -1,0 +1,105 @@
+{
+  "source_sha256": "395f6c572c20e557118bb74477b0624777404264d1036c604a0b75522f4dc20b",
+  "original_chunk_sha256": "39b0af6a8c614136d7065d399e28b615d7d4945101ebfad957c7dae76c5a23cc",
+  "edited_chunk_sha256": "51ab7f2bcc21a8de7bc023c56cedd60dfe9f94d8b9bf69275dfabd90b4409fc1",
+  "replacements": 23,
+  "all_math_fragments_preserved": true,
+  "math_fragments_count": 470,
+  "math_fragments_same_order": true,
+  "all_displays_tables_code_bibliography_preserved": true,
+  "all_reference_commands_preserved": true,
+  "changes": [
+    {
+      "before": "The displayed integer entries suffice to check\nthe two identities. For the last column, let $L$ be the symmetric matrix",
+      "after": "We check the two identities directly from these integer entries.\nIn the last column, $L$ denotes the symmetric matrix"
+    },
+    {
+      "before": "The last right side has off-diagonal entry $-3$ precisely at the\npairs listed in the last column of the table, and $1$ at all other\npairs. This accounts for all row products.",
+      "after": "The last matrix has off-diagonal entry $-3$ at the pairs listed in\nthe table's last column, and $1$ at the other pairs. These cases cover\nall row products."
+    },
+    {
+      "before": "The calculation can also be checked by the following integer loop.\nLet \\texttt{A} and \\texttt{B} be the arrays of rows in the table. The loop\nchecks all $169$ entries of both identities:",
+      "after": "The following integer loop checks the same calculation.\nLet \\texttt{A} and \\texttt{B} be the arrays of rows in the table;\nthe loop checks all $169$ entries of both identities:"
+    },
+    {
+      "before": "Proposition~\\ref{prop:substitution}: its norm is the displayed weighted\nnorm, its distinct mixed products are either the proved equality\n$A_rB_r^{\\mathsf T}=B_rA_r^{\\mathsf T}$ or an equality with both sides\n$B_rB_r^{\\mathsf T}$. Hence",
+      "after": "Proposition~\\ref{prop:substitution}: its summed norm is the weighted\nnorm above, and the mixed-product relations reduce to\n$A_rB_r^{\\mathsf T}=B_rA_r^{\\mathsf T}$ or have both sides equal to\n$B_rB_r^{\\mathsf T}$. Hence"
+    },
+    {
+      "before": "This is the construction formalized in the Lean existence proof.\nThe following sixth-root description gives the same existence statement\nwithout identifying the two representatives.",
+      "after": "The Lean existence proof formalizes this construction.\nWe can obtain matrices of the same orders from sixth-root sources,\nalthough the two constructions need not give the same matrices."
+    },
+    {
+      "before": "This proves the cubic infinite family for every $r\\geq0$, and gives\nthe individual orders $32812$, $98436$ and $295308$ at $r=0,1,2$.",
+      "after": "Thus the cubic family exists for every $r\\geq0$, with orders\n$32812$, $98436$ and $295308$ at $r=0,1,2$."
+    },
+    {
+      "before": "the table below. Twelve are new and three are known. This construction\ntakes place over the reals. We call a real\nHadamard matrix",
+      "after": "the table below. Twelve are new and three are known. We call a real\nHadamard matrix"
+    },
+    {
+      "before": "We use Kline's constructive paired-transfer theorem",
+      "after": "We use Kline's paired-transfer theorem"
+    },
+    {
+      "before": "In a resulting sign block, equal variable labels have\nidentical internal indices, so the preceding even-multiplicity test\nmakes their contribution to the product $1$. Its four-entry product is\ntherefore $-1$.",
+      "after": "In each sign block, equal variable labels have the same internal\nindices. Each substituted variable therefore occurs to an even power\nand contributes $1$ to the product. The product of all four entries is\nthen $-1$."
+    },
+    {
+      "before": "For each row of the table, the program in the appendix checks that these\nare symmetric sign rows",
+      "after": "For each row of the table, the program below checks that these\nare symmetric sign rows"
+    },
+    {
+      "before": "For every parameter row, the paired input order is $20w=2(m-1)$.\nThe listed primes $m$ are $3$ modulo $4$, so Paley's skew conference\nconstruction supplies order $m+1$.",
+      "after": "In each case the paired input has order $20w=2(m-1)$.\nThe primes $m$ are $3$ modulo $4$, so Paley's construction gives a\nskew conference matrix of order $m+1$."
+    },
+    {
+      "before": "with prime parameter $9314821$. We recall the short proofs for these\ntwo constructions and check their prime parameters in the appendix.",
+      "after": "with prime parameter $9314821$. We recall both constructions below;\nthe integer checker verifies their prime parameters."
+    },
+    {
+      "before": "The appendix includes the finite trial divisions proving the primality\nof both parameters.",
+      "after": "The trial-division code proves that both parameters are prime."
+    },
+    {
+      "before": "$(6871,6869)$, $(11071,11069)$ and $(11491,11489)$. The appendix's\ninteger verifier checks all six primes and all three order formulas.",
+      "after": "$(6871,6869)$, $(11071,11069)$ and $(11491,11489)$. The integer\nverifier checks all six primes and all three order formulas."
+    },
+    {
+      "before": "Separate dated records cover the\noriginal thirty-one orders, the three paired-design examples and the\nthree added Spence members. These constructions establish prior existence\nat the same orders; equivalence with our matrices is a separate question.",
+      "after": "The dated verification records cover the original thirty-one orders,\nthe three paired-design examples and the three added Spence members.\nThese earlier constructions establish existence at the same orders;\nwhether their matrices are equivalent to ours is a separate question."
+    },
+    {
+      "before": "Keep the integral sign matrices $P,Q$ and $d=2524$ from\n\\eqref{eq:frame}. In the next calculation, rational matrices whose\ndenominators are not divisible by $3$ can be reduced modulo $3$.",
+      "after": "Keep the integral sign matrices $P,Q$ and $d=2524$ from\n\\eqref{eq:frame}. Rational matrices whose denominators are not divisible\nby $3$ can be reduced modulo $3$."
+    },
+    {
+      "before": "The repository~\\cite{butson-towers} contains both the current construction\nprograms and a frozen, independently usable Lean package. The following\ncommands distinguish their scopes. Run the repository commands from its\nroot directory, using Python 3.11 or later.",
+      "after": "The repository~\\cite{butson-towers} contains the current construction\nprograms and a frozen portable Lean package. To run the repository\nprograms, start in its root directory and use Python 3.11 or later."
+    },
+    {
+      "before": "The last reconstructs the eight\nadded Spence starters, verifies their core identities and six first\nexpansions, and writes a new certificate. The two larger first\nexpansions remain implicit. These checks verify the sources and block identities from which the\nhigh-order Gram identities follow; they do not form\nthe dense final Hadamard matrices.",
+      "after": "The last command reconstructs the eight added Spence starters,\nverifies their core identities and six first expansions, and writes a\nnew certificate. For the two larger parameters, the first-step\ncoefficient rows are not computed. The source and block identities\nchecked here prove the high-order Gram identities without forming the\ndense final Hadamard matrices."
+    },
+    {
+      "before": "37 known orders, and 17 listed families. The next command checks all\nfifteen paired inputs and transfers. The last command reconstructs the eight added Spence starters,",
+      "after": "37 known orders, and 17 listed families. The paired-design command\nchecks all fifteen inputs and transfers. The Spence command reconstructs\nthe eight added starters,"
+    },
+    {
+      "before": "The full command additionally requires Git and elan/Lake with",
+      "after": "Full verification requires Git and elan/Lake with"
+    },
+    {
+      "before": "The further formalization\ndetails below record the exact theorem sets and assumptions.",
+      "after": "The next subsection lists the formal statements and their assumptions."
+    },
+    {
+      "before": "All paths below are relative to its root.",
+      "after": "All paths in this subsection are relative to the repository root."
+    },
+    {
+      "before": "It proves the original thirty-four existence statements and the original\nnine families for every nonnegative integer parameter, from explicit finite\nwitnesses. These include T127 and T631, $27$ Williamson\nquadruples, twelve additional symmetric amicable quadruples, the eight\noriginal strong starters and the order-$13$ pair.",
+      "after": "It proves the original thirty-four existence statements and nine\nfamilies for every nonnegative integer parameter, from explicit finite\nwitnesses. The finite inputs include T127 and T631, $27$ Williamson\nquadruples, twelve additional symmetric amicable quadruples, eight\nstrong starters and the order-$13$ pair."
+    }
+  ]
+}

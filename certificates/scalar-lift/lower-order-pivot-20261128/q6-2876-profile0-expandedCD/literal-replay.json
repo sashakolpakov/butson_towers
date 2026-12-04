@@ -1,0 +1,22 @@
+{
+  "schema": "q6-2876-expanded-CD-independent-literal-v1",
+  "all_checks_passed": true,
+  "cases": [
+    {
+      "role": 2,
+      "records": 183012,
+      "literal_records_replayed": 64,
+      "all_cyclic_shifts_per_record": 714,
+      "pool_sha256": "8d9066931695ed7c2e595bc494dfec4cd53e72d7de7445383be10eeb665fbc0e"
+    },
+    {
+      "role": 3,
+      "records": 27472,
+      "literal_records_replayed": 63,
+      "all_cyclic_shifts_per_record": 714,
+      "pool_sha256": "179213ce30dfa0a5fe9633e11b6731e602769c07efe94667a9728f9134ad439f"
+    }
+  ],
+  "stored_odd_convention": "PAF(Qshift,C7NQR,C17class)-PAF(Qshift,C7QR,C17class); Qshifts1,2 andC17classes0,QR,NQR",
+  "scope": "Finite full-integer literal replay samples of averages and odd parts; no source or matrix claimed."
+}

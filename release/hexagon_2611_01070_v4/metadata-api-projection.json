@@ -1,0 +1,11 @@
+{
+  "reason": "Current Hexagon API rejected two unsupported author-object keys",
+  "omitted_fields": {
+    "contributorKind": "person",
+    "organizationId": null
+  },
+  "author_identity_and_standing_declarations_preserved": true,
+  "fixed_private_preferences_unchanged": true,
+  "previous_payload_sha256": "8fa2f0ce00c02deafda4e16326d6a25196042fb0e2682e43a6fc6df8f09757c0",
+  "accepted_schema_payload_sha256": "d1aa8cf842c1264187ded0d23e284482b40eb4864a3f0a5770b4779bd10b33c2"
+}

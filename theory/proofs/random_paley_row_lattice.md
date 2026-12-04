@@ -43,7 +43,7 @@ $`\mathbb F_q`$ are the same. This space $`L_q`$ is self-dual for the
 ordinary dot product. Its columns are orthogonal because
 $`H^{\mathsf T}H=bI_b`$. Its dimension is at least $`b/2`$ because $`H`$
 has a half-width square minor with determinant $`\pm2^{b/2-1}`$.
-[Paley interval minors and Chapman's determinant](paley_sampler_inputs.md#the-half-width-integer-basis)
+[Paley interval minors and Chapman's determinant](paley_sampler_inputs.md#the-half-width-integer-basis) · [Cropped Paley panels](paley_panel_completion.md#cropping-the-paley-rows-while-retaining-a-half-width-panel)
 
 For $`q=2`$, write $`\beta=(p+1)/4`$. The integer identities
 
@@ -65,7 +65,7 @@ $`V`$ are self-orthogonal over $`\mathbb F_2`$. They have rank at least
 $`b/2`$ because the half-width square $`[\mathbf1,D_{R,T}]`$ is unimodular,
 where $`T`$ consists of $`(p-1)/2`$ consecutive finite labels and $`R`$ is
 its finite complement. Thus their binary span $`L_2`$ is self-dual.
-[Unimodularity of the augmented incidence matrix](paley_sampler_inputs.md#the-half-width-integer-basis)
+[Unimodularity of the augmented incidence matrix](paley_sampler_inputs.md#the-half-width-integer-basis) · [Cropping the augmented panel](paley_panel_completion.md#cropping-the-paley-rows-while-retaining-a-half-width-panel)
 
 ## Symmetry of the row-dependence tests
 

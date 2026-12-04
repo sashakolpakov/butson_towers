@@ -1,0 +1,191 @@
+{
+  "scope": "Exact GL2(F2)=S3 color quotient for first-axis0 and axis classparities (odd,even,even,even). Not a full matrix equivalence quotient or existence claim.",
+  "small_censuses": [
+    {
+      "nonzero_orbits": 1,
+      "raw_words": 1,
+      "direct_orbits": 1,
+      "seconds": 2.2666994482278824e-05
+    },
+    {
+      "nonzero_orbits": 3,
+      "raw_words": 16,
+      "direct_orbits": 2,
+      "seconds": 4.554202314466238e-05
+    },
+    {
+      "nonzero_orbits": 5,
+      "raw_words": 256,
+      "direct_orbits": 11,
+      "seconds": 0.00047887489199638367
+    },
+    {
+      "nonzero_orbits": 7,
+      "raw_words": 4096,
+      "direct_orbits": 107,
+      "seconds": 0.004792542080394924
+    },
+    {
+      "nonzero_orbits": 9,
+      "raw_words": 65536,
+      "direct_orbits": 1451,
+      "seconds": 0.08003945800010115
+    }
+  ],
+  "positive_sources": [
+    {
+      "p": 3,
+      "m": 2,
+      "source_count": 1,
+      "row_count_pass": 1,
+      "sources": [
+        {
+          "axes": [
+            0
+          ],
+          "signs": [
+            -1
+          ],
+          "proof": {
+            "row_sums": [
+              3,
+              -1,
+              -1,
+              -1
+            ],
+            "entry_alphabet": [
+              -1,
+              1
+            ],
+            "component_order": 3,
+            "vector_dimension": 4,
+            "all_integer_correlations": [
+              12,
+              0,
+              0
+            ],
+            "all_expanded_periodic_correlations_verified": true,
+            "sign_entries": true,
+            "symmetry": true,
+            "product_theorem_condition": true,
+            "pairwise_amicability": true,
+            "amicability_coefficients_checked": 18,
+            "full_sum_of_matrix_Grams": true,
+            "dense_matrix_products_performed": false,
+            "source_Gram_identity": "sum_j W_j W_j^T=12I_3",
+            "source_summed_Gram_scale": 12,
+            "weighted_coordinate_correlation_scale": 3,
+            "coordinate_transform": "F=(J4-2I4)b; b(0)=ones/2 and b(x)=signed unit axis off zero",
+            "transformation_Gram_scale": 4,
+            "actual_off_zero_vectors": [
+              [
+                1,
+                -1,
+                -1,
+                -1
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "p": 13,
+      "m": 4,
+      "source_count": 1,
+      "row_count_pass": 1,
+      "sources": [
+        {
+          "axes": [
+            0,
+            1,
+            1
+          ],
+          "signs": [
+            -1,
+            -1,
+            1
+          ],
+          "proof": {
+            "row_sums": [
+              5,
+              -3,
+              -3,
+              -3
+            ],
+            "entry_alphabet": [
+              -1,
+              1
+            ],
+            "component_order": 13,
+            "vector_dimension": 4,
+            "all_integer_correlations": [
+              52,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "all_expanded_periodic_correlations_verified": true,
+            "sign_entries": true,
+            "symmetry": true,
+            "product_theorem_condition": true,
+            "pairwise_amicability": true,
+            "amicability_coefficients_checked": 78,
+            "full_sum_of_matrix_Grams": true,
+            "dense_matrix_products_performed": false,
+            "source_Gram_identity": "sum_j W_j W_j^T=52I_13",
+            "source_summed_Gram_scale": 52,
+            "weighted_coordinate_correlation_scale": 13,
+            "coordinate_transform": "F=(J4-2I4)b; b(0)=ones/2 and b(x)=signed unit axis off zero",
+            "transformation_Gram_scale": 4,
+            "actual_off_zero_vectors": [
+              [
+                -1,
+                1,
+                -1,
+                -1
+              ],
+              [
+                1,
+                -1,
+                -1,
+                -1
+              ],
+              [
+                1,
+                -1,
+                1,
+                1
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "p": 31,
+      "m": 6,
+      "source_count": 0,
+      "row_count_pass": 3,
+      "sources": []
+    }
+  ],
+  "target_count": {
+    "p": 463,
+    "m": 22,
+    "first_axis_zero_box": 1099511627776,
+    "parity_S3_orbits": 22906841771,
+    "rank2_orbits": 22906317483,
+    "rank1_orbits": 524287,
+    "rank0_orbits": 1
+  }
+}

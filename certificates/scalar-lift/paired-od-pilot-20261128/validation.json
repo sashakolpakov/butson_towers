@@ -1,0 +1,12 @@
+{
+  "required_suite": "./scripts/run_tests.sh",
+  "tests_passed": 515,
+  "subtests_passed": 4,
+  "seconds": 311.92,
+  "focused_controls_passed": 8,
+  "strict_documentation_build": "passed",
+  "portable_compact_replay": "passed for26968,41368,42808,43768",
+  "independent_transfer_audit": "passed; exact small dense and all three cyclic certificates",
+  "announced_order_inventory_changed": false,
+  "new_Hadamard_order_claimed": false
+}

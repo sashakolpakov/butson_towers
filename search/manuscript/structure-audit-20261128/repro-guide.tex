@@ -1,0 +1,82 @@
+\subsection{Running the verification programs}
+\label{app:running-checks}
+
+The repository~\cite{butson-towers} contains both the current construction
+programs and a frozen, independently usable Lean package. The following
+commands distinguish their scopes. Run the repository commands from its
+root directory, using Python 3.11 or later.
+
+\paragraph{Finite inputs and current constructions.}
+The quickest check uses only Python's standard library:
+\begin{verbatim}
+python3 scripts/verify_manuscript_data.py
+\end{verbatim}
+It reconstructs the printed finite inputs and reports
+\texttt{"all\_checks\_passed": true}. Its checks include the source
+correlations, the strong starter identities, the paired-design inputs
+and the six smaller first Spence expansions. It needs no external data
+or network connection once the source file has been obtained.
+
+For the reconstruction programs, create an environment and install the
+repository's runtime dependencies, NumPy and SymPy:
+\begin{verbatim}
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install -e .
+python -m experiments.scalar_lift.extended_family_inventory
+python -m experiments.scalar_lift.paired_completed_orders
+python -m experiments.scalar_lift.extended_spence_families \
+  --output /tmp/extended-spence.json
+\end{verbatim}
+The inventory check reports 86 distinct orders, comprising 49 new and
+37 known orders, and 17 listed families. The next command checks all
+fifteen paired inputs and transfers. The last reconstructs the eight
+added Spence starters, verifies their core identities and six first
+expansions, and writes a new certificate. The two larger first
+expansions remain implicit. These checks verify the sources and block identities from which the
+high-order Gram identities follow; they do not form
+the dense final Hadamard matrices. Installing dependencies may require
+network access; the checks themselves use local data.
+
+\paragraph{The portable Lean package.}
+The archive is in
+\path{release/additional_source_verification/}, with filename
+\path{butson-towers-additional-sources.zip}. Its SHA256 is
+\begin{center}\small\texttt{6ff9f98c20fa577dcb9c756e0c904d85b4c57c23f62238450cd3fe7e0f69f1e5}.\end{center}
+For the full proof build, Git and elan must also be installed.
+From the repository root, extract the archive into a fresh directory and run:
+\begin{verbatim}
+cd release/additional_source_verification
+python3 -m zipfile -e butson-towers-additional-sources.zip \
+  /tmp/butson-lean
+cd /tmp/butson-lean/butson-towers-additional-sources
+python3 verify.py --check-only
+elan toolchain install leanprover/lean4:v4.32.0
+python3 verify.py --report /tmp/butson-lean-report.json
+\end{verbatim}
+The extracted package also works without the rest of the repository.
+The first check requires only Python 3.10 or later: it verifies the
+payload hashes, import closure and agreement of the public data with
+the Lean literals. It reports \texttt{success: true} and
+\texttt{kernel\_checked: false}; this is not a proof compilation.
+
+The full command additionally requires Git and elan/Lake with
+\texttt{leanprover/lean4:v4.32.0}. It builds the project proofs and runs
+the three axiom audits, reporting 143 checked statements, including
+48 additional-source statements. The pinned dependencies and their
+compiled caches are downloaded on the first run. Matching local
+dependency checkouts can instead be supplied with
+\texttt{--cache-dir /path/to/.lake/packages}; the verifier checks their
+revisions before using them. The package's own proof modules are built
+from source even when dependency caches are reused. From an initialized
+repository checkout,
+\texttt{./scripts/check\_formal.sh} performs the corresponding build and
+audits directly.
+
+This frozen package proves the original 34 finite existence statements
+and nine families. The current repository supplies exact source and construction checks
+for the later paired constructions and eight added Spence families.
+Their existence proofs are given in the main text; these extensions
+are outside the frozen Lean package's scope. The further formalization
+details below record the exact theorem sets and assumptions.
+

@@ -1,0 +1,69 @@
+{
+  "all_checks_passed": true,
+  "observed_utc": "2026-11-29T05:01:57.851450+00:00",
+  "repository_tests": 555,
+  "repository_subtests": 7,
+  "new_focused_tests": 10,
+  "reviewed_source_hashes": {
+    "docs/QUATERNION_COMPOSITION_EXISTENCE.md": "edd08d1154dd971c11fdea09c2ce5098a53376c9b4bcc9a92a653f155cc9e3f5",
+    "experiments/scalar_lift/quaternion_bridge_exact.py": "c2eca9b29048d90137fbfa8b50b16d043d1ba038a9e978b999f32b2d078adb6d",
+    "experiments/scalar_lift/existence_product_closure.py": "eb81cf8695464fada4df45dd81c0bdfd63e81ca4b903422c7963c4124a5092c7"
+  },
+  "internal_reviews_passed": 3,
+  "external_refereeing_claimed": false,
+  "Lean_proofs_added": false,
+  "existence_product_rules": [
+    2,
+    4,
+    12
+  ],
+  "optimality_only_within_declared_product_tree_grammar": true,
+  "generic_input_existence_assumed_not_verified": true,
+  "uniform_source_leaves_use_retained_mathematical_theorem": true,
+  "universal_fixed_entrywise_block_minimum": 8,
+  "dimension4_exact_sign_row_assignments": 65536,
+  "dimension8_palette_pairs_checked": 256,
+  "actual_five_seven_product_PAFs_checked": 35,
+  "QT35_nonexistence": "Published source-class result used with attribution; no new classification/re-enumeration claimed.",
+  "known_order_controls": [
+    72,
+    120
+  ],
+  "new_individually_audited_orders": 0,
+  "new_selected_family_count": 0,
+  "additional_positive_gates_through_100000": 0,
+  "manuscript_new_order_count_preserved": 49,
+  "manuscript_selected_family_count_preserved": 17,
+  "manuscript_sha256": "7c831cee0439fd7f84e4d13c4598731123874f497486762bb18addf559b8d53d",
+  "frozen_v4_release_preserved": true,
+  "active_campaigns_preserved": [
+    {
+      "campaign": "continuing-20261127-v1",
+      "updated_utc": "2026-11-29T05:01:54.817999+00:00",
+      "workers": 2,
+      "job_counts": {
+        "bounded": 390,
+        "running": 2
+      }
+    },
+    {
+      "campaign": "onehead919-20261128-v1",
+      "updated_utc": "2026-11-29T05:01:55.293494+00:00",
+      "workers": 1,
+      "job_counts": {
+        "bounded": 169,
+        "running": 1
+      }
+    },
+    {
+      "campaign": "quotient-guided-20261129-v2",
+      "updated_utc": "2026-11-29T05:01:57.131849+00:00",
+      "workers": 2,
+      "job_counts": {
+        "bounded": 523,
+        "running": 2
+      }
+    }
+  ],
+  "full_external_papers_bundled": false
+}

@@ -1,0 +1,72 @@
+{
+  "schema": "portable-exact-Q6-row-diagnostic-replay-v1",
+  "success": true,
+  "scope": "Exact diagnostic row spectra and coupled-action checks only. No source search, binary core, border, Hadamard matrix/order existence or Lean kernel check.",
+  "engine_sha256": "fe0adf1aec77cd80b9b0ccbbf32e36b3247a1520b4fe6718b2da6f7775a74886",
+  "twisted_engine_sha256": "2c20dfa7bf81f6667e7a07038212ae047f1ea7cef50c5b9ef2aeef9062a7d2d0",
+  "import_side_effect_check_passed": true,
+  "source_files_unchanged": true,
+  "diagnostic_rows": 37,
+  "literal_PAF_shifts": 35502,
+  "largest_literal_group_order": 1782,
+  "native_frequency_cases": 288,
+  "native_twist_mask_cases": 1536,
+  "projected_energy_mask_cases": 7680,
+  "reports": [
+    {
+      "path": "literal-symbolic-check.json",
+      "sha256": "fc97ef664262960589cb974f01404e1677ec11fa70ad97ba96579235d1d3f8c9",
+      "mathematical_payload_sha256_ignoring_timing": "45c55123d493787cb6ddb31425443ebc847edd9b92406e07ab2d4154b18afe5c"
+    },
+    {
+      "path": "full-q-literal-symbolic-check.json",
+      "sha256": "4bea298596f43075147add3a951cc6b1cc607540089eee8a4d8ffc133367b6f3",
+      "mathematical_payload_sha256_ignoring_timing": "9573cd5331c1ffe72b3026f62ce0f05e86867f2a04b7f9613f8c0630d4985b18"
+    },
+    {
+      "path": "twisted-literal-check.json",
+      "sha256": "a84e9aeaf685e3587e02aa7a07bd0e5c425db21dc4ae94e96e28d9e824a230be",
+      "mathematical_payload_sha256_ignoring_timing": "cbcc3795658b70463a8fa38800a7c6394a0fd2c901c155bdad718f4f82b1cb57"
+    }
+  ],
+  "portable_source_files": [
+    {
+      "path": "PROVENANCE.json",
+      "sha256": "6749ee1e8dc320bb6b63370fca0d8ecb64185f7d1eb7076070366910672e216c"
+    },
+    {
+      "path": "README.md",
+      "sha256": "6d28dac9d804f050b969fc62163fd06c9f1837b737eef17f25f15cf805342311"
+    },
+    {
+      "path": "check_fourier_keys.py",
+      "sha256": "c3ee68b97392a29e83556a8cacabbd27f3a782422fe90bb590d1b73e3b44ddfa"
+    },
+    {
+      "path": "check_full_q_fourier.py",
+      "sha256": "d483948bc0f973b00fba619310ff10cc3dc25c77c2077193ff2549ef7274df0e"
+    },
+    {
+      "path": "check_twisted_rows.py",
+      "sha256": "4bb68a71f44a6b89142527f3db6e445f06389311b365cac747fe8ffca888fe94"
+    },
+    {
+      "path": "finitefield_helpers.py",
+      "sha256": "310f8f3c1fcb9ba409d2ccdba990426069fa72a7015830db578330b771f8053d"
+    },
+    {
+      "path": "native_full_probe.cpp",
+      "sha256": "38b3ae8811c19edbc839218fd8611d7e7eaa95e293b6f458c8435adc969d2ffd"
+    },
+    {
+      "path": "native_twist_probe.cpp",
+      "sha256": "20b4fd677bd70b5b62b197a45d112f0718d84f97770105f4ba8cc21eb39708d3"
+    },
+    {
+      "path": "replay.py",
+      "sha256": "ac419526129eae0ad00bdb5777ea74f0c2280f03fdf6690f303ec9588369ab32"
+    }
+  ],
+  "python": "3.12.13 | packaged by conda-forge | (main, Mar  5 2026, 17:06:14) [Clang 19.1.7 ]",
+  "seconds": 4.0016292500076815
+}

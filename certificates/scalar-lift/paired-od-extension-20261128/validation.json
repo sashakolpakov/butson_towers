@@ -1,0 +1,70 @@
+{
+  "schema": "paired-manuscript-update-validation-v1",
+  "checked_date_UTC": "2026-11-28",
+  "summary": {
+    "completed_distinct_real_orders": 80,
+    "new_orders_to_best_of_authors_knowledge": 46,
+    "known_recovered_orders": 34
+  },
+  "paired_new_orders": [
+    26168,
+    26968,
+    42808,
+    44728,
+    55288,
+    66328,
+    75128,
+    80728,
+    82168,
+    86168,
+    91288,
+    91768
+  ],
+  "paired_known_orders": [
+    54968,
+    88568,
+    91928
+  ],
+  "new_status_qualifier": "new to the best of the author's knowledge",
+  "tests": {
+    "command": "./scripts/run_tests.sh",
+    "passed": 519,
+    "subtests_passed": 4,
+    "seconds": 400.63
+  },
+  "standalone_manuscript_integer_checker_passed": true,
+  "printed_coefficient_template_and_pairings_equal_literal_payloads": true,
+  "manuscript_new_order_list_exactly_matches_current_ledger": true,
+  "manuscript_PDF": {
+    "path": "manuscript/build/hadamard_7572_announcement.pdf",
+    "pages": 33,
+    "sha256": "af5af8af6049087ad9d6511ea33dece335c901efe212989782aa24f3ff1fb9db",
+    "build_clean": true
+  },
+  "strict_Sphinx_HTML_build_passed": true,
+  "scope": {
+    "additional_exact_executable_orders": 15,
+    "additional_Lean_proofs": 0,
+    "existing_Lean_finite_orders": 34,
+    "existing_Lean_all_parameter_families": 9,
+    "dense_final_Gram_replay_claimed": false,
+    "Pender_41368_old_representative_recovered": false,
+    "Pender_41368_equivalence_status": "unresolved"
+  },
+  "frozen_historical_65_order_ledger_preserved": {
+    "path": "certificates/scalar-lift/completed-order-inventory.json",
+    "sha256": "b138418bf7418e0a807f93cfe99eba4db176f87ca24bffaff4437bcac718f782",
+    "distinct_orders": 65
+  },
+  "frozen_submitted_packages_unchanged": true,
+  "original_workers_continue_after_source": true,
+  "bound_inputs": {
+    "manuscript/hadamard_7572_announcement.tex": "92aaee52ee5003626b9985d37652c955d23f073047592eef52bec13c955dd597",
+    "scripts/verify_manuscript_data.py": "39e3a27ca8e3f3428cae5ebc82c6ac295acff57650da8f1b5685de090255cf93",
+    "certificates/scalar-lift/completed-order-inventory-v2.json": "eef9cc8767226bd965e964d2599470c8bce119ed2e73876c79c80e14b2a11d70",
+    "certificates/scalar-lift/paired-od-completed-orders-20261128.json": "327483334406f55179c30440033d4daa19ab4dd7bab9293e7fd01b569c71b355",
+    "experiments/scalar_lift/paired_od.py": "9eac094aaa1c06ec4233c6c21b2517f15c4ced8b1afcccc10c8833cea575b828",
+    "experiments/scalar_lift/paired_completed_orders.py": "134a459801008da4588d9ae99156bb28cf36af3f500f552df3e7b6955e6dd325",
+    "experiments/scalar_lift/current_source_preflight.py": "89d20805285487065aad5154b67935edc787cbb6c0ba62ea433ae40585170706"
+  }
+}

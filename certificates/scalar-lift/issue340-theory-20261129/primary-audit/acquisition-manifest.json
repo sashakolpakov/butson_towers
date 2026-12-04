@@ -1,0 +1,128 @@
+{
+  "schema": "issue340-primary-audit-v1",
+  "created_utc": "2026-11-29T04:51:56.306895+00:00",
+  "research_branch_sha": "346b9520efcbefa3ffe5605d7662624abb648ad1",
+  "files": [
+    {
+      "path": "2601.22337v1.html",
+      "bytes": 791873,
+      "sha256": "4a9a89da87d2719519abde3859f02c46609721210e8f794d223987bfb6d8a4cd",
+      "url": "https://arxiv.org/html/2601.22337v1"
+    },
+    {
+      "path": "2601.22337v1.pdf",
+      "bytes": 814563,
+      "sha256": "3ea5156a3d13e8383f1361be468a92222e0423bf45f198a0ca9d975fceb5e94b",
+      "url": "https://arxiv.org/pdf/2601.22337v1"
+    },
+    {
+      "path": "2601.22337v1.txt",
+      "bytes": 177961,
+      "sha256": "9a30a5c98b4fb7248dd45fdd25688a2ab018e71a1eed67c02863869c6825f7ab"
+    },
+    {
+      "path": "2610.27175v1.html",
+      "bytes": 569246,
+      "sha256": "244b6005e4d00b55ab825442307c7f4020ae9601c3fdb0af801c30ca4b0030f7",
+      "url": "https://arxiv.org/html/2610.27175v1"
+    },
+    {
+      "path": "2610.27175v1.txt",
+      "bytes": 90949,
+      "sha256": "a5e16e4daeb6972af6dab9e93122875dab90615f0bf27aa9699322d1fd9b47a2"
+    },
+    {
+      "path": "ASSESSMENT.md",
+      "bytes": 7903,
+      "sha256": "c2e52891acff45b69ff800bafba0f1c928bca4b6a5268068e5256c93dffa56b9"
+    },
+    {
+      "path": "README.md",
+      "bytes": 18885,
+      "sha256": "09e8df033c34d899039c4ad9e9940854c5cae578fe17f41010e8fa830ce23626"
+    },
+    {
+      "path": "conclusions.md",
+      "bytes": 3231,
+      "sha256": "bc531e62fc2e6cf91d1ebe407591e7aab97a0d0cd67d67a964e28415ba0b52ea"
+    },
+    {
+      "path": "craigen-seberry-zhang-1992-four-product.pdf",
+      "bytes": 63948,
+      "sha256": "11536f5f8d42da53fbe02cdab074ea920ca2ae393a49bee822a5987ed1c399f4",
+      "url": "https://documents.uow.edu.au/~jennie/WEBPDF/168_1992.pdf"
+    },
+    {
+      "path": "de-launey-1993-twelve-product.pdf",
+      "bytes": 292404,
+      "sha256": "34be6a687ee97adf83d7f01f824e484d9295ece62726f25ac9f905d310490d8f",
+      "url": "https://ajc.maths.uq.edu.au/pdf/7/ocr-ajc-v7-p123.pdf"
+    },
+    {
+      "path": "de-launey-1993-twelve-product.txt",
+      "bytes": 6033,
+      "sha256": "82655e8b85e903a7d6ecb052a2f6469adda35d158e6439934d992f729f342a51"
+    },
+    {
+      "path": "issue340-comments.json",
+      "bytes": 4979,
+      "sha256": "b05639c0f50886f35f17289c48baf19f28ac20a5c621252e30145d7b7409d063"
+    },
+    {
+      "path": "issue340.json",
+      "bytes": 4276,
+      "sha256": "1ea0b24aab9b60a62679f8884a39a18d06642fb9f5d83bc7f89b96a70c6f3e1b"
+    },
+    {
+      "path": "literal-5x7-product.json",
+      "bytes": 6065,
+      "sha256": "55de84328ee97f27779f6b245d8ba6ea506d3b00a5411437841c2d315fc7d0e4"
+    },
+    {
+      "path": "literal-product-replay.json",
+      "bytes": 818,
+      "sha256": "b3569a09e6cdae2b4b088acf90bf5ec3374b6bdb4d6422493cca6b7abfcccf0f"
+    },
+    {
+      "path": "minimal-block-dimension-review.json",
+      "bytes": 1628,
+      "sha256": "b89b6a6ae37b3ee0a66156ff205797aac3e23cd9bb14a743f938e254ad6d5859"
+    },
+    {
+      "path": "product-theorem-provenance.json",
+      "bytes": 1231,
+      "sha256": "8a195e5bae31d2580195e9f70d844c410de08bee760bc6a6d54305bfb73b25ab"
+    },
+    {
+      "path": "replay_literal_product.py",
+      "bytes": 3137,
+      "sha256": "2baa1eb800450568de7e0d97ae4eb19c69347bacd18ad10d25c6e21bb082dece"
+    },
+    {
+      "path": "research-branch.json",
+      "bytes": 4662,
+      "sha256": "6e3cf189d4659d5c91a554b22c422f4ddcb82198f273b35584268d8e051c81f3"
+    },
+    {
+      "path": "seberry-yamada-1992.pdf",
+      "bytes": 3549919,
+      "sha256": "826855f39cf56231ab9cee198de3fea905f2322f75968035f635b8501a4291f5",
+      "url": "https://documents.uow.edu.au/~jennie/WEBPDF/175_1992.pdf"
+    },
+    {
+      "path": "seberry-yamada-1992.txt",
+      "bytes": 2101,
+      "sha256": "3fafab4db5626f1315072ef11fb52a268ad7b6a825eea84aa2a062bd00f76c27"
+    },
+    {
+      "path": "verify-triality-replay.txt",
+      "bytes": 138,
+      "sha256": "ea9c749cda6b59adc6540f59cd2eaac63d662e27b227a68a0fc70634e4c9321c"
+    },
+    {
+      "path": "verify_triality.py",
+      "bytes": 3322,
+      "sha256": "161e5bf98c5a7557ceefd7d993c1e7d587e88a1ce1ea1c6abb80af4755507cff"
+    }
+  ]
+}

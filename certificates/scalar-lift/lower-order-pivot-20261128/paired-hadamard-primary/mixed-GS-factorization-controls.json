@@ -1,0 +1,9 @@
+{
+  "literal_odd_factor_factorizations_checked": 192,
+  "controls_with_nonconstant_singleton": 192,
+  "controls_with_constant_singleton": 0,
+  "all_factorizations_agreed": true,
+  "row_and_column_automorphisms_can_differ": true,
+  "seconds": 0.025481667020358145,
+  "scope": "Literal controls for the algebraic factorization lemma; not an arbitrary-pairing classification."
+}

@@ -1,0 +1,57 @@
+\section{Completion and comparison with known orders}\label{sec:comparison-main}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Section~\ref{sec:commuting-main} gives twenty-five new orders.
+The cubic family gives one further order, $295308$; its preceding
+member $98436$ is already among those twenty-five.
+The Spence recurrences give eleven more new finite orders. Eight of
+these orders and their parameters are listed in
+Appendix~\ref{app:comparisons}; the other three are
+$31305172$, $47251804$ and $68806764$ from
+Section~\ref{sec:spence-main}.
+The twelve new paired-design orders in Table~\ref{tab:paired-main}
+complete the list, since $25+1+11+12=49$ and these sets of orders are
+disjoint. The sixteen Spence specializations and the cubic recurrence
+give all seventeen families.
+\end{proof}
+
+The individually checked constructions also recover thirty-seven known
+orders, giving eighty-six distinct orders in the finite inventory.
+Appendix~\ref{app:comparisons} lists the earlier construction at each
+known order and gives its parameters. Some members of the infinite
+families are known as well: for example, the cubic family gives the
+Paley order $885924$, and the $q=121$ Spence family gives the Paley
+order $18629644$ at its first expansion.
+
+The paired method also constructs order $41368$, which Pender had
+already claimed~\cite[p.~79; PDF p.~94]{pender}. We exclude it from
+the new-order list. The matrix or individual recipe underlying that
+earlier claim has not been recovered, so equality or Hadamard
+equivalence with our matrix remains unresolved.
+
+Order existence and matrix equivalence are separate questions. Two
+Hadamard matrices are equivalent if independent row and column
+permutations and sign changes transform one into the other. At order
+$885924$ we can prove a distinction for the sixth-root matrix
+$H^{(3)}$ in \eqref{eq:cubic-representative-main}:
+\begin{proposition}\label{prop:inequivalence-main}
+The matrix $H^{(3)}$ has rank $246090$ over $\F_3$.
+Every skew Hadamard matrix of order $885924$ has rank $442962$
+over $\F_3$. Thus $H^{(3)}$ is inequivalent to the standard Paley I
+matrix with prime parameter $885923$.
+\end{proposition}
+\begin{proof}[Proof outline]
+Hadamard equivalence preserves rank over $\F_3$.
+The scalar action reduces the rank of $H^{(3)}$ to $1262$ times the
+rank of a $702\times702$ matrix, whose exact rank is $195$.
+For a skew Hadamard matrix of order $h$ divisible by $3$, the
+identities $KK^{\mathsf T}=hI_h$ and $K+K^{\mathsf T}=2I_h$ give
+opposite rank bounds, both equal to $h/2$.
+Appendix~\ref{app:comparisons} gives the full proof and the finite
+rank calculation.
+\end{proof}
+At the other thirty-six known orders, equivalence with earlier
+matrices remains unsettled. The three paired-design comparisons in the
+appendix distinguish the normalized labelled matrices, without proving
+Hadamard inequivalence.
+

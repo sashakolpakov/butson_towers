@@ -1,0 +1,95 @@
+\section{Restriction of scalars and a sixth-root example}
+\label{sec:scalar-overview}
+
+Restriction of scalars preserves a Gram identity with its trace metric.
+Let $K$ be a finite-dimensional commutative $\Q$-algebra with an
+involution, and choose a $\Q$-linear functional $\tau$ satisfying
+$\tau(\bar z)=\tau(z)$. In a basis $\beta_0,\ldots,\beta_{m-1}$, let $\rho(z)$ represent
+multiplication by $z$ and put $G_{ab}=\tau(\bar\beta_a\beta_b)$.
+If $G$ is invertible, then
+\[
+ \rho(\bar z)=G^{-1}\rho(z)^{\mathsf T}G.
+\]
+Consequently, a matrix $N$ with $NN^*=wI_n$ for $w\in\Q$ gives a rational matrix
+$X=(\rho(N_{ij}))$ of order $mn$ satisfying
+\[
+ X(I_n\otimes G^{-1})X^{\mathsf T}
+       =w(I_n\otimes G^{-1}).
+\]
+The dimension has increased, while the Gram scale remains $w$.
+The trace metric must therefore be carried through the construction.
+Lemma~\ref{lem:trace-restriction} in Appendix~\ref{app:scalar-details}
+proves these identities and explains their compatibility with successive
+restrictions, including products of fields and nonidentity incoming forms.
+
+To obtain a Hadamard matrix, we need a compatible representation and a
+separate condition on the final entries.
+\begin{proposition}\label{prop:scalar-frame-overview}
+Let $n,d$ be positive integers and let
+$\rho:K\longrightarrow M_d(\Q)$ be a unital $\Q$-algebra homomorphism
+with $\rho(\bar z)=\rho(z)^{\mathsf T}$. Suppose that
+$N\in K^{n\times n}$ and $F\in\Q^{d\times d}$ satisfy
+$NN^*=wI_n$ and $FF^{\mathsf T}=cI_d$ for $w,c\in\Q$.
+Form the block matrix
+$H_{ij}=\rho(N_{ij})F$. Then
+\[
+ HH^{\mathsf T}=cwI_{dn}.
+\]
+If every entry of these blocks is a sign and $cw=dn$, then $H$ is a
+real Hadamard matrix of order $dn$.
+\end{proposition}
+\begin{proof}
+The $(i,j)$ block of the Gram matrix is
+\[
+ \sum_k\rho(N_{ik})FF^{\mathsf T}\rho(N_{jk})^{\mathsf T}
+ =c\rho\!\left(\sum_kN_{ik}\overline{N_{jk}}\right)
+ =cw\delta_{ij}I_d.
+\]
+The other two hypotheses give the sign entries and the required scale.
+\end{proof}
+
+The matrices $P,Q$ above give a concrete example. Put $d=2524$ and
+\[
+ \xi=\sqrt{-3}=\mathrm i\sqrt3,\qquad \zeta=\frac{1+\xi}{2},\qquad
+ K=\Q(\zeta),\qquad R=\frac1d QP^{\mathsf T}.
+\]
+The frame identities \eqref{eq:frame} imply
+\[
+ RR^{\mathsf T}=I_d,\qquad R+R^{\mathsf T}=I_d,\qquad
+ R^2-R+I_d=0,\qquad RP=Q.
+\]
+Since $t^2-t+1$ is irreducible over $\Q$, these relations define the
+faithful representation
+\[
+ \rho(a+b\zeta)=aI_d+bR,\qquad
+ \rho(\bar z)=\rho(z)^{\mathsf T}.
+\]
+Here $[K:\Q]=2$, whereas $\Q^d$ has dimension $1262$ over $K$.
+The identity metric in these coordinates comes from a Hermitian form:
+with $S=2R-I_d$, set
+\[
+ h(u,v)=\frac{u^{\mathsf T}v}{2}
+           -\frac{u^{\mathsf T}Sv}{6}\,\xi,
+ \qquad \Tr_{K/\Q}h(u,v)=u^{\mathsf T}v.
+\]
+Appendix~\ref{app:scalar-details} proves the representation and form
+identities, and compares this realization with the regular representation
+in the basis $(1,\zeta)$.
+
+The four scalars $1,\zeta,-1,-\zeta$ have sign images
+$P,Q,-P,-Q$ after multiplication by $P$. In particular, take
+\[
+ M=\begin{pmatrix}-1&\zeta&\zeta\\
+                   \zeta&-1&\zeta\\
+                   \zeta&\zeta&-1\end{pmatrix},\qquad
+ H=\begin{pmatrix}-P&Q&Q\\Q&-P&Q\\Q&Q&-P\end{pmatrix}.
+\]
+The relation $\zeta+\bar\zeta=1$ gives $MM^*=3I_3$.
+Proposition~\ref{prop:scalar-frame-overview}, with $F=P$ and $c=d$,
+therefore gives $HH^{\mathsf T}=7572I_{7572}$.
+More generally, any order-$n$ source with entries in
+$\{1,\zeta,-1,-\zeta\}$ and Gram $nI_n$ gives a Hadamard matrix of
+order $2524n$. The entry condition depends on this palette:
+$\rho(\zeta^2)P=Q-P$ has zeros and entries of absolute value $2$,
+as shown in Appendix~\ref{app:scalar-details}.
+

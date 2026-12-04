@@ -1,0 +1,36 @@
+{
+  "pages": 19,
+  "section_pages": {
+    "Producing inequivalent matrices": 11,
+    "The structured products": 12,
+    "Counting doublings and two-source products": 14,
+    "A density bound for the stated product closure": 15,
+    "Reproduction and proof scope": 18
+  },
+  "source_sha256": "99a507d564d2cae0964ce48fbc9ab143ab563cbbabe47c6c60ca0636ef21a84a",
+  "pdf_sha256": "d4e07e6d8d9f159fb985ee3d9909f07933f6b20013cf767c0ee205e62cb76883",
+  "final_compile_passed": true,
+  "unresolved_references": false,
+  "overfull_boxes": false,
+  "math_reviews": {
+    "counting": "density_results_audit passed all new counting arguments",
+    "structured_sources": "theory_construction_audit passed WT, mixed and full negacyclic proofs",
+    "matrix_classes": "density_results_audit passed compact rank bootstrap and numbers"
+  },
+  "scope": "Locally installed theory revision. Mathematical proofs and finite computational controls have separately stated scopes.",
+  "GS_recipe": "Signs match canonical paley_t_product.py",
+  "citation_scope": "Davis is identified as repository curator, not individual file author",
+  "canonical_source": "theory/manuscript/main.tex",
+  "canonical_pdf": "theory/manuscript/build/main.pdf",
+  "remote_writes_performed": false,
+  "publication_requires_user_approval": true,
+  "canonical_compile_command": "make paper-theory",
+  "canonical_compile_passed": true,
+  "canonical_theory_test_command": "./scripts/run_tests.sh theory/tests",
+  "canonical_theory_tests_passed": 69,
+  "new_bootstrap_tests_included": 46,
+  "canonical_generator_replays_passed": 3,
+  "independent_exported_Paley_block_replay_passed": true,
+  "frozen_v4_manifest_files_unchanged": 19,
+  "checked_at_utc": "2026-11-29T14:07:12.292331+00:00"
+}

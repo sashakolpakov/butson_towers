@@ -1,0 +1,32 @@
+{
+  "title": "Hadamard orders in short intervals",
+  "identifier": "2612.00445",
+  "version_id": "2612.00445v1",
+  "committed": true,
+  "status": "compilation_hold",
+  "received_at": "2026-12-04 14:38:35",
+  "source_tree_sha256": "7b82de2770752af1c6c679632371ee944e429a03066272b63ea288bc6ef3d9ec",
+  "source_sha256": "35a46fc93c9a1dbca2f889cddf3d4c33a0c37148c2bcb98742b00857b3f58db2",
+  "local_pdf_sha256": "cbf898d07b890e95d530222fd5986a289884d93a6fa44b9093f7560e7af354d2",
+  "metadata_sha256": "2163194beb69d0be4c104960a716a1861da203ed3157a57eb9d465bd7bedc8c1",
+  "source_files": 1,
+  "source_part_hashes_verified": true,
+  "remote_source_sha256": null,
+  "server_preview_pages": null,
+  "server_preview_verified": false,
+  "full_preview_text_matches_local": null,
+  "private_preview_status_at_commit": "running",
+  "clean_local_pdf_verified": true,
+  "jobs": [
+    {
+      "kind": "screen",
+      "status": "complete"
+    },
+    {
+      "kind": "compile",
+      "status": "failed"
+    }
+  ],
+  "server_omits_requested_orcid": true,
+  "checked_at_utc": "2026-12-04T14:56:23.621212+00:00"
+}

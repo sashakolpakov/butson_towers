@@ -1,0 +1,7 @@
+{"stage":"field_sign_search_started","pid":67531,"seed":20261128001203}
+{"seconds":5.1683,"field_parameters":5632,"lifts":1426,"mod8_passed":375,"DC_passed":79}
+{"seconds":10.2099,"field_parameters":11776,"lifts":2930,"mod8_passed":713,"DC_passed":165}
+{"seconds":15.2514,"field_parameters":17664,"lifts":4419,"mod8_passed":1092,"DC_passed":256}
+{"seconds":20.3321,"field_parameters":23808,"lifts":5938,"mod8_passed":1454,"DC_passed":323}
+{"seconds":25.5097,"field_parameters":29952,"lifts":7488,"mod8_passed":1850,"DC_passed":411}
+{"seconds":30.6374,"field_parameters":36352,"lifts":9027,"mod8_passed":2234,"DC_passed":493}

@@ -1,0 +1,28 @@
+{
+  "schema": "dense-williamson-axis-search-v1",
+  "p": 13,
+  "m": 4,
+  "mu": 5,
+  "action": "identity",
+  "nonzero_orbits": 3,
+  "pid": 79809,
+  "phase": "exhausted",
+  "method": "enumerate",
+  "updated_utc": "2026-11-28T01:06:12Z",
+  "elapsed_seconds": 0.042541125,
+  "budget_seconds": 1,
+  "fingerprint": "698d3daefb619e3622834f478c722419bd1acec2a98d2447d26eb5d155ed8f7e",
+  "totals": {
+    "axis_patterns_evaluated": 64,
+    "exact_row_count_survivors": 36,
+    "zero_correlation_candidates": 36,
+    "verified_witnesses": 36,
+    "accepted_moves": 64
+  },
+  "best_objective": 0,
+  "best_axes": [
+    1,
+    0,
+    0
+  ]
+}

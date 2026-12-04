@@ -1,0 +1,33 @@
+{
+  "baseline_sha256": "16207e2d66618fa7ed52c03334e10ad01535815eb8e47d5a61d33741ecb6a74c",
+  "staged_sha256": "395f6c572c20e557118bb74477b0624777404264d1036c604a0b75522f4dc20b",
+  "main_source_lines": 867,
+  "total_source_lines": 3851,
+  "all_original_math_fragments_preserved": true,
+  "original_math_fragments": 1602,
+  "all_original_display_tables_equations_and_code_preserved": true,
+  "all_original_labels_preserved": true,
+  "labels": 82,
+  "all_reference_targets_defined": true,
+  "bibliography_unchanged": true,
+  "main_theorem_unchanged": true,
+  "paired_summary_rows": 15,
+  "claim_counts": {
+    "new_orders": 49,
+    "known_orders": 37,
+    "finite_inventory": 86,
+    "families": 17,
+    "Lean_finite_orders": 34,
+    "Lean_families": 9
+  },
+  "appendices": [
+    "Finite T-matrices and coefficient calculations",
+    "Trace metrics and sixth-root action",
+    "Finite commuting sources",
+    "Spence starters and arithmetic",
+    "Cubic seed and tripling",
+    "Paired-design data",
+    "Earlier constructions and comparisons",
+    "Formal verification"
+  ]
+}

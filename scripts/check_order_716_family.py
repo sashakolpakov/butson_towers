@@ -6,7 +6,7 @@ import argparse
 import json
 from pathlib import Path
 
-from experiments.scalar_lift.order_716_family import build_order_716_family_report
+from search.code.order_716_family import build_order_716_family_report
 
 
 def main():

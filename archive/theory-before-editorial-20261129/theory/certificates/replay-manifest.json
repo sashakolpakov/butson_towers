@@ -1,0 +1,30 @@
+{
+  "schema": "theory-proof-and-finite-replay-manifest-v2",
+  "checked_at_utc": "2026-11-29T14:07:12.292331+00:00",
+  "first_local_draft_manifest_preserved_at": "archive/theory-local-v1-20261129/theory/certificates/replay-manifest.json",
+  "files": [
+    {
+      "path": "theory/code/density_checks.py",
+      "sha256": "fa52eba76a4a40dbc21191e3805f807d9cce0bee6f015ea689e68a8ee8dfddbf"
+    },
+    {
+      "path": "theory/tests/test_density_checks.py",
+      "sha256": "21e8eb6a5bdec2cabe684989978f54ac1ff297abbeb1d7550e20bdfce1805cec"
+    },
+    {
+      "path": "theory/certificates/interval-counts.json",
+      "sha256": "1464f442dd3587c5a7565a47217a8118d83b42824b02313d1d13579d926ef4b8"
+    },
+    {
+      "path": "theory/manuscript/main.tex",
+      "sha256": "99a507d564d2cae0964ce48fbc9ab143ab563cbbabe47c6c60ca0636ef21a84a"
+    },
+    {
+      "path": "theory/certificates/bootstrap-20261129/manifest.json",
+      "sha256": "1648fd7e58e7ac4bcf305bae19dded5f6e73d1d959a1eadc4981fecf0bfc5512"
+    }
+  ],
+  "scope": "Current local source and bounded replay bindings; the previous ten-page draft remains archived unchanged.",
+  "theory_tests_passed": 69,
+  "remote_writes_performed": false
+}

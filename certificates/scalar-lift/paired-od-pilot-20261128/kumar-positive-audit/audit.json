@@ -1,0 +1,781 @@
+{
+  "scope": "Positive-source gate audit only. No absence is interpreted as a new-order proof. No manuscript labels changed.",
+  "source_urls": {
+    "frontier": "https://raw.githubusercontent.com/vatskishan03/Hadamard/main/FRONTIER.md",
+    "notes106": "https://raw.githubusercontent.com/vatskishan03/Hadamard/main/search/NOTES.md#106-what-multiplication-theorems-can-still-reach-n--2027-and-turyns-conference-matrix-of-order-2026",
+    "Paley_blocks": "https://raw.githubusercontent.com/vatskishan03/Hadamard/main/hadamard/PALEY_BLOCKS.md"
+  },
+  "source_sha256": {
+    "/Users/sasha/butson_towers/certificates/scalar-lift/completed-order-inventory.json": "b138418bf7418e0a807f93cfe99eba4db176f87ca24bffaff4437bcac718f782",
+    "/tmp/paired-hadamard-primary/current-FRONTIER.md": "e67e681689e3a02a3426d8c70800244bb7e2b6eb0f024987fa7ca0ff63f0e9bd",
+    "/tmp/paired-OD-primary-audit-20261128/Kumar-search-NOTES.md": "37027ff88226bd891e8e8e9199970b1c65d6e398886b1d69f96fc035970d516b",
+    "/tmp/cati-pasechnik-v2.txt": "1e527d25d8641d501a50a5e5bd7bdb4bf363a3d32fd85a44544b917bd4a5a736"
+  },
+  "snapshot_times": {
+    "frontier": "2026-11-28T01:27:36Z",
+    "notes": "2026-11-28T02:00:12Z"
+  },
+  "announced_new_orders": [
+    7572,
+    17668,
+    22716,
+    32812,
+    42908,
+    58052,
+    73196,
+    78244,
+    93388,
+    98436,
+    108532,
+    118628,
+    128724,
+    133772,
+    148916,
+    153964,
+    169108,
+    174156,
+    184252,
+    199396,
+    229684,
+    234732,
+    244828,
+    259972,
+    275116,
+    295308,
+    320548,
+    386172,
+    2985892,
+    4772884,
+    13001124,
+    15131380,
+    38816596,
+    291145924
+  ],
+  "announced_order_count": 34,
+  "frontier_literal_mentions": {
+    "7572": [
+      209
+    ]
+  },
+  "notes_literal_mentions": {
+    "7572": [
+      198,
+      329
+    ]
+  },
+  "arithmetic_audit_t_bound": 463,
+  "arithmetic_scope": "Every divisor t <= 463 is allowed, even without a known T source; thus this is an upper envelope over bounded T partners, not a claim that all such T sources exist.",
+  "modulus_gate": "All 34 announced orders are 4 mod 8, excluding the order-8(x+y), order-8ab, and doubled consequences of section106 as equal-order overlaps.",
+  "bounded_Paley_Turyn_Miyamoto_positive_matches": 0,
+  "per_order": [
+    {
+      "order": 7572,
+      "mod8": 4,
+      "t631_partner": 3,
+      "all_divisors_t_at_most_463_tested": 2,
+      "positive_formula_exclusion_found": false,
+      "larger_T_Paley_block_conditional_parameters": [
+        {
+          "t": 631,
+          "s": 3,
+          "q": 11,
+          "T_source_supplied": false
+        },
+        {
+          "t": 1893,
+          "s": 1,
+          "q": 3,
+          "T_source_supplied": false
+        }
+      ]
+    },
+    {
+      "order": 17668,
+      "mod8": 4,
+      "t631_partner": 7,
+      "all_divisors_t_at_most_463_tested": 2,
+      "positive_formula_exclusion_found": false,
+      "larger_T_Paley_block_conditional_parameters": [
+        {
+          "t": 631,
+          "s": 7,
+          "q": 27,
+          "T_source_supplied": false
+        },
+        {
+          "t": 4417,
+          "s": 1,
+          "q": 3,
+          "T_source_supplied": false
+        }
+      ]
+    },
+    {
+      "order": 22716,
+      "mod8": 4,
+      "t631_partner": 9,
+      "all_divisors_t_at_most_463_tested": 3,
+      "positive_formula_exclusion_found": false,
+      "larger_T_Paley_block_conditional_parameters": [
+        {
+          "t": 1893,
+          "s": 3,
+          "q": 11,
+          "T_source_supplied": false
+        },
+        {
+          "t": 5679,
+          "s": 1,
+          "q": 3,
+          "T_source_supplied": false
+        }
+      ]
+    },
+    {
+      "order": 32812,
+      "mod8": 4,
+      "t631_partner": 13,
+      "all_divisors_t_at_most_463_tested": 2,
+      "positive_formula_exclusion_found": false,
+      "larger_T_Paley_block_conditional_parameters": [
+        {
+          "t": 8203,
+          "s": 1,
+          "q": 3,
+          "T_source_supplied": false
+        }
+      ]
+    },
+    {
+      "order": 42908,
+      "mod8": 4,
+      "t631_partner": 17,
+      "all_divisors_t_at_most_463_tested": 2,
+      "positive_formula_exclusion_found": false,
+      "larger_T_Paley_block_conditional_parameters": [
+        {
+          "t": 631,
+          "s": 17,
+          "q": 67,
+          "T_source_supplied": false
+        },
+        {
+          "t": 10727,
+          "s": 1,
+          "q": 3,
+          "T_source_supplied": false
+        }
+      ]
+    },
+    {
+      "order": 58052,
+      "mod8": 4,
+      "t631_partner": 23,
+      "all_divisors_t_at_most_463_tested": 2,
+      "positive_formula_exclusion_found": false,
+      "larger_T_Paley_block_conditional_parameters": [
+        {
+          "t": 14513,
+          "s": 1,
+          "q": 3,
+          "T_source_supplied": false
+        }
+      ]
+    },
+    {
+      "order": 73196,
+      "mod8": 4,
+      "t631_partner": 29,
+      "all_divisors_t_at_most_463_tested": 2,
+      "positive_formula_exclusion_found": false,
+      "larger_T_Paley_block_conditional_parameters": [
+        {
+          "t": 18299,
+          "s": 1,
+          "q": 3,
+          "T_source_supplied": false
+        }
+      ]
+    },
+    {
+      "order": 78244,
+      "mod8": 4,
+      "t631_partner": 31,
+      "all_divisors_t_at_most_463_tested": 2,
+      "positive_formula_exclusion_found": false,
+      "larger_T_Paley_block_conditional_parameters": [
+        {
+          "t": 19561,
+          "s": 1,
+          "q": 3,
+          "T_source_supplied": false
+        }
+      ]
+    },
+    {
+      "order": 93388,
+      "mod8": 4,
+      "t631_partner": 37,
+      "all_divisors_t_at_most_463_tested": 2,
+      "positive_formula_exclusion_found": false,
+      "larger_T_Paley_block_conditional_parameters": [
+        {
+          "t": 23347,
+          "s": 1,
+          "q": 3,
+          "T_source_supplied": false
+        }
+      ]
+    },
+    {
+      "order": 98436,
+      "mod8": 4,
+      "t631_partner": 39,
+      "all_divisors_t_at_most_463_tested": 4,
+      "positive_formula_exclusion_found": false,
+      "larger_T_Paley_block_conditional_parameters": [
+        {
+          "t": 8203,
+          "s": 3,
+          "q": 11,
+          "T_source_supplied": false
+        },
+        {
+          "t": 24609,
+          "s": 1,
+          "q": 3,
+          "T_source_supplied": false
+        }
+      ]
+    },
+    {
+      "order": 108532,
+      "mod8": 4,
+      "t631_partner": 43,
+      "all_divisors_t_at_most_463_tested": 2,
+      "positive_formula_exclusion_found": false,
+      "larger_T_Paley_block_conditional_parameters": [
+        {
+          "t": 27133,
+          "s": 1,
+          "q": 3,
+          "T_source_supplied": false
+        }
+      ]
+    },
+    {
+      "order": 118628,
+      "mod8": 4,
+      "t631_partner": 47,
+      "all_divisors_t_at_most_463_tested": 2,
+      "positive_formula_exclusion_found": false,
+      "larger_T_Paley_block_conditional_parameters": [
+        {
+          "t": 29657,
+          "s": 1,
+          "q": 3,
+          "T_source_supplied": false
+        }
+      ]
+    },
+    {
+      "order": 128724,
+      "mod8": 4,
+      "t631_partner": 51,
+      "all_divisors_t_at_most_463_tested": 4,
+      "positive_formula_exclusion_found": false,
+      "larger_T_Paley_block_conditional_parameters": [
+        {
+          "t": 1893,
+          "s": 17,
+          "q": 67,
+          "T_source_supplied": false
+        },
+        {
+          "t": 10727,
+          "s": 3,
+          "q": 11,
+          "T_source_supplied": false
+        },
+        {
+          "t": 32181,
+          "s": 1,
+          "q": 3,
+          "T_source_supplied": false
+        }
+      ]
+    },
+    {
+      "order": 133772,
+      "mod8": 4,
+      "t631_partner": 53,
+      "all_divisors_t_at_most_463_tested": 2,
+      "positive_formula_exclusion_found": false,
+      "larger_T_Paley_block_conditional_parameters": [
+        {
+          "t": 631,
+          "s": 53,
+          "q": 211,
+          "T_source_supplied": false
+        },
+        {
+          "t": 33443,
+          "s": 1,
+          "q": 3,
+          "T_source_supplied": false
+        }
+      ]
+    },
+    {
+      "order": 148916,
+      "mod8": 4,
+      "t631_partner": 59,
+      "all_divisors_t_at_most_463_tested": 2,
+      "positive_formula_exclusion_found": false,
+      "larger_T_Paley_block_conditional_parameters": [
+        {
+          "t": 37229,
+          "s": 1,
+          "q": 3,
+          "T_source_supplied": false
+        }
+      ]
+    },
+    {
+      "order": 153964,
+      "mod8": 4,
+      "t631_partner": 61,
+      "all_divisors_t_at_most_463_tested": 2,
+      "positive_formula_exclusion_found": false,
+      "larger_T_Paley_block_conditional_parameters": [
+        {
+          "t": 631,
+          "s": 61,
+          "q": 243,
+          "T_source_supplied": false
+        },
+        {
+          "t": 38491,
+          "s": 1,
+          "q": 3,
+          "T_source_supplied": false
+        }
+      ]
+    },
+    {
+      "order": 169108,
+      "mod8": 4,
+      "t631_partner": 67,
+      "all_divisors_t_at_most_463_tested": 2,
+      "positive_formula_exclusion_found": false,
+      "larger_T_Paley_block_conditional_parameters": [
+        {
+          "t": 42277,
+          "s": 1,
+          "q": 3,
+          "T_source_supplied": false
+        }
+      ]
+    },
+    {
+      "order": 174156,
+      "mod8": 4,
+      "t631_partner": 69,
+      "all_divisors_t_at_most_463_tested": 4,
+      "positive_formula_exclusion_found": false,
+      "larger_T_Paley_block_conditional_parameters": [
+        {
+          "t": 14513,
+          "s": 3,
+          "q": 11,
+          "T_source_supplied": false
+        },
+        {
+          "t": 43539,
+          "s": 1,
+          "q": 3,
+          "T_source_supplied": false
+        }
+      ]
+    },
+    {
+      "order": 184252,
+      "mod8": 4,
+      "t631_partner": 73,
+      "all_divisors_t_at_most_463_tested": 2,
+      "positive_formula_exclusion_found": false,
+      "larger_T_Paley_block_conditional_parameters": [
+        {
+          "t": 46063,
+          "s": 1,
+          "q": 3,
+          "T_source_supplied": false
+        }
+      ]
+    },
+    {
+      "order": 199396,
+      "mod8": 4,
+      "t631_partner": 79,
+      "all_divisors_t_at_most_463_tested": 2,
+      "positive_formula_exclusion_found": false,
+      "larger_T_Paley_block_conditional_parameters": [
+        {
+          "t": 49849,
+          "s": 1,
+          "q": 3,
+          "T_source_supplied": false
+        }
+      ]
+    },
+    {
+      "order": 229684,
+      "mod8": 4,
+      "t631_partner": 91,
+      "all_divisors_t_at_most_463_tested": 4,
+      "positive_formula_exclusion_found": false,
+      "larger_T_Paley_block_conditional_parameters": [
+        {
+          "t": 8203,
+          "s": 7,
+          "q": 27,
+          "T_source_supplied": false
+        },
+        {
+          "t": 57421,
+          "s": 1,
+          "q": 3,
+          "T_source_supplied": false
+        }
+      ]
+    },
+    {
+      "order": 234732,
+      "mod8": 4,
+      "t631_partner": 93,
+      "all_divisors_t_at_most_463_tested": 4,
+      "positive_formula_exclusion_found": false,
+      "larger_T_Paley_block_conditional_parameters": [
+        {
+          "t": 19561,
+          "s": 3,
+          "q": 11,
+          "T_source_supplied": false
+        },
+        {
+          "t": 58683,
+          "s": 1,
+          "q": 3,
+          "T_source_supplied": false
+        }
+      ]
+    },
+    {
+      "order": 244828,
+      "mod8": 4,
+      "t631_partner": 97,
+      "all_divisors_t_at_most_463_tested": 2,
+      "positive_formula_exclusion_found": false,
+      "larger_T_Paley_block_conditional_parameters": [
+        {
+          "t": 61207,
+          "s": 1,
+          "q": 3,
+          "T_source_supplied": false
+        }
+      ]
+    },
+    {
+      "order": 259972,
+      "mod8": 4,
+      "t631_partner": 103,
+      "all_divisors_t_at_most_463_tested": 2,
+      "positive_formula_exclusion_found": false,
+      "larger_T_Paley_block_conditional_parameters": [
+        {
+          "t": 64993,
+          "s": 1,
+          "q": 3,
+          "T_source_supplied": false
+        }
+      ]
+    },
+    {
+      "order": 275116,
+      "mod8": 4,
+      "t631_partner": 109,
+      "all_divisors_t_at_most_463_tested": 2,
+      "positive_formula_exclusion_found": false,
+      "larger_T_Paley_block_conditional_parameters": [
+        {
+          "t": 68779,
+          "s": 1,
+          "q": 3,
+          "T_source_supplied": false
+        }
+      ]
+    },
+    {
+      "order": 295308,
+      "mod8": 4,
+      "t631_partner": 117,
+      "all_divisors_t_at_most_463_tested": 6,
+      "positive_formula_exclusion_found": false,
+      "larger_T_Paley_block_conditional_parameters": [
+        {
+          "t": 631,
+          "s": 117,
+          "q": 467,
+          "T_source_supplied": false
+        },
+        {
+          "t": 24609,
+          "s": 3,
+          "q": 11,
+          "T_source_supplied": false
+        },
+        {
+          "t": 73827,
+          "s": 1,
+          "q": 3,
+          "T_source_supplied": false
+        }
+      ]
+    },
+    {
+      "order": 320548,
+      "mod8": 4,
+      "t631_partner": 127,
+      "all_divisors_t_at_most_463_tested": 2,
+      "positive_formula_exclusion_found": false,
+      "larger_T_Paley_block_conditional_parameters": [
+        {
+          "t": 80137,
+          "s": 1,
+          "q": 3,
+          "T_source_supplied": false
+        }
+      ]
+    },
+    {
+      "order": 386172,
+      "mod8": 4,
+      "t631_partner": 153,
+      "all_divisors_t_at_most_463_tested": 6,
+      "positive_formula_exclusion_found": false,
+      "larger_T_Paley_block_conditional_parameters": [
+        {
+          "t": 5679,
+          "s": 17,
+          "q": 67,
+          "T_source_supplied": false
+        },
+        {
+          "t": 32181,
+          "s": 3,
+          "q": 11,
+          "T_source_supplied": false
+        },
+        {
+          "t": 96543,
+          "s": 1,
+          "q": 3,
+          "T_source_supplied": false
+        }
+      ]
+    },
+    {
+      "order": 2985892,
+      "mod8": 4,
+      "t631_partner": 1183,
+      "all_divisors_t_at_most_463_tested": 5,
+      "positive_formula_exclusion_found": false,
+      "larger_T_Paley_block_conditional_parameters": [
+        {
+          "t": 106639,
+          "s": 7,
+          "q": 27,
+          "T_source_supplied": false
+        },
+        {
+          "t": 746473,
+          "s": 1,
+          "q": 3,
+          "T_source_supplied": false
+        }
+      ]
+    },
+    {
+      "order": 4772884,
+      "mod8": 4,
+      "t631_partner": 1891,
+      "all_divisors_t_at_most_463_tested": 3,
+      "positive_formula_exclusion_found": false,
+      "larger_T_Paley_block_conditional_parameters": [
+        {
+          "t": 19561,
+          "s": 61,
+          "q": 243,
+          "T_source_supplied": false
+        },
+        {
+          "t": 1193221,
+          "s": 1,
+          "q": 3,
+          "T_source_supplied": false
+        }
+      ]
+    },
+    {
+      "order": 13001124,
+      "mod8": 4,
+      "t631_partner": 5151,
+      "all_divisors_t_at_most_463_tested": 6,
+      "positive_formula_exclusion_found": false,
+      "larger_T_Paley_block_conditional_parameters": [
+        {
+          "t": 191193,
+          "s": 17,
+          "q": 67,
+          "T_source_supplied": false
+        },
+        {
+          "t": 1083427,
+          "s": 3,
+          "q": 11,
+          "T_source_supplied": false
+        },
+        {
+          "t": 3250281,
+          "s": 1,
+          "q": 3,
+          "T_source_supplied": false
+        }
+      ]
+    },
+    {
+      "order": 15131380,
+      "mod8": 4,
+      "t631_partner": 5995,
+      "all_divisors_t_at_most_463_tested": 5,
+      "positive_formula_exclusion_found": false,
+      "larger_T_Paley_block_conditional_parameters": [
+        {
+          "t": 545,
+          "s": 6941,
+          "q": 27763,
+          "T_source_supplied": false
+        },
+        {
+          "t": 1199,
+          "s": 3155,
+          "q": 12619,
+          "T_source_supplied": false
+        },
+        {
+          "t": 6941,
+          "s": 545,
+          "q": 2179,
+          "T_source_supplied": false
+        },
+        {
+          "t": 343895,
+          "s": 11,
+          "q": 43,
+          "T_source_supplied": false
+        },
+        {
+          "t": 756569,
+          "s": 5,
+          "q": 19,
+          "T_source_supplied": false
+        },
+        {
+          "t": 3782845,
+          "s": 1,
+          "q": 3,
+          "T_source_supplied": false
+        }
+      ]
+    },
+    {
+      "order": 38816596,
+      "mod8": 4,
+      "t631_partner": 15379,
+      "all_divisors_t_at_most_463_tested": 5,
+      "positive_formula_exclusion_found": false,
+      "larger_T_Paley_block_conditional_parameters": [
+        {
+          "t": 1386307,
+          "s": 7,
+          "q": 27,
+          "T_source_supplied": false
+        },
+        {
+          "t": 9704149,
+          "s": 1,
+          "q": 3,
+          "T_source_supplied": false
+        }
+      ]
+    },
+    {
+      "order": 291145924,
+      "mod8": 4,
+      "t631_partner": 115351,
+      "all_divisors_t_at_most_463_tested": 3,
+      "positive_formula_exclusion_found": false,
+      "larger_T_Paley_block_conditional_parameters": [
+        {
+          "t": 1193221,
+          "s": 61,
+          "q": 243,
+          "T_source_supplied": false
+        },
+        {
+          "t": 72786481,
+          "s": 1,
+          "q": 3,
+          "T_source_supplied": false
+        }
+      ]
+    }
+  ],
+  "paired20w_endpoints": [
+    {
+      "order": 14968,
+      "status": "Known",
+      "construction": "Miyamoto III, Theorem 7",
+      "formula": "H(8q), q and 2q-3 prime, q = 3 mod 4",
+      "q": 1871,
+      "q_prime": true,
+      "two_q_minus_three": 3739,
+      "two_q_minus_three_prime": true,
+      "primary_summary_url": "https://arxiv.org/html/2610.27175v2#S4.T4"
+    },
+    {
+      "order": 21688,
+      "status": "Known",
+      "construction": "Miyamoto III, Theorem 7",
+      "formula": "H(8q), q and 2q-3 prime, q = 3 mod 4",
+      "q": 2711,
+      "q_prime": true,
+      "two_q_minus_three": 5419,
+      "two_q_minus_three_prime": true,
+      "primary_summary_url": "https://arxiv.org/html/2610.27175v2#S4.T4"
+    },
+    {
+      "order": 43768,
+      "status": "Known",
+      "construction": "Miyamoto III, Theorem 7",
+      "formula": "H(8q), q and 2q-3 prime, q = 3 mod 4",
+      "q": 5471,
+      "q_prime": true,
+      "two_q_minus_three": 10939,
+      "two_q_minus_three_prime": true,
+      "primary_summary_url": "https://arxiv.org/html/2610.27175v2#S4.T4"
+    }
+  ],
+  "frontier_caution": "FRONTIER still says 4792 is open although a later public construction is independently verified; retain its positive constructions rather than importing its complete target-status counts.",
+  "literature_limit": "No claim that all larger T sources, other WT families, conditional quaternary/conference inputs, or every recursive theorem have been excluded."
+}

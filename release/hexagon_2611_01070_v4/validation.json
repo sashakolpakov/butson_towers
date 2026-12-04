@@ -1,0 +1,247 @@
+{
+  "all_local_checks_passed": true,
+  "source_sha256": "7c831cee0439fd7f84e4d13c4598731123874f497486762bb18addf559b8d53d",
+  "language_audit": {
+    "before_sha256": "395f6c572c20e557118bb74477b0624777404264d1036c604a0b75522f4dc20b",
+    "after_sha256": "7c831cee0439fd7f84e4d13c4598731123874f497486762bb18addf559b8d53d",
+    "original_math_fragments": 1845,
+    "all_existing_math_preserved": true,
+    "added_notation_definition": "$B$",
+    "original_tables_equations_and_code_preserved": true,
+    "original_main_theorem_unchanged": true,
+    "all_reference_targets_defined": true,
+    "bibliography_change": "Pinned the cited repository and reproduction instructions to the audited v4 code snapshot.",
+    "prose_edits_in_independent_passes": 78,
+    "source_snapshot_tag": "hexagon-2611.01070-v4-code"
+  },
+  "pdf": {
+    "pages": 45,
+    "main_text_pages": 10,
+    "appendices": 8,
+    "undefined_references": false,
+    "overfull_boxes": false,
+    "fresh_export_build_succeeded": true
+  },
+  "repository_suite": {
+    "distinct_tests_verified": 526,
+    "additional_subtests_verified": 4,
+    "initial_export_full_run": {
+      "passed": 522,
+      "failed": 1,
+      "errors": 3,
+      "all_four_due_to_missing_ignored_T463_source": true
+    },
+    "corrected_export_module": {
+      "passed": 6,
+      "failed": 0,
+      "errors": 0,
+      "two_also_passed_initial_run": true
+    },
+    "packaging_correction": "Retained all five public T463 source/provenance files. No previously tested source, test, data or documentation file changed.",
+    "all_previously_validated_files_byte_identical": true,
+    "working_branch_and_index_unchanged": true
+  },
+  "manuscript_data": {
+    "all_checks_passed": true,
+    "T_lengths": [
+      127,
+      631
+    ],
+    "Williamson_orders": [
+      3,
+      7,
+      9,
+      13,
+      17,
+      23,
+      29,
+      31,
+      37,
+      39,
+      43,
+      51,
+      61
+    ],
+    "strong_starters": 8,
+    "additional_strong_starters": 8,
+    "specified_infinite_families": 17,
+    "additional_spence_first_members": [
+      [
+        25,
+        325,
+        820300
+      ],
+      [
+        73,
+        2701,
+        6817324
+      ],
+      [
+        157,
+        12403,
+        31305172
+      ],
+      [
+        181,
+        16471,
+        41572804
+      ],
+      [
+        193,
+        18721,
+        47251804
+      ],
+      [
+        233,
+        27261,
+        68806764
+      ]
+    ],
+    "additional_quadruple_widths": [
+      47,
+      53,
+      59,
+      67,
+      69,
+      73,
+      79,
+      93,
+      97,
+      103,
+      109,
+      127
+    ],
+    "cubic_seed_order": 13,
+    "paired_input_and_output_orders": [
+      [
+        6540,
+        26168
+      ],
+      [
+        6740,
+        26968
+      ],
+      [
+        10700,
+        42808
+      ],
+      [
+        11180,
+        44728
+      ],
+      [
+        13740,
+        54968
+      ],
+      [
+        13820,
+        55288
+      ],
+      [
+        16580,
+        66328
+      ],
+      [
+        18780,
+        75128
+      ],
+      [
+        20180,
+        80728
+      ],
+      [
+        20540,
+        82168
+      ],
+      [
+        21540,
+        86168
+      ],
+      [
+        22140,
+        88568
+      ],
+      [
+        22820,
+        91288
+      ],
+      [
+        22940,
+        91768
+      ],
+      [
+        22980,
+        91928
+      ]
+    ],
+    "additional_known_SY_parameters": [
+      [
+        54968,
+        6871,
+        3435,
+        6869
+      ],
+      [
+        88568,
+        11071,
+        5535,
+        11069
+      ],
+      [
+        91928,
+        11491,
+        5745,
+        11489
+      ]
+    ],
+    "printed_pair_F3_ranks": {
+      "13": 26,
+      "39": 39,
+      "117": 89,
+      "351": 195
+    },
+    "order885924_F3_rank": 246090,
+    "Paley_order885924_F3_rank": 442962,
+    "known_Paley_parameters_prime": [
+      885923,
+      9314821
+    ]
+  },
+  "family_inventory": {
+    "all_checks_passed": true,
+    "completed_orders": 86,
+    "new_orders_to_best_of_authors_knowledge": 49,
+    "known_orders": 37,
+    "explicit_families": 17,
+    "additional_families": 8,
+    "additional_finite_orders": [
+      820300,
+      6817324,
+      31305172,
+      41572804,
+      47251804,
+      68806764
+    ],
+    "Lean_finite_orders": 34,
+    "Lean_families": 9
+  },
+  "appendix_commands": {
+    "paired_replay_succeeded": true,
+    "extended_spence_replay_succeeded": true,
+    "T463_independent_decoder_byte_identical": true
+  },
+  "portable_Lean_package": {
+    "sha256": "6ff9f98c20fa577dcb9c756e0c904d85b4c57c23f62238450cd3fe7e0f69f1e5",
+    "payload_check": {
+      "schema": "checked-additional-source-payload-v1",
+      "success": true,
+      "kernel_checked": false,
+      "scope": "payload hashes, exact source/import set and literal data bindings only",
+      "expected_additional_theorems": 48,
+      "dependency_pins": null
+    },
+    "kernel_rerun_this_audit": false,
+    "formal_scope": "original 34 finite orders and nine families only"
+  },
+  "publication_scope": "Only main.tex is uploaded to Hexagon; the versioned code snapshot supplies the reproduction package."
+}

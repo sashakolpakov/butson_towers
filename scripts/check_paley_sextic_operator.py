@@ -6,7 +6,7 @@ import argparse
 import json
 from pathlib import Path
 
-from experiments.scalar_lift.paley_sextic_operator import build_paley_sextic_operator_report
+from search.code.paley_sextic_operator import build_paley_sextic_operator_report
 
 
 def main():

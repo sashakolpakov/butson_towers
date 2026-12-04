@@ -1,0 +1,39 @@
+{
+  "success": true,
+  "scope": "compressed profiles only; no binary lift, border, or Hadamard existence claim",
+  "method": "forced constant row plus full-correlation 2+1 lookup; no catalogue imports",
+  "source_sha256": "0f1b55b52ecf93252b536d2dc4e52f91c086236681b97106b7e307995d610b4b",
+  "records": [
+    {
+      "s": 57,
+      "profiles": 92,
+      "seconds": 0.1639453750103712,
+      "equals_proposed_catalogue": true
+    },
+    {
+      "s": 119,
+      "profiles": 184,
+      "seconds": 0.38745654199738055,
+      "equals_proposed_catalogue": true
+    },
+    {
+      "s": 119,
+      "orbit_weights": [
+        1,
+        8,
+        8,
+        3,
+        24,
+        24,
+        3,
+        24,
+        24
+      ],
+      "profiles": 4,
+      "seconds": 0.06625083298422396,
+      "equals_proposed_catalogue": true,
+      "all_rows_vertex_reflective": 2,
+      "common_inversion_orbits": 3
+    }
+  ]
+}

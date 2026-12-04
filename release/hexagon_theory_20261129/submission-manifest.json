@@ -1,0 +1,363 @@
+{
+  "schema": "hexagon-theory-submission-v1",
+  "title": "New Hadamard orders via multiplicative functions",
+  "requested_reserved_identifier": "2611.00962v2",
+  "reservation_reuse": "Unavailable: no record recovered; official cancellation policy keeps allocated identifiers unreused.",
+  "operation": "new_article",
+  "source_sha256": "c79f9d3d73a81c9ab1e0bb6707cb2a6bc03ba6400209effef00f4ecc1b8e87c3",
+  "source_bytes": 59433,
+  "source_archive_sha256": "ed64c7dfa87d1bd0fd700a534750feb1ccc541413cbfac4b8750997db536dbda",
+  "source_archive_bytes": 224356,
+  "metadata_sha256": "210267c17d9bc5fbc9cfca68c2cc8201748830346cd527712511b4bff01a6c00",
+  "pages": 20,
+  "main_text_ends_on_page": 11,
+  "appendices": 6,
+  "source_archive_members": [
+    {
+      "path": "main.tex",
+      "bytes": 59433,
+      "sha256": "c79f9d3d73a81c9ab1e0bb6707cb2a6bc03ba6400209effef00f4ecc1b8e87c3"
+    },
+    {
+      "path": "anc/replay/LICENSE.json",
+      "bytes": 1165,
+      "sha256": "c778b5342f0a59df50e141b0a462f10b1636177ca5a2a6ab983a8fe3553b91ea"
+    },
+    {
+      "path": "anc/replay/README.json",
+      "bytes": 2660,
+      "sha256": "8b7fd9dbc29a0540946ddc81dc795af98041dc37b8dd5452ec9723eafa81cd29"
+    },
+    {
+      "path": "anc/replay/artifacts/hadamard-7572/certificate.json",
+      "bytes": 13741,
+      "sha256": "5c37e95c97ded5025b7b5bd92b9c994a09f419426a04e564872eda4b19f899b1"
+    },
+    {
+      "path": "anc/replay/artifacts/hadamard-7572/recipe.py",
+      "bytes": 9493,
+      "sha256": "a839a6052b2bd6b55170304318099e61cc62b1b9e3d525834a4d131bd9900ec8"
+    },
+    {
+      "path": "anc/replay/artifacts/hadamard-7572/t631.json",
+      "bytes": 47917,
+      "sha256": "c5497ef485a23f1c99385035eaf02472b4dad4dee9d906d0d6b2aeb2f3680871"
+    },
+    {
+      "path": "anc/replay/certificates/scalar-lift/completed-order-inventory-v3.json",
+      "bytes": 55709,
+      "sha256": "00537e469ca7cf2289d81da141e00cf9b8f4448d8e058da8b8c75633add62707"
+    },
+    {
+      "path": "anc/replay/certificates/scalar-lift/known-order-paley-comparison.json",
+      "bytes": 7927,
+      "sha256": "5c16d568d7f30d5bb06cad187f920fd482a67721614a3170a832a67e7a5352a0"
+    },
+    {
+      "path": "anc/replay/manifest.json",
+      "bytes": 15774,
+      "sha256": "f831f3cfcabae7999af8ffca09309fc2e8e6bc0e072acf82214dbcf44e1bcd8d"
+    },
+    {
+      "path": "anc/replay/run_replays.py",
+      "bytes": 2538,
+      "sha256": "93123bd0bb96be2663e6ca7fadcaf95038af7cbd938279a41bc7c7bbf452e7a0"
+    },
+    {
+      "path": "anc/replay/search/__init__.py",
+      "bytes": 66,
+      "sha256": "b6cb8bed1ed901424c85b2dea671b97fca402ec72ad517b881e37cfe7dbc8bb6"
+    },
+    {
+      "path": "anc/replay/search/code/__init__.py",
+      "bytes": 66,
+      "sha256": "b6cb8bed1ed901424c85b2dea671b97fca402ec72ad517b881e37cfe7dbc8bb6"
+    },
+    {
+      "path": "anc/replay/search/code/additional_spence_families.py",
+      "bytes": 11916,
+      "sha256": "42d1728a4511dd8021ece2a1bf305f2dac5b644b6adcb63dcc8f90e86bcc0f15"
+    },
+    {
+      "path": "anc/replay/search/code/bh13_6_seed.json",
+      "bytes": 1001,
+      "sha256": "8ff8f10160828e8cc0372ecb045fca397aaf5c44c8f0db06d7aad1ebcb8cf003"
+    },
+    {
+      "path": "anc/replay/search/code/bordered_seed_assembly.py",
+      "bytes": 5734,
+      "sha256": "651e5fb5da0ad3f46a5bfc314ebdd9391adfd896dd9a1a656f7a2e0e2b864fa8"
+    },
+    {
+      "path": "anc/replay/search/code/broad_source_acquisition.py",
+      "bytes": 8866,
+      "sha256": "a66396a574d6422797ce711f4101ee83ec4fe6e79b0b227cd649628f215a8cc4"
+    },
+    {
+      "path": "anc/replay/search/code/catalogue_source_acquisition.py",
+      "bytes": 9559,
+      "sha256": "17958cc921fe8b14f623e680c656ea48a9ef86148076e8897ffd3be10120b314"
+    },
+    {
+      "path": "anc/replay/search/code/cyclotomic_towers.py",
+      "bytes": 12044,
+      "sha256": "614ef0fb2389c3c9b18b6009f3ca648cfa3f495a10303faa6166c79b5dc7b089"
+    },
+    {
+      "path": "anc/replay/search/code/fifth_dyadic_tower.py",
+      "bytes": 13788,
+      "sha256": "dc24bc1e2cb8095f54e554635ca7ff102c3d69c17b8677dbaba5256cbac373d0"
+    },
+    {
+      "path": "anc/replay/search/code/fifth_gauged_seed_escape.py",
+      "bytes": 8959,
+      "sha256": "ac1b5da9d7a19d468a35bec215d2c232ad860ef6d05d684765ac92a33e79de53"
+    },
+    {
+      "path": "anc/replay/search/code/fifth_source_assembly.py",
+      "bytes": 9797,
+      "sha256": "bf92a6692cbece9b41f6390f95418507972c5051da3e9f4b552448a168a48e59"
+    },
+    {
+      "path": "anc/replay/search/code/fifth_source_boundary_audit.py",
+      "bytes": 9766,
+      "sha256": "32dec7b8434d3725531cd1d0ec1d5cd55b3fe07a0a15c5435f52559a9a6e5c7e"
+    },
+    {
+      "path": "anc/replay/search/code/forward_butson_descent.py",
+      "bytes": 15193,
+      "sha256": "e63b7484360b3036e95da9b0d67a3f6ed46321a6165cfd9645c50b7a2690eb72"
+    },
+    {
+      "path": "anc/replay/search/code/forward_source_registry.py",
+      "bytes": 11964,
+      "sha256": "954c478b3ef7e86792e437d328c8fc31f7578dc2556bedcad4db24b23e73709d"
+    },
+    {
+      "path": "anc/replay/search/code/inverse_blocks.py",
+      "bytes": 7600,
+      "sha256": "5a2bc9a658579f8461082904944d93e4e4b1a7555d094065c13af25ffa09114e"
+    },
+    {
+      "path": "anc/replay/search/code/near_williamson_inputs.json",
+      "bytes": 34076,
+      "sha256": "be3da66fbf0517cde1e326e6a60c26acaeb03c0a1948b74bff78bcadad00957f"
+    },
+    {
+      "path": "anc/replay/search/code/rectangular_petrescu_sources.py",
+      "bytes": 18733,
+      "sha256": "6ca189678cbaf728351780c38b7e2c5c811cd0fe3adfe0cea202b3850b90d9fd"
+    },
+    {
+      "path": "anc/replay/search/code/reuse_hadamard_7572_frame.py",
+      "bytes": 13198,
+      "sha256": "ef8f9fe8a91a5a1a904473022dbbb456fe5b580c2cc9bc1c4bfb8fd69ff6d0fc"
+    },
+    {
+      "path": "anc/replay/search/code/scalar_restriction_obstructions.py",
+      "bytes": 9631,
+      "sha256": "86b77f87a548ead9ac520905d21122b73c8a05f12436e83e16eb1037301423a6"
+    },
+    {
+      "path": "anc/replay/search/code/tripled_unreal_scalar_endpoints.py",
+      "bytes": 12856,
+      "sha256": "2cc61ceebd7250c35101ad5e4931896dcd78a0d6ec8b001bda6640f1d715ee43"
+    },
+    {
+      "path": "anc/replay/search/code/vanishing_known_catalogue.py",
+      "bytes": 8137,
+      "sha256": "eeefdae637a1d3d2419d17eeccf7587740b397cf23e952eced8404300807b24d"
+    },
+    {
+      "path": "anc/replay/search/code/williamson_inputs.json",
+      "bytes": 22585,
+      "sha256": "242f554cf113c68ab882e147c3b2702b7bb62e68b66ad36b16c92b6c194f8560"
+    },
+    {
+      "path": "anc/replay/search/code/williamson_order_status.json",
+      "bytes": 28033,
+      "sha256": "74dd93f23c72a9d2bb828eaf7b7ca0b190b32e9000dd97bb99b6a7da095a49ea"
+    },
+    {
+      "path": "anc/replay/search/code/williamson_scalar_endpoints.py",
+      "bytes": 22167,
+      "sha256": "2391ea309c4e8c725fc9f94ea5e9840b491b45cfe61e76ec0575d3264ddef523"
+    },
+    {
+      "path": "anc/replay/search/code/williamson_spence_family.py",
+      "bytes": 19619,
+      "sha256": "f5e65be771c0d59f7e1352207779e8af871c90020d1b968708232f06f220b531"
+    },
+    {
+      "path": "anc/replay/src/hadamard/__init__.py",
+      "bytes": 748,
+      "sha256": "b338f904dfaaf9ab6fbac856999dbc93583aab169866826500ac8c6dc0a65427"
+    },
+    {
+      "path": "anc/replay/src/hadamard/butson.py",
+      "bytes": 1717,
+      "sha256": "c8c4a0fe8e6832574bf13dda3604f8d726842dbaa2a884424e8132ab564fa47d"
+    },
+    {
+      "path": "anc/replay/src/hadamard/cgw.py",
+      "bytes": 27538,
+      "sha256": "23c2a1db9ba0a832060e04f22a8e1e9d01938955662faa8941609373bab2bac3"
+    },
+    {
+      "path": "anc/replay/src/hadamard/coefficients/__init__.py",
+      "bytes": 111,
+      "sha256": "5c82c0fd59c8f4bc0ccf0b9891d2f860107eab3bfecc41e8ab45a005bf2cd70b"
+    },
+    {
+      "path": "anc/replay/src/hadamard/coefficients/cyclotomic.py",
+      "bytes": 18855,
+      "sha256": "a918d4a2d44fbec76f166e97996bd6e862bbc8f2a5c8d24d3022ae7bd5fdba4e"
+    },
+    {
+      "path": "anc/replay/src/hadamard/dense_lift.py",
+      "bytes": 5565,
+      "sha256": "2cd5d0a8aa11504795fb984a18f14c257366822047cf3c43b3a938ac600563bf"
+    },
+    {
+      "path": "anc/replay/src/hadamard/finite_equivalence.py",
+      "bytes": 8677,
+      "sha256": "42f76a51447c66779bc3ba51dd9ab94aa7f984486f06abe3107451097dfb9b37"
+    },
+    {
+      "path": "anc/replay/src/hadamard/hadamard/__init__.py",
+      "bytes": 422,
+      "sha256": "e54ce8cddfad6a6542faa993982e70dc287df16b8db1cfb0f2cd48d595120871"
+    },
+    {
+      "path": "anc/replay/src/hadamard/hadamard/family.py",
+      "bytes": 9002,
+      "sha256": "86275aabe757abda1f2ef4adaca0947cbcb3a76b4fc08cae3f0d7d18398518da"
+    },
+    {
+      "path": "anc/replay/src/hadamard/hadamard/group_developed.py",
+      "bytes": 11031,
+      "sha256": "bdd1aae2d2803d1507dd9694232c0b484b425a31d4d4a9f776d6038b9e34d530"
+    },
+    {
+      "path": "anc/replay/src/hadamard/hadamard/model.py",
+      "bytes": 8835,
+      "sha256": "69da0054093134035cdc90214b5ece3492531427ace79e5a0fc8574fe54c05f9"
+    },
+    {
+      "path": "anc/replay/src/hadamard/hadamard/signs.py",
+      "bytes": 16160,
+      "sha256": "eb51106a43b075ff160d2048a752da4cc503da5b213d5544d1c3a841bb088ecb"
+    },
+    {
+      "path": "anc/replay/src/hadamard/integer_lattice.py",
+      "bytes": 9328,
+      "sha256": "e65211f733a64696ea3093be46ca812ec5bdbc87e9f82673bfe48c07d948253f"
+    },
+    {
+      "path": "anc/replay/src/hadamard/inverse_lift.py",
+      "bytes": 4228,
+      "sha256": "fb2d1a64767e656d73fbaa1ce50680c5749a09eb26d2d6f5e33fe8cfa176fc89"
+    },
+    {
+      "path": "anc/replay/src/hadamard/laurent/__init__.py",
+      "bytes": 294,
+      "sha256": "2a785c08afde675a1c20f28eb21fbda0d3f982d0d85bad26377c68c92e89e4ba"
+    },
+    {
+      "path": "anc/replay/src/hadamard/laurent/ideal.py",
+      "bytes": 7064,
+      "sha256": "165e5e0298fd8da8374cb874b33755315b3380560892cf78900238977170b25c"
+    },
+    {
+      "path": "anc/replay/src/hadamard/laurent/polynomial.py",
+      "bytes": 16931,
+      "sha256": "8688c261772718f2dd50927095c92a7f7ee755926eae2c1b46fab32fb7317437"
+    },
+    {
+      "path": "anc/replay/src/hadamard/provenance.py",
+      "bytes": 1573,
+      "sha256": "e3610e4465bb604d21ff982eed448843a61833c3488886634eaa88ef2bfcad1c"
+    },
+    {
+      "path": "anc/replay/src/hadamard/scalar_lift.py",
+      "bytes": 13002,
+      "sha256": "19f87100c195436490e99b8e11f8bf4cda0a1d9084e7d421d1e33a255724b43f"
+    },
+    {
+      "path": "anc/replay/src/hadamard/types.py",
+      "bytes": 745,
+      "sha256": "be6e39b164266fbbaaff5b08b746d49178910e794bfea96075498a2171314c44"
+    },
+    {
+      "path": "anc/replay/theory/__init__.py",
+      "bytes": 66,
+      "sha256": "b6cb8bed1ed901424c85b2dea671b97fca402ec72ad517b881e37cfe7dbc8bb6"
+    },
+    {
+      "path": "anc/replay/theory/code/__init__.py",
+      "bytes": 66,
+      "sha256": "b6cb8bed1ed901424c85b2dea671b97fca402ec72ad517b881e37cfe7dbc8bb6"
+    },
+    {
+      "path": "anc/replay/theory/code/block_bootstrap.py",
+      "bytes": 15582,
+      "sha256": "ebb823d6ff142525658b000c226cfdd7b2802717026ab5dd38161bddc1053e59"
+    },
+    {
+      "path": "anc/replay/theory/code/density_checks.py",
+      "bytes": 9275,
+      "sha256": "fa52eba76a4a40dbc21191e3805f807d9cce0bee6f015ea689e68a8ee8dfddbf"
+    },
+    {
+      "path": "anc/replay/theory/code/existence_product_closure.py",
+      "bytes": 10825,
+      "sha256": "4d08f2db753c130b124d79f62e31f45d5e13eaf8c7b46045e867a8dd420d36cb"
+    },
+    {
+      "path": "anc/replay/theory/code/paley_t_product.py",
+      "bytes": 16403,
+      "sha256": "a9bbbfeea2193e1689618a17b3927c36a2065343833c1fa8d73e579f3bffcfe2"
+    },
+    {
+      "path": "anc/replay/theory/code/quaternion_bridge_exact.py",
+      "bytes": 9117,
+      "sha256": "c2eca9b29048d90137fbfa8b50b16d043d1ba038a9e978b999f32b2d078adb6d"
+    },
+    {
+      "path": "anc/replay/theory/code/structured_sources.py",
+      "bytes": 7091,
+      "sha256": "34047b3046012348cb6710b7dcc4d640dee9261549a5f46a5d053668957c0881"
+    },
+    {
+      "path": "anc/replay/theory/tests/test_block_bootstrap.py",
+      "bytes": 7203,
+      "sha256": "8f9f102f6bcaedca9e14812e547264f0f9b479754bfaaf6e73aaa6fbb1d846dc"
+    },
+    {
+      "path": "anc/replay/theory/tests/test_density_checks.py",
+      "bytes": 4113,
+      "sha256": "21e8eb6a5bdec2cabe684989978f54ac1ff297abbeb1d7550e20bdfce1805cec"
+    },
+    {
+      "path": "anc/replay/theory/tests/test_existence_product_closure.py",
+      "bytes": 2218,
+      "sha256": "f2fd20ca1aba89813b175bdecacbb50104d2f91eebeb07216a66c639510dda5d"
+    },
+    {
+      "path": "anc/replay/theory/tests/test_paley_t_product.py",
+      "bytes": 7093,
+      "sha256": "3058cc77e131aa7ea7f7c543bcad0345652a2221e03c8626b339583b15239d84"
+    },
+    {
+      "path": "anc/replay/theory/tests/test_quaternion_bridge_exact.py",
+      "bytes": 1886,
+      "sha256": "c9e97bace923408344858d8a587b6d35bcd2718c36bc8d142299c7787a687eb6"
+    },
+    {
+      "path": "anc/replay/theory/tests/test_structured_sources.py",
+      "bytes": 2884,
+      "sha256": "05739451f1990f8e4a8ca22dd58c2289883d7087ebb4d9008c2b651a50e9aa6e"
+    }
+  ],
+  "prepared_at_utc": "2026-11-29T18:14:38.259531+00:00"
+}

@@ -1,0 +1,5964 @@
+{
+  "source": "H1436-tableA2.npy independently reconstructed and matched to primary PNG up sign gauges",
+  "scope": "Diagonal GS pairing templates with same involutive block-diagonal alpha for rows and columns, all two translations; necessary profile filter. Other pairings and automorphisms remain outside scope.",
+  "automorphisms": [
+    {
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "K_generators": [
+        22,
+        2
+      ],
+      "core_pairs": [
+        {
+          "blocks": [
+            0,
+            1
+          ],
+          "source_function": "B",
+          "K_invariant_B_profiles": 1,
+          "row_column_translation_profile_matches": 352
+        },
+        {
+          "blocks": [
+            0,
+            2
+          ],
+          "source_function": "C",
+          "K_invariant_B_profiles": 1,
+          "row_column_translation_profile_matches": 352
+        },
+        {
+          "blocks": [
+            0,
+            3
+          ],
+          "source_function": "D",
+          "K_invariant_B_profiles": 1,
+          "row_column_translation_profile_matches": 352
+        },
+        {
+          "blocks": [
+            1,
+            2
+          ],
+          "source_function": "Dinv",
+          "K_invariant_B_profiles": 1,
+          "row_column_translation_profile_matches": 352
+        },
+        {
+          "blocks": [
+            1,
+            3
+          ],
+          "source_function": "Cinv",
+          "K_invariant_B_profiles": 1,
+          "row_column_translation_profile_matches": 352
+        },
+        {
+          "blocks": [
+            2,
+            3
+          ],
+          "source_function": "Binv",
+          "K_invariant_B_profiles": 1,
+          "row_column_translation_profile_matches": 352
+        }
+      ]
+    },
+    {
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": -1,
+      "K_generators": [
+        22
+      ],
+      "core_pairs": [
+        {
+          "blocks": [
+            0,
+            1
+          ],
+          "source_function": "B",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            2
+          ],
+          "source_function": "C",
+          "K_invariant_B_profiles": 1,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            3
+          ],
+          "source_function": "D",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            2
+          ],
+          "source_function": "Dinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            3
+          ],
+          "source_function": "Cinv",
+          "K_invariant_B_profiles": 1,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            2,
+            3
+          ],
+          "source_function": "Binv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        }
+      ]
+    },
+    {
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 3,
+      "C11_sign": 1,
+      "K_generators": [
+        44,
+        2
+      ],
+      "core_pairs": [
+        {
+          "blocks": [
+            0,
+            1
+          ],
+          "source_function": "B",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            2
+          ],
+          "source_function": "C",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            3
+          ],
+          "source_function": "D",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            2
+          ],
+          "source_function": "Dinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            3
+          ],
+          "source_function": "Cinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            2,
+            3
+          ],
+          "source_function": "Binv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        }
+      ]
+    },
+    {
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 3,
+      "C11_sign": -1,
+      "K_generators": [
+        44
+      ],
+      "core_pairs": [
+        {
+          "blocks": [
+            0,
+            1
+          ],
+          "source_function": "B",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            2
+          ],
+          "source_function": "C",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            3
+          ],
+          "source_function": "D",
+          "K_invariant_B_profiles": 4,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            2
+          ],
+          "source_function": "Dinv",
+          "K_invariant_B_profiles": 4,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            3
+          ],
+          "source_function": "Cinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            2,
+            3
+          ],
+          "source_function": "Binv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        }
+      ]
+    },
+    {
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 5,
+      "C11_sign": 1,
+      "K_generators": [
+        66,
+        2
+      ],
+      "core_pairs": [
+        {
+          "blocks": [
+            0,
+            1
+          ],
+          "source_function": "B",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            2
+          ],
+          "source_function": "C",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            3
+          ],
+          "source_function": "D",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            2
+          ],
+          "source_function": "Dinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            3
+          ],
+          "source_function": "Cinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            2,
+            3
+          ],
+          "source_function": "Binv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        }
+      ]
+    },
+    {
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 5,
+      "C11_sign": -1,
+      "K_generators": [
+        66
+      ],
+      "core_pairs": [
+        {
+          "blocks": [
+            0,
+            1
+          ],
+          "source_function": "B",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            2
+          ],
+          "source_function": "C",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            3
+          ],
+          "source_function": "D",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            2
+          ],
+          "source_function": "Dinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            3
+          ],
+          "source_function": "Cinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            2,
+            3
+          ],
+          "source_function": "Binv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        }
+      ]
+    },
+    {
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 7,
+      "C11_sign": 1,
+      "K_generators": [
+        2
+      ],
+      "core_pairs": [
+        {
+          "blocks": [
+            0,
+            1
+          ],
+          "source_function": "B",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            2
+          ],
+          "source_function": "C",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            3
+          ],
+          "source_function": "D",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            2
+          ],
+          "source_function": "Dinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            3
+          ],
+          "source_function": "Cinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            2,
+            3
+          ],
+          "source_function": "Binv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        }
+      ]
+    },
+    {
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 7,
+      "C11_sign": -1,
+      "K_generators": [],
+      "core_pairs": [
+        {
+          "blocks": [
+            0,
+            1
+          ],
+          "source_function": "B",
+          "K_invariant_B_profiles": 352,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            2
+          ],
+          "source_function": "C",
+          "K_invariant_B_profiles": 352,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            3
+          ],
+          "source_function": "D",
+          "K_invariant_B_profiles": 352,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            2
+          ],
+          "source_function": "Dinv",
+          "K_invariant_B_profiles": 352,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            3
+          ],
+          "source_function": "Cinv",
+          "K_invariant_B_profiles": 352,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            2,
+            3
+          ],
+          "source_function": "Binv",
+          "K_invariant_B_profiles": 352,
+          "row_column_translation_profile_matches": 0
+        }
+      ]
+    },
+    {
+      "M_rows": [
+        1,
+        3
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "K_generators": [
+        88,
+        22,
+        2
+      ],
+      "core_pairs": [
+        {
+          "blocks": [
+            0,
+            1
+          ],
+          "source_function": "B",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            2
+          ],
+          "source_function": "C",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            3
+          ],
+          "source_function": "D",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            2
+          ],
+          "source_function": "Dinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            3
+          ],
+          "source_function": "Cinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            2,
+            3
+          ],
+          "source_function": "Binv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        }
+      ]
+    },
+    {
+      "M_rows": [
+        1,
+        3
+      ],
+      "C8_unit": 1,
+      "C11_sign": -1,
+      "K_generators": [
+        88,
+        22
+      ],
+      "core_pairs": [
+        {
+          "blocks": [
+            0,
+            1
+          ],
+          "source_function": "B",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            2
+          ],
+          "source_function": "C",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            3
+          ],
+          "source_function": "D",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            2
+          ],
+          "source_function": "Dinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            3
+          ],
+          "source_function": "Cinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            2,
+            3
+          ],
+          "source_function": "Binv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        }
+      ]
+    },
+    {
+      "M_rows": [
+        1,
+        3
+      ],
+      "C8_unit": 3,
+      "C11_sign": 1,
+      "K_generators": [
+        88,
+        44,
+        2
+      ],
+      "core_pairs": [
+        {
+          "blocks": [
+            0,
+            1
+          ],
+          "source_function": "B",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            2
+          ],
+          "source_function": "C",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            3
+          ],
+          "source_function": "D",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            2
+          ],
+          "source_function": "Dinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            3
+          ],
+          "source_function": "Cinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            2,
+            3
+          ],
+          "source_function": "Binv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        }
+      ]
+    },
+    {
+      "M_rows": [
+        1,
+        3
+      ],
+      "C8_unit": 3,
+      "C11_sign": -1,
+      "K_generators": [
+        88,
+        44
+      ],
+      "core_pairs": [
+        {
+          "blocks": [
+            0,
+            1
+          ],
+          "source_function": "B",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            2
+          ],
+          "source_function": "C",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            3
+          ],
+          "source_function": "D",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            2
+          ],
+          "source_function": "Dinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            3
+          ],
+          "source_function": "Cinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            2,
+            3
+          ],
+          "source_function": "Binv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        }
+      ]
+    },
+    {
+      "M_rows": [
+        1,
+        3
+      ],
+      "C8_unit": 5,
+      "C11_sign": 1,
+      "K_generators": [
+        88,
+        66,
+        2
+      ],
+      "core_pairs": [
+        {
+          "blocks": [
+            0,
+            1
+          ],
+          "source_function": "B",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            2
+          ],
+          "source_function": "C",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            3
+          ],
+          "source_function": "D",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            2
+          ],
+          "source_function": "Dinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            3
+          ],
+          "source_function": "Cinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            2,
+            3
+          ],
+          "source_function": "Binv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        }
+      ]
+    },
+    {
+      "M_rows": [
+        1,
+        3
+      ],
+      "C8_unit": 5,
+      "C11_sign": -1,
+      "K_generators": [
+        88,
+        66
+      ],
+      "core_pairs": [
+        {
+          "blocks": [
+            0,
+            1
+          ],
+          "source_function": "B",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            2
+          ],
+          "source_function": "C",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            3
+          ],
+          "source_function": "D",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            2
+          ],
+          "source_function": "Dinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            3
+          ],
+          "source_function": "Cinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            2,
+            3
+          ],
+          "source_function": "Binv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        }
+      ]
+    },
+    {
+      "M_rows": [
+        1,
+        3
+      ],
+      "C8_unit": 7,
+      "C11_sign": 1,
+      "K_generators": [
+        88,
+        2
+      ],
+      "core_pairs": [
+        {
+          "blocks": [
+            0,
+            1
+          ],
+          "source_function": "B",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            2
+          ],
+          "source_function": "C",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            3
+          ],
+          "source_function": "D",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            2
+          ],
+          "source_function": "Dinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            3
+          ],
+          "source_function": "Cinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            2,
+            3
+          ],
+          "source_function": "Binv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        }
+      ]
+    },
+    {
+      "M_rows": [
+        1,
+        3
+      ],
+      "C8_unit": 7,
+      "C11_sign": -1,
+      "K_generators": [
+        88
+      ],
+      "core_pairs": [
+        {
+          "blocks": [
+            0,
+            1
+          ],
+          "source_function": "B",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            2
+          ],
+          "source_function": "C",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            3
+          ],
+          "source_function": "D",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            2
+          ],
+          "source_function": "Dinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            3
+          ],
+          "source_function": "Cinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            2,
+            3
+          ],
+          "source_function": "Binv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        }
+      ]
+    },
+    {
+      "M_rows": [
+        2,
+        1
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "K_generators": [
+        264,
+        22,
+        2
+      ],
+      "core_pairs": [
+        {
+          "blocks": [
+            0,
+            1
+          ],
+          "source_function": "B",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            2
+          ],
+          "source_function": "C",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            3
+          ],
+          "source_function": "D",
+          "K_invariant_B_profiles": 1,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            2
+          ],
+          "source_function": "Dinv",
+          "K_invariant_B_profiles": 1,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            3
+          ],
+          "source_function": "Cinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            2,
+            3
+          ],
+          "source_function": "Binv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        }
+      ]
+    },
+    {
+      "M_rows": [
+        2,
+        1
+      ],
+      "C8_unit": 1,
+      "C11_sign": -1,
+      "K_generators": [
+        264,
+        22
+      ],
+      "core_pairs": [
+        {
+          "blocks": [
+            0,
+            1
+          ],
+          "source_function": "B",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            2
+          ],
+          "source_function": "C",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            3
+          ],
+          "source_function": "D",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            2
+          ],
+          "source_function": "Dinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            3
+          ],
+          "source_function": "Cinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            2,
+            3
+          ],
+          "source_function": "Binv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        }
+      ]
+    },
+    {
+      "M_rows": [
+        2,
+        1
+      ],
+      "C8_unit": 3,
+      "C11_sign": 1,
+      "K_generators": [
+        264,
+        44,
+        2
+      ],
+      "core_pairs": [
+        {
+          "blocks": [
+            0,
+            1
+          ],
+          "source_function": "B",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            2
+          ],
+          "source_function": "C",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            3
+          ],
+          "source_function": "D",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            2
+          ],
+          "source_function": "Dinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            3
+          ],
+          "source_function": "Cinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            2,
+            3
+          ],
+          "source_function": "Binv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        }
+      ]
+    },
+    {
+      "M_rows": [
+        2,
+        1
+      ],
+      "C8_unit": 3,
+      "C11_sign": -1,
+      "K_generators": [
+        264,
+        44
+      ],
+      "core_pairs": [
+        {
+          "blocks": [
+            0,
+            1
+          ],
+          "source_function": "B",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            2
+          ],
+          "source_function": "C",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            3
+          ],
+          "source_function": "D",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            2
+          ],
+          "source_function": "Dinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            3
+          ],
+          "source_function": "Cinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            2,
+            3
+          ],
+          "source_function": "Binv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        }
+      ]
+    },
+    {
+      "M_rows": [
+        2,
+        1
+      ],
+      "C8_unit": 5,
+      "C11_sign": 1,
+      "K_generators": [
+        264,
+        66,
+        2
+      ],
+      "core_pairs": [
+        {
+          "blocks": [
+            0,
+            1
+          ],
+          "source_function": "B",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            2
+          ],
+          "source_function": "C",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            3
+          ],
+          "source_function": "D",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            2
+          ],
+          "source_function": "Dinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            3
+          ],
+          "source_function": "Cinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            2,
+            3
+          ],
+          "source_function": "Binv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        }
+      ]
+    },
+    {
+      "M_rows": [
+        2,
+        1
+      ],
+      "C8_unit": 5,
+      "C11_sign": -1,
+      "K_generators": [
+        264,
+        66
+      ],
+      "core_pairs": [
+        {
+          "blocks": [
+            0,
+            1
+          ],
+          "source_function": "B",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            2
+          ],
+          "source_function": "C",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            3
+          ],
+          "source_function": "D",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            2
+          ],
+          "source_function": "Dinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            3
+          ],
+          "source_function": "Cinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            2,
+            3
+          ],
+          "source_function": "Binv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        }
+      ]
+    },
+    {
+      "M_rows": [
+        2,
+        1
+      ],
+      "C8_unit": 7,
+      "C11_sign": 1,
+      "K_generators": [
+        264,
+        2
+      ],
+      "core_pairs": [
+        {
+          "blocks": [
+            0,
+            1
+          ],
+          "source_function": "B",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            2
+          ],
+          "source_function": "C",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            3
+          ],
+          "source_function": "D",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            2
+          ],
+          "source_function": "Dinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            3
+          ],
+          "source_function": "Cinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            2,
+            3
+          ],
+          "source_function": "Binv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        }
+      ]
+    },
+    {
+      "M_rows": [
+        2,
+        1
+      ],
+      "C8_unit": 7,
+      "C11_sign": -1,
+      "K_generators": [
+        264
+      ],
+      "core_pairs": [
+        {
+          "blocks": [
+            0,
+            1
+          ],
+          "source_function": "B",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            2
+          ],
+          "source_function": "C",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            3
+          ],
+          "source_function": "D",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            2
+          ],
+          "source_function": "Dinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            3
+          ],
+          "source_function": "Cinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            2,
+            3
+          ],
+          "source_function": "Binv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        }
+      ]
+    },
+    {
+      "M_rows": [
+        3,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "K_generators": [
+        176,
+        22,
+        2
+      ],
+      "core_pairs": [
+        {
+          "blocks": [
+            0,
+            1
+          ],
+          "source_function": "B",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            2
+          ],
+          "source_function": "C",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            3
+          ],
+          "source_function": "D",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            2
+          ],
+          "source_function": "Dinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            3
+          ],
+          "source_function": "Cinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            2,
+            3
+          ],
+          "source_function": "Binv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        }
+      ]
+    },
+    {
+      "M_rows": [
+        3,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": -1,
+      "K_generators": [
+        176,
+        22
+      ],
+      "core_pairs": [
+        {
+          "blocks": [
+            0,
+            1
+          ],
+          "source_function": "B",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            2
+          ],
+          "source_function": "C",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            3
+          ],
+          "source_function": "D",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            2
+          ],
+          "source_function": "Dinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            3
+          ],
+          "source_function": "Cinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            2,
+            3
+          ],
+          "source_function": "Binv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        }
+      ]
+    },
+    {
+      "M_rows": [
+        3,
+        2
+      ],
+      "C8_unit": 3,
+      "C11_sign": 1,
+      "K_generators": [
+        176,
+        44,
+        2
+      ],
+      "core_pairs": [
+        {
+          "blocks": [
+            0,
+            1
+          ],
+          "source_function": "B",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            2
+          ],
+          "source_function": "C",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            3
+          ],
+          "source_function": "D",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            2
+          ],
+          "source_function": "Dinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            3
+          ],
+          "source_function": "Cinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            2,
+            3
+          ],
+          "source_function": "Binv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        }
+      ]
+    },
+    {
+      "M_rows": [
+        3,
+        2
+      ],
+      "C8_unit": 3,
+      "C11_sign": -1,
+      "K_generators": [
+        176,
+        44
+      ],
+      "core_pairs": [
+        {
+          "blocks": [
+            0,
+            1
+          ],
+          "source_function": "B",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            2
+          ],
+          "source_function": "C",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            3
+          ],
+          "source_function": "D",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            2
+          ],
+          "source_function": "Dinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            3
+          ],
+          "source_function": "Cinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            2,
+            3
+          ],
+          "source_function": "Binv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        }
+      ]
+    },
+    {
+      "M_rows": [
+        3,
+        2
+      ],
+      "C8_unit": 5,
+      "C11_sign": 1,
+      "K_generators": [
+        176,
+        66,
+        2
+      ],
+      "core_pairs": [
+        {
+          "blocks": [
+            0,
+            1
+          ],
+          "source_function": "B",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            2
+          ],
+          "source_function": "C",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            3
+          ],
+          "source_function": "D",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            2
+          ],
+          "source_function": "Dinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            3
+          ],
+          "source_function": "Cinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            2,
+            3
+          ],
+          "source_function": "Binv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        }
+      ]
+    },
+    {
+      "M_rows": [
+        3,
+        2
+      ],
+      "C8_unit": 5,
+      "C11_sign": -1,
+      "K_generators": [
+        176,
+        66
+      ],
+      "core_pairs": [
+        {
+          "blocks": [
+            0,
+            1
+          ],
+          "source_function": "B",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            2
+          ],
+          "source_function": "C",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            3
+          ],
+          "source_function": "D",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            2
+          ],
+          "source_function": "Dinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            3
+          ],
+          "source_function": "Cinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            2,
+            3
+          ],
+          "source_function": "Binv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        }
+      ]
+    },
+    {
+      "M_rows": [
+        3,
+        2
+      ],
+      "C8_unit": 7,
+      "C11_sign": 1,
+      "K_generators": [
+        176,
+        2
+      ],
+      "core_pairs": [
+        {
+          "blocks": [
+            0,
+            1
+          ],
+          "source_function": "B",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            2
+          ],
+          "source_function": "C",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            3
+          ],
+          "source_function": "D",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            2
+          ],
+          "source_function": "Dinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            3
+          ],
+          "source_function": "Cinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            2,
+            3
+          ],
+          "source_function": "Binv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        }
+      ]
+    },
+    {
+      "M_rows": [
+        3,
+        2
+      ],
+      "C8_unit": 7,
+      "C11_sign": -1,
+      "K_generators": [
+        176
+      ],
+      "core_pairs": [
+        {
+          "blocks": [
+            0,
+            1
+          ],
+          "source_function": "B",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            2
+          ],
+          "source_function": "C",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            0,
+            3
+          ],
+          "source_function": "D",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            2
+          ],
+          "source_function": "Dinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            1,
+            3
+          ],
+          "source_function": "Cinv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        },
+        {
+          "blocks": [
+            2,
+            3
+          ],
+          "source_function": "Binv",
+          "K_invariant_B_profiles": 0,
+          "row_column_translation_profile_matches": 0
+        }
+      ]
+    }
+  ],
+  "profile_matches": 2112,
+  "match_examples": [
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 0,
+      "column_translation": 0
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 1,
+      "column_translation": 1
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 2,
+      "column_translation": 2
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 3,
+      "column_translation": 3
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 4,
+      "column_translation": 4
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 5,
+      "column_translation": 5
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 6,
+      "column_translation": 6
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 7,
+      "column_translation": 7
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 8,
+      "column_translation": 8
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 9,
+      "column_translation": 9
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 10,
+      "column_translation": 10
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 11,
+      "column_translation": 11
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 12,
+      "column_translation": 12
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 13,
+      "column_translation": 13
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 14,
+      "column_translation": 14
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 15,
+      "column_translation": 15
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 16,
+      "column_translation": 16
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 17,
+      "column_translation": 17
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 18,
+      "column_translation": 18
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 19,
+      "column_translation": 19
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 20,
+      "column_translation": 20
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 21,
+      "column_translation": 21
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 22,
+      "column_translation": 22
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 23,
+      "column_translation": 23
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 24,
+      "column_translation": 24
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 25,
+      "column_translation": 25
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 26,
+      "column_translation": 26
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 27,
+      "column_translation": 27
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 28,
+      "column_translation": 28
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 29,
+      "column_translation": 29
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 30,
+      "column_translation": 30
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 31,
+      "column_translation": 31
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 32,
+      "column_translation": 32
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 33,
+      "column_translation": 33
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 34,
+      "column_translation": 34
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 35,
+      "column_translation": 35
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 36,
+      "column_translation": 36
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 37,
+      "column_translation": 37
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 38,
+      "column_translation": 38
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 39,
+      "column_translation": 39
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 40,
+      "column_translation": 40
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 41,
+      "column_translation": 41
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 42,
+      "column_translation": 42
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 43,
+      "column_translation": 43
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 44,
+      "column_translation": 44
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 45,
+      "column_translation": 45
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 46,
+      "column_translation": 46
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 47,
+      "column_translation": 47
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 48,
+      "column_translation": 48
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 49,
+      "column_translation": 49
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 50,
+      "column_translation": 50
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 51,
+      "column_translation": 51
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 52,
+      "column_translation": 52
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 53,
+      "column_translation": 53
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 54,
+      "column_translation": 54
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 55,
+      "column_translation": 55
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 56,
+      "column_translation": 56
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 57,
+      "column_translation": 57
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 58,
+      "column_translation": 58
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 59,
+      "column_translation": 59
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 60,
+      "column_translation": 60
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 61,
+      "column_translation": 61
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 62,
+      "column_translation": 62
+    },
+    {
+      "blocks": [
+        0,
+        1
+      ],
+      "source_function": "B",
+      "M_rows": [
+        1,
+        2
+      ],
+      "C8_unit": 1,
+      "C11_sign": 1,
+      "row_translation": 63,
+      "column_translation": 63
+    }
+  ],
+  "partial_column_pairing_checks": [
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 0,
+        "column_translation": 0
+      },
+      "column_pairs": 352,
+      "signature_classes": 1436,
+      "unmatched_row_count": 732,
+      "max_matched_row_pairs": 352,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 1,
+        "column_translation": 1
+      },
+      "column_pairs": 352,
+      "signature_classes": 1436,
+      "unmatched_row_count": 732,
+      "max_matched_row_pairs": 352,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 2,
+        "column_translation": 2
+      },
+      "column_pairs": 352,
+      "signature_classes": 1436,
+      "unmatched_row_count": 732,
+      "max_matched_row_pairs": 352,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 3,
+        "column_translation": 3
+      },
+      "column_pairs": 352,
+      "signature_classes": 1436,
+      "unmatched_row_count": 732,
+      "max_matched_row_pairs": 352,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 4,
+        "column_translation": 4
+      },
+      "column_pairs": 352,
+      "signature_classes": 1436,
+      "unmatched_row_count": 732,
+      "max_matched_row_pairs": 352,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 5,
+        "column_translation": 5
+      },
+      "column_pairs": 352,
+      "signature_classes": 1436,
+      "unmatched_row_count": 732,
+      "max_matched_row_pairs": 352,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 6,
+        "column_translation": 6
+      },
+      "column_pairs": 352,
+      "signature_classes": 1436,
+      "unmatched_row_count": 732,
+      "max_matched_row_pairs": 352,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 7,
+        "column_translation": 7
+      },
+      "column_pairs": 352,
+      "signature_classes": 1436,
+      "unmatched_row_count": 732,
+      "max_matched_row_pairs": 352,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 8,
+        "column_translation": 8
+      },
+      "column_pairs": 352,
+      "signature_classes": 1436,
+      "unmatched_row_count": 732,
+      "max_matched_row_pairs": 352,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 9,
+        "column_translation": 9
+      },
+      "column_pairs": 352,
+      "signature_classes": 1436,
+      "unmatched_row_count": 732,
+      "max_matched_row_pairs": 352,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 10,
+        "column_translation": 10
+      },
+      "column_pairs": 352,
+      "signature_classes": 1436,
+      "unmatched_row_count": 732,
+      "max_matched_row_pairs": 352,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 11,
+        "column_translation": 11
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 12,
+        "column_translation": 12
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 13,
+        "column_translation": 13
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 14,
+        "column_translation": 14
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 15,
+        "column_translation": 15
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 16,
+        "column_translation": 16
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 17,
+        "column_translation": 17
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 18,
+        "column_translation": 18
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 19,
+        "column_translation": 19
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 20,
+        "column_translation": 20
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 21,
+        "column_translation": 21
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 22,
+        "column_translation": 22
+      },
+      "column_pairs": 352,
+      "signature_classes": 1436,
+      "unmatched_row_count": 732,
+      "max_matched_row_pairs": 352,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 23,
+        "column_translation": 23
+      },
+      "column_pairs": 352,
+      "signature_classes": 1436,
+      "unmatched_row_count": 732,
+      "max_matched_row_pairs": 352,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 24,
+        "column_translation": 24
+      },
+      "column_pairs": 352,
+      "signature_classes": 1436,
+      "unmatched_row_count": 732,
+      "max_matched_row_pairs": 352,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 25,
+        "column_translation": 25
+      },
+      "column_pairs": 352,
+      "signature_classes": 1436,
+      "unmatched_row_count": 732,
+      "max_matched_row_pairs": 352,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 26,
+        "column_translation": 26
+      },
+      "column_pairs": 352,
+      "signature_classes": 1436,
+      "unmatched_row_count": 732,
+      "max_matched_row_pairs": 352,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 27,
+        "column_translation": 27
+      },
+      "column_pairs": 352,
+      "signature_classes": 1436,
+      "unmatched_row_count": 732,
+      "max_matched_row_pairs": 352,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 28,
+        "column_translation": 28
+      },
+      "column_pairs": 352,
+      "signature_classes": 1436,
+      "unmatched_row_count": 732,
+      "max_matched_row_pairs": 352,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 29,
+        "column_translation": 29
+      },
+      "column_pairs": 352,
+      "signature_classes": 1436,
+      "unmatched_row_count": 732,
+      "max_matched_row_pairs": 352,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 30,
+        "column_translation": 30
+      },
+      "column_pairs": 352,
+      "signature_classes": 1436,
+      "unmatched_row_count": 732,
+      "max_matched_row_pairs": 352,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 31,
+        "column_translation": 31
+      },
+      "column_pairs": 352,
+      "signature_classes": 1436,
+      "unmatched_row_count": 732,
+      "max_matched_row_pairs": 352,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 32,
+        "column_translation": 32
+      },
+      "column_pairs": 352,
+      "signature_classes": 1436,
+      "unmatched_row_count": 732,
+      "max_matched_row_pairs": 352,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 33,
+        "column_translation": 33
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 34,
+        "column_translation": 34
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 35,
+        "column_translation": 35
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 36,
+        "column_translation": 36
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 37,
+        "column_translation": 37
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 38,
+        "column_translation": 38
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 39,
+        "column_translation": 39
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 40,
+        "column_translation": 40
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 41,
+        "column_translation": 41
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 42,
+        "column_translation": 42
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 43,
+        "column_translation": 43
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 44,
+        "column_translation": 44
+      },
+      "column_pairs": 352,
+      "signature_classes": 1436,
+      "unmatched_row_count": 732,
+      "max_matched_row_pairs": 352,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 45,
+        "column_translation": 45
+      },
+      "column_pairs": 352,
+      "signature_classes": 1436,
+      "unmatched_row_count": 732,
+      "max_matched_row_pairs": 352,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 46,
+        "column_translation": 46
+      },
+      "column_pairs": 352,
+      "signature_classes": 1436,
+      "unmatched_row_count": 732,
+      "max_matched_row_pairs": 352,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 47,
+        "column_translation": 47
+      },
+      "column_pairs": 352,
+      "signature_classes": 1436,
+      "unmatched_row_count": 732,
+      "max_matched_row_pairs": 352,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 48,
+        "column_translation": 48
+      },
+      "column_pairs": 352,
+      "signature_classes": 1436,
+      "unmatched_row_count": 732,
+      "max_matched_row_pairs": 352,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 49,
+        "column_translation": 49
+      },
+      "column_pairs": 352,
+      "signature_classes": 1436,
+      "unmatched_row_count": 732,
+      "max_matched_row_pairs": 352,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 50,
+        "column_translation": 50
+      },
+      "column_pairs": 352,
+      "signature_classes": 1436,
+      "unmatched_row_count": 732,
+      "max_matched_row_pairs": 352,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 51,
+        "column_translation": 51
+      },
+      "column_pairs": 352,
+      "signature_classes": 1436,
+      "unmatched_row_count": 732,
+      "max_matched_row_pairs": 352,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 52,
+        "column_translation": 52
+      },
+      "column_pairs": 352,
+      "signature_classes": 1436,
+      "unmatched_row_count": 732,
+      "max_matched_row_pairs": 352,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 53,
+        "column_translation": 53
+      },
+      "column_pairs": 352,
+      "signature_classes": 1436,
+      "unmatched_row_count": 732,
+      "max_matched_row_pairs": 352,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 54,
+        "column_translation": 54
+      },
+      "column_pairs": 352,
+      "signature_classes": 1436,
+      "unmatched_row_count": 732,
+      "max_matched_row_pairs": 352,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 55,
+        "column_translation": 55
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 56,
+        "column_translation": 56
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 57,
+        "column_translation": 57
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 58,
+        "column_translation": 58
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 59,
+        "column_translation": 59
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 60,
+        "column_translation": 60
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 61,
+        "column_translation": 61
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 62,
+        "column_translation": 62
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 63,
+        "column_translation": 63
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 64,
+        "column_translation": 64
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 65,
+        "column_translation": 65
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 66,
+        "column_translation": 66
+      },
+      "column_pairs": 352,
+      "signature_classes": 1436,
+      "unmatched_row_count": 732,
+      "max_matched_row_pairs": 352,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 67,
+        "column_translation": 67
+      },
+      "column_pairs": 352,
+      "signature_classes": 1436,
+      "unmatched_row_count": 732,
+      "max_matched_row_pairs": 352,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 68,
+        "column_translation": 68
+      },
+      "column_pairs": 352,
+      "signature_classes": 1436,
+      "unmatched_row_count": 732,
+      "max_matched_row_pairs": 352,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 69,
+        "column_translation": 69
+      },
+      "column_pairs": 352,
+      "signature_classes": 1436,
+      "unmatched_row_count": 732,
+      "max_matched_row_pairs": 352,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 70,
+        "column_translation": 70
+      },
+      "column_pairs": 352,
+      "signature_classes": 1436,
+      "unmatched_row_count": 732,
+      "max_matched_row_pairs": 352,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 71,
+        "column_translation": 71
+      },
+      "column_pairs": 352,
+      "signature_classes": 1436,
+      "unmatched_row_count": 732,
+      "max_matched_row_pairs": 352,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 72,
+        "column_translation": 72
+      },
+      "column_pairs": 352,
+      "signature_classes": 1436,
+      "unmatched_row_count": 732,
+      "max_matched_row_pairs": 352,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 73,
+        "column_translation": 73
+      },
+      "column_pairs": 352,
+      "signature_classes": 1436,
+      "unmatched_row_count": 732,
+      "max_matched_row_pairs": 352,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 74,
+        "column_translation": 74
+      },
+      "column_pairs": 352,
+      "signature_classes": 1436,
+      "unmatched_row_count": 732,
+      "max_matched_row_pairs": 352,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 75,
+        "column_translation": 75
+      },
+      "column_pairs": 352,
+      "signature_classes": 1436,
+      "unmatched_row_count": 732,
+      "max_matched_row_pairs": 352,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 76,
+        "column_translation": 76
+      },
+      "column_pairs": 352,
+      "signature_classes": 1436,
+      "unmatched_row_count": 732,
+      "max_matched_row_pairs": 352,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 77,
+        "column_translation": 77
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 78,
+        "column_translation": 78
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 79,
+        "column_translation": 79
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 80,
+        "column_translation": 80
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 81,
+        "column_translation": 81
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 82,
+        "column_translation": 82
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 83,
+        "column_translation": 83
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 84,
+        "column_translation": 84
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 85,
+        "column_translation": 85
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 86,
+        "column_translation": 86
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 87,
+        "column_translation": 87
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 88,
+        "column_translation": 88
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 89,
+        "column_translation": 89
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 90,
+        "column_translation": 90
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 91,
+        "column_translation": 91
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 92,
+        "column_translation": 92
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 93,
+        "column_translation": 93
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 94,
+        "column_translation": 94
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 95,
+        "column_translation": 95
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 96,
+        "column_translation": 96
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 97,
+        "column_translation": 97
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 98,
+        "column_translation": 98
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 99,
+        "column_translation": 99
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 100,
+        "column_translation": 100
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 101,
+        "column_translation": 101
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 102,
+        "column_translation": 102
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 103,
+        "column_translation": 103
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 104,
+        "column_translation": 104
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 105,
+        "column_translation": 105
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 106,
+        "column_translation": 106
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 107,
+        "column_translation": 107
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 108,
+        "column_translation": 108
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 109,
+        "column_translation": 109
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 110,
+        "column_translation": 110
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 111,
+        "column_translation": 111
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 112,
+        "column_translation": 112
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 113,
+        "column_translation": 113
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 114,
+        "column_translation": 114
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 115,
+        "column_translation": 115
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 116,
+        "column_translation": 116
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 117,
+        "column_translation": 117
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 118,
+        "column_translation": 118
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 119,
+        "column_translation": 119
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 120,
+        "column_translation": 120
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 121,
+        "column_translation": 121
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 122,
+        "column_translation": 122
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 123,
+        "column_translation": 123
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 124,
+        "column_translation": 124
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 125,
+        "column_translation": 125
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 126,
+        "column_translation": 126
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    },
+    {
+      "template": {
+        "blocks": [
+          0,
+          1
+        ],
+        "source_function": "B",
+        "M_rows": [
+          1,
+          2
+        ],
+        "C8_unit": 1,
+        "C11_sign": 1,
+        "row_translation": 127,
+        "column_translation": 127
+      },
+      "column_pairs": 352,
+      "signature_classes": 1433,
+      "unmatched_row_count": 726,
+      "max_matched_row_pairs": 356,
+      "all_rows_pairable": false
+    }
+  ],
+  "complete": true,
+  "seconds": 2.450270624947734
+}

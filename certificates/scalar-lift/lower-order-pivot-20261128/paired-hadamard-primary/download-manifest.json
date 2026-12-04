@@ -1,0 +1,72 @@
+[
+  {
+    "url": "https://www.math74.com/Hadamard/01/Hadamard_1436.png",
+    "final_url": "https://www.math74.com/Hadamard/01/Hadamard_1436.png",
+    "bytes": 68746,
+    "sha256": "9f3cfa3380bc635dc4bf612946dd8dac4b17785191a2feaff07151706f40c335",
+    "file": "H1436.png"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/jeff-kline/hadamard-order-4792/main/paper/main.tex",
+    "final_url": "https://raw.githubusercontent.com/jeff-kline/hadamard-order-4792/main/paper/main.tex",
+    "bytes": 27693,
+    "sha256": "d969bec08df723c9881cbf9fb5e51e412f70392a81578dd8539128f3420180d3",
+    "file": "4792/paper/main.tex"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/jeff-kline/hadamard-order-4792/main/evidence/build.cpp",
+    "final_url": "https://raw.githubusercontent.com/jeff-kline/hadamard-order-4792/main/evidence/build.cpp",
+    "bytes": 18737,
+    "sha256": "1b96c5127783ef28116ad9d657f4e4a97fb9bd82afb6e41ba9c46ea8f2c7a41e",
+    "file": "4792/evidence/build.cpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/jeff-kline/hadamard-order-4792/main/evidence/verify.cpp",
+    "final_url": "https://raw.githubusercontent.com/jeff-kline/hadamard-order-4792/main/evidence/verify.cpp",
+    "bytes": 5992,
+    "sha256": "0f8a2a73a18cdd7a5ca83be261b30d1565930a2a4fc86b0155e1c37bf55f3650",
+    "file": "4792/evidence/verify.cpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/jeff-kline/hadamard-order-4792/main/evidence/universal.cpp",
+    "final_url": "https://raw.githubusercontent.com/jeff-kline/hadamard-order-4792/main/evidence/universal.cpp",
+    "bytes": 3644,
+    "sha256": "175f7795d153a296cccb1b2530eed22171ba52a0fbc868e2d24c5d2b38088aac",
+    "file": "4792/evidence/universal.cpp"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/jeff-kline/hadamard-order-4792/main/evidence/wt23.txt",
+    "final_url": "https://raw.githubusercontent.com/jeff-kline/hadamard-order-4792/main/evidence/wt23.txt",
+    "bytes": 1300,
+    "sha256": "cb189495d3b4feb7a491ba6c4cad6ed84ed0f7544b7ff7484d101ee4268f6a2e",
+    "file": "4792/evidence/wt23.txt"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/jeff-kline/hadamard-order-4792/main/evidence/sh598.sp2",
+    "final_url": "https://raw.githubusercontent.com/jeff-kline/hadamard-order-4792/main/evidence/sh598.sp2",
+    "bytes": 358202,
+    "sha256": "a7e2e4ce8b817cb281c8cd95268939d64242177e78923714134c66ac508ce217",
+    "file": "4792/evidence/sh598.sp2"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/jeff-kline/hadamard-order-4792/main/verify.sh",
+    "final_url": "https://raw.githubusercontent.com/jeff-kline/hadamard-order-4792/main/verify.sh",
+    "bytes": 1982,
+    "sha256": "5a41141c15c64e12dfe44bd70b39d702b2de1dd6d51f9c7a3a310e88a45e43ea",
+    "file": "4792/verify.sh"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/jeff-kline/hadamard-order-4792/main/evidence/H4792.packed.gz",
+    "final_url": "https://raw.githubusercontent.com/jeff-kline/hadamard-order-4792/main/evidence/H4792.packed.gz",
+    "bytes": 877338,
+    "sha256": "70bd867571adf92873223cc410a5d8c46171d5bed62677ddc147ede5ed4f3534",
+    "file": "4792/evidence/H4792.packed.gz"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/jeff-kline/hadamard-order-4792/main/VERIFICATION.md",
+    "final_url": "https://raw.githubusercontent.com/jeff-kline/hadamard-order-4792/main/VERIFICATION.md",
+    "bytes": 3379,
+    "sha256": "e777c344fae391cac84a66860d7c3afaebe81ce15b09c8dc9736615cf8e40332",
+    "file": "4792/VERIFICATION.md"
+  }
+]

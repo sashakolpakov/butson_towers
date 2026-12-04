@@ -1,0 +1,31 @@
+{
+  "schema": "explicit-Sylvester-block-representatives-v1",
+  "source_rank_certificate_sha256": "5c16d568d7f30d5bb06cad187f920fd482a67721614a3170a832a67e7a5352a0",
+  "representatives": [
+    {
+      "order": 1771848,
+      "exponent": 1,
+      "first_Paley_column_blocks": 0,
+      "remaining_scalar_column_blocks": 2,
+      "rank_mod3": 492180,
+      "entry_factory": "two_seed_recipe(*retained_seed_recipes(certificate), exponent=1, b_blocks=k).entry(i,j)"
+    },
+    {
+      "order": 1771848,
+      "exponent": 1,
+      "first_Paley_column_blocks": 1,
+      "remaining_scalar_column_blocks": 1,
+      "rank_mod3": 689052,
+      "entry_factory": "two_seed_recipe(*retained_seed_recipes(certificate), exponent=1, b_blocks=k).entry(i,j)"
+    },
+    {
+      "order": 1771848,
+      "exponent": 1,
+      "first_Paley_column_blocks": 2,
+      "remaining_scalar_column_blocks": 0,
+      "rank_mod3": 885924,
+      "entry_factory": "two_seed_recipe(*retained_seed_recipes(certificate), exponent=1, b_blocks=k).entry(i,j)"
+    }
+  ],
+  "scope": "Three rank-distinguished representatives at an already-known doubled order; no global class-priority claim."
+}

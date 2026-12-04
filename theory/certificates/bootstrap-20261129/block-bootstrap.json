@@ -1,0 +1,146 @@
+{
+  "schema": "Hadamard-Sylvester-block-bootstrap-v1",
+  "source_lead": "https://github.com/1337isnot1337/solved-conjectures/blob/959a0e7b4e9a1699b2a41fa994d16a7a615faac3/research/minc/sign-matrices/hadamard_arbitrary_order_codes.md",
+  "construction_attribution": "Classical block construction; Cinna Davis notes supplied the present lead.",
+  "identity": "H=(W_m tensor I_h)*diag(K_0,...,K_(m-1)); m=2^t",
+  "equivalence": "Independent signed row/column permutations, also allowing transpose",
+  "small_controls": {
+    "source_order": 36,
+    "seed_ranks_mod3": [
+      16,
+      18
+    ],
+    "seed_int8_sha256": [
+      "eb8b42dc26fc882bfb7f040813f29758373abe019861830e23f7c9ef7a6584e4",
+      "d674d8240e6b622bff2b54fd5f16f903ef5ccbde6e5fba55a73e6b8616ce936d"
+    ],
+    "Williamson_input_sha256": "242f554cf113c68ab882e147c3b2702b7bb62e68b66ad36b16c92b6c194f8560",
+    "outputs": [
+      {
+        "order": 72,
+        "B_blocks": 0,
+        "rank_mod3": 32,
+        "full_integer_Gram_checked": true,
+        "literal_int8_sha256": "83e0a1b8164d421f89bd88393c218cba1578a652585148bebf49727e1457e113"
+      },
+      {
+        "order": 72,
+        "B_blocks": 1,
+        "rank_mod3": 34,
+        "full_integer_Gram_checked": true,
+        "literal_int8_sha256": "523aebd27458854f58c166df1f2745e170941b1910e1fc4f5d0df7e56c3883a5"
+      },
+      {
+        "order": 72,
+        "B_blocks": 2,
+        "rank_mod3": 36,
+        "full_integer_Gram_checked": true,
+        "literal_int8_sha256": "54f82cc115390fe7b7e3e586bddfca30757f5b90dfc3a53714497bf06de1d618"
+      },
+      {
+        "order": 144,
+        "B_blocks": 0,
+        "rank_mod3": 64,
+        "full_integer_Gram_checked": true,
+        "literal_int8_sha256": "7c2db957a1193cca7fa9928d39d727797b91e7050fa3184764156eaa2342be5b"
+      },
+      {
+        "order": 144,
+        "B_blocks": 1,
+        "rank_mod3": 66,
+        "full_integer_Gram_checked": true,
+        "literal_int8_sha256": "507b664d5591c332a7b30bca6a51643fa6bd0359add3913a17e9c6aa5d44e0a2"
+      },
+      {
+        "order": 144,
+        "B_blocks": 2,
+        "rank_mod3": 68,
+        "full_integer_Gram_checked": true,
+        "literal_int8_sha256": "5bdf4eef3b4a3b34422f366997c2e2426abada7f0ec1e361e7bc3b627b532361"
+      },
+      {
+        "order": 144,
+        "B_blocks": 3,
+        "rank_mod3": 70,
+        "full_integer_Gram_checked": true,
+        "literal_int8_sha256": "2b3fbd00ec6796b34694df693e3eeccf3c78cf08fb40edc3475348232be1eb69"
+      },
+      {
+        "order": 144,
+        "B_blocks": 4,
+        "rank_mod3": 72,
+        "full_integer_Gram_checked": true,
+        "literal_int8_sha256": "06c8c77cdaac4c04439c830eb83d4f06316cde490bbba039266de359d103ad9b"
+      }
+    ]
+  },
+  "retained_large_seed_family": {
+    "source_certificate": "certificates/scalar-lift/known-order-paley-comparison.json",
+    "source_certificate_sha256": "5c16d568d7f30d5bb06cad187f920fd482a67721614a3170a832a67e7a5352a0",
+    "source_order": 885924,
+    "source_ranks_mod3": [
+      246090,
+      442962
+    ],
+    "production_factory": "retained_seed_recipes(certificate_path)",
+    "entry_recipe": "Use two_seed_recipe(*retained_seed_recipes(path), exponent=t, b_blocks=k).entry(i,j)",
+    "lazy_initialization_scope": "Only an explicit scalar entry invokes the existing351-source/2524-frame replay; default reporting does not.",
+    "families": [
+      {
+        "exponent": 0,
+        "order": 885924,
+        "pairwise_inequivalent_representatives": 2,
+        "rank_formula": "1*246090 + k*196872, 0<=k<=1",
+        "extreme_ranks_mod3": [
+          246090,
+          442962
+        ]
+      },
+      {
+        "exponent": 1,
+        "order": 1771848,
+        "pairwise_inequivalent_representatives": 3,
+        "rank_formula": "2*246090 + k*196872, 0<=k<=2",
+        "extreme_ranks_mod3": [
+          492180,
+          885924
+        ]
+      },
+      {
+        "exponent": 2,
+        "order": 3543696,
+        "pairwise_inequivalent_representatives": 5,
+        "rank_formula": "4*246090 + k*196872, 0<=k<=4",
+        "extreme_ranks_mod3": [
+          984360,
+          1771848
+        ]
+      },
+      {
+        "exponent": 4,
+        "order": 14174784,
+        "pairwise_inequivalent_representatives": 17,
+        "rank_formula": "16*246090 + k*196872, 0<=k<=16",
+        "extreme_ranks_mod3": [
+          3937440,
+          7087392
+        ]
+      },
+      {
+        "exponent": 8,
+        "order": 226796544,
+        "pairwise_inequivalent_representatives": 257,
+        "rank_formula": "256*246090 + k*196872, 0<=k<=256",
+        "extreme_ranks_mod3": [
+          62999040,
+          113398272
+        ]
+      }
+    ],
+    "large_dense_matrix_allocated": false,
+    "rank_input_scope": "Existing exact certificate reused by digest; its 702-dimensional audit is not rerun here.",
+    "global_new_equivalence_class_claimed": false,
+    "new_Hadamard_order_claimed": false,
+    "new_Lean_proof_claimed": false
+  }
+}

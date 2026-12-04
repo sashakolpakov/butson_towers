@@ -1,0 +1,30 @@
+{
+  "schema": "local-search-theory-migration-verification-v1",
+  "checked_at_utc": "2026-11-29T05:36:10.513150+00:00",
+  "archive_sha256": "42e40c450f7cdcf45f599ae6e0985919604dd4502af43aed74e5bee65c7b9b00",
+  "installed_tree_sha256": "50f1a4e6856c7aa92d60f957688ca867db0a97e67dd2981d3aa6a790f3da1ad5",
+  "installed_files_checked": 457,
+  "scope": "The complete suite ran in staging; installed files were checked byte-for-byte and mode-for-mode against that tested tree. Focused checks then ran at the installed repository path.",
+  "full_suite": {
+    "command": "./scripts/run_tests.sh",
+    "tests_passed": 580,
+    "subtests_passed": 7,
+    "seconds": 468.7,
+    "log": "checks/full-suite.txt"
+  },
+  "post_install_focused_tests_passed": 25,
+  "documentation": {
+    "HTML_warnings_as_errors_passed": true,
+    "doctests_passed": 26
+  },
+  "manuscript_pages": {
+    "search": 45,
+    "theory": 10
+  },
+  "installer_recovery_tests_passed": 5,
+  "frozen_v4_files_with_original_hashes": 19,
+  "old_working_sources_archived": 423,
+  "durably_preserved_private_generated_store_files": 540,
+  "private_inputs_and_git_index_unchanged": true,
+  "remote_actions_performed": false
+}

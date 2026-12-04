@@ -1,0 +1,137 @@
+{
+  "schema": "eight-additional-family-validation-v1",
+  "checked_utc": "2026-11-28T03:31:24.140403+00:00",
+  "finite_inventory": {
+    "completed_distinct_real_orders": 86,
+    "new_orders_to_best_of_authors_knowledge": 49,
+    "known_recovered_orders": 37
+  },
+  "explicit_family_count": 17,
+  "added_family_count": 8,
+  "uniform_theorem": "H(1262*(q+1)*q^r), every prime power q congruent1mod4 and integer r>=0",
+  "formal_scope": {
+    "Lean_finite_orders": 34,
+    "Lean_all_parameter_families": 9,
+    "additional_Lean_claims": false
+  },
+  "commands": [
+    {
+      "command": "PYTEST_ADDOPTS='-o cache_dir=/tmp/butson-family-pytest-cache' ./scripts/run_tests.sh",
+      "passed": 526,
+      "subtests_passed": 4,
+      "seconds": 432.24,
+      "exit_code": 0
+    },
+    {
+      "command": "./scripts/run_tests.sh tests/test_extended_spence_families.py tests/test_extended_family_inventory.py tests/test_current_source_preflight.py tests/test_paired_completed_orders.py",
+      "passed": 16,
+      "seconds": 81.65,
+      "exit_code": 0,
+      "scope_note": "The read-only focused run had one pytest-cache write warning; the full suite used a writable temporary cache."
+    },
+    {
+      "command": "python3 scripts/verify_manuscript_data.py",
+      "exit_code": 0,
+      "scope": "All original finite checks plus eight new starters, eight character cores and six complete first-step group norm proofs; printed blocks match exactly."
+    },
+    {
+      "command": ".venv/bin/python -m experiments.scalar_lift.extended_family_inventory",
+      "exit_code": 0,
+      "scope": "86 distinct finite admissions; all source/status hashes; six additions and three positive prior recipes."
+    },
+    {
+      "command": "portable primary and independent audit scripts in this packet",
+      "exit_code": 0,
+      "source_group_shifts": 106654,
+      "additional_prime_character_shifts": 41291,
+      "primary_archives_checked": 13
+    },
+    {
+      "command": "scalar-reconstruction.py",
+      "exit_code": 0,
+      "exact_factor_dimension_examples": 24
+    },
+    {
+      "command": "BUTSON_DOCS_PYTHON=/tmp/butson-sphinx-env/bin/python ./scripts/build_docs.sh html",
+      "exit_code": 0,
+      "strict_build": true
+    },
+    {
+      "command": "latexmk -pdf -interaction=nonstopmode -halt-on-error -outdir=build hadamard_7572_announcement.tex",
+      "exit_code": 0,
+      "PDF_pages": 38,
+      "final_undefined_references_or_citations": false,
+      "final_overfull_boxes": false
+    }
+  ],
+  "source_sha256": {
+    "experiments/scalar_lift/extended_spence_families.py": "21680f7d6ba1aa83994712ed682c974274455fa15ad7b525e068deeb4f22bc14",
+    "experiments/scalar_lift/extended_family_inventory.py": "b5c81bc46166ea436210a3167ad7c8c84daa03cf49ff96b2a4131c83ec54f0d7",
+    "experiments/scalar_lift/current_source_preflight.py": "e30ac54f0aa20310226afaebf67d7c4ae6c37c1240d69fb4d0c5c2771f82f935",
+    "tests/test_extended_spence_families.py": "c7790e2b382f71ce33741f221604b02125208da47b40c009bb77754fd3c3ff71",
+    "tests/test_extended_family_inventory.py": "8629e15bf86d2d456a6b244bf3db939c8273007a83e851c599150a590d09f254",
+    "scripts/verify_manuscript_data.py": "5e936bac2dab805e85745b84d08dcd4e9bb750a9cf6dd3d7268258c5688f14b3",
+    "manuscript/hadamard_7572_announcement.tex": "b19a9983561f3041f4ee3b93656bfca5b72cdd1701d0953378479958306a5999",
+    "manuscript/build/hadamard_7572_announcement.pdf": "ef47a922243722875aaca4bfb16c83f803ee3ac10daee765e43e48cf2ee7414d",
+    "certificates/scalar-lift/completed-order-inventory.json": "b138418bf7418e0a807f93cfe99eba4db176f87ca24bffaff4437bcac718f782",
+    "certificates/scalar-lift/completed-order-inventory-v2.json": "eef9cc8767226bd965e964d2599470c8bce119ed2e73876c79c80e14b2a11d70",
+    "certificates/scalar-lift/completed-order-inventory-v3.json": "00537e469ca7cf2289d81da141e00cf9b8f4448d8e058da8b8c75633add62707",
+    "certificates/scalar-lift/current-source-preflight-v3-20261128.json": "cc32e6fc8b139a1d4ecf2d5814f541c262b261a09045c2879e9b9fe645229264",
+    "certificates/scalar-lift/extended-spence-families-20261128.json": "9f32b501fc3e6afed6037c152709ec36dedc4638786efb957df4bca51f2ad3e5",
+    "certificates/scalar-lift/extended-spence-order-status-20261128.json": "89633bfa438f45268c5b8dcbb40607628085928cbd4ce8f790a1f4ac6b1434d1",
+    "certificates/scalar-lift/paired-od-extension-20261128/validation.json": "890ef0e78716214be99126230e9d76a129c346145433baf173f88bb4d8da277c",
+    "README.md": "1d3d5c1885a5a940218747b967fb03463c009a6edcb4ba5ea8539ee1fbcdefc1",
+    "AGENTS.md": "13e907e63f0505eae92dd08eb38143cd28dac5d53618bd5de88b60109f0ffc1f",
+    "experiments/scalar_lift/README.md": "95a7956f0686052823c68898c7d1fc9bbf4658f86268d4d6c722bfd1afde45ff",
+    "docs/RESULTS_SCOPE.md": "540500843eaa85d5199abe30a2ac83aad8e1dd0c3d979874bcfeb1ff535b2a8e",
+    "docs/SOURCE_INVENTORY.md": "2907a7db049eb6ea98d6a8c37d2f55fcfb4f90f7cbbcfa230f7993aa51cb4645",
+    "docs/SPENCE_SCALAR_FAMILIES.md": "655ad5783e318403545815afda14a80e4004f2684db1848b51bd66c51c3aa329",
+    "docs/FORMALIZATION.md": "91e4e03852c77e3db282cb182b2f32bf884fc79e1cac869998f091a0f9fbb208",
+    "docs/MANUSCRIPT_LEAN_AUDIT.md": "e48738e564d3c5882262f5c7536914ce3d32dfc10e1e860200379651a50a2385",
+    "docs/SCALAR_REDUCTION.md": "9da8343610ea3e866f98e8faae0b347c772bbe9358546066d047a9636d925a39",
+    "docs/FOUNDATIONS.md": "52bac7b4ae91ffb7d9cd5a2d9b81657d947675da90443e749130ec5c7f7381c3",
+    "docs/HADAMARD_HIGHER_ORDER_RECORDS.md": "91477d86a39e5bc784f10f8e03f6a94d3863d13edc9f47cd59d21342e8a9d791",
+    "docs/LOW_ORDER_SEARCH.md": "1d99b638f4465b4ad7649d964648bf19d0b7f1d4c5a0c6bc7e8b024a485c0626",
+    "docs/LOWER_ORDER_SEARCH_PIVOT.md": "51bb358ffec45fd91dd785aa60878f38b70d9dd889b70bb5451b9bda88c70423",
+    "docs/sphinx/results.md": "ee2cbdc750cd8d750efd32aa2dc10192fd9a9586fca4465c2d1c8d5f4c71a740",
+    "docs/sphinx/known-orders.md": "feb2bf4099fae4be18c8db3e63196b9f878f3ce58418d5fd16fd8e452a7423c5",
+    "docs/sphinx/source-coverage.md": "160d1dbef60853bf8b38dcbc5f4000d0e2c0b3f30ffc6e098eb0491d08940de4",
+    "docs/sphinx/families.md": "421c776f07835031dcc0b6237859a82a16188a1c685bc33fb79a01a8de40a83f",
+    "docs/sphinx/verification.md": "e0455b6c5b97904ab3949c8284ebfa401d11504048edb9e6f959d789a29cc549",
+    "docs/sphinx/reference.md": "5de7c370bf9f1bda9225e54fb2cccb87bd65a1bd03d9e6732bffcd160966a319",
+    "docs/EXTENDED_SPENCE_FAMILIES.md": "65748ba444c1fe40623385936a6e36cb5c24e4afa31b6983de4b15ec9d30b7fa"
+  },
+  "packet_manifest_sha256": "485496b5a4398f9aaa7f54242931cc95cf41dc854d2ba63e0dc21d33a1ff2b29",
+  "prior_frozen_release_and_formal_files_unchanged": true,
+  "background_campaigns": [
+    {
+      "campaign": "continuing-20261127-v1",
+      "phase": "running",
+      "job_counts": {
+        "bounded": 84,
+        "running": 2
+      },
+      "frozen_inputs_checked": 23,
+      "continue_after_source": true,
+      "verified_literal_sources": 0
+    },
+    {
+      "campaign": "onehead919-20261128-v1",
+      "phase": "running",
+      "job_counts": {
+        "bounded": 16,
+        "running": 1
+      },
+      "frozen_inputs_checked": 11,
+      "continue_after_source": true,
+      "verified_literal_sources": 0
+    }
+  ],
+  "scope_notes": [
+    "The three new finite orders and eight listed families are new to the best of the author's knowledge after the dated checks.",
+    "Turyn sources, the Spence recurrence and Cooper-Wallis substitution are classical.",
+    "Every family member exists by induction; a family does not make every member order new.",
+    "No dense high-order endpoint is materialized. The two largest first expanded sources are not individually admitted finite census entries.",
+    "The retained thirteen-source Hexagon capture and fresh API403 have their actual documented scope."
+  ]
+}

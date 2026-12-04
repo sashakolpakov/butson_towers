@@ -1,0 +1,34 @@
+{
+  "schema": "theory-proof-and-finite-replay-manifest-v3",
+  "checked_at_utc": "2026-11-29T18:21:12.183486+00:00",
+  "first_local_draft_manifest_preserved_at": "archive/theory-local-v1-20261129/theory/certificates/replay-manifest.json",
+  "files": [
+    {
+      "path": "theory/code/density_checks.py",
+      "sha256": "fa52eba76a4a40dbc21191e3805f807d9cce0bee6f015ea689e68a8ee8dfddbf"
+    },
+    {
+      "path": "theory/tests/test_density_checks.py",
+      "sha256": "21e8eb6a5bdec2cabe684989978f54ac1ff297abbeb1d7550e20bdfce1805cec"
+    },
+    {
+      "path": "theory/certificates/interval-counts.json",
+      "sha256": "1464f442dd3587c5a7565a47217a8118d83b42824b02313d1d13579d926ef4b8"
+    },
+    {
+      "path": "theory/manuscript/main.tex",
+      "sha256": "c79f9d3d73a81c9ab1e0bb6707cb2a6bc03ba6400209effef00f4ecc1b8e87c3"
+    },
+    {
+      "path": "theory/certificates/bootstrap-20261129/manifest.json",
+      "sha256": "5543ca92e02e8087b74cf99bf89498486a5c016602c6de8fcacbf7a2a57e4967"
+    }
+  ],
+  "scope": "Submitted theory source and unchanged bounded replay files; preceding local drafts remain archived.",
+  "theory_tests_passed": 69,
+  "remote_writes_performed": true,
+  "previous_verified_snapshot": "archive/theory-before-editorial-20261129",
+  "title": "New Hadamard orders via multiplicative functions",
+  "submitted_theory_version": "2611.01381v1",
+  "frozen_submission_release": "release/hexagon_theory_20261129"
+}

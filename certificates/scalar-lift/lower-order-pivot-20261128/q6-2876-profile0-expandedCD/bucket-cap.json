@@ -1,0 +1,155 @@
+{
+  "schema": "q6-2876-expanded-CD-bucket-cap-v1",
+  "record_bytes_CD": 100,
+  "record_bytes_AB": 88,
+  "pool_C": 183012,
+  "pool_D": 27472,
+  "odd_bucket_counts": [
+    1879,
+    4227
+  ],
+  "opposite_odd_pair_cap": 7071840,
+  "zero_odd_pair_cap": 3631680,
+  "nonzero_odd_pair_cap": 3440160,
+  "opposite_nonempty_buckets": 943,
+  "max_bucket_pair_cap": 3631680,
+  "largest_buckets": [
+    [
+      3631680,
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      6984,
+      520
+    ],
+    [
+      117120,
+      [
+        64,
+        -4,
+        -4,
+        64,
+        -4,
+        -4
+      ],
+      1464,
+      80
+    ],
+    [
+      117120,
+      [
+        -64,
+        4,
+        4,
+        -64,
+        4,
+        4
+      ],
+      1464,
+      80
+    ],
+    [
+      117024,
+      [
+        0,
+        0,
+        0,
+        64,
+        -4,
+        -4
+      ],
+      1272,
+      92
+    ],
+    [
+      117024,
+      [
+        0,
+        0,
+        0,
+        -64,
+        4,
+        4
+      ],
+      1272,
+      92
+    ],
+    [
+      86016,
+      [
+        0,
+        0,
+        0,
+        128,
+        -8,
+        -8
+      ],
+      1344,
+      64
+    ],
+    [
+      86016,
+      [
+        0,
+        0,
+        0,
+        -128,
+        8,
+        8
+      ],
+      1344,
+      64
+    ],
+    [
+      76608,
+      [
+        64,
+        -4,
+        -4,
+        -64,
+        4,
+        4
+      ],
+      1368,
+      56
+    ],
+    [
+      76608,
+      [
+        -64,
+        4,
+        4,
+        64,
+        -4,
+        -4
+      ],
+      1368,
+      56
+    ],
+    [
+      67200,
+      [
+        0,
+        0,
+        0,
+        0,
+        4,
+        -4
+      ],
+      480,
+      140
+    ]
+  ],
+  "sha256": {
+    "pool-2.bin": "8d9066931695ed7c2e595bc494dfec4cd53e72d7de7445383be10eeb665fbc0e",
+    "pool-3.bin": "179213ce30dfa0a5fe9633e11b6731e602769c07efe94667a9728f9134ad439f",
+    "pool-1.bin": "cdbad3f3c8aed1332169f33dc120d3012c6754cd41249fbada4a302cb0f7588c",
+    "pool-0.bin": "65c73bd4ab08a78259d887a4c1c5a5828e42bad20b79a04e61a9a1e49f726190"
+  },
+  "scope": "Exactoppositeodd-PAFbucketpaircountsBEFOREpairaveragePSDfilter; nofullpairallocationormatching."
+}

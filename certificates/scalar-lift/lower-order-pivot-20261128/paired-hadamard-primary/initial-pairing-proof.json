@@ -1,0 +1,23 @@
+{
+  "H1436_png_sha256": "9f3cfa3380bc635dc4bf612946dd8dac4b17785191a2feaff07151706f40c335",
+  "all_distinct_row_distances_checked": 1030330,
+  "full_integer_Gram_verified": true,
+  "entry_alphabet": [
+    -1,
+    1
+  ],
+  "order": 1436,
+  "natural_consecutive": {
+    "column_pairs": 718,
+    "signature_classes": 1436,
+    "unmatched_row_count": 1436,
+    "max_matched_row_pairs": 0,
+    "all_rows_pairable": false
+  },
+  "positive1196": {
+    "column_pairs": 598,
+    "all_rows_pairable": true,
+    "literal_quadrilateral_parities_verified": true
+  },
+  "seconds": 0.1868851660983637
+}

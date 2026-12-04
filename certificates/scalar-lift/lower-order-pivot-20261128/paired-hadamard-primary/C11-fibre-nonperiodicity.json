@@ -1,0 +1,34 @@
+[
+  {
+    "sequence": "A",
+    "nonconstant_C11_fibres": 32,
+    "total_C11_fibres": 32,
+    "negative_count_min": 1,
+    "negative_count_max": 10,
+    "periodic_under_C11_translation": false
+  },
+  {
+    "sequence": "B",
+    "nonconstant_C11_fibres": 32,
+    "total_C11_fibres": 32,
+    "negative_count_min": 1,
+    "negative_count_max": 10,
+    "periodic_under_C11_translation": false
+  },
+  {
+    "sequence": "C",
+    "nonconstant_C11_fibres": 32,
+    "total_C11_fibres": 32,
+    "negative_count_min": 5,
+    "negative_count_max": 6,
+    "periodic_under_C11_translation": false
+  },
+  {
+    "sequence": "D",
+    "nonconstant_C11_fibres": 31,
+    "total_C11_fibres": 32,
+    "negative_count_min": 1,
+    "negative_count_max": 11,
+    "periodic_under_C11_translation": false
+  }
+]

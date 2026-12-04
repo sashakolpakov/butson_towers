@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "butson-towers"
-version = "0.1.0"
+version = "0.2.0"
 description = "Exact scalar restrictions, transported trace forms and flat Hadamard endpoints"
 readme = "README.md"
 requires-python = ">=3.11"
@@ -23,14 +23,17 @@ docs = ["sphinx>=8.2", "myst-parser>=4", "furo>=2024.8"]
 "Scalar-embedding reference" = "https://arxiv.org/abs/1904.10771"
 
 [tool.setuptools.packages.find]
-where = ["src"]
+where = ["src", "."]
+include = ["hadamard*", "search", "search.code*", "theory", "theory.code*", "scripts"]
+exclude = ["*.tests*", "*.docs*", "*.manuscript*"]
 
 [tool.setuptools.package-data]
 hadamard = ["py.typed"]
+"search.code" = ["*.json", "*.cpp", "catalogue_inputs/*", "broad_catalogue_inputs/*", "quotient_campaign_native/*.py", "quotient_campaign_native/*.cpp"]
 
 [tool.pytest.ini_options]
 addopts = "-ra"
-testpaths = ["tests"]
+testpaths = ["search/tests", "theory/tests"]
 markers = [
   "native: requires optional native dependencies",
   "pari: requires optional cypari2/PARI",

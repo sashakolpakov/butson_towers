@@ -1,0 +1,282 @@
+{
+  "source": "H1436.npy from independently verified PNG",
+  "scope": "Fixed partial core column-pairings, assuming first28 border and four352-block group-lex core. Failure excludes only each prescribed partial pairing; core-border mixed pairs and other automorphisms remain unsearched.",
+  "within_core_order2": [
+    {
+      "group_translation": [
+        0,
+        0,
+        4,
+        0
+      ],
+      "column_pairs": 704,
+      "signature_classes": 705,
+      "unmatched_row_count": 1436,
+      "max_matched_row_pairs": 0,
+      "all_rows_pairable": false
+    },
+    {
+      "group_translation": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "column_pairs": 704,
+      "signature_classes": 732,
+      "unmatched_row_count": 1436,
+      "max_matched_row_pairs": 0,
+      "all_rows_pairable": false
+    },
+    {
+      "group_translation": [
+        0,
+        1,
+        4,
+        0
+      ],
+      "column_pairs": 704,
+      "signature_classes": 732,
+      "unmatched_row_count": 1436,
+      "max_matched_row_pairs": 0,
+      "all_rows_pairable": false
+    },
+    {
+      "group_translation": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "column_pairs": 704,
+      "signature_classes": 732,
+      "unmatched_row_count": 1436,
+      "max_matched_row_pairs": 0,
+      "all_rows_pairable": false
+    },
+    {
+      "group_translation": [
+        1,
+        0,
+        4,
+        0
+      ],
+      "column_pairs": 704,
+      "signature_classes": 732,
+      "unmatched_row_count": 1436,
+      "max_matched_row_pairs": 0,
+      "all_rows_pairable": false
+    },
+    {
+      "group_translation": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "column_pairs": 704,
+      "signature_classes": 732,
+      "unmatched_row_count": 1436,
+      "max_matched_row_pairs": 0,
+      "all_rows_pairable": false
+    },
+    {
+      "group_translation": [
+        1,
+        1,
+        4,
+        0
+      ],
+      "column_pairs": 704,
+      "signature_classes": 732,
+      "unmatched_row_count": 1436,
+      "max_matched_row_pairs": 0,
+      "all_rows_pairable": false
+    }
+  ],
+  "cross_core_best": [
+    {
+      "blocks": [
+        0,
+        2
+      ],
+      "linear_sign": 1,
+      "translation": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "column_pairs": 352,
+      "signature_classes": 1422,
+      "unmatched_row_count": 704,
+      "max_matched_row_pairs": 366,
+      "all_rows_pairable": false
+    },
+    {
+      "blocks": [
+        0,
+        2
+      ],
+      "linear_sign": 1,
+      "translation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "column_pairs": 352,
+      "signature_classes": 1422,
+      "unmatched_row_count": 704,
+      "max_matched_row_pairs": 366,
+      "all_rows_pairable": false
+    },
+    {
+      "blocks": [
+        0,
+        2
+      ],
+      "linear_sign": 1,
+      "translation": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "column_pairs": 352,
+      "signature_classes": 1422,
+      "unmatched_row_count": 704,
+      "max_matched_row_pairs": 366,
+      "all_rows_pairable": false
+    },
+    {
+      "blocks": [
+        0,
+        2
+      ],
+      "linear_sign": 1,
+      "translation": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "column_pairs": 352,
+      "signature_classes": 1422,
+      "unmatched_row_count": 704,
+      "max_matched_row_pairs": 366,
+      "all_rows_pairable": false
+    },
+    {
+      "blocks": [
+        0,
+        2
+      ],
+      "linear_sign": 1,
+      "translation": [
+        0,
+        0,
+        0,
+        4
+      ],
+      "column_pairs": 352,
+      "signature_classes": 1422,
+      "unmatched_row_count": 704,
+      "max_matched_row_pairs": 366,
+      "all_rows_pairable": false
+    },
+    {
+      "blocks": [
+        0,
+        2
+      ],
+      "linear_sign": 1,
+      "translation": [
+        0,
+        0,
+        0,
+        5
+      ],
+      "column_pairs": 352,
+      "signature_classes": 1422,
+      "unmatched_row_count": 704,
+      "max_matched_row_pairs": 366,
+      "all_rows_pairable": false
+    },
+    {
+      "blocks": [
+        0,
+        2
+      ],
+      "linear_sign": 1,
+      "translation": [
+        0,
+        0,
+        0,
+        6
+      ],
+      "column_pairs": 352,
+      "signature_classes": 1422,
+      "unmatched_row_count": 704,
+      "max_matched_row_pairs": 366,
+      "all_rows_pairable": false
+    },
+    {
+      "blocks": [
+        0,
+        2
+      ],
+      "linear_sign": 1,
+      "translation": [
+        0,
+        0,
+        0,
+        7
+      ],
+      "column_pairs": 352,
+      "signature_classes": 1422,
+      "unmatched_row_count": 704,
+      "max_matched_row_pairs": 366,
+      "all_rows_pairable": false
+    },
+    {
+      "blocks": [
+        0,
+        2
+      ],
+      "linear_sign": 1,
+      "translation": [
+        0,
+        0,
+        0,
+        8
+      ],
+      "column_pairs": 352,
+      "signature_classes": 1422,
+      "unmatched_row_count": 704,
+      "max_matched_row_pairs": 366,
+      "all_rows_pairable": false
+    },
+    {
+      "blocks": [
+        0,
+        2
+      ],
+      "linear_sign": 1,
+      "translation": [
+        0,
+        0,
+        0,
+        9
+      ],
+      "column_pairs": 352,
+      "signature_classes": 1422,
+      "unmatched_row_count": 704,
+      "max_matched_row_pairs": 366,
+      "all_rows_pairable": false
+    }
+  ],
+  "cross_core_feasible": [],
+  "cases_checked": 4231,
+  "seconds": 11.787541125086136
+}

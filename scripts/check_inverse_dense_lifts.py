@@ -13,7 +13,7 @@ from pathlib import Path
 
 from sympy import Matrix, eye, isprime, totient
 
-from experiments.scalar_lift.inverse_blocks import (
+from search.code.inverse_blocks import (
     BH13_SEED,
     SEED,
     binary_digest,
@@ -34,7 +34,7 @@ from hadamard.inverse_lift import (
 from hadamard.scalar_lift import SKEW_CONFERENCE_4
 
 ROOT = Path(__file__).resolve().parents[1]
-SNAPSHOT = ROOT / "experiments/scalar_lift/frontier_snapshot.json"
+SNAPSHOT = ROOT / "search/code/frontier_snapshot.json"
 DEFAULT_REPORT = ROOT / "certificates/scalar-lift/inverse-dense-lifts.json"
 
 

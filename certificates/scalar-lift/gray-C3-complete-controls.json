@@ -1,0 +1,53 @@
+{
+  "schema": "dense-C3-control-censuses-v1",
+  "scope": "Complete selected normalized C3 charts; no unrestricted source nonexistence claim.",
+  "controls": [
+    {
+      "p": 127,
+      "m": 18,
+      "phase": "exhausted",
+      "words": 4096,
+      "seconds": 0.011473916,
+      "sources": 0,
+      "complete": true
+    },
+    {
+      "p": 271,
+      "m": 30,
+      "phase": "exhausted",
+      "words": 65536,
+      "seconds": 0.003488417,
+      "sources": 0,
+      "complete": true
+    },
+    {
+      "p": 547,
+      "m": 42,
+      "phase": "exhausted",
+      "words": 16777216,
+      "seconds": 0.491337917,
+      "sources": 0,
+      "complete": true
+    },
+    {
+      "p": 631,
+      "m": 42,
+      "phase": "exhausted",
+      "words": 268435456,
+      "seconds": 7.75729475,
+      "sources": 0,
+      "complete": true
+    }
+  ],
+  "independent_checks": {
+    "p127_and_p271": "literal full axis census independently agrees before gauges",
+    "evidence_file": "private runtime archive"
+  },
+  "archive": {
+    "path": ".local/search-archives/symmetry-continuation-20261127-v1.tar.gz",
+    "sha256": "d0587c804d9d2a7cdffc8a2b4d8eda4aafe55a9f9a0bfae57d9535fa59d6c672",
+    "bytes": 772049,
+    "payload_files": 118,
+    "all_payload_hashes_verified": true
+  }
+}

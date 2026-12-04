@@ -1,0 +1,7428 @@
+{
+  "success": true,
+  "scope": "Exact full-C6 eight-basis norm checks, including dependent Gauss roots.\n\nDiagnostic rows only. No source/core/Hadamard existence is claimed.",
+  "checker_sha256": "19c4c6956fe97f3a1cc8734010fc5c5a5d913d8bc7245121fd09f2ed99967ac3",
+  "exact_symbolic_norm_cases": 6000,
+  "literal_rows": 12,
+  "literal_shifts_checked": 10272,
+  "formal_frequency_cases_checked": 288,
+  "seconds": 0.5628318339586258,
+  "records": [
+    {
+      "p": 3,
+      "r": 5,
+      "field_model": "additive finite fields F_p x F_r",
+      "words": [
+        67,
+        173,
+        130,
+        111,
+        79,
+        106
+      ],
+      "literal_shifts_checked": 90,
+      "formal_frequency_cases_checked": 24,
+      "exact_literal_correlation_identity": true,
+      "expected_native": [
+        {
+          "q_frequency": 0,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            112,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            12544,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 0,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -88,
+            0,
+            -8,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            8064,
+            0,
+            1408,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 0,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -176,
+            0,
+            0,
+            0,
+            -16,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            31744,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 0,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            44,
+            0,
+            -20,
+            0,
+            4,
+            0,
+            20,
+            0
+          ],
+          "norm_coefficients": [
+            9984,
+            0,
+            -1280,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 1,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            56,
+            8,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            3328,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 1,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -4,
+            28,
+            -4,
+            -4,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            2688,
+            0,
+            -640,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 1,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            44,
+            20,
+            0,
+            0,
+            4,
+            12,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            4480,
+            0,
+            0,
+            0,
+            0,
+            896,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 1,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -16,
+            -20,
+            -4,
+            8,
+            4,
+            -8,
+            0,
+            4
+          ],
+          "norm_coefficients": [
+            3840,
+            0,
+            -1408,
+            0,
+            0,
+            256,
+            0,
+            -128
+          ]
+        },
+        {
+          "q_frequency": 2,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -8,
+            -40,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            4864,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 2,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -28,
+            -20,
+            4,
+            12,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            4224,
+            0,
+            -1664,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 2,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -44,
+            -28,
+            0,
+            0,
+            -4,
+            -4,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            4480,
+            0,
+            0,
+            0,
+            0,
+            128,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 2,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -4,
+            -8,
+            -8,
+            12,
+            16,
+            -4,
+            -4,
+            0
+          ],
+          "norm_coefficients": [
+            3840,
+            0,
+            -896,
+            0,
+            0,
+            768,
+            0,
+            -384
+          ]
+        },
+        {
+          "q_frequency": 3,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            128,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            16384,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 3,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            8,
+            0,
+            -40,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            8064,
+            0,
+            -640,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 3,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -64,
+            0,
+            0,
+            0,
+            64,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            16384,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 3,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -4,
+            0,
+            -4,
+            0,
+            4,
+            0,
+            -12,
+            0
+          ],
+          "norm_coefficients": [
+            2304,
+            0,
+            -256,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 4,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -8,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            4864,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 4,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -28,
+            20,
+            4,
+            -12,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            4224,
+            0,
+            -1664,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 4,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -44,
+            28,
+            0,
+            0,
+            -4,
+            4,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            4480,
+            0,
+            0,
+            0,
+            0,
+            -128,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 4,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -4,
+            8,
+            -8,
+            -12,
+            16,
+            4,
+            -4,
+            0
+          ],
+          "norm_coefficients": [
+            3840,
+            0,
+            -896,
+            0,
+            0,
+            -768,
+            0,
+            384
+          ]
+        },
+        {
+          "q_frequency": 5,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            56,
+            -8,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            3328,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 5,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -4,
+            -28,
+            -4,
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            2688,
+            0,
+            -640,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 5,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            44,
+            -20,
+            0,
+            0,
+            4,
+            -12,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            4480,
+            0,
+            0,
+            0,
+            0,
+            -896,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 5,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -16,
+            20,
+            -4,
+            -8,
+            4,
+            8,
+            0,
+            -4
+          ],
+          "norm_coefficients": [
+            3840,
+            0,
+            -1408,
+            0,
+            0,
+            -256,
+            0,
+            128
+          ]
+        }
+      ]
+    },
+    {
+      "p": 3,
+      "r": 5,
+      "field_model": "additive finite fields F_p x F_r",
+      "words": [
+        303,
+        327,
+        174,
+        212,
+        84,
+        83
+      ],
+      "literal_shifts_checked": 90,
+      "formal_frequency_cases_checked": 24,
+      "exact_literal_correlation_identity": true,
+      "expected_native": [
+        {
+          "q_frequency": 0,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 0,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 0,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -144,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            20736,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 0,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            36,
+            0,
+            12,
+            0,
+            20,
+            0,
+            -4,
+            0
+          ],
+          "norm_coefficients": [
+            3456,
+            0,
+            384,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 1,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -48,
+            -48,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            9216,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 1,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -28,
+            12,
+            20,
+            12,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            5376,
+            0,
+            -256,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 1,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -72,
+            -24,
+            0,
+            0,
+            0,
+            16,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            9216,
+            0,
+            0,
+            0,
+            0,
+            -2304,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 1,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -22,
+            6,
+            -34,
+            -6,
+            -10,
+            -14,
+            -6,
+            6
+          ],
+          "norm_coefficients": [
+            11136,
+            0,
+            128,
+            0,
+            0,
+            -1664,
+            0,
+            640
+          ]
+        },
+        {
+          "q_frequency": 2,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -48,
+            16,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            3072,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 2,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            12,
+            -4,
+            12,
+            12,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            3072,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 2,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            24,
+            -8,
+            0,
+            0,
+            0,
+            16,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            3072,
+            0,
+            0,
+            0,
+            0,
+            768,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 2,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -6,
+            2,
+            6,
+            6,
+            -10,
+            6,
+            2,
+            -6
+          ],
+          "norm_coefficients": [
+            3072,
+            0,
+            -768,
+            0,
+            0,
+            -512,
+            0,
+            256
+          ]
+        },
+        {
+          "q_frequency": 3,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -48,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            2304,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 3,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            32,
+            0,
+            32,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            6144,
+            0,
+            2048,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 3,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            0,
+            0,
+            0,
+            0,
+            -48,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            6912,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 3,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            20,
+            0,
+            -4,
+            0,
+            -28,
+            0,
+            12,
+            0
+          ],
+          "norm_coefficients": [
+            4992,
+            0,
+            -2176,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 4,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -48,
+            -16,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            3072,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 4,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            12,
+            4,
+            12,
+            -12,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            3072,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 4,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            24,
+            8,
+            0,
+            0,
+            0,
+            -16,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            3072,
+            0,
+            0,
+            0,
+            0,
+            -768,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 4,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -6,
+            -2,
+            6,
+            -6,
+            -10,
+            -6,
+            2,
+            6
+          ],
+          "norm_coefficients": [
+            3072,
+            0,
+            -768,
+            0,
+            0,
+            512,
+            0,
+            -256
+          ]
+        },
+        {
+          "q_frequency": 5,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -48,
+            48,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            9216,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 5,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -28,
+            -12,
+            20,
+            -12,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            5376,
+            0,
+            -256,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 5,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -72,
+            24,
+            0,
+            0,
+            0,
+            -16,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            9216,
+            0,
+            0,
+            0,
+            0,
+            2304,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 5,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -22,
+            -6,
+            -34,
+            6,
+            -10,
+            14,
+            -6,
+            -6
+          ],
+          "norm_coefficients": [
+            11136,
+            0,
+            128,
+            0,
+            0,
+            1664,
+            0,
+            -640
+          ]
+        }
+      ]
+    },
+    {
+      "p": 7,
+      "r": 17,
+      "field_model": "additive finite fields F_p x F_r",
+      "words": [
+        15,
+        75,
+        223,
+        404,
+        8,
+        237
+      ],
+      "literal_shifts_checked": 714,
+      "formal_frequency_cases_checked": 24,
+      "exact_literal_correlation_identity": true,
+      "expected_native": [
+        {
+          "q_frequency": 0,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            1680,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            2822400,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 0,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -224,
+            0,
+            -64,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            119808,
+            0,
+            28672,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 0,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -448,
+            0,
+            0,
+            0,
+            48,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            216832,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 0,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            28,
+            0,
+            20,
+            0,
+            -20,
+            0,
+            4,
+            0
+          ],
+          "norm_coefficients": [
+            12288,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 1,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            928,
+            -160,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            937984,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 1,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -160,
+            -24,
+            40,
+            -32,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            106752,
+            0,
+            -8192,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 1,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -332,
+            -132,
+            0,
+            0,
+            -68,
+            4,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            195200,
+            0,
+            0,
+            0,
+            0,
+            -20608,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 1,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            8,
+            4,
+            -16,
+            -4,
+            0,
+            4,
+            8,
+            -4
+          ],
+          "norm_coefficients": [
+            18944,
+            0,
+            -1024,
+            0,
+            0,
+            3328,
+            0,
+            -256
+          ]
+        },
+        {
+          "q_frequency": 2,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -384,
+            928,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            2731008,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 2,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            160,
+            -24,
+            8,
+            16,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            41472,
+            0,
+            256,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 2,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -76,
+            4,
+            0,
+            0,
+            60,
+            -4,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            31360,
+            0,
+            0,
+            0,
+            0,
+            128,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 2,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -8,
+            4,
+            8,
+            -12,
+            -8,
+            -4,
+            -8,
+            -4
+          ],
+          "norm_coefficients": [
+            22656,
+            0,
+            1152,
+            0,
+            0,
+            -4224,
+            0,
+            -128
+          ]
+        },
+        {
+          "q_frequency": 3,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            1024,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            1048576,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 3,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -64,
+            0,
+            -32,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            21504,
+            0,
+            4096,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 3,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -320,
+            0,
+            0,
+            0,
+            -80,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            147200,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 3,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            20,
+            0,
+            -4,
+            0,
+            -12,
+            0,
+            -4,
+            0
+          ],
+          "norm_coefficients": [
+            3584,
+            0,
+            512,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 4,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -384,
+            -928,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            2731008,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 4,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            160,
+            24,
+            8,
+            -16,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            41472,
+            0,
+            256,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 4,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -76,
+            -4,
+            0,
+            0,
+            60,
+            4,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            31360,
+            0,
+            0,
+            0,
+            0,
+            -128,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 4,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -8,
+            -4,
+            8,
+            12,
+            -8,
+            4,
+            -8,
+            4
+          ],
+          "norm_coefficients": [
+            22656,
+            0,
+            1152,
+            0,
+            0,
+            4224,
+            0,
+            128
+          ]
+        },
+        {
+          "q_frequency": 5,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            928,
+            160,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            937984,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 5,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -160,
+            24,
+            40,
+            32,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            106752,
+            0,
+            -8192,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 5,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -332,
+            132,
+            0,
+            0,
+            -68,
+            -4,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            195200,
+            0,
+            0,
+            0,
+            0,
+            20608,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 5,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            8,
+            -4,
+            -16,
+            4,
+            0,
+            -4,
+            8,
+            4
+          ],
+          "norm_coefficients": [
+            18944,
+            0,
+            -1024,
+            0,
+            0,
+            -3328,
+            0,
+            256
+          ]
+        }
+      ]
+    },
+    {
+      "p": 7,
+      "r": 17,
+      "field_model": "additive finite fields F_p x F_r",
+      "words": [
+        477,
+        350,
+        486,
+        402,
+        450,
+        274
+      ],
+      "literal_shifts_checked": 714,
+      "formal_frequency_cases_checked": 24,
+      "exact_literal_correlation_identity": true,
+      "expected_native": [
+        {
+          "q_frequency": 0,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -1376,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            1893376,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 0,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            120,
+            0,
+            -40,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            41600,
+            0,
+            -9600,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 0,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -32,
+            0,
+            0,
+            0,
+            336,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            791296,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 0,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            36,
+            0,
+            -12,
+            0,
+            -4,
+            0,
+            -20,
+            0
+          ],
+          "norm_coefficients": [
+            51456,
+            0,
+            256,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 1,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            80,
+            -368,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            412672,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 1,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -124,
+            -28,
+            4,
+            20,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            38400,
+            0,
+            -4352,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 1,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -32,
+            -88,
+            0,
+            0,
+            -104,
+            -32,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            121472,
+            0,
+            0,
+            0,
+            0,
+            -16256,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 1,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            2,
+            14,
+            18,
+            6,
+            -2,
+            2,
+            -10,
+            2
+          ],
+          "norm_coefficients": [
+            21376,
+            0,
+            1024,
+            0,
+            0,
+            3328,
+            0,
+            384
+          ]
+        },
+        {
+          "q_frequency": 2,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -464,
+            144,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            277504,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 2,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            12,
+            -60,
+            -52,
+            -12,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            64256,
+            0,
+            3072,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 2,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            208,
+            -24,
+            0,
+            0,
+            24,
+            32,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            70528,
+            0,
+            0,
+            0,
+            0,
+            14464,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 2,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -30,
+            10,
+            18,
+            2,
+            -10,
+            -2,
+            -2,
+            -2
+          ],
+          "norm_coefficients": [
+            9600,
+            0,
+            -512,
+            0,
+            0,
+            -768,
+            0,
+            128
+          ]
+        },
+        {
+          "q_frequency": 3,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -496,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            246016,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 3,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -88,
+            0,
+            40,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            34944,
+            0,
+            -7040,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 3,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            64,
+            0,
+            0,
+            0,
+            208,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            306944,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 3,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -4,
+            0,
+            12,
+            0,
+            4,
+            0,
+            20,
+            0
+          ],
+          "norm_coefficients": [
+            50176,
+            0,
+            1024,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 4,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -464,
+            -144,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            277504,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 4,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            12,
+            60,
+            -52,
+            12,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            64256,
+            0,
+            3072,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 4,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            208,
+            24,
+            0,
+            0,
+            24,
+            -32,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            70528,
+            0,
+            0,
+            0,
+            0,
+            -14464,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 4,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -30,
+            -10,
+            18,
+            -2,
+            -10,
+            2,
+            -2,
+            2
+          ],
+          "norm_coefficients": [
+            9600,
+            0,
+            -512,
+            0,
+            0,
+            768,
+            0,
+            -128
+          ]
+        },
+        {
+          "q_frequency": 5,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            80,
+            368,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            412672,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 5,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -124,
+            28,
+            4,
+            -20,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            38400,
+            0,
+            -4352,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 5,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -32,
+            88,
+            0,
+            0,
+            -104,
+            32,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            121472,
+            0,
+            0,
+            0,
+            0,
+            16256,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 5,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            2,
+            -14,
+            18,
+            -6,
+            -2,
+            -2,
+            -10,
+            -2
+          ],
+          "norm_coefficients": [
+            21376,
+            0,
+            1024,
+            0,
+            0,
+            -3328,
+            0,
+            -384
+          ]
+        }
+      ]
+    },
+    {
+      "p": 11,
+      "r": 19,
+      "field_model": "additive finite fields F_p x F_r",
+      "words": [
+        394,
+        47,
+        141,
+        37,
+        331,
+        108
+      ],
+      "literal_shifts_checked": 1254,
+      "formal_frequency_cases_checked": 24,
+      "exact_literal_correlation_identity": true,
+      "expected_native": [
+        {
+          "q_frequency": 0,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            3360,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            11289600,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 0,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -288,
+            0,
+            128,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            394240,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 0,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -512,
+            0,
+            0,
+            0,
+            48,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            287488,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 0,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            20,
+            0,
+            -4,
+            0,
+            -28,
+            0,
+            12,
+            0
+          ],
+          "norm_coefficients": [
+            39424,
+            0,
+            0,
+            0,
+            0,
+            0,
+            256,
+            0
+          ]
+        },
+        {
+          "q_frequency": 1,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -848,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            719104,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 1,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -12,
+            76,
+            -12,
+            -36,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            94080,
+            0,
+            0,
+            2688,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 1,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            32,
+            -88,
+            0,
+            0,
+            64,
+            -8,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            71424,
+            0,
+            0,
+            0,
+            0,
+            10752,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 1,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            32,
+            -12,
+            -12,
+            8,
+            -12,
+            -8,
+            0,
+            4
+          ],
+          "norm_coefficients": [
+            21568,
+            0,
+            0,
+            -832,
+            0,
+            -2624,
+            -192,
+            0
+          ]
+        },
+        {
+          "q_frequency": 2,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -480,
+            -80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            249600,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 2,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            204,
+            -4,
+            -4,
+            28,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            86656,
+            0,
+            0,
+            11392,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 2,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            136,
+            -80,
+            0,
+            0,
+            72,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            94720,
+            0,
+            0,
+            0,
+            0,
+            11520,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 2,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -16,
+            -4,
+            -4,
+            -16,
+            -4,
+            0,
+            0,
+            -4
+          ],
+          "norm_coefficients": [
+            25408,
+            0,
+            0,
+            832,
+            0,
+            576,
+            64,
+            0
+          ]
+        },
+        {
+          "q_frequency": 3,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -656,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            430336,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 3,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -48,
+            0,
+            -144,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            396288,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 3,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            224,
+            0,
+            0,
+            0,
+            496,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            2756352,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 3,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -4,
+            0,
+            -12,
+            0,
+            -36,
+            0,
+            -12,
+            0
+          ],
+          "norm_coefficients": [
+            47104,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -768,
+            0
+          ]
+        },
+        {
+          "q_frequency": 4,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -480,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            249600,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 4,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            204,
+            4,
+            -4,
+            -28,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            86656,
+            0,
+            0,
+            -11392,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 4,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            136,
+            80,
+            0,
+            0,
+            72,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            94720,
+            0,
+            0,
+            0,
+            0,
+            -11520,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 4,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -16,
+            4,
+            -4,
+            16,
+            -4,
+            0,
+            0,
+            4
+          ],
+          "norm_coefficients": [
+            25408,
+            0,
+            0,
+            -832,
+            0,
+            -576,
+            64,
+            0
+          ]
+        },
+        {
+          "q_frequency": 5,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -848,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            719104,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 5,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -12,
+            -76,
+            -12,
+            36,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            94080,
+            0,
+            0,
+            -2688,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 5,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            32,
+            88,
+            0,
+            0,
+            64,
+            8,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            71424,
+            0,
+            0,
+            0,
+            0,
+            -10752,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 5,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            32,
+            12,
+            -12,
+            -8,
+            -12,
+            8,
+            0,
+            -4
+          ],
+          "norm_coefficients": [
+            21568,
+            0,
+            0,
+            832,
+            0,
+            2624,
+            -192,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "p": 11,
+      "r": 19,
+      "field_model": "additive finite fields F_p x F_r",
+      "words": [
+        202,
+        156,
+        268,
+        58,
+        124,
+        362
+      ],
+      "literal_shifts_checked": 1254,
+      "formal_frequency_cases_checked": 24,
+      "exact_literal_correlation_identity": true,
+      "expected_native": [
+        {
+          "q_frequency": 0,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            1248,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            1557504,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 0,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -272,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            73984,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 0,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -72,
+            0,
+            0,
+            0,
+            -168,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            315648,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 0,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            80,
+            0,
+            0,
+            0,
+            -16,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            9216,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 1,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            280,
+            440,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            659200,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 1,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -100,
+            60,
+            -68,
+            -52,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            262784,
+            0,
+            0,
+            18560,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 1,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -28,
+            -44,
+            0,
+            0,
+            260,
+            100,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            1080192,
+            0,
+            0,
+            0,
+            0,
+            17280,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 1,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            10,
+            -6,
+            -2,
+            14,
+            -6,
+            -14,
+            6,
+            -2
+          ],
+          "norm_coefficients": [
+            28352,
+            0,
+            0,
+            2368,
+            0,
+            -3392,
+            1344,
+            0
+          ]
+        },
+        {
+          "q_frequency": 2,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            360,
+            -360,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            518400,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 2,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -20,
+            20,
+            -84,
+            -92,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            618112,
+            0,
+            0,
+            7040,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 2,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -36,
+            36,
+            0,
+            0,
+            -36,
+            -108,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            404352,
+            0,
+            0,
+            0,
+            0,
+            10368,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 2,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            2,
+            -2,
+            -18,
+            18,
+            2,
+            6,
+            6,
+            2
+          ],
+          "norm_coefficients": [
+            35904,
+            0,
+            0,
+            -704,
+            0,
+            -5440,
+            -576,
+            0
+          ]
+        },
+        {
+          "q_frequency": 3,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            1360,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            1849600,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 3,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -160,
+            0,
+            16,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            30464,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 3,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -136,
+            0,
+            0,
+            0,
+            152,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            272640,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 3,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            16,
+            0,
+            16,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            5120,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 4,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            360,
+            360,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            518400,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 4,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -20,
+            -20,
+            -84,
+            92,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            618112,
+            0,
+            0,
+            -7040,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 4,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -36,
+            -36,
+            0,
+            0,
+            -36,
+            108,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            404352,
+            0,
+            0,
+            0,
+            0,
+            -10368,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 4,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            2,
+            2,
+            -18,
+            -18,
+            2,
+            -6,
+            6,
+            -2
+          ],
+          "norm_coefficients": [
+            35904,
+            0,
+            0,
+            704,
+            0,
+            5440,
+            -576,
+            0
+          ]
+        },
+        {
+          "q_frequency": 5,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            280,
+            -440,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            659200,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 5,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -100,
+            -60,
+            -68,
+            52,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            262784,
+            0,
+            0,
+            -18560,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 5,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -28,
+            44,
+            0,
+            0,
+            260,
+            -100,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            1080192,
+            0,
+            0,
+            0,
+            0,
+            -17280,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 5,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            10,
+            6,
+            -2,
+            -14,
+            -6,
+            14,
+            6,
+            2
+          ],
+          "norm_coefficients": [
+            28352,
+            0,
+            0,
+            -2368,
+            0,
+            3392,
+            1344,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "p": 11,
+      "r": 9,
+      "field_model": "additive finite fields F_p x F_r",
+      "words": [
+        249,
+        486,
+        129,
+        342,
+        483,
+        277
+      ],
+      "literal_shifts_checked": 594,
+      "formal_frequency_cases_checked": 24,
+      "exact_literal_correlation_identity": true,
+      "expected_native": [
+        {
+          "q_frequency": 0,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -576,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            331776,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 0,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            144,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            20736,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 0,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            40,
+            0,
+            0,
+            0,
+            88,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            86784,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 0,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -32,
+            0,
+            0,
+            0,
+            16,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            3840,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 1,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -504,
+            168,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            338688,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 1,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -36,
+            -12,
+            -12,
+            -20,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            13824,
+            0,
+            2304,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 1,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            112,
+            -8,
+            0,
+            0,
+            -56,
+            16,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            55680,
+            0,
+            0,
+            0,
+            0,
+            2688,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 1,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -14,
+            10,
+            10,
+            2,
+            -2,
+            -2,
+            6,
+            6
+          ],
+          "norm_coefficients": [
+            15936,
+            0,
+            -1216,
+            0,
+            0,
+            960,
+            0,
+            -320
+          ]
+        },
+        {
+          "q_frequency": 2,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -312,
+            -616,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            1235712,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 2,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -132,
+            -4,
+            -60,
+            52,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            122880,
+            0,
+            14592,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 2,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            40,
+            0,
+            0,
+            0,
+            -80,
+            24,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            91008,
+            0,
+            0,
+            0,
+            0,
+            1920,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 2,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            22,
+            18,
+            6,
+            -14,
+            10,
+            6,
+            -6,
+            6
+          ],
+          "norm_coefficients": [
+            23616,
+            0,
+            -192,
+            0,
+            0,
+            -960,
+            0,
+            832
+          ]
+        },
+        {
+          "q_frequency": 3,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            144,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            20736,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 3,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -144,
+            0,
+            -96,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            103680,
+            0,
+            27648,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 3,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            232,
+            0,
+            0,
+            0,
+            -8,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            54528,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 3,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -56,
+            0,
+            -8,
+            0,
+            -8,
+            0,
+            24,
+            0
+          ],
+          "norm_coefficients": [
+            61440,
+            0,
+            -3328,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 4,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -312,
+            616,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            1235712,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 4,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -132,
+            4,
+            -60,
+            -52,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            122880,
+            0,
+            14592,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 4,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            40,
+            0,
+            0,
+            0,
+            -80,
+            -24,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            91008,
+            0,
+            0,
+            0,
+            0,
+            -1920,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 4,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            22,
+            -18,
+            6,
+            14,
+            10,
+            -6,
+            -6,
+            -6
+          ],
+          "norm_coefficients": [
+            23616,
+            0,
+            -192,
+            0,
+            0,
+            960,
+            0,
+            -832
+          ]
+        },
+        {
+          "q_frequency": 5,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -504,
+            -168,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            338688,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 5,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -36,
+            12,
+            -12,
+            20,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            13824,
+            0,
+            2304,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 5,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            112,
+            8,
+            0,
+            0,
+            -56,
+            -16,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            55680,
+            0,
+            0,
+            0,
+            0,
+            -2688,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 5,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -14,
+            -10,
+            10,
+            -2,
+            -2,
+            2,
+            6,
+            -6
+          ],
+          "norm_coefficients": [
+            15936,
+            0,
+            -1216,
+            0,
+            0,
+            -960,
+            0,
+            320
+          ]
+        }
+      ]
+    },
+    {
+      "p": 11,
+      "r": 9,
+      "field_model": "additive finite fields F_p x F_r",
+      "words": [
+        145,
+        37,
+        368,
+        356,
+        263,
+        240
+      ],
+      "literal_shifts_checked": 594,
+      "formal_frequency_cases_checked": 24,
+      "exact_literal_correlation_identity": true,
+      "expected_native": [
+        {
+          "q_frequency": 0,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            368,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            135424,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 0,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            224,
+            0,
+            96,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            133120,
+            0,
+            43008,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 0,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            104,
+            0,
+            0,
+            0,
+            -40,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            28416,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 0,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -40,
+            0,
+            8,
+            0,
+            32,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            13440,
+            0,
+            -640,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 1,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            160,
+            32,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            28672,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 1,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            52,
+            -4,
+            -204,
+            44,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            429568,
+            0,
+            -22272,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 1,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            72,
+            32,
+            0,
+            0,
+            -40,
+            -32,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            59648,
+            0,
+            0,
+            0,
+            0,
+            -2048,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 1,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -36,
+            -4,
+            16,
+            0,
+            -4,
+            4,
+            8,
+            0
+          ],
+          "norm_coefficients": [
+            10688,
+            0,
+            -1856,
+            0,
+            0,
+            -320,
+            0,
+            192
+          ]
+        },
+        {
+          "q_frequency": 2,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            32,
+            608,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            1110016,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 2,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -4,
+            -4,
+            -36,
+            44,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            64000,
+            0,
+            -768,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 2,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            32,
+            -184,
+            0,
+            0,
+            32,
+            24,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            132864,
+            0,
+            0,
+            0,
+            0,
+            13312,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 2,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -4,
+            -4,
+            8,
+            0,
+            -4,
+            -12,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            5568,
+            0,
+            -64,
+            0,
+            0,
+            64,
+            0,
+            -192
+          ]
+        },
+        {
+          "q_frequency": 3,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            64,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            4096,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 3,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            64,
+            0,
+            -96,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            87040,
+            0,
+            -12288,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 3,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -24,
+            0,
+            0,
+            0,
+            56,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            35072,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 3,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -24,
+            0,
+            -8,
+            0,
+            -16,
+            0,
+            -16,
+            0
+          ],
+          "norm_coefficients": [
+            29312,
+            0,
+            6016,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 4,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            32,
+            -608,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            1110016,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 4,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -4,
+            4,
+            -36,
+            -44,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            64000,
+            0,
+            -768,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 4,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            32,
+            184,
+            0,
+            0,
+            32,
+            -24,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            132864,
+            0,
+            0,
+            0,
+            0,
+            -13312,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 4,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -4,
+            4,
+            8,
+            0,
+            -4,
+            12,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            5568,
+            0,
+            -64,
+            0,
+            0,
+            -64,
+            0,
+            192
+          ]
+        },
+        {
+          "q_frequency": 5,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            160,
+            -32,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            28672,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 5,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            52,
+            4,
+            -204,
+            -44,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            429568,
+            0,
+            -22272,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 5,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            72,
+            -32,
+            0,
+            0,
+            -40,
+            32,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            59648,
+            0,
+            0,
+            0,
+            0,
+            2048,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 5,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -36,
+            4,
+            16,
+            0,
+            -4,
+            -4,
+            8,
+            0
+          ],
+          "norm_coefficients": [
+            10688,
+            0,
+            -1856,
+            0,
+            0,
+            320,
+            0,
+            -192
+          ]
+        }
+      ]
+    },
+    {
+      "p": 27,
+      "r": 11,
+      "field_model": "additive finite fields F_p x F_r",
+      "words": [
+        407,
+        364,
+        315,
+        225,
+        276,
+        358
+      ],
+      "literal_shifts_checked": 1782,
+      "formal_frequency_cases_checked": 24,
+      "exact_literal_correlation_identity": true,
+      "expected_native": [
+        {
+          "q_frequency": 0,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -1952,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            3810304,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 0,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            424,
+            0,
+            424,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            2157312,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 0,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -8,
+            0,
+            0,
+            0,
+            8,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            1792,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 0,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -8,
+            0,
+            -8,
+            0,
+            8,
+            0,
+            -8,
+            0
+          ],
+          "norm_coefficients": [
+            21504,
+            0,
+            0,
+            0,
+            0,
+            0,
+            256,
+            0
+          ]
+        },
+        {
+          "q_frequency": 1,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -712,
+            -696,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            1960192,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 1,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            80,
+            -168,
+            56,
+            48,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            201600,
+            0,
+            0,
+            26496,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 1,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -172,
+            60,
+            0,
+            0,
+            60,
+            -28,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            201088,
+            0,
+            0,
+            0,
+            0,
+            2432,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 1,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            26,
+            -6,
+            2,
+            -6,
+            -6,
+            -6,
+            -6,
+            2
+          ],
+          "norm_coefficients": [
+            20160,
+            0,
+            0,
+            -2880,
+            0,
+            -1088,
+            -576,
+            0
+          ]
+        },
+        {
+          "q_frequency": 2,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -296,
+            568,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            1055488,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 2,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            232,
+            -48,
+            -368,
+            -40,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            1603200,
+            0,
+            0,
+            -53888,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 2,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            28,
+            28,
+            0,
+            0,
+            68,
+            20,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            160384,
+            0,
+            0,
+            0,
+            0,
+            -2688,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 2,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -38,
+            6,
+            10,
+            14,
+            2,
+            -2,
+            10,
+            -2
+          ],
+          "norm_coefficients": [
+            42816,
+            0,
+            0,
+            -320,
+            0,
+            -3392,
+            -704,
+            0
+          ]
+        },
+        {
+          "q_frequency": 3,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -1552,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            2408704,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 3,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            824,
+            0,
+            -424,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            2656512,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 3,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -40,
+            0,
+            0,
+            0,
+            -24,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            17152,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 3,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -40,
+            0,
+            8,
+            0,
+            -24,
+            0,
+            -24,
+            0
+          ],
+          "norm_coefficients": [
+            188928,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2304,
+            0
+          ]
+        },
+        {
+          "q_frequency": 4,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -296,
+            -568,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            1055488,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 4,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            232,
+            48,
+            -368,
+            40,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            1603200,
+            0,
+            0,
+            53888,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 4,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            28,
+            -28,
+            0,
+            0,
+            68,
+            -20,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            160384,
+            0,
+            0,
+            0,
+            0,
+            2688,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 4,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -38,
+            -6,
+            10,
+            -14,
+            2,
+            2,
+            10,
+            2
+          ],
+          "norm_coefficients": [
+            42816,
+            0,
+            0,
+            320,
+            0,
+            3392,
+            -704,
+            0
+          ]
+        },
+        {
+          "q_frequency": 5,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -712,
+            696,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            1960192,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 5,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            80,
+            168,
+            56,
+            -48,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            201600,
+            0,
+            0,
+            -26496,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 5,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -172,
+            -60,
+            0,
+            0,
+            60,
+            28,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            201088,
+            0,
+            0,
+            0,
+            0,
+            -2432,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 5,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            26,
+            6,
+            2,
+            6,
+            -6,
+            6,
+            -6,
+            -2
+          ],
+          "norm_coefficients": [
+            20160,
+            0,
+            0,
+            2880,
+            0,
+            1088,
+            -576,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "p": 27,
+      "r": 11,
+      "field_model": "additive finite fields F_p x F_r",
+      "words": [
+        347,
+        381,
+        164,
+        162,
+        266,
+        103
+      ],
+      "literal_shifts_checked": 1782,
+      "formal_frequency_cases_checked": 24,
+      "exact_literal_correlation_identity": true,
+      "expected_native": [
+        {
+          "q_frequency": 0,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            960,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            921600,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 0,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -96,
+            0,
+            304,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            1025792,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 0,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -120,
+            0,
+            0,
+            0,
+            -40,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            57600,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 0,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            12,
+            0,
+            -20,
+            0,
+            4,
+            0,
+            4,
+            0
+          ],
+          "norm_coefficients": [
+            9728,
+            0,
+            0,
+            0,
+            0,
+            0,
+            256,
+            0
+          ]
+        },
+        {
+          "q_frequency": 1,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -1216,
+            -1520,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            8409856,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 1,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -600,
+            152,
+            56,
+            -40,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            516608,
+            0,
+            0,
+            30976,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 1,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -28,
+            100,
+            0,
+            0,
+            -52,
+            -20,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            136192,
+            0,
+            0,
+            0,
+            0,
+            11520,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 1,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -6,
+            -10,
+            2,
+            14,
+            14,
+            2,
+            -18,
+            2
+          ],
+          "norm_coefficients": [
+            112256,
+            0,
+            0,
+            3328,
+            0,
+            5888,
+            -128,
+            0
+          ]
+        },
+        {
+          "q_frequency": 2,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -480,
+            -688,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            1650432,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 2,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            48,
+            -160,
+            -176,
+            48,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            495872,
+            0,
+            0,
+            -51712,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 2,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            60,
+            68,
+            0,
+            0,
+            20,
+            12,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            39936,
+            0,
+            0,
+            0,
+            0,
+            -1280,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 2,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -6,
+            2,
+            -14,
+            -6,
+            -2,
+            -10,
+            -2,
+            -10
+          ],
+          "norm_coefficients": [
+            101888,
+            0,
+            0,
+            128,
+            0,
+            2944,
+            -512,
+            0
+          ]
+        },
+        {
+          "q_frequency": 3,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            1136,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            1290496,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 3,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -96,
+            0,
+            -112,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            147200,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 3,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            56,
+            0,
+            0,
+            0,
+            104,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            295168,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 3,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            12,
+            0,
+            -4,
+            0,
+            -28,
+            0,
+            -12,
+            0
+          ],
+          "norm_coefficients": [
+            64256,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -512,
+            0
+          ]
+        },
+        {
+          "q_frequency": 4,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -480,
+            688,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            1650432,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 4,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            48,
+            160,
+            -176,
+            -48,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            495872,
+            0,
+            0,
+            51712,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 4,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            60,
+            -68,
+            0,
+            0,
+            20,
+            -12,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            39936,
+            0,
+            0,
+            0,
+            0,
+            1280,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 4,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -6,
+            -2,
+            -14,
+            6,
+            -2,
+            10,
+            -2,
+            10
+          ],
+          "norm_coefficients": [
+            101888,
+            0,
+            0,
+            -128,
+            0,
+            -2944,
+            -512,
+            0
+          ]
+        },
+        {
+          "q_frequency": 5,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -1216,
+            1520,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            8409856,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 5,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -600,
+            -152,
+            56,
+            40,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            516608,
+            0,
+            0,
+            -30976,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 5,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -28,
+            -100,
+            0,
+            0,
+            -52,
+            20,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            136192,
+            0,
+            0,
+            0,
+            0,
+            -11520,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 5,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -6,
+            10,
+            2,
+            -14,
+            14,
+            -2,
+            -18,
+            -2
+          ],
+          "norm_coefficients": [
+            112256,
+            0,
+            0,
+            -3328,
+            0,
+            -5888,
+            -128,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "p": 9,
+      "r": 13,
+      "field_model": "additive finite fields F_p x F_r",
+      "words": [
+        285,
+        216,
+        86,
+        160,
+        271,
+        74
+      ],
+      "literal_shifts_checked": 702,
+      "formal_frequency_cases_checked": 24,
+      "exact_literal_correlation_identity": true,
+      "expected_native": [
+        {
+          "q_frequency": 0,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            1488,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            2214144,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 0,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -176,
+            0,
+            -64,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            84224,
+            0,
+            22528,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 0,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -168,
+            0,
+            0,
+            0,
+            -8,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            28800,
+            0,
+            0,
+            0,
+            2688,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 0,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            40,
+            0,
+            8,
+            0,
+            -8,
+            0,
+            -8,
+            0
+          ],
+          "norm_coefficients": [
+            10496,
+            0,
+            1792,
+            0,
+            -2304,
+            0,
+            -768,
+            0
+          ]
+        },
+        {
+          "q_frequency": 1,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -88,
+            -328,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            330496,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 1,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -140,
+            36,
+            -28,
+            -60,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            174080,
+            0,
+            -5120,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 1,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            56,
+            104,
+            0,
+            0,
+            -8,
+            -40,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            79360,
+            0,
+            0,
+            0,
+            -25856,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 1,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            4,
+            0,
+            8,
+            12,
+            -8,
+            12,
+            -12,
+            0
+          ],
+          "norm_coefficients": [
+            27776,
+            0,
+            1792,
+            0,
+            -2560,
+            0,
+            640,
+            0
+          ]
+        },
+        {
+          "q_frequency": 2,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -504,
+            -344,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            609024,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 2,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            172,
+            20,
+            44,
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            56576,
+            0,
+            15616,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 2,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            216,
+            88,
+            0,
+            0,
+            -8,
+            40,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            113664,
+            0,
+            0,
+            0,
+            17664,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 2,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -44,
+            -16,
+            8,
+            4,
+            -8,
+            -12,
+            4,
+            0
+          ],
+          "norm_coefficients": [
+            10496,
+            0,
+            -1664,
+            0,
+            2688,
+            0,
+            -768,
+            0
+          ]
+        },
+        {
+          "q_frequency": 3,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -352,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            123904,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 3,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            64,
+            0,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            87296,
+            0,
+            10240,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 3,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -424,
+            0,
+            0,
+            0,
+            -8,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            180352,
+            0,
+            0,
+            0,
+            6784,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 3,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -8,
+            0,
+            8,
+            0,
+            -8,
+            0,
+            -24,
+            0
+          ],
+          "norm_coefficients": [
+            68864,
+            0,
+            3328,
+            0,
+            -4864,
+            0,
+            256,
+            0
+          ]
+        },
+        {
+          "q_frequency": 4,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -504,
+            344,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            609024,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 4,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            172,
+            -20,
+            44,
+            -4,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            56576,
+            0,
+            15616,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 4,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            216,
+            -88,
+            0,
+            0,
+            -8,
+            -40,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            113664,
+            0,
+            0,
+            0,
+            17664,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 4,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -44,
+            16,
+            8,
+            -4,
+            -8,
+            12,
+            4,
+            0
+          ],
+          "norm_coefficients": [
+            10496,
+            0,
+            -1664,
+            0,
+            2688,
+            0,
+            -768,
+            0
+          ]
+        },
+        {
+          "q_frequency": 5,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -88,
+            328,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            330496,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 5,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -140,
+            -36,
+            -28,
+            60,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            174080,
+            0,
+            -5120,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 5,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            56,
+            -104,
+            0,
+            0,
+            -8,
+            40,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            79360,
+            0,
+            0,
+            0,
+            -25856,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 5,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            4,
+            0,
+            8,
+            -12,
+            -8,
+            -12,
+            -12,
+            0
+          ],
+          "norm_coefficients": [
+            27776,
+            0,
+            1792,
+            0,
+            -2560,
+            0,
+            640,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "p": 9,
+      "r": 13,
+      "field_model": "additive finite fields F_p x F_r",
+      "words": [
+        110,
+        375,
+        160,
+        227,
+        316,
+        360
+      ],
+      "literal_shifts_checked": 702,
+      "formal_frequency_cases_checked": 24,
+      "exact_literal_correlation_identity": true,
+      "expected_native": [
+        {
+          "q_frequency": 0,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -432,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            186624,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 0,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -16,
+            0,
+            160,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            333056,
+            0,
+            -5120,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 0,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            72,
+            0,
+            0,
+            0,
+            -136,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            171648,
+            0,
+            0,
+            0,
+            -19584,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 0,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            20,
+            0,
+            -20,
+            0,
+            20,
+            0,
+            12,
+            0
+          ],
+          "norm_coefficients": [
+            26048,
+            0,
+            3520,
+            0,
+            -5440,
+            0,
+            -320,
+            0
+          ]
+        },
+        {
+          "q_frequency": 1,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            120,
+            8,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            14592,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 1,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -140,
+            60,
+            68,
+            -36,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            141056,
+            0,
+            -32000,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 1,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -168,
+            -64,
+            0,
+            0,
+            -48,
+            8,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            62976,
+            0,
+            0,
+            0,
+            13056,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 1,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            40,
+            -12,
+            -4,
+            0,
+            4,
+            8,
+            -8,
+            4
+          ],
+          "norm_coefficients": [
+            17216,
+            0,
+            832,
+            0,
+            576,
+            0,
+            -960,
+            0
+          ]
+        },
+        {
+          "q_frequency": 2,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            552,
+            -536,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            1166592,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 2,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -124,
+            36,
+            -44,
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            45056,
+            0,
+            11776,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 2,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -240,
+            -104,
+            0,
+            0,
+            8,
+            -48,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            152832,
+            0,
+            0,
+            0,
+            26112,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 2,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            20,
+            0,
+            -8,
+            4,
+            8,
+            4,
+            12,
+            -8
+          ],
+          "norm_coefficients": [
+            42176,
+            0,
+            -320,
+            0,
+            -4672,
+            0,
+            448,
+            0
+          ]
+        },
+        {
+          "q_frequency": 3,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            480,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            230400,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 3,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            64,
+            0,
+            -16,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            7424,
+            0,
+            -2048,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 3,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -24,
+            0,
+            0,
+            0,
+            -72,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            47232,
+            0,
+            0,
+            0,
+            3456,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 3,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            28,
+            0,
+            20,
+            0,
+            -20,
+            0,
+            4,
+            0
+          ],
+          "norm_coefficients": [
+            11456,
+            0,
+            -320,
+            0,
+            960,
+            0,
+            -576,
+            0
+          ]
+        },
+        {
+          "q_frequency": 4,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            552,
+            536,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            1166592,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 4,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -124,
+            -36,
+            -44,
+            -4,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            45056,
+            0,
+            11776,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 4,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -240,
+            104,
+            0,
+            0,
+            8,
+            48,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            152832,
+            0,
+            0,
+            0,
+            26112,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 4,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            20,
+            0,
+            -8,
+            -4,
+            8,
+            -4,
+            12,
+            8
+          ],
+          "norm_coefficients": [
+            42176,
+            0,
+            -320,
+            0,
+            -4672,
+            0,
+            448,
+            0
+          ]
+        },
+        {
+          "q_frequency": 5,
+          "p_nontrivial": 0,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            120,
+            -8,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            14592,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 5,
+          "p_nontrivial": 0,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            -140,
+            -60,
+            68,
+            36,
+            0,
+            0,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            141056,
+            0,
+            -32000,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 5,
+          "p_nontrivial": 1,
+          "r_nontrivial": 0,
+          "eight_transform": [
+            -168,
+            64,
+            0,
+            0,
+            -48,
+            -8,
+            0,
+            0
+          ],
+          "norm_coefficients": [
+            62976,
+            0,
+            0,
+            0,
+            13056,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "q_frequency": 5,
+          "p_nontrivial": 1,
+          "r_nontrivial": 1,
+          "eight_transform": [
+            40,
+            12,
+            -4,
+            0,
+            4,
+            -8,
+            -8,
+            -4
+          ],
+          "norm_coefficients": [
+            17216,
+            0,
+            832,
+            0,
+            576,
+            0,
+            -960,
+            0
+          ]
+        }
+      ]
+    }
+  ]
+}

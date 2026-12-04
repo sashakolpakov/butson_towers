@@ -1,0 +1,41 @@
+{
+  "schema": "independent-twisted-C6-QR-chart-review-v1",
+  "approved": true,
+  "scope": "Necessary source-chart generation and projected-energy/Fourier checks only; no core/Hadamard existence or exhaustive search replay claimed.",
+  "reviewed_native_source_sha256": "2c20dfa7bf81f6667e7a07038212ae047f1ea7cef50c5b9ef2aeef9062a7d2d0",
+  "current_native_Model_and_twist_function_match_reviewed_snapshot": true,
+  "reviewed_Model_sha256": "ddf3b1330ee3544e1cfb085740eed31e633e66301589dc0b196a70b54cf871be",
+  "reviewed_twist_function_sha256": "df87e030743e0918ff855e8eb2adf89b080bb6d42ba0273a9df13e07a91072e4",
+  "native_twist_function_compared_on_all_masks": 1536,
+  "native_function_equals_independent_class_permutation": true,
+  "fixed_mask_counts": {
+    "P": 64,
+    "S": 64,
+    "B": 32
+  },
+  "free_bits_per_row": {
+    "P": 30,
+    "S": 30,
+    "B": 28
+  },
+  "literal_field_rows_checked": 15,
+  "literal_group_points_checked": 15138,
+  "all512_mask_projected_energy_checks": 7680,
+  "literal_action_invariance_and_square_invariance": true,
+  "literal_factor_projection_energies_equal_1_2_2_1_slot_formula": true,
+  "Fourier_kernel_unchanged_from_independently_verified_full_Q_Model": true,
+  "singlefree_W_coefficient_gate_disabled_unless_exactly_3R_and_1F": true,
+  "actual_nonsquare_action_note": "Actual automorphism may have order greater than2; its square is in the pre-existing QR action. Induced class action is an involution.",
+  "field_chart_semantics": "additive finite fields F_p^+ x F_r^+, including genuine F9/F27; not cyclic9/27",
+  "scope_cautions": [
+    "Chosen centered common all-row P/S/B actions only, not all coupled symmetries",
+    "For p=r, P and S common charts are related by swapping field factors",
+    "Keep literal coarse/border and full source replay requirements"
+  ],
+  "minor_noncorrectness_issue": "Memory cap is checked before duplicate lookup; can stop incomplete on an already-seen key at the distinct-key cap. This does not produce a false empty result, and agent reports it affects none of the completed twist runs.",
+  "literal_checker_sha256": "9a39cbb87c5209de5798ee687fe5fd8f2bb591a2d4515da26eafc603228fe0f5",
+  "literal_report_sha256": "1eefd61072707f3bf7c58bd60144ce39995d0d0fc7041cc872f8d72965daff95",
+  "Lean_kernel_check_claimed": false,
+  "pure_helper_sha256": "310f8f3c1fcb9ba409d2ccdba990426069fa72a7015830db578330b771f8053d",
+  "diagnostic_helper_imports_do_not_write_reports": true
+}

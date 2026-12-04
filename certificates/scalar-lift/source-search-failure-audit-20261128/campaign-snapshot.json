@@ -1,0 +1,585 @@
+{
+  "captured_utc": "2026-11-28T00:23:09.563380+00:00",
+  "campaign": "/Users/sasha/butson_towers/.local/source-campaigns/continuing-20261127-v1",
+  "profiles": [
+    {
+      "profile": {
+        "p": 919,
+        "mode": "search",
+        "heads": [
+          5,
+          7,
+          9
+        ],
+        "config_file": "config-0.json",
+        "id": "length919-search-0"
+      },
+      "job_states": {
+        "bounded": 10
+      },
+      "jobs_with_result_snapshot": 10,
+      "totals": {
+        "field_parameters_sampled": 786196736,
+        "axis_patterns_sign_lifted": 122627493,
+        "affine_sign_assignments_covered": 4018258509824,
+        "mod8_passed": 30664333,
+        "DC_passed_after_mod8": 11134648,
+        "mod4_inconsistent": 1845,
+        "rank_limit_skipped": 0,
+        "seconds": 6000.01
+      }
+    },
+    {
+      "profile": {
+        "p": 1453,
+        "mode": "search",
+        "heads": [
+          6,
+          8,
+          10,
+          12
+        ],
+        "config_file": "config-1.json",
+        "id": "length1453-search-1"
+      },
+      "job_states": {
+        "bounded": 9,
+        "running": 1
+      },
+      "jobs_with_result_snapshot": 10,
+      "totals": {
+        "field_parameters_sampled": 80513792,
+        "axis_patterns_sign_lifted": 13629959,
+        "affine_sign_assignments_covered": 14292053131264,
+        "mod8_passed": 3645442,
+        "DC_passed_after_mod8": 861332,
+        "mod4_inconsistent": 12,
+        "rank_limit_skipped": 0,
+        "seconds": 5625.577000000001
+      }
+    },
+    {
+      "profile": {
+        "p": 919,
+        "mode": "search",
+        "heads": [
+          11,
+          13,
+          15
+        ],
+        "config_file": "config-2.json",
+        "id": "length919-search-2"
+      },
+      "job_states": {
+        "bounded": 9,
+        "running": 1
+      },
+      "jobs_with_result_snapshot": 10,
+      "totals": {
+        "field_parameters_sampled": 1245460992,
+        "axis_patterns_sign_lifted": 112895471,
+        "affine_sign_assignments_covered": 3699356565504,
+        "mod8_passed": 28247519,
+        "DC_passed_after_mod8": 8807598,
+        "mod4_inconsistent": 1774,
+        "rank_limit_skipped": 0,
+        "seconds": 5625.042
+      }
+    },
+    {
+      "profile": {
+        "p": 1951,
+        "mode": "search",
+        "heads": null,
+        "config_file": "config-3.json",
+        "id": "length1951-search-3"
+      },
+      "job_states": {
+        "bounded": 9
+      },
+      "jobs_with_result_snapshot": 9,
+      "totals": {
+        "field_parameters_sampled": 6862336,
+        "axis_patterns_sign_lifted": 1714016,
+        "affine_sign_assignments_covered": 14378208329728,
+        "mod8_passed": 428237,
+        "DC_passed_after_mod8": 100709,
+        "mod4_inconsistent": 1,
+        "rank_limit_skipped": 0,
+        "seconds": 5400.8949999999995
+      }
+    },
+    {
+      "profile": {
+        "p": 1453,
+        "mode": "headless",
+        "heads": null,
+        "config_file": "config-4.json",
+        "id": "length1453-headless-4"
+      },
+      "job_states": {
+        "bounded": 9
+      },
+      "jobs_with_result_snapshot": 9,
+      "totals": {
+        "seconds": 5400.035,
+        "headless_axes": 6861525,
+        "sign_kernel_cardinality_sum": 14389665071104,
+        "mod8": 6863815,
+        "DC": 1639819
+      }
+    }
+  ],
+  "job_states": {
+    "bounded": 46,
+    "running": 2
+  },
+  "inputs": [
+    {
+      "job_id": 1,
+      "state": "bounded",
+      "result_sha256": "6d9a8696db449f2488ac7a8220af861e6858e9a49d99d13f8b66bfbaf5a07ede"
+    },
+    {
+      "job_id": 6,
+      "state": "bounded",
+      "result_sha256": "cae011353b1573c9c1bd0ec654157cf3c9ea5f8240d21593a85d264371931756"
+    },
+    {
+      "job_id": 11,
+      "state": "bounded",
+      "result_sha256": "7a35cc00d6f912c8a7a92ee6b906e2ebc563e7052d63ad78c87986e8bc368b9c"
+    },
+    {
+      "job_id": 16,
+      "state": "bounded",
+      "result_sha256": "8ca49052e46da43c8fb2347aa202788069e7e2034848aae116abfa710229cd78"
+    },
+    {
+      "job_id": 21,
+      "state": "bounded",
+      "result_sha256": "de14c098a1537a05232c795f1cbfedf017e60c2892797d1b357a4462dd635989"
+    },
+    {
+      "job_id": 26,
+      "state": "bounded",
+      "result_sha256": "5e0ceab6532fc2c48a243fca96bc893ab689e96705c1d41895ce113bcb9beb96"
+    },
+    {
+      "job_id": 31,
+      "state": "bounded",
+      "result_sha256": "9cd44989ae8a7cd4bdd8b55da528043ee9fc469e479e5e09022cc3f43f0ef19c"
+    },
+    {
+      "job_id": 36,
+      "state": "bounded",
+      "result_sha256": "33f2d38efe47b42c6549f938b8fcde4a2e4474ada48070acc4c98e21f9e3aadd"
+    },
+    {
+      "job_id": 41,
+      "state": "bounded",
+      "result_sha256": "1395376c3564849487450605e7eaf19693c31cd74daaca30c376914b10c9c7de"
+    },
+    {
+      "job_id": 46,
+      "state": "bounded",
+      "result_sha256": "e9b22ddfc364bb0783c49720f4031fe383e0e9885a6be36afd6e2aff24108794"
+    },
+    {
+      "job_id": 2,
+      "state": "bounded",
+      "result_sha256": "6a06a8c22c1f586fccfa666a27a625e85a03dbdccc7459256125b0cc17484902"
+    },
+    {
+      "job_id": 7,
+      "state": "bounded",
+      "result_sha256": "730bd8887970d3118b52d8d8fc2eed31e3f1d6675d60e9adfab8bd23aba5094f"
+    },
+    {
+      "job_id": 12,
+      "state": "bounded",
+      "result_sha256": "2e05eef77c07b42103ba72eb8aa548abd068582791e540bd2cbcfbede41cf296"
+    },
+    {
+      "job_id": 17,
+      "state": "bounded",
+      "result_sha256": "d7c49a558ea97a96149190a75a64fc4697a59ff2f8d079a2ec69ba78d2eb429f"
+    },
+    {
+      "job_id": 22,
+      "state": "bounded",
+      "result_sha256": "f19a2ea607921e54603e1db2cf5ce50d32a2b3f168dd5776ddd4934a7e35a0ce"
+    },
+    {
+      "job_id": 27,
+      "state": "bounded",
+      "result_sha256": "cf471c122c9b2b77e2aa43a3ea3b460ff55733c3d2637735f2bd471cccea4896"
+    },
+    {
+      "job_id": 32,
+      "state": "bounded",
+      "result_sha256": "053894fef932c234201a41eaf7987be730b800cb8e9b453aaeb1c804c3116799"
+    },
+    {
+      "job_id": 37,
+      "state": "bounded",
+      "result_sha256": "9bd33cb74457c9c6f1928b46aad7677400781c67f943bebaf4014f475226a908"
+    },
+    {
+      "job_id": 42,
+      "state": "bounded",
+      "result_sha256": "6ff7f216cba3772d726b49a6d1cbf5cb3243782335097f2798a7ae9c9202b41e"
+    },
+    {
+      "job_id": 47,
+      "state": "running",
+      "result_sha256": "032d0aa5fa61919fb562a3ea5198ee69c99d780c519f4d0f8de574f633ec909d"
+    },
+    {
+      "job_id": 3,
+      "state": "bounded",
+      "result_sha256": "3cf21453f9f45106cad210297d7c3f4be626c6b660a151ed97244c18c82f6808"
+    },
+    {
+      "job_id": 8,
+      "state": "bounded",
+      "result_sha256": "a4bc8215b42a006f2e14db8c4e5b8747d573b236247ad4a4f876a92f9c154bf5"
+    },
+    {
+      "job_id": 13,
+      "state": "bounded",
+      "result_sha256": "9e243999a0bcb5e9689f7102d4b40602b86f4f1ecbe5b23a1d7bfd32fae8b87a"
+    },
+    {
+      "job_id": 18,
+      "state": "bounded",
+      "result_sha256": "8b765d30a5ab553d05bd47c72f6bb80f3c71f6714f72bb94fdedcbc565e00d56"
+    },
+    {
+      "job_id": 23,
+      "state": "bounded",
+      "result_sha256": "90340a5be2d1f214c4f7eebc202d2a1504d1333837dbcd6ad71012de44e7cedb"
+    },
+    {
+      "job_id": 28,
+      "state": "bounded",
+      "result_sha256": "b0408601c0fad1408e7fedb03f3dcf246163e66565834d9e0158365baccf0590"
+    },
+    {
+      "job_id": 33,
+      "state": "bounded",
+      "result_sha256": "c201ea98e654a2a4ff31a4011ba35e60bf932d56ccfb93cb3fb8cb2960ea3c31"
+    },
+    {
+      "job_id": 38,
+      "state": "bounded",
+      "result_sha256": "89987f1590eb0c2c6c233ce40620575f872a5d8ad584ddf7d3945d7cc4f8e44b"
+    },
+    {
+      "job_id": 43,
+      "state": "bounded",
+      "result_sha256": "d58b1c359d57766f6f67fb143ed8acddbd7f2c37b475ef4924baec47a5252461"
+    },
+    {
+      "job_id": 48,
+      "state": "running",
+      "result_sha256": "a81c6ea1f7176974f5145a08561879014b4b09a85005099549efbe01f8a262d7"
+    },
+    {
+      "job_id": 4,
+      "state": "bounded",
+      "result_sha256": "237176c6b7f9d7dff69805808c46240d715abc59ed9455ffdeb2ce3cbdcaae51"
+    },
+    {
+      "job_id": 9,
+      "state": "bounded",
+      "result_sha256": "8b47ffaec3a49c20a20f1a00051fa654ad94010687b59b9e9aeed8d5c7ade9d4"
+    },
+    {
+      "job_id": 14,
+      "state": "bounded",
+      "result_sha256": "8e2fa1c3ac0543c88a7ac5560a1e2e8fcf0f1146cd6dc17f3072ef2e70a0725e"
+    },
+    {
+      "job_id": 19,
+      "state": "bounded",
+      "result_sha256": "1e0e7fa3e47ed1d09482f49517ba41f9ccae294cf9ba57224345061fa896609a"
+    },
+    {
+      "job_id": 24,
+      "state": "bounded",
+      "result_sha256": "a7e843abff01da398021f1b544870e0c3c972820ab06c4ff75a720e84d6bca57"
+    },
+    {
+      "job_id": 29,
+      "state": "bounded",
+      "result_sha256": "61c620d1b8d7623ff351004230aa184f01068a18c624592d7a3fdb2bec1e4a46"
+    },
+    {
+      "job_id": 34,
+      "state": "bounded",
+      "result_sha256": "2a36cd73c590a00edba8281acadb11ab6ec0d4cfdc78bc856b61bd33ced74a59"
+    },
+    {
+      "job_id": 39,
+      "state": "bounded",
+      "result_sha256": "c76fe26e539494a01e5872ea1cd28917eb0ac8ad9c147d881c72cebd9b3c8d7d"
+    },
+    {
+      "job_id": 44,
+      "state": "bounded",
+      "result_sha256": "21217cebd63a2b7f51c57f39b0db1dbbd029fea0963f2ba7479ee9c4124e0806"
+    },
+    {
+      "job_id": 5,
+      "state": "bounded",
+      "result_sha256": "b94df6c9e2cfefe80a26947dfb01d2d13904e2b5d6fa1ed3083963e1f5a94a3e"
+    },
+    {
+      "job_id": 10,
+      "state": "bounded",
+      "result_sha256": "3398e70f460f408f7a67f0eaceb4a9ac27248538cadb8896f7f73b1f8e534eed"
+    },
+    {
+      "job_id": 15,
+      "state": "bounded",
+      "result_sha256": "2de2044b312442d76599521eed95718cdd6a0bc2a1157da4a18d4e39522ba5af"
+    },
+    {
+      "job_id": 20,
+      "state": "bounded",
+      "result_sha256": "2ee4608da2956ab1fd8a77513bbc636bf4ddc56c406f39dfb2755477a94cc38a"
+    },
+    {
+      "job_id": 25,
+      "state": "bounded",
+      "result_sha256": "614f0cca972b7771446c7773234b33ad84c4307732b09da261eb5ffd6503925d"
+    },
+    {
+      "job_id": 30,
+      "state": "bounded",
+      "result_sha256": "419d7200186c9138e81216f37382de5952a5e827e72704085d7257e5aae39a31"
+    },
+    {
+      "job_id": 35,
+      "state": "bounded",
+      "result_sha256": "1606a9b9c483050c18327bfe6d5ebea047c1504ba8898488f76e0fda50f47a40"
+    },
+    {
+      "job_id": 40,
+      "state": "bounded",
+      "result_sha256": "4100673b021250421978c7ed732572814e7baf21708e2c5971f999280a5dae1a"
+    },
+    {
+      "job_id": 45,
+      "state": "bounded",
+      "result_sha256": "93aa0ae0c7dc8823c5a1b8523b0e34540a0c4c407d67d88fdd7cbfdce92e668f"
+    }
+  ],
+  "live_status": {
+    "schema": "continuing-T-source-campaign-v1",
+    "phase": "running",
+    "supervisor_pid": 27325,
+    "updated_utc": "2026-11-28T00:23:09.132911+00:00",
+    "job_counts": {
+      "bounded": 46,
+      "running": 2
+    },
+    "source_counts": {},
+    "candidate_observations": 0,
+    "active_searches": [
+      {
+        "job": {
+          "id": 47,
+          "profile_index": 1,
+          "seed": 20261128000047,
+          "state": "running",
+          "pid": 67578,
+          "started": "2026-11-28T00:19:21.868630+00:00",
+          "finished": null,
+          "error": null
+        },
+        "profile": {
+          "p": 1453,
+          "mode": "search",
+          "heads": [
+            6,
+            8,
+            10,
+            12
+          ],
+          "config_file": "config-1.json",
+          "id": "length1453-search-1"
+        },
+        "native_snapshot": {
+          "schema": "field-parity-mod8-sign-search-v1",
+          "p": 1453,
+          "m": 33,
+          "mu": 1321,
+          "field_degree": 22,
+          "pid": 67578,
+          "seed": 20261128000047,
+          "field_parameters_sampled": 3178496,
+          "head_gauge_passed": 793513,
+          "axis_patterns_sign_lifted": 537712,
+          "affine_sign_assignments_covered": 563830849536,
+          "mod8_passed": 142716,
+          "DC_passed_after_mod8": 33858,
+          "mod4_inconsistent": 1,
+          "rank_limit_skipped": 0,
+          "head_filter_rejected": 255801,
+          "seconds": 225.514,
+          "head_count_histogram": [
+            22,
+            0,
+            2137,
+            0,
+            33972,
+            0,
+            195413,
+            0,
+            545829,
+            0,
+            850063,
+            0,
+            803799,
+            0,
+            486252,
+            0,
+            195919,
+            0,
+            53520,
+            0,
+            10052,
+            0,
+            1379,
+            0,
+            127,
+            0,
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "head_filter": [
+            6,
+            8,
+            10,
+            12
+          ],
+          "T_sequence_verified": false,
+          "new_order_claimed": false
+        }
+      },
+      {
+        "job": {
+          "id": 48,
+          "profile_index": 2,
+          "seed": 20261128000048,
+          "state": "running",
+          "pid": 67579,
+          "started": "2026-11-28T00:19:22.396645+00:00",
+          "finished": null,
+          "error": null
+        },
+        "profile": {
+          "p": 919,
+          "mode": "search",
+          "heads": [
+            11,
+            13,
+            15
+          ],
+          "config_file": "config-2.json",
+          "id": "length919-search-2"
+        },
+        "native_snapshot": {
+          "schema": "field-parity-mod8-sign-search-v1",
+          "p": 919,
+          "m": 27,
+          "mu": 207,
+          "field_degree": 17,
+          "pid": 67579,
+          "seed": 20261128000048,
+          "field_parameters_sampled": 49223168,
+          "head_gauge_passed": 12307617,
+          "axis_patterns_sign_lifted": 4462176,
+          "affine_sign_assignments_covered": 146216058880,
+          "mod8_passed": 1115936,
+          "DC_passed_after_mod8": 347587,
+          "mod4_inconsistent": 70,
+          "rank_limit_skipped": 0,
+          "head_filter_rejected": 7845441,
+          "seconds": 225.035,
+          "head_count_histogram": [
+            0,
+            62906,
+            0,
+            1231280,
+            0,
+            6373088,
+            0,
+            13688949,
+            0,
+            14821496,
+            0,
+            8980333,
+            0,
+            3236855,
+            0,
+            718628,
+            0,
+            100424,
+            0,
+            8676,
+            0,
+            509,
+            0,
+            24,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "head_filter": [
+            11,
+            13,
+            15
+          ],
+          "T_sequence_verified": false,
+          "new_order_claimed": false
+        }
+      }
+    ],
+    "verification_queue": 0,
+    "independently_verified_literal_sources": 0,
+    "verified_endpoint_orders": [],
+    "continue_after_source": true,
+    "all_searches_complete": false,
+    "new_order_claimed": false,
+    "novelty_review_required": true
+  },
+  "scope": "Read-only capture: cumulative result per job counted once. Running snapshots are partial; running headless jobs may lack result. Sum of wall durations is not elapsed time or CPU time."
+}

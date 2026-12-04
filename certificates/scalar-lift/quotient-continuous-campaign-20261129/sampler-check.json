@@ -1,0 +1,39 @@
+{
+  "success": true,
+  "scope": "Actual extracted native sampler classes checked against dense Fisher-Yates; exhaustive finite-choice toys and actual-mask mixed-radix domain checked. No distribution claim based on timing or statistical frequencies.",
+  "native_sampler_source_sha256": "3de5531873bc9561f6ba46c6b24f4b2f92c2592f8a45749974c0585bee5dd6bd",
+  "extracted_sampler_sha256": "070d9a4eefbb48bf109b5f67ac5859b5967b0b42401b01d286ebda0bc0146d0b",
+  "native": {
+    "native_complete_populations": 7168,
+    "native_distinct_draws": 716800,
+    "dense_reference_equal": true
+  },
+  "toy_all720_permutations_exactly_once": true,
+  "reduced_bit_rejection_cases": 2035,
+  "mixed_radix_actual_row": {
+    "p": 9,
+    "r": 11,
+    "coarse": [
+      -3,
+      -3,
+      -3,
+      -3,
+      -3,
+      -3
+    ],
+    "radices": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "population": 46656,
+    "all_packed_words_distinct": true,
+    "all_fibre_coarse_sums_correct": true,
+    "all_exact_marginals_equal": true
+  },
+  "native_mixed_radix_implementation_checked": true,
+  "extracted_mixed_radix_decoder_sha256": "124fdc3d9d20a326bda25f1d2711dde06a5c4ff5ed3150096b1852f36d2ac990"
+}

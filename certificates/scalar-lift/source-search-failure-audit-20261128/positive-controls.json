@@ -1,0 +1,25 @@
+{
+  "parity_map": {
+    "color_map_rank": 60,
+    "determinant_map_rank": 15,
+    "full_quadratic_coefficients_checked": 1831,
+    "exact_identity": "Cabs mod2=L(p*b1+q*b0+1), L invertible"
+  },
+  "complete_T19_axis_patterns": 90,
+  "small_control_scope": "p19,m3,k3,origin/first-head positive,DC(4,1,1,1)",
+  "complete_T19_solution_set_size": 150,
+  "small_endpoint_order": 228,
+  "small_endpoint_integer_Gram_verified": true,
+  "target_affine_masks_checked": 8192,
+  "target_complete_mod8_survivor_set_size": 1,
+  "planted_T631_retained": true,
+  "independent_prime_repeat_parity_map": {
+    "color_map_rank": 36,
+    "determinant_map_rank": 9,
+    "full_quadratic_coefficients_checked": 667,
+    "exact_identity": "Cabs mod2=L(p*b1+q*b0+1), L invertible"
+  },
+  "independent_prime_repeat_endpoint_order": 3252,
+  "independent_prime_repeat_full_integer_Gram_verified": true,
+  "independent_prime_repeat_packed_sha256": "599b87c00f75a0b29118443f8d5fcaab9073056452c55bc1071c173910aef4fd"
+}

@@ -1,0 +1,92 @@
+{
+  "created_utc": "2026-11-29T04:28:44.955474+00:00",
+  "previous_campaign": "/Users/sasha/butson_towers/.local/source-campaigns/quotient-guided-20261129-v1",
+  "active_campaign": "/Users/sasha/butson_towers/.local/source-campaigns/quotient-guided-20261129-v2",
+  "new_supervisor_pid": 85068,
+  "changed_setting": {
+    "pool_cap_before": 2000,
+    "pool_cap_after": 6000
+  },
+  "native_and_supervisor_sources_unchanged": true,
+  "previous_seeds_results_and_witnesses_preserved": true,
+  "imported_exclusions": [
+    {
+      "row_key": "[9,11,[-3,-3,-3,-3,-3,-3]]",
+      "source_campaign": "/Users/sasha/butson_towers/.local/source-campaigns/quotient-guided-20261129-v1",
+      "source_job": 1,
+      "evidence_sha256": "2dc9d56b41534cad376b834d972e306aaa2e0e09114eabf1ca1575e9477b77b9",
+      "copied_evidence": "imported-exclusions/d40da3fd71cc24c6dcf5fa5ca7713658f479fed1b73228b57f099d28ba55cb3a.json"
+    }
+  ],
+  "previous_status": {
+    "schema": "continuous-quotient-source-campaign-v1",
+    "phase": "stopped",
+    "updated_utc": "2026-11-29T04:28:44.915417+00:00",
+    "supervisor_pid": 82959,
+    "active_workers": 0,
+    "configured_workers": 2,
+    "candidate_orders": [
+      2396,
+      3452,
+      4124,
+      5036
+    ],
+    "model_counts": {
+      "active": 22,
+      "excluded": 7
+    },
+    "job_counts": {
+      "bounded": 442
+    },
+    "candidate_counts": {},
+    "active_searches": [],
+    "continue_after_source": true,
+    "new_matrix_claimed": false,
+    "scope": "C6 x additive(F_p) x additive(F_r), independent QR multipliers, all six quotient fibres free in every row."
+  },
+  "new_status": {
+    "schema": "continuous-quotient-source-campaign-v1",
+    "phase": "running",
+    "updated_utc": "2026-11-29T04:28:43.740093+00:00",
+    "supervisor_pid": 85068,
+    "active_workers": 2,
+    "configured_workers": 2,
+    "candidate_orders": [
+      2396,
+      3452,
+      4124,
+      5036
+    ],
+    "model_counts": {
+      "active": 22,
+      "excluded": 7
+    },
+    "job_counts": {
+      "running": 2
+    },
+    "candidate_counts": {},
+    "active_searches": [
+      {
+        "job_id": 1,
+        "pid": 85069,
+        "model_id": "H4124-p9-r19-full-c0",
+        "candidate_order": 4124,
+        "seed": 2026112910000001,
+        "native_progress": null
+      },
+      {
+        "job_id": 2,
+        "pid": 85070,
+        "model_id": "H5036-p11-r19-full-c4",
+        "candidate_order": 5036,
+        "seed": 2026112910000002,
+        "native_progress": null
+      }
+    ],
+    "continue_after_source": true,
+    "new_matrix_claimed": false,
+    "scope": "C6 x additive(F_p) x additive(F_r), independent QR multipliers, all six quotient fibres free in every row."
+  },
+  "benchmark_proxy_scope": "AB pairs checked times retained CD pairs per CPU second, not success probability or matrix count",
+  "benchmark_sha256": "5d5e3418a21174cefe1f1b399de36c90a1c9c1f188d10b3ef3a9583ebcf04a4c"
+}

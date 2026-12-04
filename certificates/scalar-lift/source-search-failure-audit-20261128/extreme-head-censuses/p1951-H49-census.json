@@ -1,0 +1,21 @@
+{
+  "p": 1951,
+  "m": 39,
+  "mu": 1127,
+  "n": 51,
+  "nonorigin_head_count": 49,
+  "tail_count": 1,
+  "first_head_axis_fixed": true,
+  "first_head_negative": true,
+  "head_net": -1,
+  "tail_net": 1,
+  "raw_axis_words": 147,
+  "parity_survivors": 0,
+  "literal_parity_survivor_ids": [],
+  "compressed_and_literal_parity_agree": true,
+  "sign_system_status": {},
+  "raw_axes_sha256": "f536d892c98d85ae233ead11be18f76348cd1950a8d7005ebd10b00cc0433982",
+  "survivors_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "scope": "Complete raw first-head-axis gauge extreme-head stratum; parity is sign independent. Source-orbit exclusion needs first-sign gauge and complete subsequent finite sign enumeration.",
+  "seconds": 0.2180832080775872
+}

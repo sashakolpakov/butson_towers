@@ -1,0 +1,55 @@
+\section{The paired-design construction}\label{sec:paired-main}
+
+A different coefficient design gives twelve further new orders.
+Call a real Hadamard matrix \emph{paired} if its rows and columns can
+be partitioned into pairs so that every resulting $2\times2$ block is
+Hadamard. The row and column partitions may differ, and the blocks may
+have either determinant sign. Kline's paired-transfer theorem
+\cite[Theorem~1]{kline-paired} constructs a Hadamard matrix of order
+$8m$ from a paired Hadamard matrix of order $2(m-1)$ and a symmetric
+or skew conference matrix of order $m+1$, for odd $m\geq3$.
+The quaternary-input case is Miyamoto's earlier
+construction; this extension allows both determinant signs.
+
+We use an order-$20$ coefficient design $E_0,E_1,E_2,E_3$ whose
+disjoint signed supports cover all positions and satisfy
+\[
+ E_jE_j^{\mathsf T}=5I_{20},\qquad
+ E_iE_j^{\mathsf T}+E_jE_i^{\mathsf T}=0\quad(i\ne j).
+\]
+It is obtained from the length-five T-rows in
+Appendix~\ref{app:paired-details}. That appendix gives row and column
+pairings with this additional property: in every paired coefficient
+block the product of signs is $-1$, and, after identifying the first
+two variables, each variable occurs an even number of times.
+
+Let $A_0,A_1,A_2,A_3$ be a Williamson-type quadruple of order $w$,
+meaning sign matrices satisfying the norm and pairwise relations of
+Proposition~\ref{prop:substitution}. If $A_0=A_1$, then
+\[
+ F=\sum_{j=0}^3 E_j\otimes A_j,
+ \qquad FF^{\mathsf T}=20wI_{20w}.
+\]
+The Gram proof is the same cancellation as in
+Proposition~\ref{prop:substitution}. Pair rows and columns using the
+coefficient pairings, with the internal indices fixed. Each resulting
+sign block has four-entry product $-1$, because the substituted
+variables occur to even powers. Its rows are therefore orthogonal,
+so $F$ is paired.
+
+Turyn's repeated-member inputs have width $w=(p+1)/2$ for prime
+powers $p\equiv1\pmod4$~\cite{turyn1972}. Take $m=10w+1$.
+The fifteen choices in Table~\ref{tab:paired-main} have prime $m$
+congruent to $3$ modulo $4$, so Paley supplies a skew conference matrix
+of order $m+1$. Since $20w=2(m-1)$, the transfer theorem gives the
+listed orders. For example, $p=653$ gives $w=327$, $m=3271$ and
+order $26168$.
+
+% PAIRED_SUMMARY_TABLE
+
+Appendix~\ref{app:paired-details} gives the coefficient rows and
+pairings, all finite-field recipes, and the integer checks. The
+conference condition is a separate hypothesis: the repeated-member
+inputs alone do not give an unconditional infinite family of final
+orders.
+

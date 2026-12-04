@@ -21,6 +21,10 @@ import sys
 from typing import Any
 
 ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+from search.code.layout_provenance import assert_relocated_report, relocated_path
+
 CERTIFICATE = "certificates/scalar-lift/known-order-provenance.json"
 INVENTORY = "certificates/scalar-lift/completed-order-inventory.json"
 EXPECTED_KNOWN_COUNT = 31
@@ -145,6 +149,7 @@ class Sources:
         self.hashes: dict[str, str] = {}
 
     def load(self, relative: str) -> Any:
+        relative = relocated_path(relative)
         if relative not in self.values:
             path = (self.root / relative).resolve()
             require(path.is_relative_to(self.root), f"Input escapes repository: {relative}")
@@ -164,10 +169,10 @@ def collect_priors(sources: Sources) -> dict[int, list[dict[str, Any]]]:
         })
 
     for path in (
-        "experiments/scalar_lift/williamson_order_status.json",
-        "experiments/scalar_lift/williamson_family_order_status.json",
-        "experiments/scalar_lift/near_williamson_order_status.json",
-        "experiments/scalar_lift/additional_spence_order_status.json",
+        "search/code/williamson_order_status.json",
+        "search/code/williamson_family_order_status.json",
+        "search/code/near_williamson_order_status.json",
+        "search/code/additional_spence_order_status.json",
     ):
         data = sources.load(path)
         entries = data.get("entries", data)
@@ -360,8 +365,12 @@ def main(argv: list[str] | None = None) -> int:
         report = build_report(args.repo)
         expected = canonical_bytes(report)
         if args.check:
-            require(output.read_bytes() == expected,
-                    f"Certificate differs from current inputs: {output}; regenerate without --check")
+            try:
+                assert_relocated_report(report, json.loads(output.read_bytes()), root=args.repo)
+            except ValueError as exc:
+                raise AuditError(
+                    f"Certificate differs from current inputs: {output}; "
+                    f"regenerate without --check ({exc})") from exc
         else:
             output.parent.mkdir(parents=True, exist_ok=True)
             output.write_bytes(expected)

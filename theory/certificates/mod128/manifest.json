@@ -1,0 +1,27 @@
+{
+  "format": "packed-sign-rows-v1",
+  "modulus": 128,
+  "matrices": {
+    "2876": {
+      "file": "order-2876.rows.xz",
+      "compressed_bytes": 36840,
+      "sha256_xz": "f35fb74df2a556a9e669d3e2bfaa488a1b1e2b0402cd4fb8fca9e4ef6fb63cf6",
+      "sha256_packed_rows": "e71f2e2a53aa6c7f54a3b86705123329deb295b68ea8c42b6bf8ddddee58ae99",
+      "sha256_signed_int8": "d095c8dc1ccab3c5ef984eadc9d846603b52211c58cf5a7555fa24033d1e3e6f"
+    },
+    "5756": {
+      "file": "order-5756.rows.xz",
+      "compressed_bytes": 87600,
+      "sha256_xz": "a6a52b9a747522bdefb2a509eebd8dbc842e1538b3770229ea7894d40fc23372",
+      "sha256_packed_rows": "557349acec7776f71b772e66610f0726b6b5b155dc67cb7a99d3cc9ca7ebc896",
+      "sha256_signed_int8": "d178542413fe84f3570c3969b177e3381f281806eec98eb81c21fcf5342b86a1"
+    },
+    "6268": {
+      "file": "order-6268.rows.xz",
+      "compressed_bytes": 126280,
+      "sha256_xz": "92f439ca95bb1ae6b998358c35909ca1370f87585591072ba538c438d878b02f",
+      "sha256_packed_rows": "558f4191ad230d3afc6d4b9bfc8b1aae396909cc44d6816c9fee94121b69d8d3",
+      "sha256_signed_int8": "c2657f3e1621bae61f70c0353ac493bc4b923915162494455aa51331dfcd3ea8"
+    }
+  }
+}

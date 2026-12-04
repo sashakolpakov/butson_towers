@@ -1,0 +1,138 @@
+{
+  "original_main_sha256": "cdea251988c821edd83fc2d61ebb7d4cf22a6b495861457a69b28f0ab51b1b7a",
+  "edited_main_sha256": "dbf660c92ec309a233cc65c38719eb7204ae6260580552e538910290fd9b7740",
+  "full_source_sha256": "395f6c572c20e557118bb74477b0624777404264d1036c604a0b75522f4dc20b",
+  "prose_edits": 30,
+  "existing_math_expressions_unchanged_in_order": 436,
+  "added_math_fragments": [
+    "$B$"
+  ],
+  "reason_for_added_math": "Defines the rational basis-change matrix before using its transported metric.",
+  "displays_tables_code_unchanged": true,
+  "labels_references_citations_unchanged": true,
+  "main_theorem_unchanged": true,
+  "main_words_before": 4335,
+  "main_words_after": 4255,
+  "changes": [
+    {
+      "before": "We construct real Hadamard matrices of forty-nine new orders and give seventeen\nnew infinite families.\nWe give explicit recipes and prove their Gram identities, together with\nthe condition that every final entry is $1$ or $-1$.",
+      "after": "We construct real Hadamard matrices of forty-nine new orders and obtain\nseventeen new infinite families. The constructions are explicit: we prove\nthe Gram identities and show that every final entry is $1$ or $-1$."
+    },
+    {
+      "before": "A bar denotes complex\nconjugation,",
+      "after": "A bar denotes complex conjugation,"
+    },
+    {
+      "before": "A square complex matrix of order $n$ is \\emph{flat} in this\npaper if every entry has absolute value $1$.",
+      "after": "We call a square complex matrix of order $n$ \\emph{flat} if every\nentry has absolute value $1$."
+    },
+    {
+      "before": "\\emph{Gram scale}; the equality $w=n$ is a separate assertion.",
+      "after": "\\emph{Gram scale}. When constructing a Hadamard matrix, we also\nprove $w=n$."
+    },
+    {
+      "before": "restrictions of scalars applied to a matrix with a proved Gram identity,",
+      "after": "restrictions of scalars applied to a matrix satisfying a Gram identity,"
+    },
+    {
+      "before": "sources below. At each step we keep track of the scalar action, involution and trace\nform.",
+      "after": "sources below. At each step we keep track of the scalar action,\ninvolution and trace form."
+    },
+    {
+      "before": "uses classical tripling of a sixth-root source. The main text develops\nthese constructions and their proofs. The appendices supply the finite\ninputs, expanded calculations and verification programs.",
+      "after": "uses classical tripling of a sixth-root source. The appendices contain\nthe finite inputs, expanded calculations and verification programs."
+    },
+    {
+      "before": "The common finite ingredient is a function",
+      "after": "We use a function"
+    },
+    {
+      "before": "We first explain how the correlation identity produces a coefficient\ndesign. The tables and finite checks can be read independently of this\nargument.",
+      "after": "We now derive the coefficient design from this correlation identity."
+    },
+    {
+      "before": "The coefficient identities control inner products, while the support\npartition controls individual entries. After substitution, the mixed\nGram terms cancel by the pairwise relations on the inputs, and the\ndiagonal terms add to the required norm. At each position the support\npartition leaves a single signed input entry. This is why the same\ncoefficient design can accept many different inputs while preserving\nboth orthogonality and sign entries.",
+      "after": "The Gram identities control inner products; the support partition\nensures that each final entry is a single signed entry from an input\nmatrix. The next proposition combines these two facts, reducing the\nHadamard condition to relations among the four inputs."
+    },
+    {
+      "before": "The four scalars $1,\\zeta,-1,-\\zeta$ have sign images\n$P,Q,-P,-Q$ after multiplication by $P$.",
+      "after": "The four scalars $1,\\zeta,-1,-\\zeta$ give sign blocks\n$P,Q,-P,-Q$ when their representations are multiplied by $P$."
+    },
+    {
+      "before": "order $2524n$. The entry condition depends on this palette:",
+      "after": "order $2524n$. The restriction to this four-element alphabet matters:"
+    },
+    {
+      "before": "We now use the coefficient construction in three ways. A finite list of\ncommuting quadruples gives individual orders. Spence's recurrence and\nsixth-root tripling supply the two kinds of infinite families. The\npaired-design construction then uses a different coefficient design and\na conference-matrix transfer. Thus the first three routes share the\nlength-$631$ ingredient; the fourth has an additional input requirement.",
+      "after": "The next three sections apply the length-$631$ construction to finite\ncommuting quadruples, Spence's recurrence and sixth-root tripling. These\ngive the individual orders and the two family constructions. We then\nturn to the paired construction, which uses a different coefficient\ndesign and also requires a conference matrix."
+    },
+    {
+      "before": "multiplicities enter the normalized trace. A change to field coordinates\ntransports the Euclidean metric to $B^{\\mathsf T}B$; the return to the\noriginal rational basis gives the sign matrices used in the\nsubstitution.",
+      "after": "multiplicities enter the normalized trace. If the columns of $B$ form\nthe chosen rational basis adapted to the field decomposition, the\ntransported Euclidean metric is $B^{\\mathsf T}B$. Returning to the\noriginal basis recovers the sign matrices used in the substitution."
+    },
+    {
+      "before": "Let $J_q$ be the all-one matrix. Since $q\\equiv1\\pmod4$, the Paley identities are",
+      "after": "Let $J_q$ be the all-one matrix. Since $q\\equiv1\\pmod4$, the Paley\nidentities are"
+    },
+    {
+      "before": "$K_q-I_q$ have sign entries, so the new entries are signs. Symmetry and commutativity are preserved because the old\nmatrices commute",
+      "after": "$K_q-I_q$ have sign entries, so the new entries are signs. Symmetry and\ncommutativity are preserved because the old matrices commute"
+    },
+    {
+      "before": "The additional term involving the all-one matrix explains why the usual\nsummed norm is not enough for this iteration. The two strong norms track\nthe difference and sum of each pair separately. Their initial scales\nmake that term vanish, and the recurrence preserves this balance. Each\nstep therefore multiplies the component width and the summed Gram scale\nby the same factor, allowing indefinite iteration.",
+      "after": "The term involving the all-one matrix explains why the summed Williamson\nnorm alone does not suffice. We need separate identities for the sums\nand differences in each pair: their initial scales make that term vanish,\nand the recurrence preserves the relation. Consequently the component\nwidth and the summed Gram scale grow by the same factor at every step."
+    },
+    {
+      "before": "The only shared growth prime is\n$5$, in the multipliers $5$ and $25$.",
+      "after": "The prime $5$ occurs in two multipliers, $5$ and $25$."
+    },
+    {
+      "before": "same strong norm identities. The source\ngroup is",
+      "after": "same strong norm identities. The source group is"
+    },
+    {
+      "before": "The individually checked first expansions for $q=157,193,233$ give the\nnew orders",
+      "after": "Computing the first recurrence step at $q=157,193,233$ gives the new\norders"
+    },
+    {
+      "before": "The same checks at $q=25,73,181$ recover the known orders",
+      "after": "The same computation at $q=25,73,181$ gives the known orders"
+    },
+    {
+      "before": "The first-step coefficient rows at\n$q=10301,30757$ were not computed or added to the finite inventory;\ntheir existence at every step follows from the theorem. Appendix~\\ref{app:extended-spence-integer}\ncontains the independent integer checks. The formalization scopes are\nrecorded in Section~\\ref{sec:verification-main}.",
+      "after": "The first-step coefficient rows at\n$q=10301,30757$ were not computed, so we omit those first-step orders\nfrom the finite inventory. Existence at every step follows from the\ntheorem. Appendix~\\ref{app:extended-spence-integer} contains the\nindependent integer checks. Section~\\ref{sec:verification-main}\ndescribes which results also have Lean proofs.\n"
+    },
+    {
+      "before": "That appendix gives row and column\npairings with this additional property:",
+      "after": "The appendix gives row and column\npairings with the following property:"
+    },
+    {
+      "before": "The individually checked constructions also recover thirty-seven known\norders, giving eighty-six distinct orders in the finite inventory.",
+      "after": "The individually checked examples include thirty-seven known orders,\nbringing the finite total to eighty-six distinct orders."
+    },
+    {
+      "before": "known order and gives its parameters. Some members of the infinite\nfamilies are known as well: for example, the cubic family gives the\nPaley order",
+      "after": "known order and gives its parameters. The known orders include members\nof the infinite families: for example, the cubic family gives the Paley order"
+    },
+    {
+      "before": "the new-order list. The matrix or individual recipe underlying that\nearlier claim has not been recovered, so equality or Hadamard\nequivalence with our matrix remains unresolved.",
+      "after": "the new-order list. We have not recovered Pender's matrix or its\nparameters, so equality or Hadamard equivalence with our matrix remains\nunresolved."
+    },
+    {
+      "before": "opposite rank bounds, both equal to $h/2$.",
+      "after": "matching upper and lower rank bounds of $h/2$."
+    },
+    {
+      "before": "The finite inputs, reconstruction programs and independent integer\nchecks are available in the public repository~\\cite{butson-towers}.\nThe appendices contain the complete data and proofs used here, including\nthe programs for checking the finite correlations. The constructions\nprove their Gram and sign identities without storing the largest\nmatrices.",
+      "after": "The public repository~\\cite{butson-towers} contains the finite inputs,\nreconstruction programs and independent integer checks. The appendices\ngive the finite data, expanded calculations and verification programs.\nThe source identities allow the largest matrices to be verified without\nstoring them in full."
+    },
+    {
+      "before": "expansions, have mathematical proofs and independent exact computation;",
+      "after": "expansions, have mathematical proofs supported by independent exact\ncomputations;"
+    },
+    {
+      "before": "reproduction instructions. Literature novelty is assessed separately\nfrom existence.",
+      "after": "reproduction instructions."
+    }
+  ]
+}

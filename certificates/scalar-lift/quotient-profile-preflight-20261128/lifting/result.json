@@ -1,0 +1,59 @@
+{
+  "schema": "nonreflective-C6-coarse-cell-pilot-v1",
+  "scope": "Retained C7/C17 multiplier action; three original reflection-invariant row pools and one unrestricted-Q row with the newly admitted nonreflective coarse profile. Other reflection assignments, two-or-more released fine rows, other multipliers and all other construction models are outside this check.",
+  "source_class_only": true,
+  "new_matrix_claimed": false,
+  "whole_Hadamard_order_exhausted": false,
+  "single_row_independent_replay": {
+    "all_complete_independent_checks_passed": true,
+    "cases": [
+      {
+        "profile": 1,
+        "raw_words_checked": 746496,
+        "exact_PAF_symmetry_passed": 3380,
+        "literal_714_shift_spectrum_checks": 3380,
+        "exact_PSD_passed": 24,
+        "seconds": 2.9447486250428483,
+        "pool_sha256": "eab35662b112da35b50beb0300ace60e3fc7e1ea8beedb956e3f295b4bb168a8"
+      },
+      {
+        "profile": 0,
+        "raw_words_checked": 746496,
+        "exact_PAF_symmetry_passed": 3380,
+        "literal_714_shift_spectrum_checks": 3380,
+        "exact_PSD_passed": 24,
+        "seconds": 2.9624726669862866,
+        "pool_sha256": "63dfdab3379b19ab4391de5475df9a16c8ebf2bea5760fe3b0e79af9e03be57d"
+      }
+    ],
+    "scope": "New nonreflective coarse profile, remaining three rows Q-reflective. Complete single-row checks only; no matrix or source claimed."
+  },
+  "orientation_spectral_multisets_identical": true,
+  "matching": {
+    "schema": "q6-2876-exact-mitm-v1",
+    "phase": "exhausted",
+    "first_cursor": 0,
+    "next_cursor": 615882816,
+    "total_A_B_pairs": 615882816,
+    "C_D_pairs_scanned": 18720,
+    "C_D_pairs_hashed": 8024,
+    "hash_coordinate_hits": 0,
+    "exact_20_coordinate_matches": 0,
+    "hash_bits": 64,
+    "preparation_seconds": 0.00379896,
+    "search_seconds": 2.77372,
+    "finite_pool_search_complete": true,
+    "whole_chart_complete": false,
+    "new_order_claimed": false
+  },
+  "restricted_cell_exhausted": true,
+  "full_border_for_new_profile_established": false,
+  "source_hashes": {
+    "benchmark_lifting.py": "b0e3c60305b5e6f5e4e17f518bca22ea7ec51d7276883155a40c15a4da94f71b",
+    "replay_asymmetric_coarse.py": "786d2c0ee52780a844a4ddf551e6045db78404d9184cc13d9638c97aab088861",
+    "q6_2876_preflight.cpp": "3530cfc9966280c50885b4dc60e24325d7d3f56f8373d90600a1908d17cdc58b",
+    "asymmetric_coarse_preflight.cpp": "4fbc5f3c25b1aaf00beb054f1a28e64a9b869127afbd1c5211ab168870c2a96f",
+    "q6_mitm.cpp": "772a135713116a87c12f34cc98276cbb50b111d6a2adae72d3b0c50d586d6fe1"
+  },
+  "seconds": 11.937955500092357
+}

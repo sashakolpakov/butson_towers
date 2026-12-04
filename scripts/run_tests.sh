@@ -13,5 +13,5 @@ cd "$ROOT"
 if [[ "$#" -gt 0 ]]; then
   "$PYTHON_BIN" -m pytest -q "$@"
 else
-  "$PYTHON_BIN" -m pytest -q "$ROOT/tests"
+  "$PYTHON_BIN" -m pytest -q "$ROOT/search/tests" "$ROOT/theory/tests"
 fi

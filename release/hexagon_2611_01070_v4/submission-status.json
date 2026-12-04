@@ -1,0 +1,42 @@
+{
+  "schema": "hexagon-manuscript-only-revision-v2",
+  "identifier": "2611.01070",
+  "previous_version": "2611.01070v3",
+  "version_id": "2611.01070v4",
+  "title": "Butson towers and high-rank Hadamard matrices",
+  "status": "under_review",
+  "received_at": "2026-11-28 19:58:28",
+  "checked_at_utc": "2026-11-28T19:58:58.606868+00:00",
+  "operation": "revision_of_existing_published_article",
+  "new_article_created": false,
+  "uploaded_files": [
+    {
+      "path": "main.tex",
+      "sha256": "7c831cee0439fd7f84e4d13c4598731123874f497486762bb18addf559b8d53d",
+      "bytes": 161722
+    }
+  ],
+  "remote_file_count": 1,
+  "ancillary_files": 0,
+  "source_archive_uploaded": false,
+  "repository_cited_in_references": true,
+  "server_preview": "succeeded",
+  "server_preview_pages": 45,
+  "local_pdf_pages": 45,
+  "source_tree_sha256": "f78b8c192b29c5626a882c972ced44a94cd181aaad70952f65ed385cd630b3f9",
+  "private_receipt_saved_in_ignored_local_directory": true,
+  "jobs": [
+    {
+      "kind": "screen",
+      "status": "complete"
+    },
+    {
+      "kind": "compile",
+      "status": "complete"
+    },
+    {
+      "kind": "screen",
+      "status": "running"
+    }
+  ]
+}

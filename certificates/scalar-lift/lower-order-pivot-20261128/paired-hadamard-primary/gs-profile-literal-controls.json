@@ -1,0 +1,8 @@
+{
+  "exact_literal_GS_rectangle_profile_comparisons": 576,
+  "positive_rectangle_controls": 12,
+  "all_comparisons_agreed": true,
+  "seconds": 1.7440193749498576,
+  "literal_tableA2_sha256": "6adfe818960fd93b64549cb7ddfebb38e11253e3285cd17ceea9179633969a29",
+  "scope": "Exact profile-equivalence controls on selected literal rectangles, not an arbitrary-pairing impossibility proof."
+}

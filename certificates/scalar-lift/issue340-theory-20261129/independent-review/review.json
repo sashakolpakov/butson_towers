@@ -1,0 +1,51 @@
+{
+  "approved": true,
+  "blocking_issues": [],
+  "review_scope": "Installed theory note, its mathematical/source scope, and exact replay outputs. Internal review only; no Lean or external refereeing claim.",
+  "reviewed_utc": "2026-11-29T04:58:39.165220+00:00",
+  "reviewed_files": [
+    {
+      "path": "docs/QUATERNION_COMPOSITION_EXISTENCE.md",
+      "sha256": "edd08d1154dd971c11fdea09c2ce5098a53376c9b4bcc9a92a653f155cc9e3f5"
+    },
+    {
+      "path": "experiments/scalar_lift/quaternion_bridge_exact.py",
+      "sha256": "c2eca9b29048d90137fbfa8b50b16d043d1ba038a9e978b999f32b2d078adb6d"
+    },
+    {
+      "path": "experiments/scalar_lift/existence_product_closure.py",
+      "sha256": "eb81cf8695464fada4df45dd81c0bdfd63e81ca4b903422c7963c4124a5092c7"
+    }
+  ],
+  "checks": {
+    "minimum8_model_precise": true,
+    "dimension4_lower_bound_independently_rederived": true,
+    "dimension8_upper_bound_correct": true,
+    "literal_palette_obstruction_correct": true,
+    "QT35_nonexistence_properly_scoped_and_attributed": true,
+    "published_product_rules_2_4_12_correct": true,
+    "uniform_specialization_powers_correct": true,
+    "three_rule_optimality_scope_correct": true,
+    "finite_abelian_amicability_extension_correct": true,
+    "T631_norm_metric_and_sign_endpoint_correct": true,
+    "new_vs_classical_and_priority_counts_preserved": true,
+    "bounded_100000_argument_correct": true
+  },
+  "independent_arithmetic": {
+    "row_assignments": 65536,
+    "first_norm": 2304,
+    "second_norm": 5120,
+    "both": 0,
+    "E4": 4,
+    "E12": 9,
+    "E64": 43
+  },
+  "executable_replays": {
+    "bridge_success": true,
+    "closure_success": true
+  },
+  "optional_wording_notes": [
+    "An abstract existence theorem for a perfect array suffices; materializing it is unnecessary.",
+    "Any future global flatness rule needs an explicit structured construction to avoid circular restatement of Hadamard existence."
+  ]
+}

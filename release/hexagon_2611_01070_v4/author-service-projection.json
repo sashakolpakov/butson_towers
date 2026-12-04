@@ -1,0 +1,19 @@
+{
+  "requested_authors": [
+    {
+      "name": "Alexander Kolpakov",
+      "orcid": "0000-0002-6764-8894",
+      "affiliation": null
+    }
+  ],
+  "returned_authors": [
+    {
+      "affiliation": null,
+      "name": "Alexander Kolpakov",
+      "orcid": null
+    }
+  ],
+  "identical_to_previous_public_author_projection": true,
+  "standing_preferences_unchanged": true,
+  "explanation": "Hexagon returns a null ORCID for this unclaimed author, as in published v3; the requested ORCID remains in the submitted metadata payload."
+}

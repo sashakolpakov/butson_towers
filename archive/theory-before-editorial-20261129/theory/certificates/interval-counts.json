@@ -1,0 +1,383 @@
+{
+  "collision_count": 44,
+  "design_hypothesis": "An independently verified OD(4t;t,t,t,t) source, with coefficient supports partitioning the entries",
+  "distinct_orders_through_maximum": 31884,
+  "exact_v2_of_every_source_order": 2,
+  "finite_seed_ledger": {
+    "all_count": 86,
+    "all_not_divisible_by_631": [
+      1524,
+      3252,
+      6564,
+      8636,
+      26168,
+      26968,
+      42808,
+      44728,
+      54968,
+      55288,
+      66328,
+      75128,
+      80728,
+      82168,
+      86168,
+      88568,
+      91288,
+      91768,
+      91928
+    ],
+    "gcd_of_all_orders": 4,
+    "known_count": 37,
+    "ledger_path": "certificates/scalar-lift/completed-order-inventory-v3.json",
+    "ledger_sha256": "00537e469ca7cf2289d81da141e00cf9b8f4448d8e058da8b8c75633add62707",
+    "new_count": 49,
+    "new_label_scope": "new to the best of the author's knowledge in the supplied ledger",
+    "new_not_divisible_by_631": [
+      26168,
+      26968,
+      42808,
+      44728,
+      55288,
+      66328,
+      75128,
+      80728,
+      82168,
+      86168,
+      91288,
+      91768
+    ]
+  },
+  "first_parameter_collisions": [
+    {
+      "order": 37860,
+      "parameters_q_r": [
+        [
+          5,
+          1
+        ],
+        [
+          29,
+          0
+        ]
+      ]
+    },
+    {
+      "order": 113580,
+      "parameters_q_r": [
+        [
+          9,
+          1
+        ],
+        [
+          89,
+          0
+        ]
+      ]
+    },
+    {
+      "order": 189300,
+      "parameters_q_r": [
+        [
+          5,
+          2
+        ],
+        [
+          149,
+          0
+        ]
+      ]
+    },
+    {
+      "order": 229684,
+      "parameters_q_r": [
+        [
+          13,
+          1
+        ],
+        [
+          181,
+          0
+        ]
+      ]
+    },
+    {
+      "order": 1022220,
+      "parameters_q_r": [
+        [
+          9,
+          2
+        ],
+        [
+          809,
+          0
+        ]
+      ]
+    },
+    {
+      "order": 2173164,
+      "parameters_q_r": [
+        [
+          41,
+          1
+        ],
+        [
+          1721,
+          0
+        ]
+      ]
+    },
+    {
+      "order": 3611844,
+      "parameters_q_r": [
+        [
+          53,
+          1
+        ],
+        [
+          2861,
+          0
+        ]
+      ]
+    },
+    {
+      "order": 10108620,
+      "parameters_q_r": [
+        [
+          89,
+          1
+        ],
+        [
+          8009,
+          0
+        ]
+      ]
+    },
+    {
+      "order": 13001124,
+      "parameters_q_r": [
+        [
+          101,
+          1
+        ],
+        [
+          10301,
+          0
+        ]
+      ]
+    },
+    {
+      "order": 19876500,
+      "parameters_q_r": [
+        [
+          125,
+          1
+        ],
+        [
+          15749,
+          0
+        ]
+      ]
+    },
+    {
+      "order": 20507500,
+      "parameters_q_r": [
+        [
+          25,
+          2
+        ],
+        [
+          16249,
+          0
+        ]
+      ]
+    },
+    {
+      "order": 23662500,
+      "parameters_q_r": [
+        [
+          5,
+          5
+        ],
+        [
+          18749,
+          0
+        ]
+      ]
+    },
+    {
+      "order": 28205700,
+      "parameters_q_r": [
+        [
+          149,
+          1
+        ],
+        [
+          22349,
+          0
+        ]
+      ]
+    },
+    {
+      "order": 31840260,
+      "parameters_q_r": [
+        [
+          29,
+          2
+        ],
+        [
+          25229,
+          0
+        ]
+      ]
+    },
+    {
+      "order": 36257260,
+      "parameters_q_r": [
+        [
+          169,
+          1
+        ],
+        [
+          28729,
+          0
+        ]
+      ]
+    },
+    {
+      "order": 38816596,
+      "parameters_q_r": [
+        [
+          13,
+          3
+        ],
+        [
+          30757,
+          0
+        ]
+      ]
+    },
+    {
+      "order": 41572804,
+      "parameters_q_r": [
+        [
+          181,
+          1
+        ],
+        [
+          32941,
+          0
+        ]
+      ]
+    },
+    {
+      "order": 47251804,
+      "parameters_q_r": [
+        [
+          193,
+          1
+        ],
+        [
+          37441,
+          0
+        ]
+      ]
+    },
+    {
+      "order": 65651764,
+      "parameters_q_r": [
+        [
+          37,
+          2
+        ],
+        [
+          52021,
+          0
+        ]
+      ]
+    },
+    {
+      "order": 68806764,
+      "parameters_q_r": [
+        [
+          233,
+          1
+        ],
+        [
+          54521,
+          0
+        ]
+      ]
+    }
+  ],
+  "fixed_ratio_interval_counts": [
+    {
+      "N": 100000,
+      "c": 2,
+      "count_divided_by_leading_term": 3.1964486260943343,
+      "distinct_order_count": 11,
+      "leading_asymptotic_term": 3.4413191909924867,
+      "other_distinct_orders": 3,
+      "prime_r0_count": 8
+    },
+    {
+      "N": 1000000,
+      "c": 2,
+      "count_divided_by_leading_term": 1.9876098729532041,
+      "distinct_order_count": 57,
+      "leading_asymptotic_term": 28.67765992493739,
+      "other_distinct_orders": 5,
+      "prime_r0_count": 52
+    },
+    {
+      "N": 10000000,
+      "c": 2,
+      "count_divided_by_leading_term": 1.7493291571898084,
+      "distinct_order_count": 430,
+      "leading_asymptotic_term": 245.80851364232046,
+      "other_distinct_orders": 12,
+      "prime_r0_count": 418
+    },
+    {
+      "N": 100000000,
+      "c": 2,
+      "count_divided_by_leading_term": 1.5952022161643145,
+      "distinct_order_count": 3431,
+      "leading_asymptotic_term": 2150.824494370304,
+      "other_distinct_orders": 33,
+      "prime_r0_count": 3398
+    }
+  ],
+  "grammar": {
+    "all_dynamic_programming_checks_passed": true,
+    "budget_range_checked": [
+      0,
+      128
+    ],
+    "cost_for_k_source_leaves": {
+      "1": 0,
+      "12": 7,
+      "2": 1,
+      "4": 2,
+      "64": 41
+    },
+    "exact_leaf_reductions_checked": [
+      0,
+      255
+    ],
+    "exact_minimum_cost_for_k_leaves": "ceil(7*(k-1)/11)",
+    "sharp_maximum_leaf_count": "1+floor(11*budget/7)"
+  },
+  "maximum_order": 1000000000,
+  "orders_not_in_prime_r0_subfamily": 252,
+  "parameter_pairs_through_maximum": 31928,
+  "prime_r0_orders_through_maximum": 31632,
+  "proof_dependencies_not_proved_by_script": [
+    "An independently verified T_t design and the Turyn/Spence existence theorem; t=631 is the retained source",
+    "Classical two-, four-, twelve-input Hadamard product theorems",
+    "Prime number theorem in the progression 1 mod 4"
+  ],
+  "schema": "hadamard-source-counts-v1",
+  "scope": "Finite arithmetic replay for a proved source family; no matrix search and no finite verification of an asymptotic theorem.",
+  "source_order_formula": "2*t*(q+1)*q^r, q an odd prime power congruent to 1 mod 4, r>=0",
+  "t": 631
+}

@@ -1,0 +1,1414 @@
+{
+  "schema": "q6-odd-field-product-chart-selection-v1",
+  "scope": "Exact arithmetic and raw-pool work selection for reflected C6 field-product cells.\n\nThis enumerates necessary quotient data and projected energies only. It runs\nno binary core matching and makes no Hadamard existence/nonexistence claim.",
+  "source_capture": "2026-11-28T01:15:17.847383+00:00",
+  "source_ledger_sha256": "cc32e6fc8b139a1d4ecf2d5814f541c262b261a09045c2879e9b9fe645229264",
+  "generator_sha256": "16e89bbd03bf0f619d67ecdb4666be66f7c4783b8e8dc3fd8e2f65b1b262a22c",
+  "source_listed_C6_compatible_orders": 44,
+  "elapsed_seconds": 0.14751829206943512,
+  "cells": [
+    {
+      "order": 2396,
+      "s": 99,
+      "p": 9,
+      "r": 11,
+      "orbit_weights": [
+        1,
+        5,
+        5,
+        4,
+        20,
+        20,
+        4,
+        20,
+        20
+      ],
+      "weighted_coarse_profiles": 13,
+      "profiles": [
+        {
+          "coarse_profile_index": 2,
+          "centered_rows": [
+            [
+              -7,
+              -9,
+              -7,
+              -7,
+              -7,
+              -9
+            ],
+            [
+              -3,
+              -3,
+              -1,
+              -1,
+              -1,
+              -3
+            ],
+            [
+              -3,
+              -1,
+              -1,
+              -3,
+              -1,
+              -1
+            ],
+            [
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          "raw_row_pool_sizes": [
+            41472,
+            32400,
+            32400,
+            810000
+          ],
+          "total_raw_rows": 916272,
+          "best_balanced_raw_pair_box": 26244000000,
+          "p_projection_energy_feasible": true,
+          "r_projection_energy_feasible": true
+        },
+        {
+          "coarse_profile_index": 5,
+          "centered_rows": [
+            [
+              -9,
+              -7,
+              -7,
+              -9,
+              -7,
+              -7
+            ],
+            [
+              -3,
+              -3,
+              -1,
+              -1,
+              -1,
+              -3
+            ],
+            [
+              -1,
+              -3,
+              -1,
+              -1,
+              -1,
+              -3
+            ],
+            [
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          "raw_row_pool_sizes": [
+            82944,
+            32400,
+            162000,
+            810000
+          ],
+          "total_raw_rows": 1087344,
+          "best_balanced_raw_pair_box": 26244000000,
+          "p_projection_energy_feasible": true,
+          "r_projection_energy_feasible": true
+        },
+        {
+          "coarse_profile_index": 12,
+          "centered_rows": [
+            [
+              -9,
+              -7,
+              -7,
+              -7,
+              -7,
+              -7
+            ],
+            [
+              -3,
+              -3,
+              -3,
+              -3,
+              -3,
+              -3
+            ],
+            [
+              -3,
+              -1,
+              -1,
+              -3,
+              -1,
+              -1
+            ],
+            [
+              -3,
+              -1,
+              -1,
+              1,
+              -1,
+              -1
+            ]
+          ],
+          "raw_row_pool_sizes": [
+            41472,
+            1296,
+            32400,
+            162000
+          ],
+          "total_raw_rows": 237168,
+          "best_balanced_raw_pair_box": 1343692800,
+          "p_projection_energy_feasible": true,
+          "r_projection_energy_feasible": true
+        }
+      ],
+      "projected_p_energy_target": 2216,
+      "projected_r_energy_target": 2176,
+      "source_group": "C6 x (F_9,+) x (F_11,+)",
+      "scope": "Fixed rows under independent quadratic-residue multipliers; all four fine rows have Q inversion symmetry after selecting their origins.",
+      "all_reflected_coarse_profiles": 3,
+      "projection_energy_surviving_profiles": 3,
+      "cheapest_raw_row_generation_total": 237168
+    },
+    {
+      "order": 3452,
+      "s": 143,
+      "p": 11,
+      "r": 13,
+      "orbit_weights": [
+        1,
+        6,
+        6,
+        5,
+        30,
+        30,
+        5,
+        30,
+        30
+      ],
+      "weighted_coarse_profiles": 16,
+      "profiles": [
+        {
+          "coarse_profile_index": 0,
+          "centered_rows": [
+            [
+              -13,
+              -9,
+              -9,
+              -9,
+              -9,
+              -9
+            ],
+            [
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1
+            ],
+            [
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1
+            ],
+            [
+              -1,
+              -1,
+              -1,
+              1,
+              -1,
+              -1
+            ]
+          ],
+          "raw_row_pool_sizes": [
+            20736,
+            810000,
+            810000,
+            810000
+          ],
+          "total_raw_rows": 2450736,
+          "best_balanced_raw_pair_box": 656100000000,
+          "p_projection_energy_feasible": true,
+          "r_projection_energy_feasible": true
+        },
+        {
+          "coarse_profile_index": 6,
+          "centered_rows": [
+            [
+              -9,
+              -11,
+              -9,
+              -9,
+              -9,
+              -11
+            ],
+            [
+              -3,
+              -1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            [
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1
+            ],
+            [
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          "raw_row_pool_sizes": [
+            41472,
+            162000,
+            810000,
+            810000
+          ],
+          "total_raw_rows": 1823472,
+          "best_balanced_raw_pair_box": 131220000000,
+          "p_projection_energy_feasible": true,
+          "r_projection_energy_feasible": true
+        },
+        {
+          "coarse_profile_index": 8,
+          "centered_rows": [
+            [
+              -11,
+              -9,
+              -9,
+              -11,
+              -9,
+              -9
+            ],
+            [
+              -3,
+              -1,
+              -1,
+              1,
+              -1,
+              -1
+            ],
+            [
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1
+            ],
+            [
+              -1,
+              -1,
+              -1,
+              1,
+              -1,
+              -1
+            ]
+          ],
+          "raw_row_pool_sizes": [
+            82944,
+            162000,
+            810000,
+            810000
+          ],
+          "total_raw_rows": 1864944,
+          "best_balanced_raw_pair_box": 131220000000,
+          "p_projection_energy_feasible": true,
+          "r_projection_energy_feasible": true
+        },
+        {
+          "coarse_profile_index": 9,
+          "centered_rows": [
+            [
+              -9,
+              -9,
+              -9,
+              -9,
+              -9,
+              -9
+            ],
+            [
+              -3,
+              -3,
+              -3,
+              -3,
+              -3,
+              -3
+            ],
+            [
+              -3,
+              -3,
+              -3,
+              1,
+              -3,
+              -3
+            ],
+            [
+              -1,
+              -1,
+              -1,
+              1,
+              -1,
+              -1
+            ]
+          ],
+          "raw_row_pool_sizes": [
+            20736,
+            1296,
+            6480,
+            810000
+          ],
+          "total_raw_rows": 838512,
+          "best_balanced_raw_pair_box": 1049760000,
+          "p_projection_energy_feasible": true,
+          "r_projection_energy_feasible": false
+        },
+        {
+          "coarse_profile_index": 11,
+          "centered_rows": [
+            [
+              -9,
+              -9,
+              -9,
+              -9,
+              -9,
+              -9
+            ],
+            [
+              -3,
+              -3,
+              -3,
+              -3,
+              -3,
+              -3
+            ],
+            [
+              -3,
+              -3,
+              -1,
+              -3,
+              -1,
+              -3
+            ],
+            [
+              -3,
+              -1,
+              1,
+              -1,
+              1,
+              -1
+            ]
+          ],
+          "raw_row_pool_sizes": [
+            20736,
+            1296,
+            6480,
+            162000
+          ],
+          "total_raw_rows": 190512,
+          "best_balanced_raw_pair_box": 209952000,
+          "p_projection_energy_feasible": true,
+          "r_projection_energy_feasible": false
+        },
+        {
+          "coarse_profile_index": 15,
+          "centered_rows": [
+            [
+              -9,
+              -9,
+              -9,
+              -9,
+              -9,
+              -9
+            ],
+            [
+              -3,
+              -3,
+              -1,
+              -3,
+              -1,
+              -3
+            ],
+            [
+              -3,
+              -3,
+              -1,
+              -1,
+              -1,
+              -3
+            ],
+            [
+              -1,
+              -3,
+              -3,
+              -1,
+              -3,
+              -3
+            ]
+          ],
+          "raw_row_pool_sizes": [
+            20736,
+            6480,
+            32400,
+            32400
+          ],
+          "total_raw_rows": 92016,
+          "best_balanced_raw_pair_box": 671846400,
+          "p_projection_energy_feasible": true,
+          "r_projection_energy_feasible": false
+        }
+      ],
+      "projected_p_energy_target": 3232,
+      "projected_r_energy_target": 3192,
+      "source_group": "C6 x (F_11,+) x (F_13,+)",
+      "scope": "Fixed rows under independent quadratic-residue multipliers; all four fine rows have Q inversion symmetry after selecting their origins.",
+      "all_reflected_coarse_profiles": 6,
+      "projection_energy_surviving_profiles": 3,
+      "cheapest_raw_row_generation_total": 1823472
+    },
+    {
+      "order": 3884,
+      "s": 161,
+      "p": 7,
+      "r": 23,
+      "orbit_weights": [
+        1,
+        11,
+        11,
+        3,
+        33,
+        33,
+        3,
+        33,
+        33
+      ],
+      "weighted_coarse_profiles": 0,
+      "profiles": [],
+      "projected_p_energy_target": 3744,
+      "projected_r_energy_target": 3424,
+      "source_group": "C6 x (F_7,+) x (F_23,+)",
+      "scope": "Fixed rows under independent quadratic-residue multipliers; all four fine rows have Q inversion symmetry after selecting their origins.",
+      "all_reflected_coarse_profiles": 0,
+      "projection_energy_surviving_profiles": 0,
+      "cheapest_raw_row_generation_total": null
+    },
+    {
+      "order": 4076,
+      "s": 169,
+      "p": 13,
+      "r": 13,
+      "orbit_weights": [
+        1,
+        6,
+        6,
+        6,
+        36,
+        36,
+        6,
+        36,
+        36
+      ],
+      "weighted_coarse_profiles": 0,
+      "profiles": [],
+      "projected_p_energy_target": 3816,
+      "projected_r_energy_target": 3816,
+      "source_group": "C6 x (F_13,+) x (F_13,+)",
+      "scope": "Fixed rows under independent quadratic-residue multipliers; all four fine rows have Q inversion symmetry after selecting their origins.",
+      "all_reflected_coarse_profiles": 0,
+      "projection_energy_surviving_profiles": 0,
+      "cheapest_raw_row_generation_total": null
+    },
+    {
+      "order": 4124,
+      "s": 171,
+      "p": 9,
+      "r": 19,
+      "orbit_weights": [
+        1,
+        9,
+        9,
+        4,
+        36,
+        36,
+        4,
+        36,
+        36
+      ],
+      "weighted_coarse_profiles": 1,
+      "profiles": [
+        {
+          "coarse_profile_index": 0,
+          "centered_rows": [
+            [
+              -11,
+              -7,
+              -7,
+              -7,
+              -7,
+              -7
+            ],
+            [
+              -9,
+              -7,
+              -7,
+              -7,
+              -7,
+              -7
+            ],
+            [
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1
+            ],
+            [
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          "raw_row_pool_sizes": [
+            10368,
+            31104,
+            331776,
+            331776
+          ],
+          "total_raw_rows": 705024,
+          "best_balanced_raw_pair_box": 10319560704,
+          "p_projection_energy_feasible": true,
+          "r_projection_energy_feasible": true
+        }
+      ],
+      "projected_p_energy_target": 3944,
+      "projected_r_energy_target": 3744,
+      "source_group": "C6 x (F_9,+) x (F_19,+)",
+      "scope": "Fixed rows under independent quadratic-residue multipliers; all four fine rows have Q inversion symmetry after selecting their origins.",
+      "all_reflected_coarse_profiles": 1,
+      "projection_energy_surviving_profiles": 1,
+      "cheapest_raw_row_generation_total": 705024
+    },
+    {
+      "order": 4412,
+      "s": 183,
+      "p": 3,
+      "r": 61,
+      "orbit_weights": [
+        1,
+        30,
+        30,
+        1,
+        30,
+        30,
+        1,
+        30,
+        30
+      ],
+      "weighted_coarse_profiles": 0,
+      "profiles": [],
+      "projected_p_energy_target": 4352,
+      "projected_r_energy_target": 3192,
+      "source_group": "C6 x (F_3,+) x (F_61,+)",
+      "scope": "Fixed rows under independent quadratic-residue multipliers; all four fine rows have Q inversion symmetry after selecting their origins.",
+      "all_reflected_coarse_profiles": 0,
+      "projection_energy_surviving_profiles": 0,
+      "cheapest_raw_row_generation_total": null
+    },
+    {
+      "order": 4460,
+      "s": 185,
+      "p": 5,
+      "r": 37,
+      "orbit_weights": [
+        1,
+        18,
+        18,
+        2,
+        36,
+        36,
+        2,
+        36,
+        36
+      ],
+      "weighted_coarse_profiles": 0,
+      "profiles": [],
+      "projected_p_energy_target": 4360,
+      "projected_r_energy_target": 3720,
+      "source_group": "C6 x (F_5,+) x (F_37,+)",
+      "scope": "Fixed rows under independent quadratic-residue multipliers; all four fine rows have Q inversion symmetry after selecting their origins.",
+      "all_reflected_coarse_profiles": 0,
+      "projection_energy_surviving_profiles": 0,
+      "cheapest_raw_row_generation_total": null
+    },
+    {
+      "order": 4892,
+      "s": 203,
+      "p": 7,
+      "r": 29,
+      "orbit_weights": [
+        1,
+        14,
+        14,
+        3,
+        42,
+        42,
+        3,
+        42,
+        42
+      ],
+      "weighted_coarse_profiles": 0,
+      "profiles": [],
+      "projected_p_energy_target": 4752,
+      "projected_r_energy_target": 4312,
+      "source_group": "C6 x (F_7,+) x (F_29,+)",
+      "scope": "Fixed rows under independent quadratic-residue multipliers; all four fine rows have Q inversion symmetry after selecting their origins.",
+      "all_reflected_coarse_profiles": 0,
+      "projection_energy_surviving_profiles": 0,
+      "cheapest_raw_row_generation_total": null
+    },
+    {
+      "order": 5036,
+      "s": 209,
+      "p": 11,
+      "r": 19,
+      "orbit_weights": [
+        1,
+        9,
+        9,
+        5,
+        45,
+        45,
+        5,
+        45,
+        45
+      ],
+      "weighted_coarse_profiles": 6,
+      "profiles": [
+        {
+          "coarse_profile_index": 2,
+          "centered_rows": [
+            [
+              -9,
+              -9,
+              -9,
+              -9,
+              -9,
+              -9
+            ],
+            [
+              -7,
+              -9,
+              -7,
+              -7,
+              -7,
+              -9
+            ],
+            [
+              -1,
+              -1,
+              1,
+              1,
+              1,
+              -1
+            ],
+            [
+              -1,
+              1,
+              1,
+              -1,
+              1,
+              1
+            ]
+          ],
+          "raw_row_pool_sizes": [
+            104976,
+            3888,
+            331776,
+            331776
+          ],
+          "total_raw_rows": 772416,
+          "best_balanced_raw_pair_box": 34828517376,
+          "p_projection_energy_feasible": true,
+          "r_projection_energy_feasible": true
+        },
+        {
+          "coarse_profile_index": 3,
+          "centered_rows": [
+            [
+              -9,
+              -9,
+              -9,
+              -9,
+              -9,
+              -9
+            ],
+            [
+              -9,
+              -7,
+              -7,
+              -9,
+              -7,
+              -7
+            ],
+            [
+              -1,
+              -1,
+              1,
+              -1,
+              1,
+              -1
+            ],
+            [
+              -1,
+              -1,
+              1,
+              1,
+              1,
+              -1
+            ]
+          ],
+          "raw_row_pool_sizes": [
+            104976,
+            11664,
+            331776,
+            331776
+          ],
+          "total_raw_rows": 780192,
+          "best_balanced_raw_pair_box": 34828517376,
+          "p_projection_energy_feasible": true,
+          "r_projection_energy_feasible": true
+        },
+        {
+          "coarse_profile_index": 5,
+          "centered_rows": [
+            [
+              -9,
+              -9,
+              -7,
+              -9,
+              -7,
+              -9
+            ],
+            [
+              -7,
+              -9,
+              -9,
+              -7,
+              -9,
+              -9
+            ],
+            [
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1
+            ],
+            [
+              -1,
+              -1,
+              1,
+              1,
+              1,
+              -1
+            ]
+          ],
+          "raw_row_pool_sizes": [
+            34992,
+            11664,
+            331776,
+            331776
+          ],
+          "total_raw_rows": 710208,
+          "best_balanced_raw_pair_box": 11609505792,
+          "p_projection_energy_feasible": true,
+          "r_projection_energy_feasible": true
+        }
+      ],
+      "projected_p_energy_target": 4816,
+      "projected_r_energy_target": 4656,
+      "source_group": "C6 x (F_11,+) x (F_19,+)",
+      "scope": "Fixed rows under independent quadratic-residue multipliers; all four fine rows have Q inversion symmetry after selecting their origins.",
+      "all_reflected_coarse_profiles": 3,
+      "projection_energy_surviving_profiles": 3,
+      "cheapest_raw_row_generation_total": 710208
+    },
+    {
+      "order": 5132,
+      "s": 213,
+      "p": 3,
+      "r": 71,
+      "orbit_weights": [
+        1,
+        35,
+        35,
+        1,
+        35,
+        35,
+        1,
+        35,
+        35
+      ],
+      "weighted_coarse_profiles": 0,
+      "profiles": [],
+      "projected_p_energy_target": 5072,
+      "projected_r_energy_target": 3712,
+      "source_group": "C6 x (F_3,+) x (F_71,+)",
+      "scope": "Fixed rows under independent quadratic-residue multipliers; all four fine rows have Q inversion symmetry after selecting their origins.",
+      "all_reflected_coarse_profiles": 0,
+      "projection_energy_surviving_profiles": 0,
+      "cheapest_raw_row_generation_total": null
+    },
+    {
+      "order": 5276,
+      "s": 219,
+      "p": 3,
+      "r": 73,
+      "orbit_weights": [
+        1,
+        36,
+        36,
+        1,
+        36,
+        36,
+        1,
+        36,
+        36
+      ],
+      "weighted_coarse_profiles": 0,
+      "profiles": [],
+      "projected_p_energy_target": 5216,
+      "projected_r_energy_target": 3816,
+      "source_group": "C6 x (F_3,+) x (F_73,+)",
+      "scope": "Fixed rows under independent quadratic-residue multipliers; all four fine rows have Q inversion symmetry after selecting their origins.",
+      "all_reflected_coarse_profiles": 0,
+      "projection_energy_surviving_profiles": 0,
+      "cheapest_raw_row_generation_total": null
+    },
+    {
+      "order": 5708,
+      "s": 237,
+      "p": 3,
+      "r": 79,
+      "orbit_weights": [
+        1,
+        39,
+        39,
+        1,
+        39,
+        39,
+        1,
+        39,
+        39
+      ],
+      "weighted_coarse_profiles": 0,
+      "profiles": [],
+      "projected_p_energy_target": 5648,
+      "projected_r_energy_target": 4128,
+      "source_group": "C6 x (F_3,+) x (F_79,+)",
+      "scope": "Fixed rows under independent quadratic-residue multipliers; all four fine rows have Q inversion symmetry after selecting their origins.",
+      "all_reflected_coarse_profiles": 0,
+      "projection_energy_surviving_profiles": 0,
+      "cheapest_raw_row_generation_total": null
+    },
+    {
+      "order": 5948,
+      "s": 247,
+      "p": 13,
+      "r": 19,
+      "orbit_weights": [
+        1,
+        9,
+        9,
+        6,
+        54,
+        54,
+        6,
+        54,
+        54
+      ],
+      "weighted_coarse_profiles": 5,
+      "profiles": [
+        {
+          "coarse_profile_index": 0,
+          "centered_rows": [
+            [
+              -13,
+              -13,
+              -13,
+              -11,
+              -13,
+              -13
+            ],
+            [
+              -5,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1
+            ],
+            [
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1
+            ],
+            [
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          "raw_row_pool_sizes": [
+            20736,
+            82944,
+            331776,
+            331776
+          ],
+          "total_raw_rows": 767232,
+          "best_balanced_raw_pair_box": 27518828544,
+          "p_projection_energy_feasible": false,
+          "r_projection_energy_feasible": false
+        },
+        {
+          "coarse_profile_index": 1,
+          "centered_rows": [
+            [
+              -11,
+              -11,
+              -11,
+              -11,
+              -11,
+              -11
+            ],
+            [
+              -5,
+              -5,
+              -5,
+              -5,
+              -5,
+              -5
+            ],
+            [
+              -5,
+              -5,
+              -5,
+              -1,
+              -5,
+              -5
+            ],
+            [
+              -1,
+              -1,
+              -1,
+              1,
+              -1,
+              -1
+            ]
+          ],
+          "raw_row_pool_sizes": [
+            20736,
+            1296,
+            5184,
+            331776
+          ],
+          "total_raw_rows": 358992,
+          "best_balanced_raw_pair_box": 429981696,
+          "p_projection_energy_feasible": false,
+          "r_projection_energy_feasible": false
+        },
+        {
+          "coarse_profile_index": 4,
+          "centered_rows": [
+            [
+              -7,
+              -7,
+              -7,
+              -7,
+              -7,
+              -7
+            ],
+            [
+              -7,
+              -7,
+              -5,
+              -7,
+              -5,
+              -7
+            ],
+            [
+              -7,
+              -7,
+              -5,
+              -5,
+              -5,
+              -7
+            ],
+            [
+              -5,
+              -7,
+              -7,
+              -5,
+              -7,
+              -7
+            ]
+          ],
+          "raw_row_pool_sizes": [
+            1296,
+            1296,
+            1296,
+            1296
+          ],
+          "total_raw_rows": 5184,
+          "best_balanced_raw_pair_box": 1679616,
+          "p_projection_energy_feasible": false,
+          "r_projection_energy_feasible": false
+        }
+      ],
+      "projected_p_energy_target": 5688,
+      "projected_r_energy_target": 5568,
+      "source_group": "C6 x (F_13,+) x (F_19,+)",
+      "scope": "Fixed rows under independent quadratic-residue multipliers; all four fine rows have Q inversion symmetry after selecting their origins.",
+      "all_reflected_coarse_profiles": 3,
+      "projection_energy_surviving_profiles": 0,
+      "cheapest_raw_row_generation_total": null
+    },
+    {
+      "order": 5996,
+      "s": 249,
+      "p": 3,
+      "r": 83,
+      "orbit_weights": [
+        1,
+        41,
+        41,
+        1,
+        41,
+        41,
+        1,
+        41,
+        41
+      ],
+      "weighted_coarse_profiles": 0,
+      "profiles": [],
+      "projected_p_energy_target": 5936,
+      "projected_r_energy_target": 4336,
+      "source_group": "C6 x (F_3,+) x (F_83,+)",
+      "scope": "Fixed rows under independent quadratic-residue multipliers; all four fine rows have Q inversion symmetry after selecting their origins.",
+      "all_reflected_coarse_profiles": 0,
+      "projection_energy_surviving_profiles": 0,
+      "cheapest_raw_row_generation_total": null
+    },
+    {
+      "order": 6236,
+      "s": 259,
+      "p": 7,
+      "r": 37,
+      "orbit_weights": [
+        1,
+        18,
+        18,
+        3,
+        54,
+        54,
+        3,
+        54,
+        54
+      ],
+      "weighted_coarse_profiles": 0,
+      "profiles": [],
+      "projected_p_energy_target": 6096,
+      "projected_r_energy_target": 5496,
+      "source_group": "C6 x (F_7,+) x (F_37,+)",
+      "scope": "Fixed rows under independent quadratic-residue multipliers; all four fine rows have Q inversion symmetry after selecting their origins.",
+      "all_reflected_coarse_profiles": 0,
+      "projection_energy_surviving_profiles": 0,
+      "cheapest_raw_row_generation_total": null
+    },
+    {
+      "order": 6284,
+      "s": 261,
+      "p": 9,
+      "r": 29,
+      "orbit_weights": [
+        1,
+        14,
+        14,
+        4,
+        56,
+        56,
+        4,
+        56,
+        56
+      ],
+      "weighted_coarse_profiles": 0,
+      "profiles": [],
+      "projected_p_energy_target": 6104,
+      "projected_r_energy_target": 5704,
+      "source_group": "C6 x (F_9,+) x (F_29,+)",
+      "scope": "Fixed rows under independent quadratic-residue multipliers; all four fine rows have Q inversion symmetry after selecting their origins.",
+      "all_reflected_coarse_profiles": 0,
+      "projection_energy_surviving_profiles": 0,
+      "cheapest_raw_row_generation_total": null
+    },
+    {
+      "order": 7148,
+      "s": 297,
+      "p": 11,
+      "r": 27,
+      "orbit_weights": [
+        1,
+        13,
+        13,
+        5,
+        65,
+        65,
+        5,
+        65,
+        65
+      ],
+      "weighted_coarse_profiles": 0,
+      "profiles": [],
+      "projected_p_energy_target": 6928,
+      "projected_r_energy_target": 6608,
+      "source_group": "C6 x (F_11,+) x (F_27,+)",
+      "scope": "Fixed rows under independent quadratic-residue multipliers; all four fine rows have Q inversion symmetry after selecting their origins.",
+      "all_reflected_coarse_profiles": 0,
+      "projection_energy_surviving_profiles": 0,
+      "cheapest_raw_row_generation_total": null
+    },
+    {
+      "order": 7916,
+      "s": 329,
+      "p": 7,
+      "r": 47,
+      "orbit_weights": [
+        1,
+        23,
+        23,
+        3,
+        69,
+        69,
+        3,
+        69,
+        69
+      ],
+      "weighted_coarse_profiles": 0,
+      "profiles": [],
+      "projected_p_energy_target": 7776,
+      "projected_r_energy_target": 6976,
+      "source_group": "C6 x (F_7,+) x (F_47,+)",
+      "scope": "Fixed rows under independent quadratic-residue multipliers; all four fine rows have Q inversion symmetry after selecting their origins.",
+      "all_reflected_coarse_profiles": 0,
+      "projection_energy_surviving_profiles": 0,
+      "cheapest_raw_row_generation_total": null
+    },
+    {
+      "order": 8156,
+      "s": 339,
+      "p": 3,
+      "r": 113,
+      "orbit_weights": [
+        1,
+        56,
+        56,
+        1,
+        56,
+        56,
+        1,
+        56,
+        56
+      ],
+      "weighted_coarse_profiles": 0,
+      "profiles": [],
+      "projected_p_energy_target": 8096,
+      "projected_r_energy_target": 5896,
+      "source_group": "C6 x (F_3,+) x (F_113,+)",
+      "scope": "Fixed rows under independent quadratic-residue multipliers; all four fine rows have Q inversion symmetry after selecting their origins.",
+      "all_reflected_coarse_profiles": 0,
+      "projection_energy_surviving_profiles": 0,
+      "cheapest_raw_row_generation_total": null
+    },
+    {
+      "order": 8252,
+      "s": 343,
+      "p": 7,
+      "r": 49,
+      "orbit_weights": [
+        1,
+        24,
+        24,
+        3,
+        72,
+        72,
+        3,
+        72,
+        72
+      ],
+      "weighted_coarse_profiles": 0,
+      "profiles": [],
+      "projected_p_energy_target": 8112,
+      "projected_r_energy_target": 7272,
+      "source_group": "C6 x (F_7,+) x (F_49,+)",
+      "scope": "Fixed rows under independent quadratic-residue multipliers; all four fine rows have Q inversion symmetry after selecting their origins.",
+      "all_reflected_coarse_profiles": 0,
+      "projection_energy_surviving_profiles": 0,
+      "cheapest_raw_row_generation_total": null
+    },
+    {
+      "order": 8684,
+      "s": 361,
+      "p": 19,
+      "r": 19,
+      "orbit_weights": [
+        1,
+        9,
+        9,
+        9,
+        81,
+        81,
+        9,
+        81,
+        81
+      ],
+      "weighted_coarse_profiles": 0,
+      "profiles": [],
+      "projected_p_energy_target": 8304,
+      "projected_r_energy_target": 8304,
+      "source_group": "C6 x (F_19,+) x (F_19,+)",
+      "scope": "Fixed rows under independent quadratic-residue multipliers; all four fine rows have Q inversion symmetry after selecting their origins.",
+      "all_reflected_coarse_profiles": 0,
+      "projection_energy_surviving_profiles": 0,
+      "cheapest_raw_row_generation_total": null
+    },
+    {
+      "order": 9308,
+      "s": 387,
+      "p": 9,
+      "r": 43,
+      "orbit_weights": [
+        1,
+        21,
+        21,
+        4,
+        84,
+        84,
+        4,
+        84,
+        84
+      ],
+      "weighted_coarse_profiles": 0,
+      "profiles": [],
+      "projected_p_energy_target": 9128,
+      "projected_r_energy_target": 8448,
+      "source_group": "C6 x (F_9,+) x (F_43,+)",
+      "scope": "Fixed rows under independent quadratic-residue multipliers; all four fine rows have Q inversion symmetry after selecting their origins.",
+      "all_reflected_coarse_profiles": 0,
+      "projection_energy_surviving_profiles": 0,
+      "cheapest_raw_row_generation_total": null
+    },
+    {
+      "order": 9692,
+      "s": 403,
+      "p": 13,
+      "r": 31,
+      "orbit_weights": [
+        1,
+        15,
+        15,
+        6,
+        90,
+        90,
+        6,
+        90,
+        90
+      ],
+      "weighted_coarse_profiles": 1,
+      "profiles": [
+        {
+          "coarse_profile_index": 0,
+          "centered_rows": [
+            [
+              -17,
+              -17,
+              -17,
+              -13,
+              -17,
+              -17
+            ],
+            [
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1
+            ],
+            [
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1
+            ],
+            [
+              -1,
+              -1,
+              -1,
+              1,
+              -1,
+              -1
+            ]
+          ],
+          "raw_row_pool_sizes": [
+            2592,
+            331776,
+            331776,
+            331776
+          ],
+          "total_raw_rows": 997920,
+          "best_balanced_raw_pair_box": 110075314176,
+          "p_projection_energy_feasible": false,
+          "r_projection_energy_feasible": false
+        }
+      ],
+      "projected_p_energy_target": 9432,
+      "projected_r_energy_target": 9072,
+      "source_group": "C6 x (F_13,+) x (F_31,+)",
+      "scope": "Fixed rows under independent quadratic-residue multipliers; all four fine rows have Q inversion symmetry after selecting their origins.",
+      "all_reflected_coarse_profiles": 1,
+      "projection_energy_surviving_profiles": 0,
+      "cheapest_raw_row_generation_total": null
+    }
+  ]
+}

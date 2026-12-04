@@ -1,0 +1,51 @@
+{
+  "passed": true,
+  "scope": "Independent algebra review and explicit small Kronecker-sector reconstruction; full compact finite-identity replay of three endpoints. No large dense matrix and no novelty claim.",
+  "small": {
+    "order": 248,
+    "input_order": 60,
+    "input_entries_independently_rebuilt": 3600,
+    "final_entries_independently_rebuilt": 61504,
+    "full_integer_Gram_verified": true,
+    "U_Gram_verified": true,
+    "V_Gram_verified": true,
+    "border_core_cross_cancellation_verified": true
+  },
+  "compact_endpoint_replays": [
+    {
+      "order": 26968,
+      "width": 337,
+      "full_input_Gram_coefficients_checked": 134800,
+      "all_Paley_correlations_checked": 3371,
+      "all_half_row_sums_checked": 3370,
+      "independent_WT_literal_match": true,
+      "entry_sample_hash_match": true,
+      "dense_final_matrix_allocated": false,
+      "novelty_status": "unassessed"
+    },
+    {
+      "order": 41368,
+      "width": 517,
+      "full_input_Gram_coefficients_checked": 206800,
+      "all_Paley_correlations_checked": 5171,
+      "all_half_row_sums_checked": 5170,
+      "independent_WT_literal_match": true,
+      "entry_sample_hash_match": true,
+      "dense_final_matrix_allocated": false,
+      "novelty_status": "unassessed"
+    },
+    {
+      "order": 42808,
+      "width": 535,
+      "full_input_Gram_coefficients_checked": 214000,
+      "all_Paley_correlations_checked": 5351,
+      "all_half_row_sums_checked": 5350,
+      "independent_WT_literal_match": true,
+      "entry_sample_hash_match": true,
+      "dense_final_matrix_allocated": false,
+      "novelty_status": "unassessed"
+    }
+  ],
+  "seconds": 3.721224292065017,
+  "module_sha256": "9eac094aaa1c06ec4233c6c21b2517f15c4ced8b1afcccc10c8833cea575b828"
+}

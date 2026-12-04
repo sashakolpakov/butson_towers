@@ -1,0 +1,175 @@
+{
+  "schema": "issue340-theoretical-assessment-manifest-v1",
+  "files": [
+    {
+      "path": "QUATERNION_PAIR_BRIDGE.md",
+      "bytes": 10226,
+      "sha256": "9a15afe5f49c894eace534f17b2322543c24cb5e8ea44a63b390f90c1bf5fea5"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1483,
+      "sha256": "8b46e00b264a1128bd91af86944b1fe376453f511389163767cd5034afc1aba4"
+    },
+    {
+      "path": "existence-closure/README.md",
+      "bytes": 6385,
+      "sha256": "8802b970e01ba240875ec60cadd515dec3ffd19aa831c027711cca7005b90d42"
+    },
+    {
+      "path": "existence-closure/bounded-gate-audit.json",
+      "bytes": 1435,
+      "sha256": "bec5faf4f77098ff3b158f6ccb096dd13968fdd12031c4d16716673aac9b9bc1"
+    },
+    {
+      "path": "existence-closure/bounded_gate_audit.py",
+      "bytes": 3670,
+      "sha256": "668231b47e81319f8261ae794f54d58361fa42c980cd248ca14108efa25b4632"
+    },
+    {
+      "path": "existence-closure/existence_product_closure.py",
+      "bytes": 10811,
+      "sha256": "eb81cf8695464fada4df45dd81c0bdfd63e81ca4b903422c7963c4124a5092c7"
+    },
+    {
+      "path": "existence-closure/package-manifest.json",
+      "bytes": 1348,
+      "sha256": "f2fa59c27c9d40486c7ca493d5587d77fe4ef14a04e07135f8db3f1bd5f22375"
+    },
+    {
+      "path": "existence-closure/product-closure-1-control.json",
+      "bytes": 11299,
+      "sha256": "bbe2570d9d86f52383044292e5afcae3a1d66fab0cfd4858804fce186e2a6100"
+    },
+    {
+      "path": "existence-closure/product-closure-64.json",
+      "bytes": 34399,
+      "sha256": "1694a8d0fbda129d57bf49569af89353eb7c3fc3129ed5edc15595bfc8dbce43"
+    },
+    {
+      "path": "existence-closure/source-provenance.json",
+      "bytes": 2155,
+      "sha256": "97a54a793c21cf6a4d3895ae5edc2d29cfd5ff169be7c8f001858e633f5732c4"
+    },
+    {
+      "path": "existence-closure/test_existence_product_closure.py",
+      "bytes": 2514,
+      "sha256": "cc3dc918a59abf023a3c32c302e5d941d08b3bc24db6caf9d6e136d55e7e2579"
+    },
+    {
+      "path": "independent-four-block-census.json",
+      "bytes": 535,
+      "sha256": "4a765d5cea78ce2de9a81e3f37ba1a380a74af3bc6baf9c97243748ab53f2cea"
+    },
+    {
+      "path": "independent-review/bridge-math-review.json",
+      "bytes": 2834,
+      "sha256": "2f26004fbd54a0ac298bbaae5da79edb5ef2143bbc30444e2d3b4d7cec58ef90"
+    },
+    {
+      "path": "independent-review/check_bridge_math.py",
+      "bytes": 10020,
+      "sha256": "39ca438d1fd33ef5ee21d054c9dd1683b803d1338c33133eb7895aed64baa09e"
+    },
+    {
+      "path": "independent-review/closure-math-review.json",
+      "bytes": 4445,
+      "sha256": "a9e353e2e1a6c2444234e642992a2369b6a40aeee305dc369e55c2342294329d"
+    },
+    {
+      "path": "independent-review/closure-replay.json",
+      "bytes": 34399,
+      "sha256": "1694a8d0fbda129d57bf49569af89353eb7c3fc3129ed5edc15595bfc8dbce43"
+    },
+    {
+      "path": "independent-review/exact-bridge-replay.json",
+      "bytes": 10601,
+      "sha256": "414876cd1f118e9955565e2304d81e1a6ca13ef05f866f8f9489a07f21a27ca2"
+    },
+    {
+      "path": "independent-review/notes.md",
+      "bytes": 3327,
+      "sha256": "859987f52976a55f1f66ff3cf0b41261e7043028c9dee407ec8341a837d5eabc"
+    },
+    {
+      "path": "independent-review/review.json",
+      "bytes": 1938,
+      "sha256": "bcc6fa57dbf7f1cb7e01efe782cf69ee3a848aaef1b801c5db08287d48b32ba1"
+    },
+    {
+      "path": "installed-existence-closure.json",
+      "bytes": 34399,
+      "sha256": "1694a8d0fbda129d57bf49569af89353eb7c3fc3129ed5edc15595bfc8dbce43"
+    },
+    {
+      "path": "installed-quaternion-replay.json",
+      "bytes": 10602,
+      "sha256": "ccdb21dd9f0a4251961cd136db55daea81435556967fb9577914f5000c411b32"
+    },
+    {
+      "path": "primary-audit/ASSESSMENT.md",
+      "bytes": 7903,
+      "sha256": "c2e52891acff45b69ff800bafba0f1c928bca4b6a5268068e5256c93dffa56b9"
+    },
+    {
+      "path": "primary-audit/README.md",
+      "bytes": 580,
+      "sha256": "25ad3137979ebc5800abab4b96044a3d7ee91387f29b2bf3f83280e4dc2a1cca"
+    },
+    {
+      "path": "primary-audit/acquisition-manifest.json",
+      "bytes": 4187,
+      "sha256": "80d3162a779845819faca109df855c2f7e64d6ce164141eca9954c86d47e734a"
+    },
+    {
+      "path": "primary-audit/conclusions.md",
+      "bytes": 3231,
+      "sha256": "bc531e62fc2e6cf91d1ebe407591e7aab97a0d0cd67d67a964e28415ba0b52ea"
+    },
+    {
+      "path": "primary-audit/literal-5x7-product.json",
+      "bytes": 6065,
+      "sha256": "55de84328ee97f27779f6b245d8ba6ea506d3b00a5411437841c2d315fc7d0e4"
+    },
+    {
+      "path": "primary-audit/literal-product-replay.json",
+      "bytes": 818,
+      "sha256": "b3569a09e6cdae2b4b088acf90bf5ec3374b6bdb4d6422493cca6b7abfcccf0f"
+    },
+    {
+      "path": "primary-audit/minimal-block-dimension-review.json",
+      "bytes": 1628,
+      "sha256": "b89b6a6ae37b3ee0a66156ff205797aac3e23cd9bb14a743f938e254ad6d5859"
+    },
+    {
+      "path": "primary-audit/product-theorem-provenance.json",
+      "bytes": 1231,
+      "sha256": "8a195e5bae31d2580195e9f70d844c410de08bee760bc6a6d54305bfb73b25ab"
+    },
+    {
+      "path": "primary-audit/replay_literal_product.py",
+      "bytes": 3137,
+      "sha256": "2baa1eb800450568de7e0d97ae4eb19c69347bacd18ad10d25c6e21bb082dece"
+    },
+    {
+      "path": "primary-audit/research-branch.json",
+      "bytes": 4662,
+      "sha256": "6e3cf189d4659d5c91a554b22c422f4ddcb82198f273b35584268d8e051c81f3"
+    },
+    {
+      "path": "quaternion-controls.json",
+      "bytes": 10602,
+      "sha256": "0431bd2d31734013d850c182100605a84dc56908aebbc3eaad5057285e1147d1"
+    },
+    {
+      "path": "repository-tests.log",
+      "bytes": 684,
+      "sha256": "fef76cfece9b3ab84e410cb8535bcf6a714f2d4c4a99974ad0b03dd6bd8794dd"
+    },
+    {
+      "path": "validation.json",
+      "bytes": 2343,
+      "sha256": "0cf631dd518908956e9c1f413d462fa4eb52d81182dc03cf69646202a5a9964d"
+    }
+  ]
+}

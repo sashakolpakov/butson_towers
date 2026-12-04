@@ -1,0 +1,37 @@
+{
+  "counts": {
+    "complete_mixed_coarse_models": 256,
+    "models_not_selected_by_raw_work_cap": 222,
+    "models_excluded_by_projected_energy": 32,
+    "models_selected_for_exact_binary_pool_generation": 2
+  },
+  "seconds": 0.18984550004824996,
+  "selected": [
+    {
+      "order": 4124,
+      "p": 9,
+      "r": 19,
+      "free_row_count": 2,
+      "raw_row_pool_sizes": [
+        1492992,
+        4478976,
+        331776,
+        331776
+      ],
+      "total_raw_rows": 6635520
+    },
+    {
+      "order": 5036,
+      "p": 11,
+      "r": 19,
+      "free_row_count": 2,
+      "raw_row_pool_sizes": [
+        3779136,
+        3779136,
+        331776,
+        331776
+      ],
+      "total_raw_rows": 8221824
+    }
+  ]
+}

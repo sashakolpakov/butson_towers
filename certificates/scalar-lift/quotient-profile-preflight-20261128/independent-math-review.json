@@ -1,0 +1,205 @@
+{
+  "schema": "independent-quotient-profile-math-review-v1",
+  "success": true,
+  "scope": "Exact necessary compressed four-row correlation profiles only. No binary-lift enumeration, finite flat-border theorem, new matrix existence, novelty claim or Lean kernel check.",
+  "implementation_source_sha256_at_review": "36339dd4f842e38788e8bbcdc11081f12a0113f6b24bce536a4a994ee532f217",
+  "reviewed_core_function_sha256": {
+    "canonical_row": "50bad52520095afa973d8b80d1263512100f60417ac17b902c8aaa4db9218fb1",
+    "canonical_profile": "9244649a2a046aae6519365aae9c8d89c8a6a0466902bd045873679211cf530f",
+    "correlation": "7d3c7ee2817463cfd690d33526158013c0e3b36bbd284babbb0bc820a5c73358",
+    "signed_orbit_sums": "436f7f36a14be4ba39e64f01c808ae3c50d26ef35b5268a1e1deebb347c525c8",
+    "validate_profile": "ad8c00ee67092c58cdde5788cc9977e7d02e2a0767130e190c9dde3c14386163",
+    "_relative_rows": "654936a65d1319af5767ae00f1e5d4a5863acc2da7b8b0159fac6a82e40172fb",
+    "build_catalogue": "8845b37f2a00303e934d3390e1eaba7be7cded3daee67685d353c1b61e27c014"
+  },
+  "generic_theorem": {
+    "group": "finite abelian quotient Q of order k; no cyclic or split-extension hypothesis for variance",
+    "targets": "B(0)=4s+4delta; B(t)=4s for every nonzero t",
+    "parity": "c_i(a) congruent to s mod2, for either parity of s",
+    "variance": "x=(c-(s mod2))/2; sum_i [k sum x_i^2-(sum x_i)^2]=delta(k-1)",
+    "range_bound": "floor(sqrt(2delta(k-1)/k))",
+    "baseline_restoration": "Every c=b+2z with min z=0; b congruent to s mod2, all entry bounds restored. Subtracting min is not a source operation.",
+    "baseline_equation": "sum_i (k b_i+2 sum z_i)^2=4ks+4delta",
+    "successive_projections": "fiber size multiplies by subgroup size; defect delta stays unchanged",
+    "symmetry": "independent translations and negations of full compressed rows, and row permutations; additional source roles must be transported or preserved",
+    "border_scope": "q4 upstream border automatic from its proved shape; no corresponding q6/generalq border follows from variance alone"
+  },
+  "algorithm_review": {
+    "relative_height_enumeration_complete": true,
+    "parity_energy_and_entry_bounds_safe_for_odd_and_even_s": true,
+    "canonicalization_restores_baselines_before_sign_quotient": true,
+    "two_pair_signature_join_complete_and_unique": true,
+    "literal_all_shift_replay_present": true,
+    "resource_caps_raise_instead_of_claiming_partial_completeness": true,
+    "orbit_weights_scope": "All independently possible signed orbit sums per fiber; no full original correlation or across-fiber compatibility claimed."
+  },
+  "independent_replay": {
+    "success": true,
+    "scope": "compressed profiles only; no binary lift, border, or Hadamard existence claim",
+    "method": "forced constant row plus full-correlation 2+1 lookup; no catalogue imports",
+    "source_sha256": "ec38605d7be82a731e8edd3d8d8732bc684ad39685f68d454bb316e0e01b69f3",
+    "records": [
+      {
+        "s": 57,
+        "profiles": 92,
+        "seconds": 0.1432809999678284,
+        "equals_proposed_catalogue": true
+      },
+      {
+        "s": 119,
+        "profiles": 184,
+        "seconds": 0.34130450000520796,
+        "equals_proposed_catalogue": true
+      },
+      {
+        "s": 119,
+        "orbit_weights": [
+          1,
+          8,
+          8,
+          3,
+          24,
+          24,
+          3,
+          24,
+          24
+        ],
+        "profiles": 4,
+        "seconds": 0.057573750033043325,
+        "equals_proposed_catalogue": true,
+        "all_rows_vertex_reflective": 2,
+        "common_inversion_orbits": 3
+      }
+    ]
+  },
+  "independently_verified_sets": {
+    "C6_s57_unweighted_profiles": 92,
+    "C6_s119_unweighted_profiles": 184,
+    "C6_s119_weights": [
+      1,
+      8,
+      8,
+      3,
+      24,
+      24,
+      3,
+      24,
+      24
+    ],
+    "C6_s119_weighted_profiles": 4,
+    "weighted_all_rows_vertex_reflective": 2,
+    "weighted_common_inversion_orbits": 3
+  },
+  "generic_constant_row_counterexample": {
+    "quotient": "C8",
+    "s": 1,
+    "relative_x_supports": [
+      [
+        0
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        1,
+        3
+      ]
+    ],
+    "sign_rows": "c_i=2x_i-1",
+    "combined_correlations": [
+      32,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "variances": [
+      7,
+      12,
+      15,
+      15
+    ],
+    "all_four_rows_nonconstant": true
+  },
+  "minor_input_validation_findings_sent_to_implementer": [
+    "row_variance: divisibility of the numerator by4 alone does not verify uniform entry parity; row(0,0,1,1) is a counterexample. Explicit parity validation recommended.",
+    "project_profile: validate positive quotient moduli before taking domain_modulus % quotient_modulus."
+  ],
+  "known_control_applicability": {
+    "H60": "upstream index4 model with fiber size3",
+    "H1388": "retained index6 model with fiber size57",
+    "H2876": "index6 target with fiber size119; no core or matrix claimed",
+    "other_s": "index6 theorem and catalogue apply to any positive fiber size, but each new profile needs the actual finite border and a binary lift."
+  },
+  "mathematical_note": "/tmp/quotient-profile-math.md",
+  "independent_checker": "/tmp/quotient-profile-independent-replay.py",
+  "other_order_independent_checks": {
+    "scope": "quotient profiles only; no endpoint or border assertion",
+    "records": [
+      {
+        "s": 1,
+        "candidate_scale_requires_border": 44,
+        "profiles": 2,
+        "complete_sets_agree": true
+      },
+      {
+        "s": 2,
+        "candidate_scale_requires_border": 68,
+        "profiles": 10,
+        "complete_sets_agree": true
+      },
+      {
+        "s": 3,
+        "candidate_scale_requires_border": 92,
+        "profiles": 11,
+        "complete_sets_agree": true
+      },
+      {
+        "s": 4,
+        "candidate_scale_requires_border": 116,
+        "profiles": 15,
+        "complete_sets_agree": true
+      },
+      {
+        "s": 5,
+        "candidate_scale_requires_border": 140,
+        "profiles": 15,
+        "complete_sets_agree": true
+      },
+      {
+        "s": 6,
+        "candidate_scale_requires_border": 164,
+        "profiles": 26,
+        "complete_sets_agree": true
+      },
+      {
+        "s": 194,
+        "candidate_scale_requires_border": 4676,
+        "profiles": 380,
+        "complete_sets_agree": true
+      },
+      {
+        "s": 361,
+        "candidate_scale_requires_border": 8684,
+        "profiles": 573,
+        "complete_sets_agree": true
+      },
+      {
+        "s": 387,
+        "candidate_scale_requires_border": 9308,
+        "profiles": 609,
+        "complete_sets_agree": true
+      }
+    ]
+  }
+}

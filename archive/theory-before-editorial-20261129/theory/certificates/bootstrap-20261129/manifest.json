@@ -1,0 +1,84 @@
+{
+  "schema": "local-theory-bootstrap-verification-v1",
+  "checked_at_utc": "2026-11-29T14:07:12.292331+00:00",
+  "tests": {
+    "command": "./scripts/run_tests.sh theory/tests",
+    "passed": 69,
+    "new_bootstrap_tests_included": 46
+  },
+  "mathematical_scope": "Classical construction consequences, explicitly proved interval counts and matrix-rank distinctions. Finite checks are bounded controls, not proofs of the asymptotic theorems.",
+  "files": [
+    {
+      "path": "theory/manuscript/main.tex",
+      "sha256": "99a507d564d2cae0964ce48fbc9ab143ab563cbbabe47c6c60ca0636ef21a84a"
+    },
+    {
+      "path": "theory/manuscript/build/main.pdf",
+      "sha256": "d4e07e6d8d9f159fb985ee3d9909f07933f6b20013cf767c0ee205e62cb76883"
+    },
+    {
+      "path": "theory/docs/manuscript_review.md",
+      "sha256": "763faa2369f7aac4e4c8291bc222c656bca5b48054ac6b6d3dbcff1f2c456789"
+    },
+    {
+      "path": "theory/docs/manuscript_validation.json",
+      "sha256": "3b709cbd527af31b917e3a3377d42539864928c6c46be598fba865dee2f05e90"
+    },
+    {
+      "path": "theory/docs/DENSITY_BOOTSTRAP_AUDIT_20261129.md",
+      "sha256": "a946db8cad129420313143b328a2953f0e0878539b187205e4829e741045f3da"
+    },
+    {
+      "path": "theory/docs/BLOCK_BOOTSTRAP.md",
+      "sha256": "5984e373a43417fe8f89037df32650412f6696facca565a59268b123cbad6fc1"
+    },
+    {
+      "path": "theory/code/structured_sources.py",
+      "sha256": "34047b3046012348cb6710b7dcc4d640dee9261549a5f46a5d053668957c0881"
+    },
+    {
+      "path": "theory/tests/test_structured_sources.py",
+      "sha256": "05739451f1990f8e4a8ca22dd58c2289883d7087ebb4d9008c2b651a50e9aa6e"
+    },
+    {
+      "path": "theory/code/paley_t_product.py",
+      "sha256": "a9bbbfeea2193e1689618a17b3927c36a2065343833c1fa8d73e579f3bffcfe2"
+    },
+    {
+      "path": "theory/tests/test_paley_t_product.py",
+      "sha256": "3058cc77e131aa7ea7f7c543bcad0345652a2221e03c8626b339583b15239d84"
+    },
+    {
+      "path": "theory/code/block_bootstrap.py",
+      "sha256": "ebb823d6ff142525658b000c226cfdd7b2802717026ab5dd38161bddc1053e59"
+    },
+    {
+      "path": "theory/tests/test_block_bootstrap.py",
+      "sha256": "8f9f102f6bcaedca9e14812e547264f0f9b479754bfaaf6e73aaa6fbb1d846dc"
+    },
+    {
+      "path": "theory/certificates/bootstrap-20261129/H1771848-representatives.json",
+      "sha256": "5fd6409773a2cbef90733cdba9ed2c06d5fa69252db31598e329cacd0105b301"
+    },
+    {
+      "path": "theory/certificates/bootstrap-20261129/block-bootstrap.json",
+      "sha256": "a85bf9b03ca7d260561b9962b0c0395ebec40cf38b16055a5e3cc552d27e2bcb"
+    },
+    {
+      "path": "theory/certificates/bootstrap-20261129/family-order-count-audit.json",
+      "sha256": "2791794fa775418df726798f25dc1f5ea66577e5b15d54996e14efa78688c45e"
+    },
+    {
+      "path": "theory/certificates/bootstrap-20261129/paley-t631-q43.json",
+      "sha256": "dc31dd552cc1811bfb928f076d31005b114eba2eff15df3096fc14cf3e825d41"
+    },
+    {
+      "path": "theory/certificates/bootstrap-20261129/structured-sources.json",
+      "sha256": "ef3a1f76e0800d19a53a6cced5cc0f542448453d8eca199bea12967e7798ba4e"
+    }
+  ],
+  "new_finite_order_priority_claimed": false,
+  "new_Lean_proof_claimed": false,
+  "publication_requires_user_approval": true,
+  "remote_writes_performed": false
+}

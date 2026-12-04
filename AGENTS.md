@@ -1,9 +1,16 @@
 # Research focus
 
+The repository has two active areas: `search/` for constructions and source
+searches, and `theory/` for existence consequences and interval coverage.
+Each has its own manuscript, proofs, code and tests. For theoretical work,
+read `theory/README.md` and state the construction grammar and hypotheses
+explicitly. Counts of its outputs do not bound all Hadamard existence orders;
+finite replays and analytic proofs establish different claims.
+
 This repository is Butson Towers: exact scalar restriction of verified
 Butson-related designs, weighted orthogonal sources and certified flat
-endpoints. Read `docs/FOUNDATIONS.md` and `docs/SCALAR_REDUCTION.md` first.
-Use `docs/RESULTS_SCOPE.md` for the precise scope of a completed result.
+endpoints. Read `search/docs/FOUNDATIONS.md` and `search/docs/SCALAR_REDUCTION.md` first.
+Use `search/docs/RESULTS_SCOPE.md` for the precise scope of a completed result.
 
 - Start from complete sources with exact Gram proofs. Carry the source,
   scalar action, conjugation, trace metric, actual entry alphabet,
@@ -22,7 +29,7 @@ Use `docs/RESULTS_SCOPE.md` for the precise scope of a completed result.
   complete sources, incomplete searches and completed outputs distinct.
   Timeouts and necessary-condition survivors prove neither nonexistence
   nor a new matrix.
-- Use the active engines listed in `experiments/scalar_lift/README.md`.
+- Use the active engines listed in `search/code/README.md`.
   Other retained modules may be dependencies of exact source recipes.
   Do not reopen superseded searches for routine context. Consult a
   historical certificate only to answer a concrete question.
@@ -35,7 +42,7 @@ Use `docs/RESULTS_SCOPE.md` for the precise scope of a completed result.
   checks. Keep incomplete work labelled as targets. An infinite existence
   family does not make every member's order new.
 - Attribute the 2026 starting reference and older morphism constructions
-  as recorded in `docs/FOUNDATIONS.md`. The project name does not claim
+  as recorded in `search/docs/FOUNDATIONS.md`. The project name does not claim
   priority for restriction of scalars or for Butson morphisms.
 - Preserve frozen construction bundles and their hashes. Put subsequent
   status updates, new outputs and independent audits in separate records.
@@ -54,12 +61,21 @@ Use `docs/RESULTS_SCOPE.md` for the precise scope of a completed result.
 
 # Formalization status
 
-- The thirty-four announced orders and nine output families (eight Spence-source
+- The original thirty-four announced orders and nine output families (eight Spence-source
   families and the cubic family) have complete Lean existence proofs from
   literal finite witnesses. See
-  `docs/FORMALIZATION.md` and the portable verification package for their
-  precise scope. Keep executable exact verification and proof-assistant
-  verification separately identified for subsequent results.
+  `search/docs/FORMALIZATION.md` and the portable verification package for their
+  precise scope. The current paired-design extension adds twelve author-knowledge
+  new orders and three recovered known orders with exact executable proofs;
+  no additional Lean existence proofs are claimed. The current inventory has
+  86 distinct completed orders (49 author-knowledge new and 37 known) and
+  seventeen selected families (sixteen Spence specializations and one cubic).
+  The eight added Spence families have mathematical induction proofs and
+  independent exact executable replay; they do not expand the original
+  34-order/nine-family Lean scope. Nineteen fixed-q Spence recurrences are
+  verified; the uniform prime-power theorem is not counted as another family.
+  Keep executable exact verification and proof-assistant verification separately
+  identified.
 - Claim a theorem as kernel checked only after its actual successful
   check. Record the theorem, file, command and result, and retain the
   scope of any imported assumptions.

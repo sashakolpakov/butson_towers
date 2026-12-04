@@ -1,0 +1,69 @@
+{
+  "checked_utc": "2026-11-28T04:10:08.363777+00:00",
+  "revision_scope": "Language and exposition only",
+  "PDF_pages": 38,
+  "word_count": {
+    "before": {
+      "text_words": 9520,
+      "header_words": 185,
+      "caption_words": 36,
+      "prose_words_total": 9741
+    },
+    "after": {
+      "text_words": 8913,
+      "header_words": 181,
+      "caption_words": 36,
+      "prose_words_total": 9130
+    },
+    "prose_words_removed": 611
+  },
+  "current_source_sha256": "16207e2d66618fa7ed52c03334e10ad01535815eb8e47d5a61d33741ecb6a74c",
+  "current_PDF_sha256": "f655c812c114395c7aad4c7a19099850b9a3da8c3156adc74fffaac6d26df085",
+  "prior_construction_validation": {
+    "path": "certificates/scalar-lift/extended-spence-families-20261128/validation.json",
+    "sha256": "55f08ff8247001a2aa10f8d5a0ed386dd8ab70183e72950934262cca3393dd21",
+    "unchanged": true
+  },
+  "prior_source_and_PDF_preserved": true,
+  "code_data_ledgers_and_documentation_unchanged": true,
+  "mathematical_and_code_invariants": {
+    "source_sha256": "b19a9983561f3041f4ee3b93656bfca5b72cdd1701d0953378479958306a5999",
+    "edited_sha256": "16207e2d66618fa7ed52c03334e10ad01535815eb8e47d5a61d33741ecb6a74c",
+    "changes_scope": "Mathematical prose only; editorial terminology and section title adjustments.",
+    "protected_math_fragments": 1602,
+    "protected_verbatim_blocks": 8,
+    "unchanged_math_fragment_multiset": true,
+    "unchanged_math_displays_and_tables": true,
+    "unchanged_executable_code": true,
+    "unchanged_bibliography": true,
+    "unchanged_reference_targets": true,
+    "unchanged_main_theorem_orders_and_families": true,
+    "before_source_words": 15658,
+    "after_source_words": 15002,
+    "manuscript_claim_counts": {
+      "new_orders": 49,
+      "known_orders": 37,
+      "explicit_families": 17,
+      "Lean_finite_orders": 34,
+      "Lean_families": 9
+    }
+  },
+  "commands": [
+    {
+      "command": "latexmk -pdf -interaction=nonstopmode -halt-on-error -outdir=build hadamard_7572_announcement.tex",
+      "exit_code": 0,
+      "final_undefined_references_or_citations": false,
+      "final_overfull_boxes": false
+    },
+    {
+      "command": "python3 scripts/verify_manuscript_data.py",
+      "exit_code": 0,
+      "all_checks_passed": true
+    },
+    {
+      "command": "git diff --check",
+      "exit_code": 0
+    }
+  ],
+  "full_test_scope": "The preceding construction validation records 526 tests and four subtests. Their code and data hashes are unchanged; this prose-only revision was checked by mathematical/code invariants, the independent finite-data checker, and the PDF build."
+}

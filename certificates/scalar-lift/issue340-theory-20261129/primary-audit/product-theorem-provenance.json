@@ -1,0 +1,38 @@
+{
+  "primary_statements_checked": true,
+  "rules": [
+    {
+      "arity": 2,
+      "input": "H(4a_i) for2positiveintegerparameters",
+      "output": "H(8 product a_i)",
+      "exponent": 3,
+      "source": "de-launey-1993-twelve-product.pdf",
+      "location": "Section2 pp124-125; also introductionp123",
+      "extra_hypotheses": [],
+      "input_repetitions_allowed": true
+    },
+    {
+      "arity": 4,
+      "input": "H(4a_i) for4positiveintegerparameters",
+      "output": "H(16 product a_i)",
+      "exponent": 4,
+      "source": "craigen-seberry-zhang-1992-four-product.pdf",
+      "location": "Theorem1 p319 (PDFpage2)",
+      "extra_hypotheses": [],
+      "input_repetitions_allowed": true
+    },
+    {
+      "arity": 12,
+      "input": "H(4a_i) for12positiveintegerparameters",
+      "output": "H(512 product a_i)",
+      "exponent": 9,
+      "source": "de-launey-1993-twelve-product.pdf",
+      "location": "Unnumberedtheorem Section3 p125 (PDFpage3)",
+      "extra_hypotheses": [],
+      "orthogonal_pair_order": "256 product a_i",
+      "input_repetitions_allowed": true
+    }
+  ],
+  "rule_scope": "Exactly the three pinned rules, not all known Hadamard constructions.",
+  "native_or_Lean_new_theorem_claim": false
+}

@@ -1,0 +1,15 @@
+{
+  "before": {
+    "text_words": 9520,
+    "header_words": 185,
+    "caption_words": 36,
+    "prose_words_total": 9741
+  },
+  "after": {
+    "text_words": 8913,
+    "header_words": 181,
+    "caption_words": 36,
+    "prose_words_total": 9130
+  },
+  "prose_words_removed": 611
+}

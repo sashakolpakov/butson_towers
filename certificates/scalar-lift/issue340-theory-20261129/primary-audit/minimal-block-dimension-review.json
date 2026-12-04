@@ -1,0 +1,27 @@
+{
+  "approved": true,
+  "review_type": "Separate internal mathematical derivation; no proof-assistant or priority claim",
+  "map_class": "A fixed ordered-pair symbol map to d-by-d sign blocks, independent of positions, yielding a real H(d*n*m) for every pair of P-valued quaternion Hadamard arrays of sizes n,m",
+  "minimum_block_dimension": 8,
+  "upper_bound": "Complex representation chi followed by multiplication by1+i gives BH(2n,4); tensor two and realify with the order2 sign frame to obtain a fixed8-by8 ordered-pair map",
+  "lower_bound_input_sizes": [3,3],
+  "divisibility_eliminates_dimensions": [1,2,3,5,6,7],
+  "dimension4_obstruction": {
+    "normalized_output_entries": "plus or minus1/2",
+    "forced_row_norms": "Both w from A-B-C+D and w+3p with p from B-D must have squared norm9",
+    "possible_w_squares": [4,4,1,0],
+    "forced_two_positions": "At each absolute-w=2 position, p=-sign(w), contributing minus2 to w dot p",
+    "norm_equality": "2*w_dot_p=-3*number_nonzero_p",
+    "possible_nonzero_p_counts": [2,4],
+    "count2_contradiction": "The forced dot is minus4, but equality requires minus3",
+    "count4_contradiction": "Absolute dot is at most the l1 norm5, but equality requires minus6"
+  },
+  "outside_scope": [
+    "position-dependent block maps",
+    "nonlocal transformations of entire input arrays",
+    "input-specific construction rules without universal quantification",
+    "arbitrary Hadamard order nonexistence",
+    "new finite Hadamard existence coverage"
+  ],
+  "prior_obstruction_source": "https://github.com/1337isnot1337/solved-conjectures/issues/340#issuecomment-7125691672"
+}

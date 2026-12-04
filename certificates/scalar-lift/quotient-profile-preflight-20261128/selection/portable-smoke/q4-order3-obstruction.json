@@ -1,0 +1,99 @@
+{
+  "schema": "V4-pure-order3-small-regression-v1",
+  "success": true,
+  "scope": "Literal small controls for a pure V4 order-three source symmetry.\n\nThe symmetry acts only on V4 and fixes each of the four rows separately.\nThis does not exclude coupled N actions or row-permuting symmetries.",
+  "mathematical_result": "For the q4 source equations on V4 x N, no pure quotient order-three automorphism can fix each row when |N|>1.",
+  "novelty_claimed": false,
+  "Lean_verification_claimed": false,
+  "source_sha256": "b9208ad154582c1685136d1d90c055bfe820ebd1897d6b5acf60dd3a94a6d4f0",
+  "records": [
+    {
+      "fibre_size": 1,
+      "domain": "V4 x C1",
+      "pure_quotient_order3_fixed_rows": true,
+      "candidate_quartets_checked_with_exception_role_fixed": 16,
+      "all_ordered_candidate_quartets_after_agreement_gate": 64,
+      "solutions_with_exception_role_fixed": 16,
+      "all_ordered_solutions": 64,
+      "target_combined_correlations": [
+        16,
+        4,
+        4,
+        4
+      ],
+      "example_rows": [
+        [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "seconds": 0.00011312507558614016
+    },
+    {
+      "fibre_size": 2,
+      "domain": "V4 x C2",
+      "pure_quotient_order3_fixed_rows": true,
+      "candidate_quartets_checked_with_exception_role_fixed": 512,
+      "all_ordered_candidate_quartets_after_agreement_gate": 2048,
+      "solutions_with_exception_role_fixed": 0,
+      "all_ordered_solutions": 0,
+      "target_combined_correlations": [
+        32,
+        -12,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "example_rows": null,
+      "seconds": 0.000582708977162838
+    },
+    {
+      "fibre_size": 3,
+      "domain": "V4 x C3",
+      "pure_quotient_order3_fixed_rows": true,
+      "candidate_quartets_checked_with_exception_role_fixed": 12288,
+      "all_ordered_candidate_quartets_after_agreement_gate": 49152,
+      "solutions_with_exception_role_fixed": 0,
+      "all_ordered_solutions": 0,
+      "target_combined_correlations": [
+        48,
+        -12,
+        -12,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "example_rows": null,
+      "seconds": 0.010046917013823986
+    }
+  ]
+}

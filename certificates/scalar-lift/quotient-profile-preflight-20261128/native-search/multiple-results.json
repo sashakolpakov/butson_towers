@@ -1,0 +1,245 @@
+{
+  "scope": "Only specified independent-QR finite-field product cells; two or three fine rows loseQinversion,others retain it. Not full source/order exhaustion.",
+  "source_sha256": "fe0adf1aec77cd80b9b0ccbbf32e36b3247a1520b4fe6718b2da6f7775a74886",
+  "seconds": 1.9422084579709917,
+  "results": [
+    {
+      "p": 19,
+      "r": 9,
+      "order": 4124,
+      "modes": "FFRR",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 26,
+      "raw_pool_words": [
+        1492992,
+        4478976,
+        331776,
+        331776
+      ],
+      "considered": [
+        1492992,
+        2850659,
+        331776,
+        331776
+      ],
+      "pool_sizes": [
+        12328,
+        150000,
+        10248,
+        10248
+      ],
+      "pool_complete": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "join_pool_permutation": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "AB_pairs_total": 0,
+      "AB_pairs_checked": 0,
+      "CD_pairs_raw": 0,
+      "CD_pairs_hashed": 0,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": false,
+      "stop": "pool_memory_cap",
+      "seconds": 0.87611,
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "order": 4124,
+        "s": 171,
+        "p": 9,
+        "r": 19,
+        "coarse_profile_index": 0,
+        "rows": [
+          [
+            -11,
+            -7,
+            -7,
+            -7,
+            -7,
+            -7
+          ],
+          [
+            -9,
+            -7,
+            -7,
+            -7,
+            -7,
+            -7
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        "free_rows": [
+          true,
+          true,
+          false,
+          false
+        ],
+        "free_row_count": 2,
+        "raw_row_pool_sizes": [
+          1492992,
+          4478976,
+          331776,
+          331776
+        ],
+        "total_raw_rows": 6635520,
+        "orbit_weights": [
+          1,
+          9,
+          9,
+          4,
+          36,
+          36,
+          4,
+          36,
+          36
+        ],
+        "p_projection_energy_target": 3944,
+        "r_projection_energy_target": 3744,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true,
+        "scope": "Necessary mixed-symmetry feasibility only. Free rows have all six Q fibres independent; other rows use quotient inversion."
+      }
+    },
+    {
+      "p": 11,
+      "r": 19,
+      "order": 5036,
+      "modes": "FFRR",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 24,
+      "raw_pool_words": [
+        3779136,
+        3779136,
+        331776,
+        331776
+      ],
+      "considered": [
+        3779136,
+        3779136,
+        331776,
+        331776
+      ],
+      "pool_sizes": [
+        10800,
+        8008,
+        12928,
+        13016
+      ],
+      "pool_complete": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "join_pool_permutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "AB_pairs_total": 168270848,
+      "AB_pairs_checked": 0,
+      "CD_pairs_raw": 86486400,
+      "CD_pairs_hashed": 0,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": false,
+      "stop": "pair_generation_cap",
+      "seconds": 1.05143,
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "order": 5036,
+        "s": 209,
+        "p": 11,
+        "r": 19,
+        "coarse_profile_index": 5,
+        "rows": [
+          [
+            -9,
+            -9,
+            -9,
+            -7,
+            -9,
+            -7
+          ],
+          [
+            -9,
+            -9,
+            -7,
+            -9,
+            -9,
+            -7
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            -1
+          ]
+        ],
+        "free_rows": [
+          true,
+          true,
+          false,
+          false
+        ],
+        "free_row_count": 2,
+        "raw_row_pool_sizes": [
+          3779136,
+          3779136,
+          331776,
+          331776
+        ],
+        "total_raw_rows": 8221824,
+        "orbit_weights": [
+          1,
+          9,
+          9,
+          5,
+          45,
+          45,
+          5,
+          45,
+          45
+        ],
+        "p_projection_energy_target": 4816,
+        "r_projection_energy_target": 4656,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true,
+        "scope": "Necessary mixed-symmetry feasibility only. Free rows have all six Q fibres independent; other rows use quotient inversion."
+      }
+    }
+  ]
+}

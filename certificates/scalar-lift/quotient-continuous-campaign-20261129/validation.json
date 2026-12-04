@@ -1,0 +1,50 @@
+{
+  "all_checks_passed": true,
+  "observed_utc": "2026-11-29T04:30:55.114589+00:00",
+  "repository_tests": 545,
+  "repository_subtests": 7,
+  "live_campaign": "/Users/sasha/butson_towers/.local/source-campaigns/quotient-guided-20261129-v2",
+  "live_supervisor_pid": 85068,
+  "new_active_workers": 2,
+  "older_campaigns_preserved": [
+    {
+      "campaign": "continuing-20261127-v1",
+      "updated_utc": "2026-11-29T04:30:55.024307+00:00",
+      "workers": 2
+    },
+    {
+      "campaign": "onehead919-20261128-v1",
+      "updated_utc": "2026-11-29T04:30:50.718836+00:00",
+      "workers": 1
+    }
+  ],
+  "total_active_campaigns": 3,
+  "total_active_workers": 5,
+  "pool_cap": 6000,
+  "seeded_sampling": true,
+  "continue_after_source": true,
+  "independent_native_review_source_matched": true,
+  "supervisor_lifecycle_controls_passed": 6,
+  "candidate_orders": [
+    2396,
+    3452,
+    4124,
+    5036
+  ],
+  "new_source_candidates_observed": {},
+  "new_matrix_claimed": false,
+  "Lean_proofs_added": false,
+  "full_border_required": true,
+  "source_scope": "C6 x additive(F_p) x additive(F_r), independent QR multipliers, all six quotient fibres free in every row.",
+  "original_manuscript_and_frozen_release_preserved": true,
+  "pr_url": "https://github.com/1337isnot1337/solved-conjectures/pull/1175",
+  "pr_draft_status_removed": true,
+  "installed_source_hashes": {
+    "experiments/scalar_lift/quotient_campaign.py": "9739412a8d31dcfa80dfee20f695d81ce30344bfb257159290ee994fd46f7abe",
+    "tests/test_quotient_campaign.py": "567a2173b3d1180210d23b6570e1ea25740601c1301ce4d727550d3ba7cde010",
+    "experiments/scalar_lift/quotient_campaign_native/audited_search_full.cpp": "fe0adf1aec77cd80b9b0ccbbf32e36b3247a1520b4fe6718b2da6f7775a74886",
+    "experiments/scalar_lift/quotient_campaign_native/continuous.cpp": "a1b862f577acfc4aad3de19d187b4ee3f0725afaa6505222032b008ce2b2eca6",
+    "experiments/scalar_lift/quotient_campaign_native/finitefield_helpers.py": "310f8f3c1fcb9ba409d2ccdba990426069fa72a7015830db578330b771f8053d",
+    "experiments/scalar_lift/quotient_campaign_native/verify_candidate.py": "4cd015171952ea07fe85427d43129b77be3330f203307b9c1d3e13db0d002efc"
+  }
+}

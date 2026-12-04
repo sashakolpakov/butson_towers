@@ -1,0 +1,116 @@
+{
+  "schema": "continuous-quotient-source-campaign-v1",
+  "phase": "running",
+  "updated_utc": "2026-11-29T04:30:54.583741+00:00",
+  "supervisor_pid": 85068,
+  "active_workers": 2,
+  "configured_workers": 2,
+  "candidate_orders": [
+    2396,
+    3452,
+    4124,
+    5036
+  ],
+  "model_counts": {
+    "active": 22,
+    "excluded": 7
+  },
+  "job_counts": {
+    "bounded": 32,
+    "running": 2
+  },
+  "candidate_counts": {},
+  "active_searches": [
+    {
+      "job_id": 33,
+      "pid": 85601,
+      "model_id": "H2396-p9-r11-full-c3",
+      "candidate_order": 2396,
+      "seed": 2026112910000033,
+      "native_progress": {
+        "event": "progress",
+        "phase": "matching",
+        "p": 9,
+        "r": 11,
+        "seed": 2026112910000033,
+        "seconds": 2.77621,
+        "drawn_per_row": [
+          171316,
+          1000000,
+          726756,
+          134749
+        ],
+        "accepted_per_row": [
+          6044,
+          5912,
+          6076,
+          6009
+        ],
+        "pool_sizes": [
+          6000,
+          5897,
+          6000,
+          6000
+        ],
+        "join_pool_permutation": [
+          2,
+          3,
+          0,
+          1
+        ],
+        "CD_pairs_checked": 35382000,
+        "CD_pairs_eligible": 418305,
+        "CD_pairs_stored": 418305,
+        "AB_pairs_checked": 0,
+        "exact_matches": 0
+      }
+    },
+    {
+      "job_id": 34,
+      "pid": 85619,
+      "model_id": "H2396-p9-r11-full-c4",
+      "candidate_order": 2396,
+      "seed": 2026112910000034,
+      "native_progress": {
+        "event": "progress",
+        "phase": "sampling",
+        "p": 9,
+        "r": 11,
+        "seed": 2026112910000034,
+        "seconds": 1.14135,
+        "drawn_per_row": [
+          172061,
+          1000000,
+          735165,
+          139264
+        ],
+        "accepted_per_row": [
+          6055,
+          5891,
+          6093,
+          6007
+        ],
+        "pool_sizes": [
+          6000,
+          5871,
+          6000,
+          6000
+        ],
+        "join_pool_permutation": [
+          2,
+          3,
+          0,
+          1
+        ],
+        "CD_pairs_checked": 0,
+        "CD_pairs_eligible": 0,
+        "CD_pairs_stored": 0,
+        "AB_pairs_checked": 0,
+        "exact_matches": 0
+      }
+    }
+  ],
+  "continue_after_source": true,
+  "new_matrix_claimed": false,
+  "scope": "C6 x additive(F_p) x additive(F_r), independent QR multipliers, all six quotient fibres free in every row."
+}

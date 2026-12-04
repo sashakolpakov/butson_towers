@@ -1,0 +1,259 @@
+{
+  "success": true,
+  "scope": "Independent literal finite-field checks of dedup examples and coupled actions.\nNo core or matrix existence claim. Does not import a native search engine.",
+  "dedup_literal_examples": [
+    {
+      "p": 7,
+      "r": 17,
+      "pool": 3,
+      "first_word": 5723628396430483,
+      "second_word": 9656536362525843,
+      "all_literal_PAF_shifts_equal": true,
+      "shifts": 714,
+      "coarse_row_equal": true,
+      "distinct_literal_rows": true,
+      "PAF_sha256": "352aff22f0e40edd28daa840c2bcd5d82bf474ae0a9b2444f5c15631d4964a8b"
+    },
+    {
+      "p": 7,
+      "r": 17,
+      "pool": 3,
+      "first_word": 5723613364044947,
+      "second_word": 9656551394911379,
+      "all_literal_PAF_shifts_equal": true,
+      "shifts": 714,
+      "coarse_row_equal": true,
+      "distinct_literal_rows": true,
+      "PAF_sha256": "b87047973822438ca5834b1dffdd24362522694935c34bfb990200038741051f"
+    },
+    {
+      "p": 11,
+      "r": 19,
+      "pool": 2,
+      "first_word": 6039844422506043,
+      "second_word": 9972797485758011,
+      "all_literal_PAF_shifts_equal": true,
+      "shifts": 1254,
+      "coarse_row_equal": true,
+      "distinct_literal_rows": true,
+      "PAF_sha256": "f78877948893313f6286eb6b83a40bbdc407c2a4920832017b2d7983cf2d5571"
+    },
+    {
+      "p": 11,
+      "r": 19,
+      "pool": 2,
+      "first_word": 6039844690941499,
+      "second_word": 9972797754193467,
+      "all_literal_PAF_shifts_equal": true,
+      "shifts": 1254,
+      "coarse_row_equal": true,
+      "distinct_literal_rows": true,
+      "PAF_sha256": "12502a3c685d63e4c5f8f588cfc2d829828f94a6b259a747e24c2ce0fbfa2498"
+    },
+    {
+      "p": 19,
+      "r": 9,
+      "pool": 2,
+      "first_word": 6028454125721147,
+      "second_word": 6098685430422075,
+      "all_literal_PAF_shifts_equal": true,
+      "shifts": 1026,
+      "coarse_row_equal": true,
+      "distinct_literal_rows": true,
+      "PAF_sha256": "ae08a2c71913c728cbe0cdc44b18ffc5279f1b89d8302bd3322fbb9a55e1201f"
+    },
+    {
+      "p": 19,
+      "r": 9,
+      "pool": 2,
+      "first_word": 6028461641913915,
+      "second_word": 6098692946614843,
+      "all_literal_PAF_shifts_equal": true,
+      "shifts": 1026,
+      "coarse_row_equal": true,
+      "distinct_literal_rows": true,
+      "PAF_sha256": "7902e54c7f9d2c02ea7ecbb3bac5852c0aeb230bafa78c777d94a5f5ba4611a3"
+    }
+  ],
+  "total_dedup_PAF_shifts_checked": 5988,
+  "free_Q_homometric_fixtures": [
+    {
+      "p": 7,
+      "r": 17,
+      "first_word": 15930571929835748,
+      "second_word": 12556743063140636,
+      "mode": "F",
+      "coarse_row": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "full_native_norm_keys_equal": true,
+      "all_literal_PAF_shifts_equal": true,
+      "literal_shifts_checked": 714,
+      "construction": "full group inversion of an independently sampled six-fibre row; diagnostic only"
+    },
+    {
+      "p": 11,
+      "r": 9,
+      "first_word": 7978791402529959,
+      "second_word": 13873265697764631,
+      "mode": "F",
+      "coarse_row": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "full_native_norm_keys_equal": true,
+      "all_literal_PAF_shifts_equal": true,
+      "literal_shifts_checked": 594,
+      "construction": "full group inversion of an independently sampled six-fibre row; diagnostic only"
+    },
+    {
+      "p": 11,
+      "r": 19,
+      "first_word": 12486251923023300,
+      "second_word": 10016696436865082,
+      "mode": "F",
+      "coarse_row": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "full_native_norm_keys_equal": true,
+      "all_literal_PAF_shifts_equal": true,
+      "literal_shifts_checked": 1254,
+      "construction": "full group inversion of an independently sampled six-fibre row; diagnostic only"
+    }
+  ],
+  "coupled_action_literal_controls": [
+    {
+      "p": 7,
+      "r": 17,
+      "mode": "P",
+      "word": 17095481950895096,
+      "actual_nonsquare_multipliers": [
+        3,
+        1
+      ],
+      "literal_generator_invariance": true,
+      "negative_one_bit_control_rejected": true,
+      "positions_checked": 714
+    },
+    {
+      "p": 7,
+      "r": 17,
+      "mode": "S",
+      "word": 15004951255923135,
+      "actual_nonsquare_multipliers": [
+        1,
+        3
+      ],
+      "literal_generator_invariance": true,
+      "negative_one_bit_control_rejected": true,
+      "positions_checked": 714
+    },
+    {
+      "p": 7,
+      "r": 17,
+      "mode": "B",
+      "word": 5709246096296369,
+      "actual_nonsquare_multipliers": [
+        3,
+        3
+      ],
+      "literal_generator_invariance": true,
+      "negative_one_bit_control_rejected": true,
+      "positions_checked": 714
+    },
+    {
+      "p": 11,
+      "r": 9,
+      "mode": "P",
+      "word": 14153443436225973,
+      "actual_nonsquare_multipliers": [
+        2,
+        1
+      ],
+      "literal_generator_invariance": true,
+      "negative_one_bit_control_rejected": true,
+      "positions_checked": 594
+    },
+    {
+      "p": 11,
+      "r": 9,
+      "mode": "S",
+      "word": 14296547117452303,
+      "actual_nonsquare_multipliers": [
+        1,
+        4
+      ],
+      "literal_generator_invariance": true,
+      "negative_one_bit_control_rejected": true,
+      "positions_checked": 594
+    },
+    {
+      "p": 11,
+      "r": 9,
+      "mode": "B",
+      "word": 2547567531167822,
+      "actual_nonsquare_multipliers": [
+        2,
+        4
+      ],
+      "literal_generator_invariance": true,
+      "negative_one_bit_control_rejected": true,
+      "positions_checked": 594
+    },
+    {
+      "p": 11,
+      "r": 19,
+      "mode": "P",
+      "word": 17999122594791272,
+      "actual_nonsquare_multipliers": [
+        2,
+        1
+      ],
+      "literal_generator_invariance": true,
+      "negative_one_bit_control_rejected": true,
+      "positions_checked": 1254
+    },
+    {
+      "p": 11,
+      "r": 19,
+      "mode": "S",
+      "word": 16054716546125943,
+      "actual_nonsquare_multipliers": [
+        1,
+        2
+      ],
+      "literal_generator_invariance": true,
+      "negative_one_bit_control_rejected": true,
+      "positions_checked": 1254
+    },
+    {
+      "p": 11,
+      "r": 19,
+      "mode": "B",
+      "word": 17700488929837049,
+      "actual_nonsquare_multipliers": [
+        2,
+        2
+      ],
+      "literal_generator_invariance": true,
+      "negative_one_bit_control_rejected": true,
+      "positions_checked": 1254
+    }
+  ],
+  "checker_sha256": "e83e2f9d050114fd416556ff9904f2b802b999adef572916386c94e1b9010d32",
+  "seconds": 0.3149123340845108
+}

@@ -1,0 +1,126 @@
+{
+  "schema": "lower-order-pivot-research-evidence-v1",
+  "primary_capture": "2026-11-28T01:15:17.847383+00:00",
+  "current_Explorer_source_listed_gaps": 79,
+  "new_positive_low_orders": [
+    4792,
+    9260
+  ],
+  "published_T463_acquired": true,
+  "published_T463_credited_as_new": false,
+  "q6_2876_baseline": {
+    "schema": "q6-2876-exact-mitm-v1",
+    "phase": "exhausted",
+    "first_cursor": 0,
+    "next_cursor": 615882816,
+    "total_A_B_pairs": 615882816,
+    "C_D_pairs_scanned": 287040,
+    "C_D_pairs_hashed": 56552,
+    "hash_coordinate_hits": 0,
+    "exact_20_coordinate_matches": 0,
+    "hash_bits": 64,
+    "preparation_seconds": 0.0105516,
+    "search_seconds": 3.17373,
+    "finite_pool_search_complete": true,
+    "whole_chart_complete": false,
+    "new_order_claimed": false
+  },
+  "q6_2876_two_block_release": {
+    "schema": "q6-2876-expanded-CD-exact-mitm-v1",
+    "phase": "exhausted",
+    "first_cursor": 0,
+    "next_cursor": 615882816,
+    "total_A_B_pairs": 615882816,
+    "C_D_raw_pair_box": 5027705664,
+    "C_D_pairs_scanned": 7071840,
+    "C_D_pairs_scanned_build": 7071840,
+    "C_D_pairs_hashed": 882456,
+    "nonzero_odd_C_D_pairs_hashed": 375168,
+    "opposite_odd_buckets_D": 4227,
+    "hash_heads": 2097152,
+    "hash_coordinate_hits": 0,
+    "hash_chain_entries_visited": 259818768,
+    "exact_20_coordinate_matches": 0,
+    "hash_bits": 64,
+    "memory_budget_bytes": 536870912,
+    "conservative_memory_estimate_bytes": 79892992,
+    "preparation_complete": true,
+    "preparation_seconds": 0.25648,
+    "search_seconds": 7.79551,
+    "unfinished_chain_at_cursor": false,
+    "suffix_search_complete": true,
+    "finite_pool_search_complete": true,
+    "whole_chart_complete": false,
+    "new_order_claimed": false,
+    "odd_coordinate_convention": "stored NQR-minus-QR; only exact C+D cancellation is used"
+  },
+  "scopes": {
+    "q6_baseline": "Two complete symmetric-coarse-profile orbits for the specified C2/C3/C8 cell only.",
+    "q6_partial_release": "Fixed symmetric coarse profiles, specified blocks lose fine Q reflection; other profile assignments and nonsymmetric coarse tables remain open.",
+    "paired_1436": "Prescribed affine GS pairings only; arbitrary pairings and other matrices remain unresolved."
+  },
+  "archive": {
+    "path": ".local/search-archives/lower-order-pivot-20261128-v1.tar.gz",
+    "sha256": "736d681af8b346c380eca22a89b0d20182d3b3cd0d1a946a7b6e582853477897",
+    "bytes": 8320617,
+    "members": 389
+  },
+  "claims": {
+    "new_Hadamard_order": false,
+    "new_ingredient": false,
+    "full_order_nonexistence": false,
+    "Lean_theorem_added": false
+  },
+  "portable_engineering_archive": {
+    "path": ".local/search-archives/lower-order-engineering-20261128-v1.tar.gz",
+    "sha256": "2b3a099cc5a14b84a1168796ce4ec81baed15c1cd46719d0dfb0563b11fe28bf",
+    "bytes": 4996814
+  },
+  "current_positive_gate_overlay": {
+    "previous_unassessed_candidates": 451,
+    "current_unassessed_candidates": 330,
+    "additional_positive_exclusions": 121,
+    "source_models": 83,
+    "maximum_order": 100000,
+    "added_gates": [
+      "Miyamoto-III-prime-pair",
+      "constructive-complex-Golay-rules",
+      "Agaian"
+    ],
+    "historical_selector_unchanged": true,
+    "certificate": "certificates/scalar-lift/current-source-preflight-20261128.json",
+    "implementation_sha256": "721ee34608fee33bd24860c9e205582a5da2c2a716f0ed5d22368805c4bc4738"
+  },
+  "conditional_pairing_pilot": {
+    "path": "certificates/scalar-lift/paired-od-pilot-20261128/README.md",
+    "compact_constructed_orders_priority_unassessed": [
+      26968,
+      42808
+    ],
+    "known_engineering_control": 43768,
+    "announced_inventory_changed": false,
+    "dense_final_Gram_replayed": false,
+    "prior_published_claim_pending_old_recipe_audit": [
+      41368
+    ]
+  },
+  "validation": {
+    "required_suite": "./scripts/run_tests.sh",
+    "tests_passed": 515,
+    "subtests_passed": 4,
+    "seconds": 311.92,
+    "focused_controls_passed": 8,
+    "strict_documentation_build": "passed",
+    "portable_compact_replay": "passed for26968,41368,42808,43768",
+    "independent_transfer_audit": "passed; exact small dense and all three cyclic certificates",
+    "announced_order_inventory_changed": false,
+    "new_Hadamard_order_claimed": false
+  },
+  "subsequent_completed_order_status": "certificates/scalar-lift/paired-od-completed-orders-20261128.json",
+  "subsequent_inventory_summary": {
+    "completed": 80,
+    "new_to_best_of_authors_knowledge": 46,
+    "known_recovered": 34
+  },
+  "original_claims_and_validation_are_dated": true
+}

@@ -1,0 +1,7797 @@
+{
+  "schema": "bounded-qr-c6-search-summary-v2",
+  "scope": "Exact bounded existence searches inside specified QR-invariant C6-times-finite-fields source models. Each exhausted model record is complete at its stated coarse profile and row modes. These overlapping models do not exclude any Hadamard order or classify matrices or phases. No new matrix found in this batch.",
+  "existing_programme_context": "The parent Butson Towers programme has 49 orders claimed new to the best of the author's knowledge and 17 explicit infinite families. This batch searches for additional matrices.",
+  "native_source_hashes": {
+    "search_full.cpp": "fe0adf1aec77cd80b9b0ccbbf32e36b3247a1520b4fe6718b2da6f7775a74886",
+    "search.cpp": "bc6e11c5494d3a94fd37614509e80893fac161741ccee72e31e34e88284ad4a6",
+    "search-v1.cpp": "38109f10e64e18e70a438f30b04e690f6737cfb16dc04d64b049e46aecf29630",
+    "search_dedup.cpp": "d760b9c614814024ab7f07a58657331c1f8f6c2d98100fe62858984d6675c913",
+    "search_twisted.cpp": "2c20dfa7bf81f6667e7a07038212ae047f1ea7cef50c5b9ef2aeef9062a7d2d0",
+    "search_union.cpp": "031756bccea07737660f1f94c515ce0b30d9b922b38dbe479c88674d32fa293d"
+  },
+  "control_original_2876": {
+    "p": 7,
+    "r": 17,
+    "order": 2876,
+    "key_dimensions": 20,
+    "raw_pool_words": [
+      331776,
+      331776,
+      20736,
+      10368
+    ],
+    "considered": [
+      331776,
+      331776,
+      20736,
+      10368
+    ],
+    "pool_sizes": [
+      26984,
+      22824,
+      780,
+      368
+    ],
+    "pool_complete": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "join_pool_permutation": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "AB_pairs_total": 615882816,
+    "AB_pairs_checked": 615882816,
+    "CD_pairs_raw": 287040,
+    "CD_pairs_hashed": 56552,
+    "coordinate_hash_hits": 0,
+    "exact_matches": 0,
+    "cell_exhausted": true,
+    "stop": "exhausted",
+    "seconds": 2.22197,
+    "new_matrix_claimed": false
+  },
+  "control_full_ring_reflected_2876": {
+    "p": 7,
+    "r": 17,
+    "order": 2876,
+    "modes": "RRRR",
+    "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+    "key_dimensions": 26,
+    "raw_pool_words": [
+      331776,
+      331776,
+      20736,
+      10368
+    ],
+    "considered": [
+      331776,
+      331776,
+      20736,
+      10368
+    ],
+    "pool_sizes": [
+      26984,
+      22824,
+      780,
+      368
+    ],
+    "pool_complete": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "join_pool_permutation": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "AB_pairs_total": 615882816,
+    "AB_pairs_checked": 615882816,
+    "CD_pairs_raw": 287040,
+    "CD_pairs_hashed": 56552,
+    "coordinate_hash_hits": 0,
+    "exact_matches": 0,
+    "cell_exhausted": true,
+    "stop": "exhausted",
+    "seconds": 2.40971,
+    "new_matrix_claimed": false
+  },
+  "reflected_cells": [
+    {
+      "p": 11,
+      "r": 9,
+      "order": 2396,
+      "key_dimensions": 20,
+      "raw_pool_words": [
+        41472,
+        32400,
+        32400,
+        810000
+      ],
+      "considered": [
+        41472,
+        32400,
+        32400,
+        810000
+      ],
+      "pool_sizes": [
+        1064,
+        384,
+        376,
+        26744
+      ],
+      "pool_complete": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "join_pool_permutation": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "AB_pairs_total": 28455616,
+      "AB_pairs_checked": 28455616,
+      "CD_pairs_raw": 144384,
+      "CD_pairs_hashed": 0,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "exhausted",
+      "seconds": 0.0792713,
+      "new_matrix_claimed": false,
+      "original_chart": {
+        "coarse_profile_index": 2,
+        "centered_rows": [
+          [
+            -7,
+            -9,
+            -7,
+            -7,
+            -7,
+            -9
+          ],
+          [
+            -3,
+            -3,
+            -1,
+            -1,
+            -1,
+            -3
+          ],
+          [
+            -3,
+            -1,
+            -1,
+            -3,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          41472,
+          32400,
+          32400,
+          810000
+        ],
+        "total_raw_rows": 916272,
+        "best_balanced_raw_pair_box": 26244000000,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      },
+      "field_factors": [
+        11,
+        9
+      ],
+      "original_group": "C6 x additive(F_p) x additive(F_r); multiplicative quadratic-residue orbits on each field factor",
+      "native_source_variant": "search-v1.cpp"
+    },
+    {
+      "p": 11,
+      "r": 9,
+      "order": 2396,
+      "key_dimensions": 20,
+      "raw_pool_words": [
+        82944,
+        32400,
+        162000,
+        810000
+      ],
+      "considered": [
+        82944,
+        32400,
+        162000,
+        810000
+      ],
+      "pool_sizes": [
+        2392,
+        384,
+        2808,
+        26744
+      ],
+      "pool_complete": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "join_pool_permutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "AB_pairs_total": 75097152,
+      "AB_pairs_checked": 75097152,
+      "CD_pairs_raw": 918528,
+      "CD_pairs_hashed": 46584,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "exhausted",
+      "seconds": 0.306434,
+      "new_matrix_claimed": false,
+      "original_chart": {
+        "coarse_profile_index": 5,
+        "centered_rows": [
+          [
+            -9,
+            -7,
+            -7,
+            -9,
+            -7,
+            -7
+          ],
+          [
+            -3,
+            -3,
+            -1,
+            -1,
+            -1,
+            -3
+          ],
+          [
+            -1,
+            -3,
+            -1,
+            -1,
+            -1,
+            -3
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          82944,
+          32400,
+          162000,
+          810000
+        ],
+        "total_raw_rows": 1087344,
+        "best_balanced_raw_pair_box": 26244000000,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      },
+      "field_factors": [
+        11,
+        9
+      ],
+      "original_group": "C6 x additive(F_p) x additive(F_r); multiplicative quadratic-residue orbits on each field factor",
+      "native_source_variant": "search-v1.cpp"
+    },
+    {
+      "p": 11,
+      "r": 9,
+      "order": 2396,
+      "key_dimensions": 20,
+      "raw_pool_words": [
+        41472,
+        1296,
+        32400,
+        162000
+      ],
+      "considered": [
+        0,
+        1296,
+        0,
+        0
+      ],
+      "pool_sizes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_complete": [
+        false,
+        true,
+        false,
+        false
+      ],
+      "join_pool_permutation": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "AB_pairs_total": 0,
+      "AB_pairs_checked": 0,
+      "CD_pairs_raw": 0,
+      "CD_pairs_hashed": 0,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "empty_complete_pool",
+      "seconds": 2.2542e-05,
+      "new_matrix_claimed": false,
+      "original_chart": {
+        "coarse_profile_index": 12,
+        "centered_rows": [
+          [
+            -9,
+            -7,
+            -7,
+            -7,
+            -7,
+            -7
+          ],
+          [
+            -3,
+            -3,
+            -3,
+            -3,
+            -3,
+            -3
+          ],
+          [
+            -3,
+            -1,
+            -1,
+            -3,
+            -1,
+            -1
+          ],
+          [
+            -3,
+            -1,
+            -1,
+            1,
+            -1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          41472,
+          1296,
+          32400,
+          162000
+        ],
+        "total_raw_rows": 237168,
+        "best_balanced_raw_pair_box": 1343692800,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      },
+      "field_factors": [
+        11,
+        9
+      ],
+      "original_group": "C6 x additive(F_p) x additive(F_r); multiplicative quadratic-residue orbits on each field factor",
+      "native_source_variant": "search-v1.cpp"
+    },
+    {
+      "p": 11,
+      "r": 13,
+      "order": 3452,
+      "key_dimensions": 20,
+      "raw_pool_words": [
+        20736,
+        810000,
+        810000,
+        810000
+      ],
+      "considered": [
+        20736,
+        810000,
+        810000,
+        810000
+      ],
+      "pool_sizes": [
+        336,
+        23808,
+        23808,
+        25684
+      ],
+      "pool_complete": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "join_pool_permutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "AB_pairs_total": 611484672,
+      "AB_pairs_checked": 611484672,
+      "CD_pairs_raw": 7999488,
+      "CD_pairs_hashed": 1017376,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "exhausted",
+      "seconds": 12.3007,
+      "new_matrix_claimed": false,
+      "original_chart": {
+        "coarse_profile_index": 0,
+        "centered_rows": [
+          [
+            -13,
+            -9,
+            -9,
+            -9,
+            -9,
+            -9
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          20736,
+          810000,
+          810000,
+          810000
+        ],
+        "total_raw_rows": 2450736,
+        "best_balanced_raw_pair_box": 656100000000,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      },
+      "initial_attempt": {
+        "p": 11,
+        "r": 13,
+        "order": 3452,
+        "key_dimensions": 20,
+        "raw_pool_words": [
+          20736,
+          810000,
+          810000,
+          810000
+        ],
+        "considered": [
+          20736,
+          810000,
+          810000,
+          810000
+        ],
+        "pool_sizes": [
+          336,
+          23808,
+          23808,
+          25684
+        ],
+        "pool_complete": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "join_pool_permutation": [
+          2,
+          3,
+          0,
+          1
+        ],
+        "AB_pairs_total": 611484672,
+        "AB_pairs_checked": 0,
+        "CD_pairs_raw": 7999488,
+        "CD_pairs_hashed": 0,
+        "coordinate_hash_hits": 0,
+        "exact_matches": 0,
+        "cell_exhausted": false,
+        "stop": "pair_generation_cap",
+        "seconds": 0.106387,
+        "new_matrix_claimed": false,
+        "original_chart": {
+          "coarse_profile_index": 0,
+          "centered_rows": [
+            [
+              -13,
+              -9,
+              -9,
+              -9,
+              -9,
+              -9
+            ],
+            [
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1
+            ],
+            [
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1
+            ],
+            [
+              -1,
+              -1,
+              -1,
+              1,
+              -1,
+              -1
+            ]
+          ],
+          "raw_row_pool_sizes": [
+            20736,
+            810000,
+            810000,
+            810000
+          ],
+          "total_raw_rows": 2450736,
+          "best_balanced_raw_pair_box": 656100000000,
+          "p_projection_energy_feasible": true,
+          "r_projection_energy_feasible": true
+        },
+        "field_factors": [
+          11,
+          13
+        ],
+        "original_group": "C6 x additive(F_p) x additive(F_r); multiplicative quadratic-residue orbits on each field factor"
+      },
+      "native_source_variant": "search.cpp"
+    },
+    {
+      "p": 11,
+      "r": 13,
+      "order": 3452,
+      "key_dimensions": 20,
+      "raw_pool_words": [
+        41472,
+        162000,
+        810000,
+        810000
+      ],
+      "considered": [
+        41472,
+        162000,
+        810000,
+        810000
+      ],
+      "pool_sizes": [
+        584,
+        4876,
+        23808,
+        23808
+      ],
+      "pool_complete": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "join_pool_permutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "AB_pairs_total": 566820864,
+      "AB_pairs_checked": 566820864,
+      "CD_pairs_raw": 2847584,
+      "CD_pairs_hashed": 315520,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "exhausted",
+      "seconds": 8.17417,
+      "new_matrix_claimed": false,
+      "original_chart": {
+        "coarse_profile_index": 6,
+        "centered_rows": [
+          [
+            -9,
+            -11,
+            -9,
+            -9,
+            -9,
+            -11
+          ],
+          [
+            -3,
+            -1,
+            1,
+            -1,
+            1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          41472,
+          162000,
+          810000,
+          810000
+        ],
+        "total_raw_rows": 1823472,
+        "best_balanced_raw_pair_box": 131220000000,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      },
+      "field_factors": [
+        11,
+        13
+      ],
+      "original_group": "C6 x additive(F_p) x additive(F_r); multiplicative quadratic-residue orbits on each field factor",
+      "native_source_variant": "search-v1.cpp"
+    },
+    {
+      "p": 11,
+      "r": 13,
+      "order": 3452,
+      "key_dimensions": 20,
+      "raw_pool_words": [
+        82944,
+        162000,
+        810000,
+        810000
+      ],
+      "considered": [
+        82944,
+        162000,
+        810000,
+        810000
+      ],
+      "pool_sizes": [
+        1224,
+        4288,
+        23808,
+        25684
+      ],
+      "pool_complete": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "join_pool_permutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "AB_pairs_total": 611484672,
+      "AB_pairs_checked": 611484672,
+      "CD_pairs_raw": 5248512,
+      "CD_pairs_hashed": 678664,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "exhausted",
+      "seconds": 8.57847,
+      "new_matrix_claimed": false,
+      "original_chart": {
+        "coarse_profile_index": 8,
+        "centered_rows": [
+          [
+            -11,
+            -9,
+            -9,
+            -11,
+            -9,
+            -9
+          ],
+          [
+            -3,
+            -1,
+            -1,
+            1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          82944,
+          162000,
+          810000,
+          810000
+        ],
+        "total_raw_rows": 1864944,
+        "best_balanced_raw_pair_box": 131220000000,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      },
+      "initial_attempt": {
+        "p": 11,
+        "r": 13,
+        "order": 3452,
+        "key_dimensions": 20,
+        "raw_pool_words": [
+          82944,
+          162000,
+          810000,
+          810000
+        ],
+        "considered": [
+          82944,
+          162000,
+          810000,
+          810000
+        ],
+        "pool_sizes": [
+          1224,
+          4288,
+          23808,
+          25684
+        ],
+        "pool_complete": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "join_pool_permutation": [
+          2,
+          3,
+          0,
+          1
+        ],
+        "AB_pairs_total": 611484672,
+        "AB_pairs_checked": 0,
+        "CD_pairs_raw": 5248512,
+        "CD_pairs_hashed": 0,
+        "coordinate_hash_hits": 0,
+        "exact_matches": 0,
+        "cell_exhausted": false,
+        "stop": "pair_generation_cap",
+        "seconds": 0.0854968,
+        "new_matrix_claimed": false,
+        "original_chart": {
+          "coarse_profile_index": 8,
+          "centered_rows": [
+            [
+              -11,
+              -9,
+              -9,
+              -11,
+              -9,
+              -9
+            ],
+            [
+              -3,
+              -1,
+              -1,
+              1,
+              -1,
+              -1
+            ],
+            [
+              -1,
+              -1,
+              -1,
+              -1,
+              -1,
+              -1
+            ],
+            [
+              -1,
+              -1,
+              -1,
+              1,
+              -1,
+              -1
+            ]
+          ],
+          "raw_row_pool_sizes": [
+            82944,
+            162000,
+            810000,
+            810000
+          ],
+          "total_raw_rows": 1864944,
+          "best_balanced_raw_pair_box": 131220000000,
+          "p_projection_energy_feasible": true,
+          "r_projection_energy_feasible": true
+        },
+        "field_factors": [
+          11,
+          13
+        ],
+        "original_group": "C6 x additive(F_p) x additive(F_r); multiplicative quadratic-residue orbits on each field factor"
+      },
+      "native_source_variant": "search.cpp"
+    },
+    {
+      "p": 19,
+      "r": 9,
+      "order": 4124,
+      "key_dimensions": 20,
+      "raw_pool_words": [
+        10368,
+        31104,
+        331776,
+        331776
+      ],
+      "considered": [
+        10368,
+        31104,
+        331776,
+        331776
+      ],
+      "pool_sizes": [
+        168,
+        976,
+        10248,
+        10248
+      ],
+      "pool_complete": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "join_pool_permutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "AB_pairs_total": 105021504,
+      "AB_pairs_checked": 105021504,
+      "CD_pairs_raw": 163968,
+      "CD_pairs_hashed": 12376,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "exhausted",
+      "seconds": 0.379596,
+      "new_matrix_claimed": false,
+      "original_chart": {
+        "coarse_profile_index": 0,
+        "centered_rows": [
+          [
+            -11,
+            -7,
+            -7,
+            -7,
+            -7,
+            -7
+          ],
+          [
+            -9,
+            -7,
+            -7,
+            -7,
+            -7,
+            -7
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          10368,
+          31104,
+          331776,
+          331776
+        ],
+        "total_raw_rows": 705024,
+        "best_balanced_raw_pair_box": 10319560704,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      },
+      "field_factors": [
+        19,
+        9
+      ],
+      "original_group": "C6 x additive(F_p) x additive(F_r); multiplicative quadratic-residue orbits on each field factor",
+      "native_source_variant": "search-v1.cpp"
+    },
+    {
+      "p": 11,
+      "r": 19,
+      "order": 5036,
+      "key_dimensions": 16,
+      "raw_pool_words": [
+        104976,
+        3888,
+        331776,
+        331776
+      ],
+      "considered": [
+        104976,
+        3888,
+        331776,
+        331776
+      ],
+      "pool_sizes": [
+        2848,
+        56,
+        13016,
+        13016
+      ],
+      "pool_complete": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "join_pool_permutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "AB_pairs_total": 169416256,
+      "AB_pairs_checked": 169416256,
+      "CD_pairs_raw": 159488,
+      "CD_pairs_hashed": 7792,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "exhausted",
+      "seconds": 0.557352,
+      "new_matrix_claimed": false,
+      "original_chart": {
+        "coarse_profile_index": 2,
+        "centered_rows": [
+          [
+            -9,
+            -9,
+            -9,
+            -9,
+            -9,
+            -9
+          ],
+          [
+            -7,
+            -9,
+            -7,
+            -7,
+            -7,
+            -9
+          ],
+          [
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            -1
+          ],
+          [
+            -1,
+            1,
+            1,
+            -1,
+            1,
+            1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          104976,
+          3888,
+          331776,
+          331776
+        ],
+        "total_raw_rows": 772416,
+        "best_balanced_raw_pair_box": 34828517376,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      },
+      "field_factors": [
+        11,
+        19
+      ],
+      "original_group": "C6 x additive(F_p) x additive(F_r); multiplicative quadratic-residue orbits on each field factor",
+      "native_source_variant": "search-v1.cpp"
+    },
+    {
+      "p": 11,
+      "r": 19,
+      "order": 5036,
+      "key_dimensions": 16,
+      "raw_pool_words": [
+        104976,
+        11664,
+        331776,
+        331776
+      ],
+      "considered": [
+        104976,
+        11664,
+        331776,
+        331776
+      ],
+      "pool_sizes": [
+        2848,
+        112,
+        12920,
+        13016
+      ],
+      "pool_complete": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "join_pool_permutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "AB_pairs_total": 168166720,
+      "AB_pairs_checked": 168166720,
+      "CD_pairs_raw": 318976,
+      "CD_pairs_hashed": 18592,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "exhausted",
+      "seconds": 0.577398,
+      "new_matrix_claimed": false,
+      "original_chart": {
+        "coarse_profile_index": 3,
+        "centered_rows": [
+          [
+            -9,
+            -9,
+            -9,
+            -9,
+            -9,
+            -9
+          ],
+          [
+            -9,
+            -7,
+            -7,
+            -9,
+            -7,
+            -7
+          ],
+          [
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          104976,
+          11664,
+          331776,
+          331776
+        ],
+        "total_raw_rows": 780192,
+        "best_balanced_raw_pair_box": 34828517376,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      },
+      "field_factors": [
+        11,
+        19
+      ],
+      "original_group": "C6 x additive(F_p) x additive(F_r); multiplicative quadratic-residue orbits on each field factor",
+      "native_source_variant": "search-v1.cpp"
+    },
+    {
+      "p": 11,
+      "r": 19,
+      "order": 5036,
+      "key_dimensions": 16,
+      "raw_pool_words": [
+        34992,
+        11664,
+        331776,
+        331776
+      ],
+      "considered": [
+        34992,
+        11664,
+        331776,
+        331776
+      ],
+      "pool_sizes": [
+        384,
+        112,
+        12928,
+        13016
+      ],
+      "pool_complete": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "join_pool_permutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "AB_pairs_total": 168270848,
+      "AB_pairs_checked": 168270848,
+      "CD_pairs_raw": 43008,
+      "CD_pairs_hashed": 10800,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "exhausted",
+      "seconds": 0.666552,
+      "new_matrix_claimed": false,
+      "original_chart": {
+        "coarse_profile_index": 5,
+        "centered_rows": [
+          [
+            -9,
+            -9,
+            -7,
+            -9,
+            -7,
+            -9
+          ],
+          [
+            -7,
+            -9,
+            -9,
+            -7,
+            -9,
+            -9
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          34992,
+          11664,
+          331776,
+          331776
+        ],
+        "total_raw_rows": 710208,
+        "best_balanced_raw_pair_box": 11609505792,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      },
+      "field_factors": [
+        11,
+        19
+      ],
+      "original_group": "C6 x additive(F_p) x additive(F_r); multiplicative quadratic-residue orbits on each field factor",
+      "native_source_variant": "search-v1.cpp"
+    }
+  ],
+  "mixed_cells": [
+    {
+      "p": 11,
+      "r": 9,
+      "order": 2396,
+      "modes": "RFRR",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 26,
+      "raw_pool_words": [
+        41472,
+        46656,
+        32400,
+        162000
+      ],
+      "considered": [
+        41472,
+        46656,
+        32400,
+        0
+      ],
+      "pool_sizes": [
+        1256,
+        0,
+        376,
+        0
+      ],
+      "pool_complete": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "join_pool_permutation": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "AB_pairs_total": 0,
+      "AB_pairs_checked": 0,
+      "CD_pairs_raw": 0,
+      "CD_pairs_hashed": 0,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "empty_complete_pool",
+      "seconds": 0.0105306,
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "order": 2396,
+        "s": 99,
+        "p": 9,
+        "r": 11,
+        "coarse_profile_index": 12,
+        "rows": [
+          [
+            -9,
+            -7,
+            -7,
+            -7,
+            -7,
+            -7
+          ],
+          [
+            -3,
+            -3,
+            -3,
+            -3,
+            -3,
+            -3
+          ],
+          [
+            -3,
+            -1,
+            -1,
+            -3,
+            -1,
+            -1
+          ],
+          [
+            -3,
+            -1,
+            -1,
+            1,
+            -1,
+            -1
+          ]
+        ],
+        "free_rows": [
+          false,
+          true,
+          false,
+          false
+        ],
+        "free_row_count": 1,
+        "raw_row_pool_sizes": [
+          41472,
+          46656,
+          32400,
+          162000
+        ],
+        "total_raw_rows": 282528,
+        "orbit_weights": [
+          1,
+          5,
+          5,
+          4,
+          20,
+          20,
+          4,
+          20,
+          20
+        ],
+        "p_projection_energy_target": 2216,
+        "r_projection_energy_target": 2176,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true,
+        "scope": "Necessary mixed-symmetry feasibility only. Free rows have all six Q fibres independent; other rows use quotient inversion."
+      }
+    },
+    {
+      "p": 11,
+      "r": 19,
+      "order": 5036,
+      "modes": "RFRR",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 24,
+      "raw_pool_words": [
+        104976,
+        419904,
+        331776,
+        331776
+      ],
+      "considered": [
+        104976,
+        419904,
+        331776,
+        331776
+      ],
+      "pool_sizes": [
+        2848,
+        120,
+        13016,
+        13016
+      ],
+      "pool_complete": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "join_pool_permutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "AB_pairs_total": 169416256,
+      "AB_pairs_checked": 169416256,
+      "CD_pairs_raw": 341760,
+      "CD_pairs_hashed": 14928,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "exhausted",
+      "seconds": 0.744264,
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "order": 5036,
+        "s": 209,
+        "p": 11,
+        "r": 19,
+        "coarse_profile_index": 2,
+        "rows": [
+          [
+            -9,
+            -9,
+            -9,
+            -9,
+            -9,
+            -9
+          ],
+          [
+            -9,
+            -7,
+            -9,
+            -7,
+            -7,
+            -7
+          ],
+          [
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            -1
+          ],
+          [
+            -1,
+            1,
+            1,
+            -1,
+            1,
+            1
+          ]
+        ],
+        "free_rows": [
+          false,
+          true,
+          false,
+          false
+        ],
+        "free_row_count": 1,
+        "raw_row_pool_sizes": [
+          104976,
+          419904,
+          331776,
+          331776
+        ],
+        "total_raw_rows": 1188432,
+        "orbit_weights": [
+          1,
+          9,
+          9,
+          5,
+          45,
+          45,
+          5,
+          45,
+          45
+        ],
+        "p_projection_energy_target": 4816,
+        "r_projection_energy_target": 4656,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true,
+        "scope": "Necessary mixed-symmetry feasibility only. Free rows have all six Q fibres independent; other rows use quotient inversion."
+      }
+    },
+    {
+      "p": 11,
+      "r": 19,
+      "order": 5036,
+      "modes": "RFRR",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 24,
+      "raw_pool_words": [
+        104976,
+        419904,
+        331776,
+        331776
+      ],
+      "considered": [
+        104976,
+        419904,
+        331776,
+        331776
+      ],
+      "pool_sizes": [
+        2848,
+        144,
+        12920,
+        13016
+      ],
+      "pool_complete": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "join_pool_permutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "AB_pairs_total": 168166720,
+      "AB_pairs_checked": 168166720,
+      "CD_pairs_raw": 410112,
+      "CD_pairs_hashed": 31552,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "exhausted",
+      "seconds": 0.762846,
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "order": 5036,
+        "s": 209,
+        "p": 11,
+        "r": 19,
+        "coarse_profile_index": 3,
+        "rows": [
+          [
+            -9,
+            -9,
+            -9,
+            -9,
+            -9,
+            -9
+          ],
+          [
+            -9,
+            -7,
+            -7,
+            -9,
+            -7,
+            -7
+          ],
+          [
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            -1
+          ]
+        ],
+        "free_rows": [
+          false,
+          true,
+          false,
+          false
+        ],
+        "free_row_count": 1,
+        "raw_row_pool_sizes": [
+          104976,
+          419904,
+          331776,
+          331776
+        ],
+        "total_raw_rows": 1188432,
+        "orbit_weights": [
+          1,
+          9,
+          9,
+          5,
+          45,
+          45,
+          5,
+          45,
+          45
+        ],
+        "p_projection_energy_target": 4816,
+        "r_projection_energy_target": 4656,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true,
+        "scope": "Necessary mixed-symmetry feasibility only. Free rows have all six Q fibres independent; other rows use quotient inversion."
+      }
+    },
+    {
+      "p": 19,
+      "r": 9,
+      "order": 4124,
+      "modes": "FRRR",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 26,
+      "raw_pool_words": [
+        1492992,
+        31104,
+        331776,
+        331776
+      ],
+      "considered": [
+        1492992,
+        31104,
+        331776,
+        331776
+      ],
+      "pool_sizes": [
+        168,
+        976,
+        10248,
+        10248
+      ],
+      "pool_complete": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "join_pool_permutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "AB_pairs_total": 105021504,
+      "AB_pairs_checked": 105021504,
+      "CD_pairs_raw": 163968,
+      "CD_pairs_hashed": 12376,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "exhausted",
+      "seconds": 0.686884,
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "order": 4124,
+        "s": 171,
+        "p": 9,
+        "r": 19,
+        "coarse_profile_index": 0,
+        "rows": [
+          [
+            -11,
+            -7,
+            -7,
+            -7,
+            -7,
+            -7
+          ],
+          [
+            -9,
+            -7,
+            -7,
+            -7,
+            -7,
+            -7
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        "free_rows": [
+          true,
+          false,
+          false,
+          false
+        ],
+        "free_row_count": 1,
+        "raw_row_pool_sizes": [
+          1492992,
+          31104,
+          331776,
+          331776
+        ],
+        "total_raw_rows": 2187648,
+        "orbit_weights": [
+          1,
+          9,
+          9,
+          4,
+          36,
+          36,
+          4,
+          36,
+          36
+        ],
+        "p_projection_energy_target": 3944,
+        "r_projection_energy_target": 3744,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true,
+        "scope": "Necessary mixed-symmetry feasibility only. Free rows have all six Q fibres independent; other rows use quotient inversion."
+      }
+    }
+  ],
+  "total_completed_reflected_cells": 10,
+  "total_completed_mixed_cells": 4,
+  "exact_coordinate_matches": 0,
+  "final_cell_native_seconds": 62.846260155,
+  "native_Fourier_coefficients_independently_verified": true,
+  "verified_native_full_source_sha256": "fe0adf1aec77cd80b9b0ccbbf32e36b3247a1520b4fe6718b2da6f7775a74886",
+  "two_free_cells": [
+    {
+      "p": 19,
+      "r": 9,
+      "order": 4124,
+      "modes": "FFRR",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 26,
+      "raw_pool_words": [
+        1492992,
+        4478976,
+        331776,
+        331776
+      ],
+      "considered": [
+        1492992,
+        4478976,
+        331776,
+        331776
+      ],
+      "accepted_literal_rows": [
+        12328,
+        198112,
+        10248,
+        10248
+      ],
+      "pool_sizes": [
+        6080,
+        98204,
+        1922,
+        1922
+      ],
+      "pool_complete": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "join_pool_permutation": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "AB_pairs_total": 597080320,
+      "AB_pairs_checked": 597080320,
+      "CD_pairs_raw": 3694084,
+      "CD_pairs_hashed": 677890,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "exhausted",
+      "seconds": 22.5137,
+      "pool_representation": "one word per full exact correlation key within each fixed coarse row; existence only, not matrix-class enumeration",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "order": 4124,
+        "s": 171,
+        "p": 9,
+        "r": 19,
+        "coarse_profile_index": 0,
+        "rows": [
+          [
+            -11,
+            -7,
+            -7,
+            -7,
+            -7,
+            -7
+          ],
+          [
+            -9,
+            -7,
+            -7,
+            -7,
+            -7,
+            -7
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        "free_rows": [
+          true,
+          true,
+          false,
+          false
+        ],
+        "free_row_count": 2,
+        "raw_row_pool_sizes": [
+          1492992,
+          4478976,
+          331776,
+          331776
+        ],
+        "total_raw_rows": 6635520,
+        "orbit_weights": [
+          1,
+          9,
+          9,
+          4,
+          36,
+          36,
+          4,
+          36,
+          36
+        ],
+        "p_projection_energy_target": 3944,
+        "r_projection_energy_target": 3744,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true,
+        "scope": "Necessary mixed-symmetry feasibility only. Free rows have all six Q fibres independent; other rows use quotient inversion."
+      },
+      "source_variant": "search_dedup.cpp",
+      "source_sha256": "d760b9c614814024ab7f07a58657331c1f8f6c2d98100fe62858984d6675c913",
+      "earlier_capped_attempt": {
+        "source_variant": "search_full.cpp",
+        "source_sha256": "fe0adf1aec77cd80b9b0ccbbf32e36b3247a1520b4fe6718b2da6f7775a74886",
+        "result": {
+          "p": 19,
+          "r": 9,
+          "order": 4124,
+          "modes": "FFRR",
+          "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+          "key_dimensions": 26,
+          "raw_pool_words": [
+            1492992,
+            4478976,
+            331776,
+            331776
+          ],
+          "considered": [
+            1492992,
+            2850659,
+            331776,
+            331776
+          ],
+          "pool_sizes": [
+            12328,
+            150000,
+            10248,
+            10248
+          ],
+          "pool_complete": [
+            true,
+            false,
+            true,
+            true
+          ],
+          "join_pool_permutation": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "AB_pairs_total": 0,
+          "AB_pairs_checked": 0,
+          "CD_pairs_raw": 0,
+          "CD_pairs_hashed": 0,
+          "coordinate_hash_hits": 0,
+          "exact_matches": 0,
+          "cell_exhausted": false,
+          "stop": "pool_memory_cap",
+          "seconds": 0.87611,
+          "new_matrix_claimed": false,
+          "selection_chart": {
+            "order": 4124,
+            "s": 171,
+            "p": 9,
+            "r": 19,
+            "coarse_profile_index": 0,
+            "rows": [
+              [
+                -11,
+                -7,
+                -7,
+                -7,
+                -7,
+                -7
+              ],
+              [
+                -9,
+                -7,
+                -7,
+                -7,
+                -7,
+                -7
+              ],
+              [
+                -1,
+                -1,
+                -1,
+                -1,
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1,
+                -1,
+                -1,
+                -1,
+                -1
+              ]
+            ],
+            "free_rows": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "free_row_count": 2,
+            "raw_row_pool_sizes": [
+              1492992,
+              4478976,
+              331776,
+              331776
+            ],
+            "total_raw_rows": 6635520,
+            "orbit_weights": [
+              1,
+              9,
+              9,
+              4,
+              36,
+              36,
+              4,
+              36,
+              36
+            ],
+            "p_projection_energy_target": 3944,
+            "r_projection_energy_target": 3744,
+            "p_projection_energy_feasible": true,
+            "r_projection_energy_feasible": true,
+            "scope": "Necessary mixed-symmetry feasibility only. Free rows have all six Q fibres independent; other rows use quotient inversion."
+          }
+        }
+      }
+    },
+    {
+      "p": 11,
+      "r": 19,
+      "order": 5036,
+      "modes": "FFRR",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 24,
+      "raw_pool_words": [
+        3779136,
+        3779136,
+        331776,
+        331776
+      ],
+      "considered": [
+        3779136,
+        3779136,
+        331776,
+        331776
+      ],
+      "accepted_literal_rows": [
+        10800,
+        8008,
+        12928,
+        13016
+      ],
+      "pool_sizes": [
+        5294,
+        1949,
+        2703,
+        2731
+      ],
+      "pool_complete": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "join_pool_permutation": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "AB_pairs_total": 14457914,
+      "AB_pairs_checked": 14457914,
+      "CD_pairs_raw": 5268147,
+      "CD_pairs_hashed": 882043,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "exhausted",
+      "seconds": 2.57944,
+      "pool_representation": "one word per full exact correlation key within each fixed coarse row; existence only, not matrix-class enumeration",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "order": 5036,
+        "s": 209,
+        "p": 11,
+        "r": 19,
+        "coarse_profile_index": 5,
+        "rows": [
+          [
+            -9,
+            -9,
+            -9,
+            -7,
+            -9,
+            -7
+          ],
+          [
+            -9,
+            -9,
+            -7,
+            -9,
+            -9,
+            -7
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            -1
+          ]
+        ],
+        "free_rows": [
+          true,
+          true,
+          false,
+          false
+        ],
+        "free_row_count": 2,
+        "raw_row_pool_sizes": [
+          3779136,
+          3779136,
+          331776,
+          331776
+        ],
+        "total_raw_rows": 8221824,
+        "orbit_weights": [
+          1,
+          9,
+          9,
+          5,
+          45,
+          45,
+          5,
+          45,
+          45
+        ],
+        "p_projection_energy_target": 4816,
+        "r_projection_energy_target": 4656,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true,
+        "scope": "Necessary mixed-symmetry feasibility only. Free rows have all six Q fibres independent; other rows use quotient inversion."
+      },
+      "source_variant": "search_dedup.cpp",
+      "source_sha256": "d760b9c614814024ab7f07a58657331c1f8f6c2d98100fe62858984d6675c913",
+      "earlier_capped_attempt": {
+        "source_variant": "search_full.cpp",
+        "source_sha256": "fe0adf1aec77cd80b9b0ccbbf32e36b3247a1520b4fe6718b2da6f7775a74886",
+        "result": {
+          "p": 11,
+          "r": 19,
+          "order": 5036,
+          "modes": "FFRR",
+          "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+          "key_dimensions": 24,
+          "raw_pool_words": [
+            3779136,
+            3779136,
+            331776,
+            331776
+          ],
+          "considered": [
+            3779136,
+            3779136,
+            331776,
+            331776
+          ],
+          "pool_sizes": [
+            10800,
+            8008,
+            12928,
+            13016
+          ],
+          "pool_complete": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "join_pool_permutation": [
+            2,
+            3,
+            0,
+            1
+          ],
+          "AB_pairs_total": 168270848,
+          "AB_pairs_checked": 0,
+          "CD_pairs_raw": 86486400,
+          "CD_pairs_hashed": 0,
+          "coordinate_hash_hits": 0,
+          "exact_matches": 0,
+          "cell_exhausted": false,
+          "stop": "pair_generation_cap",
+          "seconds": 1.05143,
+          "new_matrix_claimed": false,
+          "selection_chart": {
+            "order": 5036,
+            "s": 209,
+            "p": 11,
+            "r": 19,
+            "coarse_profile_index": 5,
+            "rows": [
+              [
+                -9,
+                -9,
+                -9,
+                -7,
+                -9,
+                -7
+              ],
+              [
+                -9,
+                -9,
+                -7,
+                -9,
+                -9,
+                -7
+              ],
+              [
+                -1,
+                -1,
+                -1,
+                -1,
+                -1,
+                -1
+              ],
+              [
+                -1,
+                -1,
+                1,
+                1,
+                1,
+                -1
+              ]
+            ],
+            "free_rows": [
+              true,
+              true,
+              false,
+              false
+            ],
+            "free_row_count": 2,
+            "raw_row_pool_sizes": [
+              3779136,
+              3779136,
+              331776,
+              331776
+            ],
+            "total_raw_rows": 8221824,
+            "orbit_weights": [
+              1,
+              9,
+              9,
+              5,
+              45,
+              45,
+              5,
+              45,
+              45
+            ],
+            "p_projection_energy_target": 4816,
+            "r_projection_energy_target": 4656,
+            "p_projection_energy_feasible": true,
+            "r_projection_energy_feasible": true,
+            "scope": "Necessary mixed-symmetry feasibility only. Free rows have all six Q fibres independent; other rows use quotient inversion."
+          }
+        }
+      }
+    }
+  ],
+  "twisted_common_action_cells": [
+    {
+      "p": 11,
+      "r": 9,
+      "order": 2396,
+      "modes": "PPPP",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 26,
+      "raw_pool_words": [
+        0,
+        720,
+        3600,
+        3600
+      ],
+      "considered": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accepted_literal_rows": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_sizes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_complete": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "join_pool_permutation": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "AB_pairs_total": 0,
+      "AB_pairs_checked": 0,
+      "CD_pairs_raw": 0,
+      "CD_pairs_hashed": 0,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "empty_complete_pool",
+      "seconds": 8.0125e-05,
+      "pool_representation": "one word per full exact correlation key within each fixed coarse row; existence only, not matrix-class enumeration",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "coarse_profile_index": 2,
+        "centered_rows": [
+          [
+            -7,
+            -9,
+            -7,
+            -7,
+            -7,
+            -9
+          ],
+          [
+            -3,
+            -3,
+            -1,
+            -1,
+            -1,
+            -3
+          ],
+          [
+            -3,
+            -1,
+            -1,
+            -3,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          41472,
+          32400,
+          32400,
+          810000
+        ],
+        "total_raw_rows": 916272,
+        "best_balanced_raw_pair_box": 26244000000,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      },
+      "source_variant": "search_twisted.cpp",
+      "source_sha256": "2c20dfa7bf81f6667e7a07038212ae047f1ea7cef50c5b9ef2aeef9062a7d2d0"
+    },
+    {
+      "p": 11,
+      "r": 9,
+      "order": 2396,
+      "modes": "SSSS",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 26,
+      "raw_pool_words": [
+        4608,
+        720,
+        3600,
+        3600
+      ],
+      "considered": [
+        0,
+        720,
+        0,
+        0
+      ],
+      "accepted_literal_rows": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_sizes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_complete": [
+        false,
+        true,
+        false,
+        false
+      ],
+      "join_pool_permutation": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "AB_pairs_total": 0,
+      "AB_pairs_checked": 0,
+      "CD_pairs_raw": 0,
+      "CD_pairs_hashed": 0,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "empty_complete_pool",
+      "seconds": 0.000223542,
+      "pool_representation": "one word per full exact correlation key within each fixed coarse row; existence only, not matrix-class enumeration",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "coarse_profile_index": 2,
+        "centered_rows": [
+          [
+            -7,
+            -9,
+            -7,
+            -7,
+            -7,
+            -9
+          ],
+          [
+            -3,
+            -3,
+            -1,
+            -1,
+            -1,
+            -3
+          ],
+          [
+            -3,
+            -1,
+            -1,
+            -3,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          41472,
+          32400,
+          32400,
+          810000
+        ],
+        "total_raw_rows": 916272,
+        "best_balanced_raw_pair_box": 26244000000,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      },
+      "source_variant": "search_twisted.cpp",
+      "source_sha256": "2c20dfa7bf81f6667e7a07038212ae047f1ea7cef50c5b9ef2aeef9062a7d2d0"
+    },
+    {
+      "p": 11,
+      "r": 9,
+      "order": 2396,
+      "modes": "BBBB",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 26,
+      "raw_pool_words": [
+        0,
+        720,
+        3600,
+        3600
+      ],
+      "considered": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accepted_literal_rows": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_sizes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_complete": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "join_pool_permutation": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "AB_pairs_total": 0,
+      "AB_pairs_checked": 0,
+      "CD_pairs_raw": 0,
+      "CD_pairs_hashed": 0,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "empty_complete_pool",
+      "seconds": 9.1166e-05,
+      "pool_representation": "one word per full exact correlation key within each fixed coarse row; existence only, not matrix-class enumeration",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "coarse_profile_index": 2,
+        "centered_rows": [
+          [
+            -7,
+            -9,
+            -7,
+            -7,
+            -7,
+            -9
+          ],
+          [
+            -3,
+            -3,
+            -1,
+            -1,
+            -1,
+            -3
+          ],
+          [
+            -3,
+            -1,
+            -1,
+            -3,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          41472,
+          32400,
+          32400,
+          810000
+        ],
+        "total_raw_rows": 916272,
+        "best_balanced_raw_pair_box": 26244000000,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      },
+      "source_variant": "search_twisted.cpp",
+      "source_sha256": "2c20dfa7bf81f6667e7a07038212ae047f1ea7cef50c5b9ef2aeef9062a7d2d0"
+    },
+    {
+      "p": 11,
+      "r": 9,
+      "order": 2396,
+      "modes": "PPPP",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 26,
+      "raw_pool_words": [
+        2304,
+        720,
+        720,
+        3600
+      ],
+      "considered": [
+        0,
+        720,
+        0,
+        0
+      ],
+      "accepted_literal_rows": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_sizes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_complete": [
+        false,
+        true,
+        false,
+        false
+      ],
+      "join_pool_permutation": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "AB_pairs_total": 0,
+      "AB_pairs_checked": 0,
+      "CD_pairs_raw": 0,
+      "CD_pairs_hashed": 0,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "empty_complete_pool",
+      "seconds": 0.000120084,
+      "pool_representation": "one word per full exact correlation key within each fixed coarse row; existence only, not matrix-class enumeration",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "coarse_profile_index": 5,
+        "centered_rows": [
+          [
+            -9,
+            -7,
+            -7,
+            -9,
+            -7,
+            -7
+          ],
+          [
+            -3,
+            -3,
+            -1,
+            -1,
+            -1,
+            -3
+          ],
+          [
+            -1,
+            -3,
+            -1,
+            -1,
+            -1,
+            -3
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          82944,
+          32400,
+          162000,
+          810000
+        ],
+        "total_raw_rows": 1087344,
+        "best_balanced_raw_pair_box": 26244000000,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      },
+      "source_variant": "search_twisted.cpp",
+      "source_sha256": "2c20dfa7bf81f6667e7a07038212ae047f1ea7cef50c5b9ef2aeef9062a7d2d0"
+    },
+    {
+      "p": 11,
+      "r": 9,
+      "order": 2396,
+      "modes": "SSSS",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 26,
+      "raw_pool_words": [
+        2304,
+        720,
+        720,
+        3600
+      ],
+      "considered": [
+        0,
+        720,
+        0,
+        0
+      ],
+      "accepted_literal_rows": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_sizes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_complete": [
+        false,
+        true,
+        false,
+        false
+      ],
+      "join_pool_permutation": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "AB_pairs_total": 0,
+      "AB_pairs_checked": 0,
+      "CD_pairs_raw": 0,
+      "CD_pairs_hashed": 0,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "empty_complete_pool",
+      "seconds": 0.000157667,
+      "pool_representation": "one word per full exact correlation key within each fixed coarse row; existence only, not matrix-class enumeration",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "coarse_profile_index": 5,
+        "centered_rows": [
+          [
+            -9,
+            -7,
+            -7,
+            -9,
+            -7,
+            -7
+          ],
+          [
+            -3,
+            -3,
+            -1,
+            -1,
+            -1,
+            -3
+          ],
+          [
+            -1,
+            -3,
+            -1,
+            -1,
+            -1,
+            -3
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          82944,
+          32400,
+          162000,
+          810000
+        ],
+        "total_raw_rows": 1087344,
+        "best_balanced_raw_pair_box": 26244000000,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      },
+      "source_variant": "search_twisted.cpp",
+      "source_sha256": "2c20dfa7bf81f6667e7a07038212ae047f1ea7cef50c5b9ef2aeef9062a7d2d0"
+    },
+    {
+      "p": 11,
+      "r": 9,
+      "order": 2396,
+      "modes": "BBBB",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 26,
+      "raw_pool_words": [
+        0,
+        720,
+        720,
+        3600
+      ],
+      "considered": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accepted_literal_rows": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_sizes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_complete": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "join_pool_permutation": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "AB_pairs_total": 0,
+      "AB_pairs_checked": 0,
+      "CD_pairs_raw": 0,
+      "CD_pairs_hashed": 0,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "empty_complete_pool",
+      "seconds": 9.4334e-05,
+      "pool_representation": "one word per full exact correlation key within each fixed coarse row; existence only, not matrix-class enumeration",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "coarse_profile_index": 5,
+        "centered_rows": [
+          [
+            -9,
+            -7,
+            -7,
+            -9,
+            -7,
+            -7
+          ],
+          [
+            -3,
+            -3,
+            -1,
+            -1,
+            -1,
+            -3
+          ],
+          [
+            -1,
+            -3,
+            -1,
+            -1,
+            -1,
+            -3
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          82944,
+          32400,
+          162000,
+          810000
+        ],
+        "total_raw_rows": 1087344,
+        "best_balanced_raw_pair_box": 26244000000,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      },
+      "source_variant": "search_twisted.cpp",
+      "source_sha256": "2c20dfa7bf81f6667e7a07038212ae047f1ea7cef50c5b9ef2aeef9062a7d2d0"
+    },
+    {
+      "p": 11,
+      "r": 9,
+      "order": 2396,
+      "modes": "PPPP",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 26,
+      "raw_pool_words": [
+        0,
+        144,
+        3600,
+        3600
+      ],
+      "considered": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accepted_literal_rows": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_sizes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_complete": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "join_pool_permutation": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "AB_pairs_total": 0,
+      "AB_pairs_checked": 0,
+      "CD_pairs_raw": 0,
+      "CD_pairs_hashed": 0,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "empty_complete_pool",
+      "seconds": 7.3708e-05,
+      "pool_representation": "one word per full exact correlation key within each fixed coarse row; existence only, not matrix-class enumeration",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "coarse_profile_index": 12,
+        "centered_rows": [
+          [
+            -9,
+            -7,
+            -7,
+            -7,
+            -7,
+            -7
+          ],
+          [
+            -3,
+            -3,
+            -3,
+            -3,
+            -3,
+            -3
+          ],
+          [
+            -3,
+            -1,
+            -1,
+            -3,
+            -1,
+            -1
+          ],
+          [
+            -3,
+            -1,
+            -1,
+            1,
+            -1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          41472,
+          1296,
+          32400,
+          162000
+        ],
+        "total_raw_rows": 237168,
+        "best_balanced_raw_pair_box": 1343692800,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      },
+      "source_variant": "search_twisted.cpp",
+      "source_sha256": "2c20dfa7bf81f6667e7a07038212ae047f1ea7cef50c5b9ef2aeef9062a7d2d0"
+    },
+    {
+      "p": 11,
+      "r": 9,
+      "order": 2396,
+      "modes": "SSSS",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 26,
+      "raw_pool_words": [
+        2304,
+        144,
+        3600,
+        3600
+      ],
+      "considered": [
+        0,
+        144,
+        0,
+        0
+      ],
+      "accepted_literal_rows": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_sizes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_complete": [
+        false,
+        true,
+        false,
+        false
+      ],
+      "join_pool_permutation": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "AB_pairs_total": 0,
+      "AB_pairs_checked": 0,
+      "CD_pairs_raw": 0,
+      "CD_pairs_hashed": 0,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "empty_complete_pool",
+      "seconds": 6.6458e-05,
+      "pool_representation": "one word per full exact correlation key within each fixed coarse row; existence only, not matrix-class enumeration",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "coarse_profile_index": 12,
+        "centered_rows": [
+          [
+            -9,
+            -7,
+            -7,
+            -7,
+            -7,
+            -7
+          ],
+          [
+            -3,
+            -3,
+            -3,
+            -3,
+            -3,
+            -3
+          ],
+          [
+            -3,
+            -1,
+            -1,
+            -3,
+            -1,
+            -1
+          ],
+          [
+            -3,
+            -1,
+            -1,
+            1,
+            -1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          41472,
+          1296,
+          32400,
+          162000
+        ],
+        "total_raw_rows": 237168,
+        "best_balanced_raw_pair_box": 1343692800,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      },
+      "source_variant": "search_twisted.cpp",
+      "source_sha256": "2c20dfa7bf81f6667e7a07038212ae047f1ea7cef50c5b9ef2aeef9062a7d2d0"
+    },
+    {
+      "p": 11,
+      "r": 9,
+      "order": 2396,
+      "modes": "BBBB",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 26,
+      "raw_pool_words": [
+        0,
+        144,
+        3600,
+        3600
+      ],
+      "considered": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accepted_literal_rows": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_sizes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_complete": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "join_pool_permutation": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "AB_pairs_total": 0,
+      "AB_pairs_checked": 0,
+      "CD_pairs_raw": 0,
+      "CD_pairs_hashed": 0,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "empty_complete_pool",
+      "seconds": 6.525e-05,
+      "pool_representation": "one word per full exact correlation key within each fixed coarse row; existence only, not matrix-class enumeration",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "coarse_profile_index": 12,
+        "centered_rows": [
+          [
+            -9,
+            -7,
+            -7,
+            -7,
+            -7,
+            -7
+          ],
+          [
+            -3,
+            -3,
+            -3,
+            -3,
+            -3,
+            -3
+          ],
+          [
+            -3,
+            -1,
+            -1,
+            -3,
+            -1,
+            -1
+          ],
+          [
+            -3,
+            -1,
+            -1,
+            1,
+            -1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          41472,
+          1296,
+          32400,
+          162000
+        ],
+        "total_raw_rows": 237168,
+        "best_balanced_raw_pair_box": 1343692800,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      },
+      "source_variant": "search_twisted.cpp",
+      "source_sha256": "2c20dfa7bf81f6667e7a07038212ae047f1ea7cef50c5b9ef2aeef9062a7d2d0"
+    },
+    {
+      "p": 11,
+      "r": 13,
+      "order": 3452,
+      "modes": "PPPP",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 26,
+      "raw_pool_words": [
+        0,
+        3600,
+        3600,
+        3600
+      ],
+      "considered": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accepted_literal_rows": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_sizes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_complete": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "join_pool_permutation": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "AB_pairs_total": 0,
+      "AB_pairs_checked": 0,
+      "CD_pairs_raw": 0,
+      "CD_pairs_hashed": 0,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "empty_complete_pool",
+      "seconds": 5.575e-05,
+      "pool_representation": "one word per full exact correlation key within each fixed coarse row; existence only, not matrix-class enumeration",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "coarse_profile_index": 0,
+        "centered_rows": [
+          [
+            -13,
+            -9,
+            -9,
+            -9,
+            -9,
+            -9
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          20736,
+          810000,
+          810000,
+          810000
+        ],
+        "total_raw_rows": 2450736,
+        "best_balanced_raw_pair_box": 656100000000,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      },
+      "source_variant": "search_twisted.cpp",
+      "source_sha256": "2c20dfa7bf81f6667e7a07038212ae047f1ea7cef50c5b9ef2aeef9062a7d2d0"
+    },
+    {
+      "p": 11,
+      "r": 13,
+      "order": 3452,
+      "modes": "SSSS",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 26,
+      "raw_pool_words": [
+        0,
+        3600,
+        3600,
+        3600
+      ],
+      "considered": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accepted_literal_rows": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_sizes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_complete": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "join_pool_permutation": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "AB_pairs_total": 0,
+      "AB_pairs_checked": 0,
+      "CD_pairs_raw": 0,
+      "CD_pairs_hashed": 0,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "empty_complete_pool",
+      "seconds": 6.4458e-05,
+      "pool_representation": "one word per full exact correlation key within each fixed coarse row; existence only, not matrix-class enumeration",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "coarse_profile_index": 0,
+        "centered_rows": [
+          [
+            -13,
+            -9,
+            -9,
+            -9,
+            -9,
+            -9
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          20736,
+          810000,
+          810000,
+          810000
+        ],
+        "total_raw_rows": 2450736,
+        "best_balanced_raw_pair_box": 656100000000,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      },
+      "source_variant": "search_twisted.cpp",
+      "source_sha256": "2c20dfa7bf81f6667e7a07038212ae047f1ea7cef50c5b9ef2aeef9062a7d2d0"
+    },
+    {
+      "p": 11,
+      "r": 13,
+      "order": 3452,
+      "modes": "BBBB",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 26,
+      "raw_pool_words": [
+        0,
+        3600,
+        3600,
+        3600
+      ],
+      "considered": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accepted_literal_rows": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_sizes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_complete": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "join_pool_permutation": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "AB_pairs_total": 0,
+      "AB_pairs_checked": 0,
+      "CD_pairs_raw": 0,
+      "CD_pairs_hashed": 0,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "empty_complete_pool",
+      "seconds": 5.6541e-05,
+      "pool_representation": "one word per full exact correlation key within each fixed coarse row; existence only, not matrix-class enumeration",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "coarse_profile_index": 0,
+        "centered_rows": [
+          [
+            -13,
+            -9,
+            -9,
+            -9,
+            -9,
+            -9
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          20736,
+          810000,
+          810000,
+          810000
+        ],
+        "total_raw_rows": 2450736,
+        "best_balanced_raw_pair_box": 656100000000,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      },
+      "source_variant": "search_twisted.cpp",
+      "source_sha256": "2c20dfa7bf81f6667e7a07038212ae047f1ea7cef50c5b9ef2aeef9062a7d2d0"
+    },
+    {
+      "p": 11,
+      "r": 13,
+      "order": 3452,
+      "modes": "PPPP",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 26,
+      "raw_pool_words": [
+        4608,
+        3600,
+        3600,
+        3600
+      ],
+      "considered": [
+        0,
+        3600,
+        0,
+        0
+      ],
+      "accepted_literal_rows": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_sizes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_complete": [
+        false,
+        true,
+        false,
+        false
+      ],
+      "join_pool_permutation": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "AB_pairs_total": 0,
+      "AB_pairs_checked": 0,
+      "CD_pairs_raw": 0,
+      "CD_pairs_hashed": 0,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "empty_complete_pool",
+      "seconds": 0.000469292,
+      "pool_representation": "one word per full exact correlation key within each fixed coarse row; existence only, not matrix-class enumeration",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "coarse_profile_index": 6,
+        "centered_rows": [
+          [
+            -9,
+            -11,
+            -9,
+            -9,
+            -9,
+            -11
+          ],
+          [
+            -3,
+            -1,
+            1,
+            -1,
+            1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          41472,
+          162000,
+          810000,
+          810000
+        ],
+        "total_raw_rows": 1823472,
+        "best_balanced_raw_pair_box": 131220000000,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      },
+      "source_variant": "search_twisted.cpp",
+      "source_sha256": "2c20dfa7bf81f6667e7a07038212ae047f1ea7cef50c5b9ef2aeef9062a7d2d0"
+    },
+    {
+      "p": 11,
+      "r": 13,
+      "order": 3452,
+      "modes": "SSSS",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 26,
+      "raw_pool_words": [
+        0,
+        3600,
+        3600,
+        3600
+      ],
+      "considered": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accepted_literal_rows": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_sizes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_complete": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "join_pool_permutation": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "AB_pairs_total": 0,
+      "AB_pairs_checked": 0,
+      "CD_pairs_raw": 0,
+      "CD_pairs_hashed": 0,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "empty_complete_pool",
+      "seconds": 0.000111125,
+      "pool_representation": "one word per full exact correlation key within each fixed coarse row; existence only, not matrix-class enumeration",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "coarse_profile_index": 6,
+        "centered_rows": [
+          [
+            -9,
+            -11,
+            -9,
+            -9,
+            -9,
+            -11
+          ],
+          [
+            -3,
+            -1,
+            1,
+            -1,
+            1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          41472,
+          162000,
+          810000,
+          810000
+        ],
+        "total_raw_rows": 1823472,
+        "best_balanced_raw_pair_box": 131220000000,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      },
+      "source_variant": "search_twisted.cpp",
+      "source_sha256": "2c20dfa7bf81f6667e7a07038212ae047f1ea7cef50c5b9ef2aeef9062a7d2d0"
+    },
+    {
+      "p": 11,
+      "r": 13,
+      "order": 3452,
+      "modes": "BBBB",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 26,
+      "raw_pool_words": [
+        0,
+        3600,
+        3600,
+        3600
+      ],
+      "considered": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accepted_literal_rows": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_sizes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_complete": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "join_pool_permutation": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "AB_pairs_total": 0,
+      "AB_pairs_checked": 0,
+      "CD_pairs_raw": 0,
+      "CD_pairs_hashed": 0,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "empty_complete_pool",
+      "seconds": 5.7791e-05,
+      "pool_representation": "one word per full exact correlation key within each fixed coarse row; existence only, not matrix-class enumeration",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "coarse_profile_index": 6,
+        "centered_rows": [
+          [
+            -9,
+            -11,
+            -9,
+            -9,
+            -9,
+            -11
+          ],
+          [
+            -3,
+            -1,
+            1,
+            -1,
+            1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          41472,
+          162000,
+          810000,
+          810000
+        ],
+        "total_raw_rows": 1823472,
+        "best_balanced_raw_pair_box": 131220000000,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      },
+      "source_variant": "search_twisted.cpp",
+      "source_sha256": "2c20dfa7bf81f6667e7a07038212ae047f1ea7cef50c5b9ef2aeef9062a7d2d0"
+    },
+    {
+      "p": 11,
+      "r": 13,
+      "order": 3452,
+      "modes": "PPPP",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 26,
+      "raw_pool_words": [
+        2304,
+        3600,
+        3600,
+        3600
+      ],
+      "considered": [
+        2304,
+        0,
+        0,
+        0
+      ],
+      "accepted_literal_rows": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_sizes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_complete": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "join_pool_permutation": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "AB_pairs_total": 0,
+      "AB_pairs_checked": 0,
+      "CD_pairs_raw": 0,
+      "CD_pairs_hashed": 0,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "empty_complete_pool",
+      "seconds": 0.0002345,
+      "pool_representation": "one word per full exact correlation key within each fixed coarse row; existence only, not matrix-class enumeration",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "coarse_profile_index": 8,
+        "centered_rows": [
+          [
+            -11,
+            -9,
+            -9,
+            -11,
+            -9,
+            -9
+          ],
+          [
+            -3,
+            -1,
+            -1,
+            1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          82944,
+          162000,
+          810000,
+          810000
+        ],
+        "total_raw_rows": 1864944,
+        "best_balanced_raw_pair_box": 131220000000,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      },
+      "source_variant": "search_twisted.cpp",
+      "source_sha256": "2c20dfa7bf81f6667e7a07038212ae047f1ea7cef50c5b9ef2aeef9062a7d2d0"
+    },
+    {
+      "p": 11,
+      "r": 13,
+      "order": 3452,
+      "modes": "SSSS",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 26,
+      "raw_pool_words": [
+        2304,
+        3600,
+        3600,
+        3600
+      ],
+      "considered": [
+        2304,
+        0,
+        0,
+        0
+      ],
+      "accepted_literal_rows": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_sizes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_complete": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "join_pool_permutation": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "AB_pairs_total": 0,
+      "AB_pairs_checked": 0,
+      "CD_pairs_raw": 0,
+      "CD_pairs_hashed": 0,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "empty_complete_pool",
+      "seconds": 0.000561333,
+      "pool_representation": "one word per full exact correlation key within each fixed coarse row; existence only, not matrix-class enumeration",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "coarse_profile_index": 8,
+        "centered_rows": [
+          [
+            -11,
+            -9,
+            -9,
+            -11,
+            -9,
+            -9
+          ],
+          [
+            -3,
+            -1,
+            -1,
+            1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          82944,
+          162000,
+          810000,
+          810000
+        ],
+        "total_raw_rows": 1864944,
+        "best_balanced_raw_pair_box": 131220000000,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      },
+      "source_variant": "search_twisted.cpp",
+      "source_sha256": "2c20dfa7bf81f6667e7a07038212ae047f1ea7cef50c5b9ef2aeef9062a7d2d0"
+    },
+    {
+      "p": 11,
+      "r": 13,
+      "order": 3452,
+      "modes": "BBBB",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 26,
+      "raw_pool_words": [
+        0,
+        3600,
+        3600,
+        3600
+      ],
+      "considered": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accepted_literal_rows": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_sizes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_complete": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "join_pool_permutation": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "AB_pairs_total": 0,
+      "AB_pairs_checked": 0,
+      "CD_pairs_raw": 0,
+      "CD_pairs_hashed": 0,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "empty_complete_pool",
+      "seconds": 5.625e-05,
+      "pool_representation": "one word per full exact correlation key within each fixed coarse row; existence only, not matrix-class enumeration",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "coarse_profile_index": 8,
+        "centered_rows": [
+          [
+            -11,
+            -9,
+            -9,
+            -11,
+            -9,
+            -9
+          ],
+          [
+            -3,
+            -1,
+            -1,
+            1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          82944,
+          162000,
+          810000,
+          810000
+        ],
+        "total_raw_rows": 1864944,
+        "best_balanced_raw_pair_box": 131220000000,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      },
+      "source_variant": "search_twisted.cpp",
+      "source_sha256": "2c20dfa7bf81f6667e7a07038212ae047f1ea7cef50c5b9ef2aeef9062a7d2d0"
+    },
+    {
+      "p": 19,
+      "r": 9,
+      "order": 4124,
+      "modes": "PPPP",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 26,
+      "raw_pool_words": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "considered": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accepted_literal_rows": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_sizes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_complete": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "join_pool_permutation": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "AB_pairs_total": 0,
+      "AB_pairs_checked": 0,
+      "CD_pairs_raw": 0,
+      "CD_pairs_hashed": 0,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "empty_complete_pool",
+      "seconds": 6.4458e-05,
+      "pool_representation": "one word per full exact correlation key within each fixed coarse row; existence only, not matrix-class enumeration",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "coarse_profile_index": 0,
+        "centered_rows": [
+          [
+            -11,
+            -7,
+            -7,
+            -7,
+            -7,
+            -7
+          ],
+          [
+            -9,
+            -7,
+            -7,
+            -7,
+            -7,
+            -7
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          10368,
+          31104,
+          331776,
+          331776
+        ],
+        "total_raw_rows": 705024,
+        "best_balanced_raw_pair_box": 10319560704,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      },
+      "source_variant": "search_twisted.cpp",
+      "source_sha256": "2c20dfa7bf81f6667e7a07038212ae047f1ea7cef50c5b9ef2aeef9062a7d2d0"
+    },
+    {
+      "p": 19,
+      "r": 9,
+      "order": 4124,
+      "modes": "SSSS",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 26,
+      "raw_pool_words": [
+        1152,
+        3456,
+        0,
+        0
+      ],
+      "considered": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accepted_literal_rows": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_sizes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_complete": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "join_pool_permutation": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "AB_pairs_total": 0,
+      "AB_pairs_checked": 0,
+      "CD_pairs_raw": 0,
+      "CD_pairs_hashed": 0,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "empty_complete_pool",
+      "seconds": 6.525e-05,
+      "pool_representation": "one word per full exact correlation key within each fixed coarse row; existence only, not matrix-class enumeration",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "coarse_profile_index": 0,
+        "centered_rows": [
+          [
+            -11,
+            -7,
+            -7,
+            -7,
+            -7,
+            -7
+          ],
+          [
+            -9,
+            -7,
+            -7,
+            -7,
+            -7,
+            -7
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          10368,
+          31104,
+          331776,
+          331776
+        ],
+        "total_raw_rows": 705024,
+        "best_balanced_raw_pair_box": 10319560704,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      },
+      "source_variant": "search_twisted.cpp",
+      "source_sha256": "2c20dfa7bf81f6667e7a07038212ae047f1ea7cef50c5b9ef2aeef9062a7d2d0"
+    },
+    {
+      "p": 19,
+      "r": 9,
+      "order": 4124,
+      "modes": "BBBB",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 26,
+      "raw_pool_words": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "considered": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accepted_literal_rows": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_sizes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_complete": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "join_pool_permutation": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "AB_pairs_total": 0,
+      "AB_pairs_checked": 0,
+      "CD_pairs_raw": 0,
+      "CD_pairs_hashed": 0,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "empty_complete_pool",
+      "seconds": 6.0333e-05,
+      "pool_representation": "one word per full exact correlation key within each fixed coarse row; existence only, not matrix-class enumeration",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "coarse_profile_index": 0,
+        "centered_rows": [
+          [
+            -11,
+            -7,
+            -7,
+            -7,
+            -7,
+            -7
+          ],
+          [
+            -9,
+            -7,
+            -7,
+            -7,
+            -7,
+            -7
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          10368,
+          31104,
+          331776,
+          331776
+        ],
+        "total_raw_rows": 705024,
+        "best_balanced_raw_pair_box": 10319560704,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      },
+      "source_variant": "search_twisted.cpp",
+      "source_sha256": "2c20dfa7bf81f6667e7a07038212ae047f1ea7cef50c5b9ef2aeef9062a7d2d0"
+    },
+    {
+      "p": 11,
+      "r": 19,
+      "order": 5036,
+      "modes": "PPPP",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 24,
+      "raw_pool_words": [
+        11664,
+        432,
+        0,
+        0
+      ],
+      "considered": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accepted_literal_rows": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_sizes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_complete": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "join_pool_permutation": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "AB_pairs_total": 0,
+      "AB_pairs_checked": 0,
+      "CD_pairs_raw": 0,
+      "CD_pairs_hashed": 0,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "empty_complete_pool",
+      "seconds": 6.4458e-05,
+      "pool_representation": "one word per full exact correlation key within each fixed coarse row; existence only, not matrix-class enumeration",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "coarse_profile_index": 2,
+        "centered_rows": [
+          [
+            -9,
+            -9,
+            -9,
+            -9,
+            -9,
+            -9
+          ],
+          [
+            -7,
+            -9,
+            -7,
+            -7,
+            -7,
+            -9
+          ],
+          [
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            -1
+          ],
+          [
+            -1,
+            1,
+            1,
+            -1,
+            1,
+            1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          104976,
+          3888,
+          331776,
+          331776
+        ],
+        "total_raw_rows": 772416,
+        "best_balanced_raw_pair_box": 34828517376,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      },
+      "source_variant": "search_twisted.cpp",
+      "source_sha256": "2c20dfa7bf81f6667e7a07038212ae047f1ea7cef50c5b9ef2aeef9062a7d2d0"
+    },
+    {
+      "p": 11,
+      "r": 19,
+      "order": 5036,
+      "modes": "SSSS",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 24,
+      "raw_pool_words": [
+        1296,
+        432,
+        0,
+        0
+      ],
+      "considered": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accepted_literal_rows": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_sizes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_complete": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "join_pool_permutation": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "AB_pairs_total": 0,
+      "AB_pairs_checked": 0,
+      "CD_pairs_raw": 0,
+      "CD_pairs_hashed": 0,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "empty_complete_pool",
+      "seconds": 6.2916e-05,
+      "pool_representation": "one word per full exact correlation key within each fixed coarse row; existence only, not matrix-class enumeration",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "coarse_profile_index": 2,
+        "centered_rows": [
+          [
+            -9,
+            -9,
+            -9,
+            -9,
+            -9,
+            -9
+          ],
+          [
+            -7,
+            -9,
+            -7,
+            -7,
+            -7,
+            -9
+          ],
+          [
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            -1
+          ],
+          [
+            -1,
+            1,
+            1,
+            -1,
+            1,
+            1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          104976,
+          3888,
+          331776,
+          331776
+        ],
+        "total_raw_rows": 772416,
+        "best_balanced_raw_pair_box": 34828517376,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      },
+      "source_variant": "search_twisted.cpp",
+      "source_sha256": "2c20dfa7bf81f6667e7a07038212ae047f1ea7cef50c5b9ef2aeef9062a7d2d0"
+    },
+    {
+      "p": 11,
+      "r": 19,
+      "order": 5036,
+      "modes": "BBBB",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 24,
+      "raw_pool_words": [
+        1296,
+        432,
+        0,
+        0
+      ],
+      "considered": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accepted_literal_rows": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_sizes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_complete": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "join_pool_permutation": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "AB_pairs_total": 0,
+      "AB_pairs_checked": 0,
+      "CD_pairs_raw": 0,
+      "CD_pairs_hashed": 0,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "empty_complete_pool",
+      "seconds": 8.3333e-05,
+      "pool_representation": "one word per full exact correlation key within each fixed coarse row; existence only, not matrix-class enumeration",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "coarse_profile_index": 2,
+        "centered_rows": [
+          [
+            -9,
+            -9,
+            -9,
+            -9,
+            -9,
+            -9
+          ],
+          [
+            -7,
+            -9,
+            -7,
+            -7,
+            -7,
+            -9
+          ],
+          [
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            -1
+          ],
+          [
+            -1,
+            1,
+            1,
+            -1,
+            1,
+            1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          104976,
+          3888,
+          331776,
+          331776
+        ],
+        "total_raw_rows": 772416,
+        "best_balanced_raw_pair_box": 34828517376,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      },
+      "source_variant": "search_twisted.cpp",
+      "source_sha256": "2c20dfa7bf81f6667e7a07038212ae047f1ea7cef50c5b9ef2aeef9062a7d2d0"
+    },
+    {
+      "p": 11,
+      "r": 19,
+      "order": 5036,
+      "modes": "PPPP",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 24,
+      "raw_pool_words": [
+        11664,
+        1296,
+        0,
+        0
+      ],
+      "considered": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accepted_literal_rows": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_sizes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_complete": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "join_pool_permutation": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "AB_pairs_total": 0,
+      "AB_pairs_checked": 0,
+      "CD_pairs_raw": 0,
+      "CD_pairs_hashed": 0,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "empty_complete_pool",
+      "seconds": 6.4625e-05,
+      "pool_representation": "one word per full exact correlation key within each fixed coarse row; existence only, not matrix-class enumeration",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "coarse_profile_index": 3,
+        "centered_rows": [
+          [
+            -9,
+            -9,
+            -9,
+            -9,
+            -9,
+            -9
+          ],
+          [
+            -9,
+            -7,
+            -7,
+            -9,
+            -7,
+            -7
+          ],
+          [
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          104976,
+          11664,
+          331776,
+          331776
+        ],
+        "total_raw_rows": 780192,
+        "best_balanced_raw_pair_box": 34828517376,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      },
+      "source_variant": "search_twisted.cpp",
+      "source_sha256": "2c20dfa7bf81f6667e7a07038212ae047f1ea7cef50c5b9ef2aeef9062a7d2d0"
+    },
+    {
+      "p": 11,
+      "r": 19,
+      "order": 5036,
+      "modes": "SSSS",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 24,
+      "raw_pool_words": [
+        1296,
+        144,
+        0,
+        0
+      ],
+      "considered": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accepted_literal_rows": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_sizes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_complete": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "join_pool_permutation": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "AB_pairs_total": 0,
+      "AB_pairs_checked": 0,
+      "CD_pairs_raw": 0,
+      "CD_pairs_hashed": 0,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "empty_complete_pool",
+      "seconds": 6.0875e-05,
+      "pool_representation": "one word per full exact correlation key within each fixed coarse row; existence only, not matrix-class enumeration",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "coarse_profile_index": 3,
+        "centered_rows": [
+          [
+            -9,
+            -9,
+            -9,
+            -9,
+            -9,
+            -9
+          ],
+          [
+            -9,
+            -7,
+            -7,
+            -9,
+            -7,
+            -7
+          ],
+          [
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          104976,
+          11664,
+          331776,
+          331776
+        ],
+        "total_raw_rows": 780192,
+        "best_balanced_raw_pair_box": 34828517376,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      },
+      "source_variant": "search_twisted.cpp",
+      "source_sha256": "2c20dfa7bf81f6667e7a07038212ae047f1ea7cef50c5b9ef2aeef9062a7d2d0"
+    },
+    {
+      "p": 11,
+      "r": 19,
+      "order": 5036,
+      "modes": "BBBB",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 24,
+      "raw_pool_words": [
+        1296,
+        144,
+        0,
+        0
+      ],
+      "considered": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accepted_literal_rows": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_sizes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_complete": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "join_pool_permutation": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "AB_pairs_total": 0,
+      "AB_pairs_checked": 0,
+      "CD_pairs_raw": 0,
+      "CD_pairs_hashed": 0,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "empty_complete_pool",
+      "seconds": 6.6875e-05,
+      "pool_representation": "one word per full exact correlation key within each fixed coarse row; existence only, not matrix-class enumeration",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "coarse_profile_index": 3,
+        "centered_rows": [
+          [
+            -9,
+            -9,
+            -9,
+            -9,
+            -9,
+            -9
+          ],
+          [
+            -9,
+            -7,
+            -7,
+            -9,
+            -7,
+            -7
+          ],
+          [
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          104976,
+          11664,
+          331776,
+          331776
+        ],
+        "total_raw_rows": 780192,
+        "best_balanced_raw_pair_box": 34828517376,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      },
+      "source_variant": "search_twisted.cpp",
+      "source_sha256": "2c20dfa7bf81f6667e7a07038212ae047f1ea7cef50c5b9ef2aeef9062a7d2d0"
+    },
+    {
+      "p": 11,
+      "r": 19,
+      "order": 5036,
+      "modes": "PPPP",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 24,
+      "raw_pool_words": [
+        3888,
+        1296,
+        0,
+        0
+      ],
+      "considered": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accepted_literal_rows": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_sizes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_complete": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "join_pool_permutation": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "AB_pairs_total": 0,
+      "AB_pairs_checked": 0,
+      "CD_pairs_raw": 0,
+      "CD_pairs_hashed": 0,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "empty_complete_pool",
+      "seconds": 8.5292e-05,
+      "pool_representation": "one word per full exact correlation key within each fixed coarse row; existence only, not matrix-class enumeration",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "coarse_profile_index": 5,
+        "centered_rows": [
+          [
+            -9,
+            -9,
+            -7,
+            -9,
+            -7,
+            -9
+          ],
+          [
+            -7,
+            -9,
+            -9,
+            -7,
+            -9,
+            -9
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          34992,
+          11664,
+          331776,
+          331776
+        ],
+        "total_raw_rows": 710208,
+        "best_balanced_raw_pair_box": 11609505792,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      },
+      "source_variant": "search_twisted.cpp",
+      "source_sha256": "2c20dfa7bf81f6667e7a07038212ae047f1ea7cef50c5b9ef2aeef9062a7d2d0"
+    },
+    {
+      "p": 11,
+      "r": 19,
+      "order": 5036,
+      "modes": "SSSS",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 24,
+      "raw_pool_words": [
+        432,
+        1296,
+        0,
+        0
+      ],
+      "considered": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accepted_literal_rows": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_sizes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_complete": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "join_pool_permutation": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "AB_pairs_total": 0,
+      "AB_pairs_checked": 0,
+      "CD_pairs_raw": 0,
+      "CD_pairs_hashed": 0,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "empty_complete_pool",
+      "seconds": 7.3291e-05,
+      "pool_representation": "one word per full exact correlation key within each fixed coarse row; existence only, not matrix-class enumeration",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "coarse_profile_index": 5,
+        "centered_rows": [
+          [
+            -9,
+            -9,
+            -7,
+            -9,
+            -7,
+            -9
+          ],
+          [
+            -7,
+            -9,
+            -9,
+            -7,
+            -9,
+            -9
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          34992,
+          11664,
+          331776,
+          331776
+        ],
+        "total_raw_rows": 710208,
+        "best_balanced_raw_pair_box": 11609505792,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      },
+      "source_variant": "search_twisted.cpp",
+      "source_sha256": "2c20dfa7bf81f6667e7a07038212ae047f1ea7cef50c5b9ef2aeef9062a7d2d0"
+    },
+    {
+      "p": 11,
+      "r": 19,
+      "order": 5036,
+      "modes": "BBBB",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 24,
+      "raw_pool_words": [
+        432,
+        1296,
+        0,
+        0
+      ],
+      "considered": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "accepted_literal_rows": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_sizes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_complete": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "join_pool_permutation": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "AB_pairs_total": 0,
+      "AB_pairs_checked": 0,
+      "CD_pairs_raw": 0,
+      "CD_pairs_hashed": 0,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "empty_complete_pool",
+      "seconds": 7.125e-05,
+      "pool_representation": "one word per full exact correlation key within each fixed coarse row; existence only, not matrix-class enumeration",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "coarse_profile_index": 5,
+        "centered_rows": [
+          [
+            -9,
+            -9,
+            -7,
+            -9,
+            -7,
+            -9
+          ],
+          [
+            -7,
+            -9,
+            -9,
+            -7,
+            -9,
+            -9
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          34992,
+          11664,
+          331776,
+          331776
+        ],
+        "total_raw_rows": 710208,
+        "best_balanced_raw_pair_box": 11609505792,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      },
+      "source_variant": "search_twisted.cpp",
+      "source_sha256": "2c20dfa7bf81f6667e7a07038212ae047f1ea7cef50c5b9ef2aeef9062a7d2d0"
+    }
+  ],
+  "total_completed_two_free_cells": 2,
+  "total_completed_twisted_cells": 30,
+  "total_completed_matching_model_cells": 16,
+  "total_completed_model_cells_including_empty_row_gates": 56,
+  "model_regions_overlap": true,
+  "earlier_two_free_capped_native_seconds": 1.92754,
+  "source_scope_notes": {
+    "field_groups": "N is the additive group of F_p x F_r. Prime powers 9 and 27 are finite fields, not cyclic rings.",
+    "R": "Each row independently satisfies f(-q,n)=f(q,n).",
+    "F": "Six Q fibres independent in that row; existing independent field-QR invariance retained.",
+    "P": "Common source action (-q,h_p*x,y), with h_p a field nonsquare; q=0,3 fibres fixed by the resulting p-QR/NQR class swap.",
+    "S": "Common source action (-q,x,h_r*y), with h_r a field nonsquare; q=0,3 fibres fixed by the resulting r-QR/NQR class swap.",
+    "B": "Common source action (-q,h_p*x,h_r*y), both field multipliers nonsquare; q=0,3 fibres fixed by both class swaps.",
+    "PAF_key_dedup": "Existence only. Full exact PAF signatures identify homometric rows at the same fixed coarse profile. U permits retaining a representative from any permitted R/P/S/B mode; earlier fixed-mode runs dedup only within their mode. No matrix equivalence classification is claimed.",
+    "constant_subspace": "N-trivial frequencies omitted from matching keys because prescribed coarse row fixes them exactly; the exceptional N-trivial nonzero-Q total energy is 20.",
+    "word_order": "Saved witness words are in join_pool_permutation order and must be unpermuted before independent core replay.",
+    "pending": "No match occurred, so no binary core or border completion was asserted.",
+    "U": "Each independent row belongs to the union of R/P/S/B at its fixed coarse row. Cross-mode full-key dedup retains an actual literal representative and its originating mode."
+  },
+  "native_derivative_Fourier_model_checks": {
+    "exact_source_text_equal": true,
+    "base": "search_full.cpp",
+    "derivatives": [
+      "search_dedup.cpp",
+      "search_twisted.cpp",
+      "search_union.cpp"
+    ],
+    "Model_source_sha256": "ea225879fdb0538c5495d221f60b0188e6e75a02e05b2c2f05422f6fceeabc25"
+  },
+  "literal_dedup_and_twist_verification": {
+    "success": true,
+    "scope": "Independent literal finite-field checks of dedup examples and coupled actions.\nNo core or matrix existence claim. Does not import a native search engine.",
+    "dedup_literal_examples": [
+      {
+        "p": 7,
+        "r": 17,
+        "pool": 3,
+        "first_word": 5723628396430483,
+        "second_word": 9656536362525843,
+        "all_literal_PAF_shifts_equal": true,
+        "shifts": 714,
+        "coarse_row_equal": true,
+        "distinct_literal_rows": true,
+        "PAF_sha256": "352aff22f0e40edd28daa840c2bcd5d82bf474ae0a9b2444f5c15631d4964a8b"
+      },
+      {
+        "p": 7,
+        "r": 17,
+        "pool": 3,
+        "first_word": 5723613364044947,
+        "second_word": 9656551394911379,
+        "all_literal_PAF_shifts_equal": true,
+        "shifts": 714,
+        "coarse_row_equal": true,
+        "distinct_literal_rows": true,
+        "PAF_sha256": "b87047973822438ca5834b1dffdd24362522694935c34bfb990200038741051f"
+      },
+      {
+        "p": 11,
+        "r": 19,
+        "pool": 2,
+        "first_word": 6039844422506043,
+        "second_word": 9972797485758011,
+        "all_literal_PAF_shifts_equal": true,
+        "shifts": 1254,
+        "coarse_row_equal": true,
+        "distinct_literal_rows": true,
+        "PAF_sha256": "f78877948893313f6286eb6b83a40bbdc407c2a4920832017b2d7983cf2d5571"
+      },
+      {
+        "p": 11,
+        "r": 19,
+        "pool": 2,
+        "first_word": 6039844690941499,
+        "second_word": 9972797754193467,
+        "all_literal_PAF_shifts_equal": true,
+        "shifts": 1254,
+        "coarse_row_equal": true,
+        "distinct_literal_rows": true,
+        "PAF_sha256": "12502a3c685d63e4c5f8f588cfc2d829828f94a6b259a747e24c2ce0fbfa2498"
+      },
+      {
+        "p": 19,
+        "r": 9,
+        "pool": 2,
+        "first_word": 6028454125721147,
+        "second_word": 6098685430422075,
+        "all_literal_PAF_shifts_equal": true,
+        "shifts": 1026,
+        "coarse_row_equal": true,
+        "distinct_literal_rows": true,
+        "PAF_sha256": "ae08a2c71913c728cbe0cdc44b18ffc5279f1b89d8302bd3322fbb9a55e1201f"
+      },
+      {
+        "p": 19,
+        "r": 9,
+        "pool": 2,
+        "first_word": 6028461641913915,
+        "second_word": 6098692946614843,
+        "all_literal_PAF_shifts_equal": true,
+        "shifts": 1026,
+        "coarse_row_equal": true,
+        "distinct_literal_rows": true,
+        "PAF_sha256": "7902e54c7f9d2c02ea7ecbb3bac5852c0aeb230bafa78c777d94a5f5ba4611a3"
+      }
+    ],
+    "total_dedup_PAF_shifts_checked": 5988,
+    "free_Q_homometric_fixtures": [
+      {
+        "p": 7,
+        "r": 17,
+        "first_word": 15930571929835748,
+        "second_word": 12556743063140636,
+        "mode": "F",
+        "coarse_row": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "full_native_norm_keys_equal": true,
+        "all_literal_PAF_shifts_equal": true,
+        "literal_shifts_checked": 714,
+        "construction": "full group inversion of an independently sampled six-fibre row; diagnostic only"
+      },
+      {
+        "p": 11,
+        "r": 9,
+        "first_word": 7978791402529959,
+        "second_word": 13873265697764631,
+        "mode": "F",
+        "coarse_row": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "full_native_norm_keys_equal": true,
+        "all_literal_PAF_shifts_equal": true,
+        "literal_shifts_checked": 594,
+        "construction": "full group inversion of an independently sampled six-fibre row; diagnostic only"
+      },
+      {
+        "p": 11,
+        "r": 19,
+        "first_word": 12486251923023300,
+        "second_word": 10016696436865082,
+        "mode": "F",
+        "coarse_row": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "full_native_norm_keys_equal": true,
+        "all_literal_PAF_shifts_equal": true,
+        "literal_shifts_checked": 1254,
+        "construction": "full group inversion of an independently sampled six-fibre row; diagnostic only"
+      }
+    ],
+    "coupled_action_literal_controls": [
+      {
+        "p": 7,
+        "r": 17,
+        "mode": "P",
+        "word": 17095481950895096,
+        "actual_nonsquare_multipliers": [
+          3,
+          1
+        ],
+        "literal_generator_invariance": true,
+        "negative_one_bit_control_rejected": true,
+        "positions_checked": 714
+      },
+      {
+        "p": 7,
+        "r": 17,
+        "mode": "S",
+        "word": 15004951255923135,
+        "actual_nonsquare_multipliers": [
+          1,
+          3
+        ],
+        "literal_generator_invariance": true,
+        "negative_one_bit_control_rejected": true,
+        "positions_checked": 714
+      },
+      {
+        "p": 7,
+        "r": 17,
+        "mode": "B",
+        "word": 5709246096296369,
+        "actual_nonsquare_multipliers": [
+          3,
+          3
+        ],
+        "literal_generator_invariance": true,
+        "negative_one_bit_control_rejected": true,
+        "positions_checked": 714
+      },
+      {
+        "p": 11,
+        "r": 9,
+        "mode": "P",
+        "word": 14153443436225973,
+        "actual_nonsquare_multipliers": [
+          2,
+          1
+        ],
+        "literal_generator_invariance": true,
+        "negative_one_bit_control_rejected": true,
+        "positions_checked": 594
+      },
+      {
+        "p": 11,
+        "r": 9,
+        "mode": "S",
+        "word": 14296547117452303,
+        "actual_nonsquare_multipliers": [
+          1,
+          4
+        ],
+        "literal_generator_invariance": true,
+        "negative_one_bit_control_rejected": true,
+        "positions_checked": 594
+      },
+      {
+        "p": 11,
+        "r": 9,
+        "mode": "B",
+        "word": 2547567531167822,
+        "actual_nonsquare_multipliers": [
+          2,
+          4
+        ],
+        "literal_generator_invariance": true,
+        "negative_one_bit_control_rejected": true,
+        "positions_checked": 594
+      },
+      {
+        "p": 11,
+        "r": 19,
+        "mode": "P",
+        "word": 17999122594791272,
+        "actual_nonsquare_multipliers": [
+          2,
+          1
+        ],
+        "literal_generator_invariance": true,
+        "negative_one_bit_control_rejected": true,
+        "positions_checked": 1254
+      },
+      {
+        "p": 11,
+        "r": 19,
+        "mode": "S",
+        "word": 16054716546125943,
+        "actual_nonsquare_multipliers": [
+          1,
+          2
+        ],
+        "literal_generator_invariance": true,
+        "negative_one_bit_control_rejected": true,
+        "positions_checked": 1254
+      },
+      {
+        "p": 11,
+        "r": 19,
+        "mode": "B",
+        "word": 17700488929837049,
+        "actual_nonsquare_multipliers": [
+          2,
+          2
+        ],
+        "literal_generator_invariance": true,
+        "negative_one_bit_control_rejected": true,
+        "positions_checked": 1254
+      }
+    ],
+    "checker_sha256": "e83e2f9d050114fd416556ff9904f2b802b999adef572916386c94e1b9010d32",
+    "seconds": 0.3149123340845108
+  },
+  "dedup_source_limit_note": "The retained run checks its 150000-distinct-class cap before testing whether the next accepted row duplicates an existing class. This can stop a future capped search early, but cannot create a false exhausted record. Neither completed two-free case reached that cap.",
+  "selection_manifests": {
+    "multiple-free-selection.json": "1eaa2f134e7bfaa0205a77583beac21e4d448cc2bd299f88f9ddf5f38e74e5e3"
+  },
+  "script_hashes": {
+    "scan.py": "eaecfa7429160a4d2b4490879a5ccef9dec5d4d479034174670690f9fd2483e9",
+    "run.py": "2c264ee3e4463017859607623705eb841e37aeced056fdcb70d0bbe0d58e42d3",
+    "run_mixed.py": "63f29ca35faa2b70744652f139b226ab0d751274c5432f3ce00bc38cbaa1f6fb",
+    "select_multiple.py": "fdbedc8b1c82f9cef68c051d249167e1e1b1fbf15bb0a5fe5fcb7736e8919dd4",
+    "run_multiple.py": "5b2c59230cce10ec37e3d3cdf07e774301824ac70d2aaceae189678849c91458",
+    "run_multiple_dedup.py": "c3f7d2f825610663661902beec8ad2facb4d9a2bf246074ae17414e3347bcbf3",
+    "run_twists.py": "ae72c80c3dc78abc3ff119350fd15a8ad8d7db64b42bab9214e25e034d339b50",
+    "check_dedup_and_twists.py": "e83e2f9d050114fd416556ff9904f2b802b999adef572916386c94e1b9010d32",
+    "check_union_controls.py": "4b2b44ae608b5a586e163312fb23d4b5daea6e0ff1aa2100a39e268eb76231bd"
+  },
+  "union_cells": [
+    {
+      "p": 11,
+      "r": 9,
+      "order": 2396,
+      "modes": "UUUU",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 26,
+      "raw_pool_words": [
+        46080,
+        34560,
+        43200,
+        820800
+      ],
+      "considered": [
+        46080,
+        34560,
+        43200,
+        820800
+      ],
+      "accepted_literal_rows": [
+        1080,
+        464,
+        696,
+        27064
+      ],
+      "pool_sizes": [
+        493,
+        232,
+        146,
+        6027
+      ],
+      "pool_complete": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "join_pool_permutation": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "origin_mode_order": "RPSB",
+      "raw_per_row_mode": [
+        [
+          41472,
+          0,
+          4608,
+          0
+        ],
+        [
+          32400,
+          720,
+          720,
+          720
+        ],
+        [
+          32400,
+          3600,
+          3600,
+          3600
+        ],
+        [
+          810000,
+          3600,
+          3600,
+          3600
+        ]
+      ],
+      "accepted_per_row_mode": [
+        [
+          1064,
+          0,
+          16,
+          0
+        ],
+        [
+          384,
+          0,
+          0,
+          80
+        ],
+        [
+          376,
+          0,
+          0,
+          320
+        ],
+        [
+          26744,
+          0,
+          0,
+          320
+        ]
+      ],
+      "retained_origins_per_row_mode": [
+        [
+          489,
+          0,
+          4,
+          0
+        ],
+        [
+          192,
+          0,
+          0,
+          40
+        ],
+        [
+          76,
+          0,
+          0,
+          70
+        ],
+        [
+          5957,
+          0,
+          0,
+          70
+        ]
+      ],
+      "AB_pairs_total": 2971311,
+      "AB_pairs_checked": 2971311,
+      "CD_pairs_raw": 33872,
+      "CD_pairs_hashed": 0,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "exhausted",
+      "seconds": 0.119221,
+      "pool_representation": "one actual word with originating R/P/S/B mode per exact PAF key within a fixed coarse row; existence only",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "coarse_profile_index": 2,
+        "centered_rows": [
+          [
+            -7,
+            -9,
+            -7,
+            -7,
+            -7,
+            -9
+          ],
+          [
+            -3,
+            -3,
+            -1,
+            -1,
+            -1,
+            -3
+          ],
+          [
+            -3,
+            -1,
+            -1,
+            -3,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          41472,
+          32400,
+          32400,
+          810000
+        ],
+        "total_raw_rows": 916272,
+        "best_balanced_raw_pair_box": 26244000000,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      }
+    },
+    {
+      "p": 11,
+      "r": 9,
+      "order": 2396,
+      "modes": "UUUU",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 26,
+      "raw_pool_words": [
+        87552,
+        34560,
+        164160,
+        820800
+      ],
+      "considered": [
+        87552,
+        34560,
+        164160,
+        820800
+      ],
+      "accepted_literal_rows": [
+        2408,
+        464,
+        2888,
+        27064
+      ],
+      "pool_sizes": [
+        560,
+        232,
+        1390,
+        6027
+      ],
+      "pool_complete": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "join_pool_permutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "origin_mode_order": "RPSB",
+      "raw_per_row_mode": [
+        [
+          82944,
+          2304,
+          2304,
+          0
+        ],
+        [
+          32400,
+          720,
+          720,
+          720
+        ],
+        [
+          162000,
+          720,
+          720,
+          720
+        ],
+        [
+          810000,
+          3600,
+          3600,
+          3600
+        ]
+      ],
+      "accepted_per_row_mode": [
+        [
+          2392,
+          0,
+          16,
+          0
+        ],
+        [
+          384,
+          0,
+          0,
+          80
+        ],
+        [
+          2808,
+          0,
+          0,
+          80
+        ],
+        [
+          26744,
+          0,
+          0,
+          320
+        ]
+      ],
+      "retained_origins_per_row_mode": [
+        [
+          557,
+          0,
+          3,
+          0
+        ],
+        [
+          192,
+          0,
+          0,
+          40
+        ],
+        [
+          1350,
+          0,
+          0,
+          40
+        ],
+        [
+          5957,
+          0,
+          0,
+          70
+        ]
+      ],
+      "AB_pairs_total": 8377530,
+      "AB_pairs_checked": 8377530,
+      "CD_pairs_raw": 129920,
+      "CD_pairs_hashed": 5864,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "exhausted",
+      "seconds": 0.171505,
+      "pool_representation": "one actual word with originating R/P/S/B mode per exact PAF key within a fixed coarse row; existence only",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "coarse_profile_index": 5,
+        "centered_rows": [
+          [
+            -9,
+            -7,
+            -7,
+            -9,
+            -7,
+            -7
+          ],
+          [
+            -3,
+            -3,
+            -1,
+            -1,
+            -1,
+            -3
+          ],
+          [
+            -1,
+            -3,
+            -1,
+            -1,
+            -1,
+            -3
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          82944,
+          32400,
+          162000,
+          810000
+        ],
+        "total_raw_rows": 1087344,
+        "best_balanced_raw_pair_box": 26244000000,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      }
+    },
+    {
+      "p": 11,
+      "r": 9,
+      "order": 2396,
+      "modes": "UUUU",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 26,
+      "raw_pool_words": [
+        43776,
+        1728,
+        43200,
+        172800
+      ],
+      "considered": [
+        0,
+        1728,
+        0,
+        0
+      ],
+      "accepted_literal_rows": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_sizes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_complete": [
+        false,
+        true,
+        false,
+        false
+      ],
+      "join_pool_permutation": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "origin_mode_order": "RPSB",
+      "raw_per_row_mode": [
+        [
+          41472,
+          0,
+          2304,
+          0
+        ],
+        [
+          1296,
+          144,
+          144,
+          144
+        ],
+        [
+          32400,
+          3600,
+          3600,
+          3600
+        ],
+        [
+          162000,
+          3600,
+          3600,
+          3600
+        ]
+      ],
+      "accepted_per_row_mode": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "retained_origins_per_row_mode": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "AB_pairs_total": 0,
+      "AB_pairs_checked": 0,
+      "CD_pairs_raw": 0,
+      "CD_pairs_hashed": 0,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "empty_complete_pool",
+      "seconds": 0.000179083,
+      "pool_representation": "one actual word with originating R/P/S/B mode per exact PAF key within a fixed coarse row; existence only",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "coarse_profile_index": 12,
+        "centered_rows": [
+          [
+            -9,
+            -7,
+            -7,
+            -7,
+            -7,
+            -7
+          ],
+          [
+            -3,
+            -3,
+            -3,
+            -3,
+            -3,
+            -3
+          ],
+          [
+            -3,
+            -1,
+            -1,
+            -3,
+            -1,
+            -1
+          ],
+          [
+            -3,
+            -1,
+            -1,
+            1,
+            -1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          41472,
+          1296,
+          32400,
+          162000
+        ],
+        "total_raw_rows": 237168,
+        "best_balanced_raw_pair_box": 1343692800,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      }
+    },
+    {
+      "p": 11,
+      "r": 13,
+      "order": 3452,
+      "modes": "UUUU",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 26,
+      "raw_pool_words": [
+        20736,
+        820800,
+        820800,
+        820800
+      ],
+      "considered": [
+        20736,
+        820800,
+        820800,
+        820800
+      ],
+      "accepted_literal_rows": [
+        336,
+        24128,
+        24128,
+        25984
+      ],
+      "pool_sizes": [
+        156,
+        5464,
+        5464,
+        11304
+      ],
+      "pool_complete": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "join_pool_permutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "origin_mode_order": "RPSB",
+      "raw_per_row_mode": [
+        [
+          20736,
+          0,
+          0,
+          0
+        ],
+        [
+          810000,
+          3600,
+          3600,
+          3600
+        ],
+        [
+          810000,
+          3600,
+          3600,
+          3600
+        ],
+        [
+          810000,
+          3600,
+          3600,
+          3600
+        ]
+      ],
+      "accepted_per_row_mode": [
+        [
+          336,
+          0,
+          0,
+          0
+        ],
+        [
+          23808,
+          0,
+          0,
+          320
+        ],
+        [
+          23808,
+          0,
+          0,
+          320
+        ],
+        [
+          25684,
+          0,
+          0,
+          300
+        ]
+      ],
+      "retained_origins_per_row_mode": [
+        [
+          156,
+          0,
+          0,
+          0
+        ],
+        [
+          5394,
+          0,
+          0,
+          70
+        ],
+        [
+          5394,
+          0,
+          0,
+          70
+        ],
+        [
+          11200,
+          0,
+          0,
+          104
+        ]
+      ],
+      "AB_pairs_total": 61765056,
+      "AB_pairs_checked": 61765056,
+      "CD_pairs_raw": 852384,
+      "CD_pairs_hashed": 104818,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "exhausted",
+      "seconds": 1.4191,
+      "pool_representation": "one actual word with originating R/P/S/B mode per exact PAF key within a fixed coarse row; existence only",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "coarse_profile_index": 0,
+        "centered_rows": [
+          [
+            -13,
+            -9,
+            -9,
+            -9,
+            -9,
+            -9
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          20736,
+          810000,
+          810000,
+          810000
+        ],
+        "total_raw_rows": 2450736,
+        "best_balanced_raw_pair_box": 656100000000,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      }
+    },
+    {
+      "p": 11,
+      "r": 13,
+      "order": 3452,
+      "modes": "UUUU",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 26,
+      "raw_pool_words": [
+        46080,
+        172800,
+        820800,
+        820800
+      ],
+      "considered": [
+        46080,
+        172800,
+        820800,
+        820800
+      ],
+      "accepted_literal_rows": [
+        584,
+        5176,
+        24128,
+        24128
+      ],
+      "pool_sizes": [
+        268,
+        2384,
+        5464,
+        5464
+      ],
+      "pool_complete": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "join_pool_permutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "origin_mode_order": "RPSB",
+      "raw_per_row_mode": [
+        [
+          41472,
+          4608,
+          0,
+          0
+        ],
+        [
+          162000,
+          3600,
+          3600,
+          3600
+        ],
+        [
+          810000,
+          3600,
+          3600,
+          3600
+        ],
+        [
+          810000,
+          3600,
+          3600,
+          3600
+        ]
+      ],
+      "accepted_per_row_mode": [
+        [
+          584,
+          0,
+          0,
+          0
+        ],
+        [
+          4876,
+          0,
+          0,
+          300
+        ],
+        [
+          23808,
+          0,
+          0,
+          320
+        ],
+        [
+          23808,
+          0,
+          0,
+          320
+        ]
+      ],
+      "retained_origins_per_row_mode": [
+        [
+          268,
+          0,
+          0,
+          0
+        ],
+        [
+          2280,
+          0,
+          0,
+          104
+        ],
+        [
+          5394,
+          0,
+          0,
+          70
+        ],
+        [
+          5394,
+          0,
+          0,
+          70
+        ]
+      ],
+      "AB_pairs_total": 29855296,
+      "AB_pairs_checked": 29855296,
+      "CD_pairs_raw": 638912,
+      "CD_pairs_hashed": 80844,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "exhausted",
+      "seconds": 0.661816,
+      "pool_representation": "one actual word with originating R/P/S/B mode per exact PAF key within a fixed coarse row; existence only",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "coarse_profile_index": 6,
+        "centered_rows": [
+          [
+            -9,
+            -11,
+            -9,
+            -9,
+            -9,
+            -11
+          ],
+          [
+            -3,
+            -1,
+            1,
+            -1,
+            1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          41472,
+          162000,
+          810000,
+          810000
+        ],
+        "total_raw_rows": 1823472,
+        "best_balanced_raw_pair_box": 131220000000,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      }
+    },
+    {
+      "p": 11,
+      "r": 13,
+      "order": 3452,
+      "modes": "UUUU",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 26,
+      "raw_pool_words": [
+        87552,
+        172800,
+        820800,
+        820800
+      ],
+      "considered": [
+        87552,
+        172800,
+        820800,
+        820800
+      ],
+      "accepted_literal_rows": [
+        1224,
+        4588,
+        24128,
+        25984
+      ],
+      "pool_sizes": [
+        260,
+        2094,
+        5464,
+        11304
+      ],
+      "pool_complete": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "join_pool_permutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "origin_mode_order": "RPSB",
+      "raw_per_row_mode": [
+        [
+          82944,
+          2304,
+          2304,
+          0
+        ],
+        [
+          162000,
+          3600,
+          3600,
+          3600
+        ],
+        [
+          810000,
+          3600,
+          3600,
+          3600
+        ],
+        [
+          810000,
+          3600,
+          3600,
+          3600
+        ]
+      ],
+      "accepted_per_row_mode": [
+        [
+          1224,
+          0,
+          0,
+          0
+        ],
+        [
+          4288,
+          0,
+          0,
+          300
+        ],
+        [
+          23808,
+          0,
+          0,
+          320
+        ],
+        [
+          25684,
+          0,
+          0,
+          300
+        ]
+      ],
+      "retained_origins_per_row_mode": [
+        [
+          260,
+          0,
+          0,
+          0
+        ],
+        [
+          2000,
+          0,
+          0,
+          94
+        ],
+        [
+          5394,
+          0,
+          0,
+          70
+        ],
+        [
+          11200,
+          0,
+          0,
+          104
+        ]
+      ],
+      "AB_pairs_total": 61765056,
+      "AB_pairs_checked": 61765056,
+      "CD_pairs_raw": 544440,
+      "CD_pairs_hashed": 74972,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "exhausted",
+      "seconds": 1.04286,
+      "pool_representation": "one actual word with originating R/P/S/B mode per exact PAF key within a fixed coarse row; existence only",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "coarse_profile_index": 8,
+        "centered_rows": [
+          [
+            -11,
+            -9,
+            -9,
+            -11,
+            -9,
+            -9
+          ],
+          [
+            -3,
+            -1,
+            -1,
+            1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          82944,
+          162000,
+          810000,
+          810000
+        ],
+        "total_raw_rows": 1864944,
+        "best_balanced_raw_pair_box": 131220000000,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      }
+    },
+    {
+      "p": 19,
+      "r": 9,
+      "order": 4124,
+      "modes": "UUUU",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 26,
+      "raw_pool_words": [
+        11520,
+        34560,
+        331776,
+        331776
+      ],
+      "considered": [
+        11520,
+        34560,
+        331776,
+        331776
+      ],
+      "accepted_literal_rows": [
+        168,
+        992,
+        10248,
+        10248
+      ],
+      "pool_sizes": [
+        84,
+        404,
+        1922,
+        1922
+      ],
+      "pool_complete": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "join_pool_permutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "origin_mode_order": "RPSB",
+      "raw_per_row_mode": [
+        [
+          10368,
+          0,
+          1152,
+          0
+        ],
+        [
+          31104,
+          0,
+          3456,
+          0
+        ],
+        [
+          331776,
+          0,
+          0,
+          0
+        ],
+        [
+          331776,
+          0,
+          0,
+          0
+        ]
+      ],
+      "accepted_per_row_mode": [
+        [
+          168,
+          0,
+          0,
+          0
+        ],
+        [
+          976,
+          0,
+          16,
+          0
+        ],
+        [
+          10248,
+          0,
+          0,
+          0
+        ],
+        [
+          10248,
+          0,
+          0,
+          0
+        ]
+      ],
+      "retained_origins_per_row_mode": [
+        [
+          84,
+          0,
+          0,
+          0
+        ],
+        [
+          400,
+          0,
+          4,
+          0
+        ],
+        [
+          1922,
+          0,
+          0,
+          0
+        ],
+        [
+          1922,
+          0,
+          0,
+          0
+        ]
+      ],
+      "AB_pairs_total": 3694084,
+      "AB_pairs_checked": 3694084,
+      "CD_pairs_raw": 33936,
+      "CD_pairs_hashed": 2344,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "exhausted",
+      "seconds": 0.0973033,
+      "pool_representation": "one actual word with originating R/P/S/B mode per exact PAF key within a fixed coarse row; existence only",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "coarse_profile_index": 0,
+        "centered_rows": [
+          [
+            -11,
+            -7,
+            -7,
+            -7,
+            -7,
+            -7
+          ],
+          [
+            -9,
+            -7,
+            -7,
+            -7,
+            -7,
+            -7
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          10368,
+          31104,
+          331776,
+          331776
+        ],
+        "total_raw_rows": 705024,
+        "best_balanced_raw_pair_box": 10319560704,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      }
+    },
+    {
+      "p": 11,
+      "r": 19,
+      "order": 5036,
+      "modes": "UUUU",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 24,
+      "raw_pool_words": [
+        119232,
+        5184,
+        331776,
+        331776
+      ],
+      "considered": [
+        119232,
+        5184,
+        331776,
+        331776
+      ],
+      "accepted_literal_rows": [
+        2888,
+        80,
+        13016,
+        13016
+      ],
+      "pool_sizes": [
+        710,
+        52,
+        2731,
+        2731
+      ],
+      "pool_complete": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "join_pool_permutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "origin_mode_order": "RPSB",
+      "raw_per_row_mode": [
+        [
+          104976,
+          11664,
+          1296,
+          1296
+        ],
+        [
+          3888,
+          432,
+          432,
+          432
+        ],
+        [
+          331776,
+          0,
+          0,
+          0
+        ],
+        [
+          331776,
+          0,
+          0,
+          0
+        ]
+      ],
+      "accepted_per_row_mode": [
+        [
+          2848,
+          0,
+          0,
+          40
+        ],
+        [
+          56,
+          0,
+          0,
+          24
+        ],
+        [
+          13016,
+          0,
+          0,
+          0
+        ],
+        [
+          13016,
+          0,
+          0,
+          0
+        ]
+      ],
+      "retained_origins_per_row_mode": [
+        [
+          690,
+          0,
+          0,
+          20
+        ],
+        [
+          28,
+          0,
+          0,
+          24
+        ],
+        [
+          2731,
+          0,
+          0,
+          0
+        ],
+        [
+          2731,
+          0,
+          0,
+          0
+        ]
+      ],
+      "AB_pairs_total": 7458361,
+      "AB_pairs_checked": 7458361,
+      "CD_pairs_raw": 36920,
+      "CD_pairs_hashed": 2150,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "exhausted",
+      "seconds": 0.125157,
+      "pool_representation": "one actual word with originating R/P/S/B mode per exact PAF key within a fixed coarse row; existence only",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "coarse_profile_index": 2,
+        "centered_rows": [
+          [
+            -9,
+            -9,
+            -9,
+            -9,
+            -9,
+            -9
+          ],
+          [
+            -7,
+            -9,
+            -7,
+            -7,
+            -7,
+            -9
+          ],
+          [
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            -1
+          ],
+          [
+            -1,
+            1,
+            1,
+            -1,
+            1,
+            1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          104976,
+          3888,
+          331776,
+          331776
+        ],
+        "total_raw_rows": 772416,
+        "best_balanced_raw_pair_box": 34828517376,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      }
+    },
+    {
+      "p": 11,
+      "r": 19,
+      "order": 5036,
+      "modes": "UUUU",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 24,
+      "raw_pool_words": [
+        119232,
+        13248,
+        331776,
+        331776
+      ],
+      "considered": [
+        119232,
+        13248,
+        331776,
+        331776
+      ],
+      "accepted_literal_rows": [
+        2888,
+        112,
+        12920,
+        13016
+      ],
+      "pool_sizes": [
+        710,
+        30,
+        4739,
+        2731
+      ],
+      "pool_complete": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "join_pool_permutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "origin_mode_order": "RPSB",
+      "raw_per_row_mode": [
+        [
+          104976,
+          11664,
+          1296,
+          1296
+        ],
+        [
+          11664,
+          1296,
+          144,
+          144
+        ],
+        [
+          331776,
+          0,
+          0,
+          0
+        ],
+        [
+          331776,
+          0,
+          0,
+          0
+        ]
+      ],
+      "accepted_per_row_mode": [
+        [
+          2848,
+          0,
+          0,
+          40
+        ],
+        [
+          112,
+          0,
+          0,
+          0
+        ],
+        [
+          12920,
+          0,
+          0,
+          0
+        ],
+        [
+          13016,
+          0,
+          0,
+          0
+        ]
+      ],
+      "retained_origins_per_row_mode": [
+        [
+          690,
+          0,
+          0,
+          20
+        ],
+        [
+          30,
+          0,
+          0,
+          0
+        ],
+        [
+          4739,
+          0,
+          0,
+          0
+        ],
+        [
+          2731,
+          0,
+          0,
+          0
+        ]
+      ],
+      "AB_pairs_total": 12942209,
+      "AB_pairs_checked": 12942209,
+      "CD_pairs_raw": 21300,
+      "CD_pairs_hashed": 1298,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "exhausted",
+      "seconds": 0.143187,
+      "pool_representation": "one actual word with originating R/P/S/B mode per exact PAF key within a fixed coarse row; existence only",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "coarse_profile_index": 3,
+        "centered_rows": [
+          [
+            -9,
+            -9,
+            -9,
+            -9,
+            -9,
+            -9
+          ],
+          [
+            -9,
+            -7,
+            -7,
+            -9,
+            -7,
+            -7
+          ],
+          [
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          104976,
+          11664,
+          331776,
+          331776
+        ],
+        "total_raw_rows": 780192,
+        "best_balanced_raw_pair_box": 34828517376,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      }
+    },
+    {
+      "p": 11,
+      "r": 19,
+      "order": 5036,
+      "modes": "UUUU",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 24,
+      "raw_pool_words": [
+        39744,
+        15552,
+        331776,
+        331776
+      ],
+      "considered": [
+        39744,
+        15552,
+        331776,
+        331776
+      ],
+      "accepted_literal_rows": [
+        384,
+        152,
+        12928,
+        13016
+      ],
+      "pool_sizes": [
+        192,
+        50,
+        2703,
+        2731
+      ],
+      "pool_complete": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "join_pool_permutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "origin_mode_order": "RPSB",
+      "raw_per_row_mode": [
+        [
+          34992,
+          3888,
+          432,
+          432
+        ],
+        [
+          11664,
+          1296,
+          1296,
+          1296
+        ],
+        [
+          331776,
+          0,
+          0,
+          0
+        ],
+        [
+          331776,
+          0,
+          0,
+          0
+        ]
+      ],
+      "accepted_per_row_mode": [
+        [
+          384,
+          0,
+          0,
+          0
+        ],
+        [
+          112,
+          0,
+          0,
+          40
+        ],
+        [
+          12928,
+          0,
+          0,
+          0
+        ],
+        [
+          13016,
+          0,
+          0,
+          0
+        ]
+      ],
+      "retained_origins_per_row_mode": [
+        [
+          192,
+          0,
+          0,
+          0
+        ],
+        [
+          30,
+          0,
+          0,
+          20
+        ],
+        [
+          2703,
+          0,
+          0,
+          0
+        ],
+        [
+          2731,
+          0,
+          0,
+          0
+        ]
+      ],
+      "AB_pairs_total": 7381893,
+      "AB_pairs_checked": 7381893,
+      "CD_pairs_raw": 9600,
+      "CD_pairs_hashed": 2612,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "exhausted",
+      "seconds": 0.144839,
+      "pool_representation": "one actual word with originating R/P/S/B mode per exact PAF key within a fixed coarse row; existence only",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "coarse_profile_index": 5,
+        "centered_rows": [
+          [
+            -9,
+            -9,
+            -7,
+            -9,
+            -7,
+            -9
+          ],
+          [
+            -7,
+            -9,
+            -9,
+            -7,
+            -9,
+            -9
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          34992,
+          11664,
+          331776,
+          331776
+        ],
+        "total_raw_rows": 710208,
+        "best_balanced_raw_pair_box": 11609505792,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      }
+    }
+  ],
+  "total_completed_union_cells": 10,
+  "union_added_PAF_signatures": 1181,
+  "union_added_PAF_signature_scope": "R is generated first. Counts sum signatures whose retained representative originated in P, S or B beyond the exact R pool at the same fixed coarse row. Counts are per tested row occurrence, and coarse rows can repeat across cells. This is not a matrix count or a count of inequivalent PAFs across different rows or cells.",
+  "union_native_seconds": 3.925167383,
+  "union_cells_overlap_previous_cells": true,
+  "union_literal_and_join_controls": {
+    "success": true,
+    "scope": "Literal checks of retained union rows and synthetic native matching witnesses.\nThese diagnostics do not construct a Hadamard source or matrix.",
+    "retained_union_row_controls": [
+      {
+        "p": 11,
+        "r": 9,
+        "origin_mode": "R",
+        "word": 8143441395043902,
+        "literal_coarse_row_and_generator_checked": true,
+        "complete_native_PAF_key_matches_literal_correlations": true,
+        "literal_shifts_checked": 594
+      },
+      {
+        "p": 11,
+        "r": 9,
+        "origin_mode": "S",
+        "word": 10117622024199798,
+        "literal_coarse_row_and_generator_checked": true,
+        "complete_native_PAF_key_matches_literal_correlations": true,
+        "literal_shifts_checked": 594
+      },
+      {
+        "p": 11,
+        "r": 9,
+        "origin_mode": "B",
+        "word": 8222385290728169,
+        "literal_coarse_row_and_generator_checked": true,
+        "complete_native_PAF_key_matches_literal_correlations": true,
+        "literal_shifts_checked": 594
+      },
+      {
+        "p": 11,
+        "r": 13,
+        "origin_mode": "R",
+        "word": 8249270195573823,
+        "literal_coarse_row_and_generator_checked": true,
+        "complete_native_PAF_key_matches_literal_correlations": true,
+        "literal_shifts_checked": 858
+      },
+      {
+        "p": 11,
+        "r": 13,
+        "origin_mode": "B",
+        "word": 12501881848412838,
+        "literal_coarse_row_and_generator_checked": true,
+        "complete_native_PAF_key_matches_literal_correlations": true,
+        "literal_shifts_checked": 858
+      },
+      {
+        "p": 19,
+        "r": 9,
+        "origin_mode": "R",
+        "word": 6134076364381305,
+        "literal_coarse_row_and_generator_checked": true,
+        "complete_native_PAF_key_matches_literal_correlations": true,
+        "literal_shifts_checked": 1026
+      },
+      {
+        "p": 19,
+        "r": 9,
+        "origin_mode": "S",
+        "word": 10082437652110455,
+        "literal_coarse_row_and_generator_checked": true,
+        "complete_native_PAF_key_matches_literal_correlations": true,
+        "literal_shifts_checked": 1026
+      },
+      {
+        "p": 11,
+        "r": 19,
+        "origin_mode": "R",
+        "word": 8249253015704631,
+        "literal_coarse_row_and_generator_checked": true,
+        "complete_native_PAF_key_matches_literal_correlations": true,
+        "literal_shifts_checked": 1254
+      },
+      {
+        "p": 11,
+        "r": 19,
+        "origin_mode": "B",
+        "word": 8319767117681831,
+        "literal_coarse_row_and_generator_checked": true,
+        "complete_native_PAF_key_matches_literal_correlations": true,
+        "literal_shifts_checked": 1254
+      }
+    ],
+    "total_literal_shifts_checked": 8058,
+    "native_matcher_probe": {
+      "diagnostic_only": true,
+      "no_Hadamard_claim": true,
+      "p": 11,
+      "r": 9,
+      "join_pool_permutation": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "cases": [
+        {
+          "hash_bits": 1,
+          "negative_target": false,
+          "complete": true,
+          "hash_hits": 81,
+          "exact_matches": 1
+        },
+        {
+          "hash_bits": 1,
+          "negative_target": true,
+          "complete": true,
+          "hash_hits": 81,
+          "exact_matches": 0
+        },
+        {
+          "hash_bits": 64,
+          "negative_target": false,
+          "complete": true,
+          "hash_hits": 1,
+          "exact_matches": 1
+        },
+        {
+          "hash_bits": 64,
+          "negative_target": true,
+          "complete": true,
+          "hash_hits": 0,
+          "exact_matches": 0
+        }
+      ]
+    },
+    "planted_actual_words_unpermuted_exactly": true,
+    "planted_modes_unpermuted_exactly": true,
+    "full_hash_and_one_bit_collision_positive_and_negative_controls_passed": true,
+    "source_sha256": "031756bccea07737660f1f94c515ce0b30d9b922b38dbe479c88674d32fa293d",
+    "checker_sha256": "c6c40b8b2fa8b58faacf5542bcddd92a3079f660d5f3892b9188759282cb05d5",
+    "seconds": 0.15201595798134804
+  },
+  "native_matcher_positive_negative_scope": "Synthetic target made from an actual accepted four-row sum. Three accepted native row keys per pool, permutation [2,0,3,1], scalar partial-sum bound deliberately relaxed. 1-bit hash: 81 hits and one exact planted match; unreachable negative coordinate: 81 hits and zero exact matches. 64-bit controls agree. Not a Hadamard source.",
+  "union_controls_checker_provenance": {
+    "original_checker": "verification/check_union_controls_as_run.py",
+    "original_checker_sha256": "c6c40b8b2fa8b58faacf5542bcddd92a3079f660d5f3892b9188759282cb05d5",
+    "original_receipt": "union-literal-and-join-controls.json",
+    "original_receipt_sha256": "895b597776049e0321588bb73601f43a5debf0c25dbb5f38cacdf85445a8be40",
+    "current_checker": "check_union_controls.py",
+    "current_checker_sha256": "4b2b44ae608b5a586e163312fb23d4b5daea6e0ff1aa2100a39e268eb76231bd",
+    "change": "Add optional --output PATH and preserve the previous default output path; mathematical code unchanged."
+  },
+  "portable_union_controls_replay": {
+    "success": true,
+    "scope": "Literal checks of retained union rows and synthetic native matching witnesses.\nThese diagnostics do not construct a Hadamard source or matrix.",
+    "retained_union_row_controls": [
+      {
+        "p": 11,
+        "r": 9,
+        "origin_mode": "R",
+        "word": 8143441395043902,
+        "literal_coarse_row_and_generator_checked": true,
+        "complete_native_PAF_key_matches_literal_correlations": true,
+        "literal_shifts_checked": 594
+      },
+      {
+        "p": 11,
+        "r": 9,
+        "origin_mode": "S",
+        "word": 10117622024199798,
+        "literal_coarse_row_and_generator_checked": true,
+        "complete_native_PAF_key_matches_literal_correlations": true,
+        "literal_shifts_checked": 594
+      },
+      {
+        "p": 11,
+        "r": 9,
+        "origin_mode": "B",
+        "word": 8222385290728169,
+        "literal_coarse_row_and_generator_checked": true,
+        "complete_native_PAF_key_matches_literal_correlations": true,
+        "literal_shifts_checked": 594
+      },
+      {
+        "p": 11,
+        "r": 13,
+        "origin_mode": "R",
+        "word": 8249270195573823,
+        "literal_coarse_row_and_generator_checked": true,
+        "complete_native_PAF_key_matches_literal_correlations": true,
+        "literal_shifts_checked": 858
+      },
+      {
+        "p": 11,
+        "r": 13,
+        "origin_mode": "B",
+        "word": 12501881848412838,
+        "literal_coarse_row_and_generator_checked": true,
+        "complete_native_PAF_key_matches_literal_correlations": true,
+        "literal_shifts_checked": 858
+      },
+      {
+        "p": 19,
+        "r": 9,
+        "origin_mode": "R",
+        "word": 6134076364381305,
+        "literal_coarse_row_and_generator_checked": true,
+        "complete_native_PAF_key_matches_literal_correlations": true,
+        "literal_shifts_checked": 1026
+      },
+      {
+        "p": 19,
+        "r": 9,
+        "origin_mode": "S",
+        "word": 10082437652110455,
+        "literal_coarse_row_and_generator_checked": true,
+        "complete_native_PAF_key_matches_literal_correlations": true,
+        "literal_shifts_checked": 1026
+      },
+      {
+        "p": 11,
+        "r": 19,
+        "origin_mode": "R",
+        "word": 8249253015704631,
+        "literal_coarse_row_and_generator_checked": true,
+        "complete_native_PAF_key_matches_literal_correlations": true,
+        "literal_shifts_checked": 1254
+      },
+      {
+        "p": 11,
+        "r": 19,
+        "origin_mode": "B",
+        "word": 8319767117681831,
+        "literal_coarse_row_and_generator_checked": true,
+        "complete_native_PAF_key_matches_literal_correlations": true,
+        "literal_shifts_checked": 1254
+      }
+    ],
+    "total_literal_shifts_checked": 8058,
+    "native_matcher_probe": {
+      "diagnostic_only": true,
+      "no_Hadamard_claim": true,
+      "p": 11,
+      "r": 9,
+      "join_pool_permutation": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "cases": [
+        {
+          "hash_bits": 1,
+          "negative_target": false,
+          "complete": true,
+          "hash_hits": 81,
+          "exact_matches": 1
+        },
+        {
+          "hash_bits": 1,
+          "negative_target": true,
+          "complete": true,
+          "hash_hits": 81,
+          "exact_matches": 0
+        },
+        {
+          "hash_bits": 64,
+          "negative_target": false,
+          "complete": true,
+          "hash_hits": 1,
+          "exact_matches": 1
+        },
+        {
+          "hash_bits": 64,
+          "negative_target": true,
+          "complete": true,
+          "hash_hits": 0,
+          "exact_matches": 0
+        }
+      ]
+    },
+    "planted_actual_words_unpermuted_exactly": true,
+    "planted_modes_unpermuted_exactly": true,
+    "full_hash_and_one_bit_collision_positive_and_negative_controls_passed": true,
+    "source_sha256": "031756bccea07737660f1f94c515ce0b30d9b922b38dbe479c88674d32fa293d",
+    "checker_sha256": "4b2b44ae608b5a586e163312fb23d4b5daea6e0ff1aa2100a39e268eb76231bd",
+    "seconds": 0.17650145897641778
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "AUDIT.md": "026f45b4cb4ed2a7577ac27215936e644607e9ac0a9e2b7dd3b9ab0849930929",
+  "PENDER_COMPARISON_FOLLOWUP.md": "3fd3033cd4a9b81314b41b3af738c6dcd324fee6589a57fd0455fd77f0d38a7d",
+  "audit.json": "d429bbf439cb62454a4142efe025da3835d336414daea0fa7dfe2b4ddd2a190a",
+  "epoch-hadamard.html": "f4ee4e4eedcfd62d2511c3d89fd42a9498adef9800145cedde9a7159fd275845",
+  "fetch-manifest.json": "6cf6c8aee31c59faed20c6d40a6318893fa0d13c6ad330791d29dc432ce55027",
+  "hadamard-revised.tex": "b40d2420405ce96ac56f154cb36adb071c7f67fa2f6b7bd7a23e5ae3b485e15f",
+  "hexagon-work-current.json": "2c2dd578a2569ef50aba975a3252e36a16264b08a29ba2902d6ce943b580d454",
+  "hexagon-work-v1.json": "2c2dd578a2569ef50aba975a3252e36a16264b08a29ba2902d6ce943b580d454",
+  "make_audit.py": "53a3054a8369ca902be84993b2f25e59e6f1a8ab282d2a9053c30766a8eac2b0",
+  "pender-author-page.html": "26fb4d3b9caa5c72587bd4ae3686c2159b9e76844938c71b63119e48fc725496",
+  "pender-followup.json": "f9e312bea34025bfe1d42766b3cf8d22bd185ca7fba75c77bc09fcbd465c012f",
+  "pender-generators-README.md": "09576a0932c93cdc1ea2a200e9ca5e63eb02afad2f69e68a43d82892b89ca0a5",
+  "pender-generators-tree.json": "f670397becaeee39bb409dcd919469db4d15d16fd19b4b4a5477578da57f9026",
+  "pender-generators/docs/bal_split_hadamard.man": "a28ff59c9639b5213225add53737b3f427cac1cc0bf843fa47b456eb9a737181",
+  "pender-generators/src/bal_split_hadamard.in": "599e884bc6c9b19bb70533db2e5417c4cb7f813d3217527b7bb984f4cfc0b849",
+  "pender-generators/src/bal_split_od.in": "f288b488bbc0f019de8bdebfdd690275183bc72651376b09861d8dcfb6219adb",
+  "pender-generators/src/funcs.sage": "32b6e50bcc53b51179083e1df2f2efe0517a310a527badb342fd87569faae73e"
+}

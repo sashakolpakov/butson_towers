@@ -1,0 +1,460 @@
+{
+  "schema": "scoped-Hadamard-existence-product-closure-v1",
+  "scope": "Formal existence certificates only. Minimal exponent within the declared product-tree rules; no global optimality or matrix/order novelty claim.",
+  "input_existence_hypotheses": {
+    "generic_rule": "For each i, assume a real Hadamard matrix H(input_orders[i]) has separately been established.",
+    "generic_checker_scope": "Rule arithmetic, positive multiples of four and exact once-only leaf usage; no input matrix-existence verification.",
+    "uniform_specializations": "Input existence is supplied by the separately retained all-parameter T631/Spence theorem, whose provenance accompanies every specialization."
+  },
+  "rules": [
+    {
+      "inputs": 2,
+      "each_input_order": "4*a_i",
+      "output_order": "2^3 * product(a_i)",
+      "output_power_of_two": 3
+    },
+    {
+      "inputs": 4,
+      "each_input_order": "4*a_i",
+      "output_order": "2^4 * product(a_i)",
+      "output_power_of_two": 4
+    },
+    {
+      "inputs": 12,
+      "each_input_order": "4*a_i",
+      "output_order": "2^9 * product(a_i)",
+      "output_power_of_two": 9
+    }
+  ],
+  "source_urls": [
+    "https://ajc.maths.uq.edu.au/pdf/7/ocr-ajc-v7-p123.pdf"
+  ],
+  "exponents": {
+    "1": 2
+  },
+  "exponent_with_only_binary_and_four_input": {
+    "1": 2
+  },
+  "proof_trees": {},
+  "numeric_tree_controls": [
+    {
+      "leaves": 1,
+      "exponent": 2,
+      "arithmetic_tree_verified": true,
+      "input_existence_assumed_not_verified_here": true
+    }
+  ],
+  "independent_rule_count_enumeration": [
+    {
+      "leaves": 1,
+      "exponent": 2,
+      "normalized_exponent": 0,
+      "rule_counts": {
+        "2": 0,
+        "4": 0,
+        "12": 0
+      }
+    }
+  ],
+  "caterpillar_recurrence": "c(1)=0; c(r)=min(1+c(r-1),2+c(r-3),7+c(r-11)), omitting invalid indices; E(r)=2+c(r)",
+  "tamper_rejection_controls": [
+    {
+      "tamper": "duplicate_input",
+      "rejected": true
+    },
+    {
+      "tamper": "wrong_rule_label",
+      "rejected": true
+    },
+    {
+      "tamper": "wrong_arity",
+      "rejected": true
+    },
+    {
+      "tamper": "boolean_input_index",
+      "rejected": true
+    },
+    {
+      "tamper": "wrong_target",
+      "rejected": true
+    },
+    {
+      "tamper": "invalid_input_order",
+      "rejected": true
+    }
+  ],
+  "uniform_numeric_specializations": [
+    {
+      "parameters": [
+        {
+          "q": 5,
+          "r": 0,
+          "prime_power": [
+            5,
+            1
+          ]
+        },
+        {
+          "q": 13,
+          "r": 1,
+          "prime_power": [
+            13,
+            1
+          ]
+        },
+        {
+          "q": 17,
+          "r": 0,
+          "prime_power": [
+            17,
+            1
+          ]
+        },
+        {
+          "q": 25,
+          "r": 2,
+          "prime_power": [
+            5,
+            2
+          ]
+        }
+      ],
+      "input_orders": [
+        7572,
+        229684,
+        22716,
+        20507500
+      ],
+      "input_existence_hypotheses": [
+        {
+          "order": 7572,
+          "q": 5,
+          "r": 0,
+          "existence_source": "retained uniform T631/Spence theorem"
+        },
+        {
+          "order": 229684,
+          "q": 13,
+          "r": 1,
+          "existence_source": "retained uniform T631/Spence theorem"
+        },
+        {
+          "order": 22716,
+          "q": 17,
+          "r": 0,
+          "existence_source": "retained uniform T631/Spence theorem"
+        },
+        {
+          "order": 20507500,
+          "q": 25,
+          "r": 2,
+          "existence_source": "retained uniform T631/Spence theorem"
+        }
+      ],
+      "input_source_theorem_provenance": {
+        "status": "Previously established all-parameter mathematical construction theorem; not proved by the generic arithmetic checker.",
+        "formula": "H(1262*(q+1)*q^r), q=1mod4 a prime power, r>=0",
+        "proof_paths": [
+          "docs/EXTENDED_SPENCE_FAMILIES.md",
+          "docs/SPENCE_SCALAR_FAMILIES.md"
+        ],
+        "retained_source_record": "certificates/scalar-lift/extended-spence-families-20261128.json",
+        "components": "Turyn strong starters, Spence recurrence and the verified T631 orthogonal design",
+        "matrix_entry_replay_performed_here": false,
+        "new_Lean_claim": false
+      },
+      "conclusion_status": "Existence follows from the retained uniform source theorem and the cited classical product rules; no new source matrix is asserted.",
+      "target_order": 50636764227386610000,
+      "power_of_two": 4,
+      "tree": {
+        "rule": "product_4",
+        "arity": 4,
+        "children": [
+          {
+            "rule": "input",
+            "input_index": 0
+          },
+          {
+            "rule": "input",
+            "input_index": 1
+          },
+          {
+            "rule": "input",
+            "input_index": 2
+          },
+          {
+            "rule": "input",
+            "input_index": 3
+          }
+        ]
+      }
+    },
+    {
+      "parameters": [
+        {
+          "q": 5,
+          "r": 0,
+          "prime_power": [
+            5,
+            1
+          ]
+        },
+        {
+          "q": 5,
+          "r": 0,
+          "prime_power": [
+            5,
+            1
+          ]
+        },
+        {
+          "q": 5,
+          "r": 0,
+          "prime_power": [
+            5,
+            1
+          ]
+        },
+        {
+          "q": 5,
+          "r": 0,
+          "prime_power": [
+            5,
+            1
+          ]
+        },
+        {
+          "q": 5,
+          "r": 0,
+          "prime_power": [
+            5,
+            1
+          ]
+        },
+        {
+          "q": 5,
+          "r": 0,
+          "prime_power": [
+            5,
+            1
+          ]
+        },
+        {
+          "q": 5,
+          "r": 0,
+          "prime_power": [
+            5,
+            1
+          ]
+        },
+        {
+          "q": 5,
+          "r": 0,
+          "prime_power": [
+            5,
+            1
+          ]
+        },
+        {
+          "q": 5,
+          "r": 0,
+          "prime_power": [
+            5,
+            1
+          ]
+        },
+        {
+          "q": 5,
+          "r": 0,
+          "prime_power": [
+            5,
+            1
+          ]
+        },
+        {
+          "q": 5,
+          "r": 0,
+          "prime_power": [
+            5,
+            1
+          ]
+        },
+        {
+          "q": 5,
+          "r": 0,
+          "prime_power": [
+            5,
+            1
+          ]
+        }
+      ],
+      "input_orders": [
+        7572,
+        7572,
+        7572,
+        7572,
+        7572,
+        7572,
+        7572,
+        7572,
+        7572,
+        7572,
+        7572,
+        7572
+      ],
+      "input_existence_hypotheses": [
+        {
+          "order": 7572,
+          "q": 5,
+          "r": 0,
+          "existence_source": "retained uniform T631/Spence theorem"
+        },
+        {
+          "order": 7572,
+          "q": 5,
+          "r": 0,
+          "existence_source": "retained uniform T631/Spence theorem"
+        },
+        {
+          "order": 7572,
+          "q": 5,
+          "r": 0,
+          "existence_source": "retained uniform T631/Spence theorem"
+        },
+        {
+          "order": 7572,
+          "q": 5,
+          "r": 0,
+          "existence_source": "retained uniform T631/Spence theorem"
+        },
+        {
+          "order": 7572,
+          "q": 5,
+          "r": 0,
+          "existence_source": "retained uniform T631/Spence theorem"
+        },
+        {
+          "order": 7572,
+          "q": 5,
+          "r": 0,
+          "existence_source": "retained uniform T631/Spence theorem"
+        },
+        {
+          "order": 7572,
+          "q": 5,
+          "r": 0,
+          "existence_source": "retained uniform T631/Spence theorem"
+        },
+        {
+          "order": 7572,
+          "q": 5,
+          "r": 0,
+          "existence_source": "retained uniform T631/Spence theorem"
+        },
+        {
+          "order": 7572,
+          "q": 5,
+          "r": 0,
+          "existence_source": "retained uniform T631/Spence theorem"
+        },
+        {
+          "order": 7572,
+          "q": 5,
+          "r": 0,
+          "existence_source": "retained uniform T631/Spence theorem"
+        },
+        {
+          "order": 7572,
+          "q": 5,
+          "r": 0,
+          "existence_source": "retained uniform T631/Spence theorem"
+        },
+        {
+          "order": 7572,
+          "q": 5,
+          "r": 0,
+          "existence_source": "retained uniform T631/Spence theorem"
+        }
+      ],
+      "input_source_theorem_provenance": {
+        "status": "Previously established all-parameter mathematical construction theorem; not proved by the generic arithmetic checker.",
+        "formula": "H(1262*(q+1)*q^r), q=1mod4 a prime power, r>=0",
+        "proof_paths": [
+          "docs/EXTENDED_SPENCE_FAMILIES.md",
+          "docs/SPENCE_SCALAR_FAMILIES.md"
+        ],
+        "retained_source_record": "certificates/scalar-lift/extended-spence-families-20261128.json",
+        "components": "Turyn strong starters, Spence recurrence and the verified T631 orthogonal design",
+        "matrix_entry_replay_performed_here": false,
+        "new_Lean_claim": false
+      },
+      "conclusion_status": "Existence follows from the retained uniform source theorem and the cited classical product rules; no new source matrix is asserted.",
+      "target_order": 1084119930403740485588525830472836242842112,
+      "power_of_two": 9,
+      "tree": {
+        "rule": "product_12",
+        "arity": 12,
+        "children": [
+          {
+            "rule": "input",
+            "input_index": 0
+          },
+          {
+            "rule": "input",
+            "input_index": 1
+          },
+          {
+            "rule": "input",
+            "input_index": 2
+          },
+          {
+            "rule": "input",
+            "input_index": 3
+          },
+          {
+            "rule": "input",
+            "input_index": 4
+          },
+          {
+            "rule": "input",
+            "input_index": 5
+          },
+          {
+            "rule": "input",
+            "input_index": 6
+          },
+          {
+            "rule": "input",
+            "input_index": 7
+          },
+          {
+            "rule": "input",
+            "input_index": 8
+          },
+          {
+            "rule": "input",
+            "input_index": 9
+          },
+          {
+            "rule": "input",
+            "input_index": 10
+          },
+          {
+            "rule": "input",
+            "input_index": 11
+          }
+        ]
+      }
+    }
+  ],
+  "uniform_source_substitution": {
+    "input_order": "1262*(q_i+1)*q_i^r_i",
+    "hypotheses": "q_i odd prime powers congruent1mod4; r_i>=0",
+    "general_output": "2^(E(s)-s) * 631^s * product((q_i+1)*q_i^r_i)",
+    "integrality": "Each q_i+1 is even, so the rational-looking prefactor always gives the integer2^E(s)*product(631*(q_i+1)/2*q_i^r_i).",
+    "four_input_output": "631^4 * product_{i=1}^4((q_i+1)*q_i^r_i)",
+    "twelve_input_output": "631^12/8 * product_{i=1}^12((q_i+1)*q_i^r_i)",
+    "status": "Classical-product corollaries of the existing uniform source theorem, not additional counted new families."
+  },
+  "all_checks_passed": true
+}

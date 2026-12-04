@@ -1,0 +1,181 @@
+{
+  "schema": "independent-continuous-Q6-campaign-review-v1",
+  "approved": true,
+  "native_source_sha256": "a1b862f577acfc4aad3de19d187b4ee3f0725afaa6505222032b008ce2b2eca6",
+  "included_audited_Model_source_sha256": "fe0adf1aec77cd80b9b0ccbbf32e36b3247a1520b4fe6718b2da6f7775a74886",
+  "sampling_review": {
+    "sparse_Fisher_Yates_correct": true,
+    "bounded_rejection_has_no_modulo_bias": true,
+    "mixed_radix_decode_bijective": true,
+    "raw_without_replacement_scope": "within each seeded row batch only",
+    "PSD_dedup_keeps_actual_word_full_key_equality": true,
+    "CD_reservoir_scope": "uniform over eligible scanned prefix",
+    "exact_hash_collision_resolution": true,
+    "bounded_global_completion_flags_false": true,
+    "live_moved_pool_count_fix_reviewed": true
+  },
+  "independent_sampler_controls": {
+    "success": true,
+    "small_population_draws": 132096,
+    "large_population_draws": 90000,
+    "mixed_radix_roundtrips": 10000,
+    "same_seed_reproducible": true,
+    "exact_key_dedup_control": true
+  },
+  "independent_literal_verifier_controls": {
+    "success": true,
+    "positive_control": {
+      "order": 1388,
+      "literal_core_shifts": 342,
+      "source_valid": true,
+      "border_checked_here": false
+    },
+    "damaged_control": {
+      "coarse_unchanged": true,
+      "mismatches": 235,
+      "source_rejected": true
+    },
+    "field_models_checked": [
+      {
+        "order": 9,
+        "characteristic": 3,
+        "degree": 2,
+        "monic_polynomial_constant_coefficient_first": [
+          1,
+          0,
+          1
+        ],
+        "element_encoding": "base-characteristic polynomial coefficients, constant coefficient first"
+      },
+      {
+        "order": 27,
+        "characteristic": 3,
+        "degree": 3,
+        "monic_polynomial_constant_coefficient_first": [
+          1,
+          2,
+          0,
+          1
+        ],
+        "element_encoding": "base-characteristic polynomial coefficients, constant coefficient first"
+      },
+      {
+        "order": 25,
+        "characteristic": 5,
+        "degree": 2,
+        "monic_polynomial_constant_coefficient_first": [
+          1,
+          1,
+          1
+        ],
+        "element_encoding": "base-characteristic polynomial coefficients, constant coefficient first"
+      },
+      {
+        "order": 49,
+        "characteristic": 7,
+        "degree": 2,
+        "monic_polynomial_constant_coefficient_first": [
+          1,
+          0,
+          1
+        ],
+        "element_encoding": "base-characteristic polynomial coefficients, constant coefficient first"
+      },
+      {
+        "order": 81,
+        "characteristic": 3,
+        "degree": 4,
+        "monic_polynomial_constant_coefficient_first": [
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "element_encoding": "base-characteristic polynomial coefficients, constant coefficient first"
+      }
+    ],
+    "native_encoding_diagnostics": [
+      {
+        "p": 9,
+        "r": 11,
+        "shifts_checked": 594,
+        "correct_permutation_coarse_matches": true,
+        "wrong_permutation_rejected": true,
+        "source_valid": false
+      },
+      {
+        "p": 27,
+        "r": 11,
+        "shifts_checked": 1782,
+        "correct_permutation_coarse_matches": true,
+        "wrong_permutation_rejected": true,
+        "source_valid": false
+      }
+    ],
+    "verifier_sha256": "4cd015171952ea07fe85427d43129b77be3330f203307b9c1d3e13db0d002efc",
+    "finitefield_helpers_sha256": "310f8f3c1fcb9ba409d2ccdba990426069fa72a7015830db578330b771f8053d",
+    "hadamard_existence_claimed": false
+  },
+  "independent_N119_projection_exclusion": {
+    "all_four_profiles_fail_with_all_six_independent_Q_fibers": true,
+    "scope": "fixed QR7 x QR17 invariant source chart only; not global H2876 nonexistence"
+  },
+  "verifier_interface": {
+    "filename": "verify_candidate.py",
+    "arguments": "--request FILE --output FILE",
+    "request_fields": [
+      "p",
+      "r",
+      "rows",
+      "words",
+      "join_pool_permutation",
+      "source_job"
+    ],
+    "reports_every_literal_PAF": true,
+    "actual_finite_fields_including_9_and_27": true,
+    "generic_odd_prime_power_fallback": true,
+    "always_requires_separate_border": true
+  },
+  "search_results_independently_replayed": false,
+  "matrix_existence_claimed": false,
+  "Lean_kernel_check_claimed": false,
+  "artifacts": [
+    {
+      "path": "verify_candidate.py",
+      "sha256": "4cd015171952ea07fe85427d43129b77be3330f203307b9c1d3e13db0d002efc"
+    },
+    {
+      "path": "finitefield_helpers.py",
+      "sha256": "310f8f3c1fcb9ba409d2ccdba990426069fa72a7015830db578330b771f8053d"
+    },
+    {
+      "path": "test_literal_verifier.py",
+      "sha256": "f366768fee759a5cc087baf382b0f9967a596bc43d56da967edb8e647c517436"
+    },
+    {
+      "path": "verifier-controls.json",
+      "sha256": "0f39060a596153f221361857133e714e01229a1116d18d343bd5f36e9af8b906"
+    },
+    {
+      "path": "sampler_probe.cpp",
+      "sha256": "b87f3e6eb86c8e5ce72d977b2b72f7523810c6a76f859d8cf957fece10337091"
+    },
+    {
+      "path": "sampler-controls.json",
+      "sha256": "75bdef5f4ebbfa2bb949c94515c8b28c409a53e0066c892f21c32839c2f8d59b"
+    },
+    {
+      "path": "check_N119_projection.py",
+      "sha256": "ff55bf0f51270e538966a75f08f78f743504aa6a8e2aa2727f8435080d54fd71"
+    },
+    {
+      "path": "N119-projection-exclusion.json",
+      "sha256": "10f82f0820f0c024552a447e005d10bc5e05e58a168ab86024d8cbc279e06f83"
+    },
+    {
+      "path": "README.md",
+      "sha256": "3e1d9979a562b8bb2e253a9f88f7217b9a8f1f670bbaa08402c7ab3461e14c25"
+    }
+  ]
+}

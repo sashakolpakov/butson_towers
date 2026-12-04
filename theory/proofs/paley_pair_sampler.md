@@ -80,7 +80,7 @@ There are at most $b/2+s$ such zeros. If the finite part of $x$ is
 nonzero, the sum of its finite support and the finite support of $Fx$
 is at least $b/2$, by the prime-field Paley uncertainty inequality.
 If $x$ is supported at infinity, $Fx$ is a nonzero constant.
-[Paley support proof](paley_sampler_inputs.md#real-support-in-a-prime-field-paley-matrix) ·
+[Paley support proof](paley_sampler_inputs.md#real-support-in-a-prime-field-paley-matrix) · [Arbitrary omissions](local_join_criterion.md#a-prime-field-paley-support-bound-for-arbitrary-omissions) ·
 [Tao's prime-order uncertainty theorem](https://arxiv.org/abs/math/0308286)
 
 The probability that all $a$ sampled rows land among those zeros is

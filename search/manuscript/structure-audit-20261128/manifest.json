@@ -1,0 +1,28 @@
+{
+  "sha256": {
+    "README.md": "3a8c00d46e4a40f8b6aaa8f1b78714ee9cd4d10ff04ea94880c320a3e7e4eef1",
+    "after.tex": "395f6c572c20e557118bb74477b0624777404264d1036c604a0b75522f4dc20b",
+    "before.pdf": "f655c812c114395c7aad4c7a19099850b9a3da8c3156adc74fffaac6d26df085",
+    "before.tex": "16207e2d66618fa7ed52c03334e10ad01535815eb8e47d5a61d33741ecb6a74c",
+    "ideas.tex": "07633105567e9dc8e9ffc031324d817c794e2ca62c7d97984bca2c5794b41254",
+    "independent-review.json": "ce0980139e6532afd9174372c74c6afec3dd35b114daa2028f26a24f9592eb5d",
+    "main-commuting.tex": "b13a863c3934e93f722d202784b318972e409db2aec29d119fd8874bf868218f",
+    "main-comparison.tex": "97caf9c9e9b9c5578de20cab5bbb8517a2192b6af35c1b89415a4d09285a324e",
+    "main-cubic.tex": "e5b71e03ddc85f16b618a8e663a6558131c5f730d614c92602724270060eaac5",
+    "main-finite.tex": "078b78a0b6b5f55bdd77dcf55f8576c3f299600774529887b18c13b7d70b8936",
+    "main-paired.tex": "665ee53e7f12b388c28287e75b1e0928e51ff1a39022b19498dd86bd58518422",
+    "main-scalar.tex": "bd497f2c3ae1e9d13088bcbbc694464cbf3d7a047e73f2a38753d7771b1e2dee",
+    "main-spence.tex": "8da6d5355bfffaa437c72965d34367df7afac682918ddf901baa78f7331fe2ec",
+    "main-verification.tex": "d07ec97a9089adf5e5b0c7301e2fbecbf893aa13b1293bed759e47d6e33b5108",
+    "portable-payload-check.json": "d955fbd28df5625bc70cdac3d6c3a71663f900fcb82611fc26826cbbabcff2b0",
+    "preservation.json": "a604a800a0de5e8afcd7e6e21a8a8ca1f3804d42283b25262951546c1e417723",
+    "rebuild.py": "74da84c1185cb935117ddbd4b9aa88ae8d34389be5121b3ba493680f9ee42064",
+    "repro-guide-audit.json": "31cfabc232eac7398bd76a70093a3c3a430ae13bc62ab94d66605b7fc563902e",
+    "repro-guide.tex": "8d44274840148f3423cf97e778d7a26fa047fc8429ae03a27285b4f55f155d2c",
+    "scalar-notes.md": "cb9c97659b0b9a37740b4972dd3c6a4cefc0dc67a41e9f9f9a43e3b9db4be059",
+    "spence-notes.md": "bb643c7582a8d3b8bf754a7bea9c70ab0bfd1bcba5e0a5997cdb58c196ccd5d1",
+    "structural-review.md": "a1ef8903387517edd947d06e644a4b25d9ca5fcf3622476742925e431c5d805a",
+    "structure.diff": "a0dc33d7138182e93ac4dd3479ca34874dd631dabcb7b3c74d6f33ece77e0449",
+    "validation.json": "fb082b3689247bde12118cc1ab5913360bc4ad4099e99d72b6fce3b8b3782609"
+  }
+}

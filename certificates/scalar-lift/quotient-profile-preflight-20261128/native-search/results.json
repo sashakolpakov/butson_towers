@@ -1,0 +1,987 @@
+{
+  "scope": "Only the specified full-Q-reflection field-product QR multiplier cells; no whole-order exclusion or new matrix claim",
+  "elapsed_seconds": 10.997829416999593,
+  "native_source_sha256": "38109f10e64e18e70a438f30b04e690f6737cfb16dc04d64b049e46aecf29630",
+  "results": [
+    {
+      "p": 11,
+      "r": 9,
+      "order": 2396,
+      "key_dimensions": 20,
+      "raw_pool_words": [
+        41472,
+        32400,
+        32400,
+        810000
+      ],
+      "considered": [
+        41472,
+        32400,
+        32400,
+        810000
+      ],
+      "pool_sizes": [
+        1064,
+        384,
+        376,
+        26744
+      ],
+      "pool_complete": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "join_pool_permutation": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "AB_pairs_total": 28455616,
+      "AB_pairs_checked": 28455616,
+      "CD_pairs_raw": 144384,
+      "CD_pairs_hashed": 0,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "exhausted",
+      "seconds": 0.0792713,
+      "new_matrix_claimed": false,
+      "original_chart": {
+        "coarse_profile_index": 2,
+        "centered_rows": [
+          [
+            -7,
+            -9,
+            -7,
+            -7,
+            -7,
+            -9
+          ],
+          [
+            -3,
+            -3,
+            -1,
+            -1,
+            -1,
+            -3
+          ],
+          [
+            -3,
+            -1,
+            -1,
+            -3,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          41472,
+          32400,
+          32400,
+          810000
+        ],
+        "total_raw_rows": 916272,
+        "best_balanced_raw_pair_box": 26244000000,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      },
+      "field_factors": [
+        11,
+        9
+      ],
+      "original_group": "C6 x additive(F_p) x additive(F_r); multiplicative quadratic-residue orbits on each field factor"
+    },
+    {
+      "p": 11,
+      "r": 9,
+      "order": 2396,
+      "key_dimensions": 20,
+      "raw_pool_words": [
+        82944,
+        32400,
+        162000,
+        810000
+      ],
+      "considered": [
+        82944,
+        32400,
+        162000,
+        810000
+      ],
+      "pool_sizes": [
+        2392,
+        384,
+        2808,
+        26744
+      ],
+      "pool_complete": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "join_pool_permutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "AB_pairs_total": 75097152,
+      "AB_pairs_checked": 75097152,
+      "CD_pairs_raw": 918528,
+      "CD_pairs_hashed": 46584,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "exhausted",
+      "seconds": 0.306434,
+      "new_matrix_claimed": false,
+      "original_chart": {
+        "coarse_profile_index": 5,
+        "centered_rows": [
+          [
+            -9,
+            -7,
+            -7,
+            -9,
+            -7,
+            -7
+          ],
+          [
+            -3,
+            -3,
+            -1,
+            -1,
+            -1,
+            -3
+          ],
+          [
+            -1,
+            -3,
+            -1,
+            -1,
+            -1,
+            -3
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          82944,
+          32400,
+          162000,
+          810000
+        ],
+        "total_raw_rows": 1087344,
+        "best_balanced_raw_pair_box": 26244000000,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      },
+      "field_factors": [
+        11,
+        9
+      ],
+      "original_group": "C6 x additive(F_p) x additive(F_r); multiplicative quadratic-residue orbits on each field factor"
+    },
+    {
+      "p": 11,
+      "r": 9,
+      "order": 2396,
+      "key_dimensions": 20,
+      "raw_pool_words": [
+        41472,
+        1296,
+        32400,
+        162000
+      ],
+      "considered": [
+        0,
+        1296,
+        0,
+        0
+      ],
+      "pool_sizes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_complete": [
+        false,
+        true,
+        false,
+        false
+      ],
+      "join_pool_permutation": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "AB_pairs_total": 0,
+      "AB_pairs_checked": 0,
+      "CD_pairs_raw": 0,
+      "CD_pairs_hashed": 0,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "empty_complete_pool",
+      "seconds": 2.2542e-05,
+      "new_matrix_claimed": false,
+      "original_chart": {
+        "coarse_profile_index": 12,
+        "centered_rows": [
+          [
+            -9,
+            -7,
+            -7,
+            -7,
+            -7,
+            -7
+          ],
+          [
+            -3,
+            -3,
+            -3,
+            -3,
+            -3,
+            -3
+          ],
+          [
+            -3,
+            -1,
+            -1,
+            -3,
+            -1,
+            -1
+          ],
+          [
+            -3,
+            -1,
+            -1,
+            1,
+            -1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          41472,
+          1296,
+          32400,
+          162000
+        ],
+        "total_raw_rows": 237168,
+        "best_balanced_raw_pair_box": 1343692800,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      },
+      "field_factors": [
+        11,
+        9
+      ],
+      "original_group": "C6 x additive(F_p) x additive(F_r); multiplicative quadratic-residue orbits on each field factor"
+    },
+    {
+      "p": 11,
+      "r": 13,
+      "order": 3452,
+      "key_dimensions": 20,
+      "raw_pool_words": [
+        20736,
+        810000,
+        810000,
+        810000
+      ],
+      "considered": [
+        20736,
+        810000,
+        810000,
+        810000
+      ],
+      "pool_sizes": [
+        336,
+        23808,
+        23808,
+        25684
+      ],
+      "pool_complete": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "join_pool_permutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "AB_pairs_total": 611484672,
+      "AB_pairs_checked": 0,
+      "CD_pairs_raw": 7999488,
+      "CD_pairs_hashed": 0,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": false,
+      "stop": "pair_generation_cap",
+      "seconds": 0.106387,
+      "new_matrix_claimed": false,
+      "original_chart": {
+        "coarse_profile_index": 0,
+        "centered_rows": [
+          [
+            -13,
+            -9,
+            -9,
+            -9,
+            -9,
+            -9
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          20736,
+          810000,
+          810000,
+          810000
+        ],
+        "total_raw_rows": 2450736,
+        "best_balanced_raw_pair_box": 656100000000,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      },
+      "field_factors": [
+        11,
+        13
+      ],
+      "original_group": "C6 x additive(F_p) x additive(F_r); multiplicative quadratic-residue orbits on each field factor"
+    },
+    {
+      "p": 11,
+      "r": 13,
+      "order": 3452,
+      "key_dimensions": 20,
+      "raw_pool_words": [
+        41472,
+        162000,
+        810000,
+        810000
+      ],
+      "considered": [
+        41472,
+        162000,
+        810000,
+        810000
+      ],
+      "pool_sizes": [
+        584,
+        4876,
+        23808,
+        23808
+      ],
+      "pool_complete": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "join_pool_permutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "AB_pairs_total": 566820864,
+      "AB_pairs_checked": 566820864,
+      "CD_pairs_raw": 2847584,
+      "CD_pairs_hashed": 315520,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "exhausted",
+      "seconds": 8.17417,
+      "new_matrix_claimed": false,
+      "original_chart": {
+        "coarse_profile_index": 6,
+        "centered_rows": [
+          [
+            -9,
+            -11,
+            -9,
+            -9,
+            -9,
+            -11
+          ],
+          [
+            -3,
+            -1,
+            1,
+            -1,
+            1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          41472,
+          162000,
+          810000,
+          810000
+        ],
+        "total_raw_rows": 1823472,
+        "best_balanced_raw_pair_box": 131220000000,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      },
+      "field_factors": [
+        11,
+        13
+      ],
+      "original_group": "C6 x additive(F_p) x additive(F_r); multiplicative quadratic-residue orbits on each field factor"
+    },
+    {
+      "p": 11,
+      "r": 13,
+      "order": 3452,
+      "key_dimensions": 20,
+      "raw_pool_words": [
+        82944,
+        162000,
+        810000,
+        810000
+      ],
+      "considered": [
+        82944,
+        162000,
+        810000,
+        810000
+      ],
+      "pool_sizes": [
+        1224,
+        4288,
+        23808,
+        25684
+      ],
+      "pool_complete": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "join_pool_permutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "AB_pairs_total": 611484672,
+      "AB_pairs_checked": 0,
+      "CD_pairs_raw": 5248512,
+      "CD_pairs_hashed": 0,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": false,
+      "stop": "pair_generation_cap",
+      "seconds": 0.0854968,
+      "new_matrix_claimed": false,
+      "original_chart": {
+        "coarse_profile_index": 8,
+        "centered_rows": [
+          [
+            -11,
+            -9,
+            -9,
+            -11,
+            -9,
+            -9
+          ],
+          [
+            -3,
+            -1,
+            -1,
+            1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          82944,
+          162000,
+          810000,
+          810000
+        ],
+        "total_raw_rows": 1864944,
+        "best_balanced_raw_pair_box": 131220000000,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      },
+      "field_factors": [
+        11,
+        13
+      ],
+      "original_group": "C6 x additive(F_p) x additive(F_r); multiplicative quadratic-residue orbits on each field factor"
+    },
+    {
+      "p": 19,
+      "r": 9,
+      "order": 4124,
+      "key_dimensions": 20,
+      "raw_pool_words": [
+        10368,
+        31104,
+        331776,
+        331776
+      ],
+      "considered": [
+        10368,
+        31104,
+        331776,
+        331776
+      ],
+      "pool_sizes": [
+        168,
+        976,
+        10248,
+        10248
+      ],
+      "pool_complete": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "join_pool_permutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "AB_pairs_total": 105021504,
+      "AB_pairs_checked": 105021504,
+      "CD_pairs_raw": 163968,
+      "CD_pairs_hashed": 12376,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "exhausted",
+      "seconds": 0.379596,
+      "new_matrix_claimed": false,
+      "original_chart": {
+        "coarse_profile_index": 0,
+        "centered_rows": [
+          [
+            -11,
+            -7,
+            -7,
+            -7,
+            -7,
+            -7
+          ],
+          [
+            -9,
+            -7,
+            -7,
+            -7,
+            -7,
+            -7
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          10368,
+          31104,
+          331776,
+          331776
+        ],
+        "total_raw_rows": 705024,
+        "best_balanced_raw_pair_box": 10319560704,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      },
+      "field_factors": [
+        19,
+        9
+      ],
+      "original_group": "C6 x additive(F_p) x additive(F_r); multiplicative quadratic-residue orbits on each field factor"
+    },
+    {
+      "p": 11,
+      "r": 19,
+      "order": 5036,
+      "key_dimensions": 16,
+      "raw_pool_words": [
+        104976,
+        3888,
+        331776,
+        331776
+      ],
+      "considered": [
+        104976,
+        3888,
+        331776,
+        331776
+      ],
+      "pool_sizes": [
+        2848,
+        56,
+        13016,
+        13016
+      ],
+      "pool_complete": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "join_pool_permutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "AB_pairs_total": 169416256,
+      "AB_pairs_checked": 169416256,
+      "CD_pairs_raw": 159488,
+      "CD_pairs_hashed": 7792,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "exhausted",
+      "seconds": 0.557352,
+      "new_matrix_claimed": false,
+      "original_chart": {
+        "coarse_profile_index": 2,
+        "centered_rows": [
+          [
+            -9,
+            -9,
+            -9,
+            -9,
+            -9,
+            -9
+          ],
+          [
+            -7,
+            -9,
+            -7,
+            -7,
+            -7,
+            -9
+          ],
+          [
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            -1
+          ],
+          [
+            -1,
+            1,
+            1,
+            -1,
+            1,
+            1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          104976,
+          3888,
+          331776,
+          331776
+        ],
+        "total_raw_rows": 772416,
+        "best_balanced_raw_pair_box": 34828517376,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      },
+      "field_factors": [
+        11,
+        19
+      ],
+      "original_group": "C6 x additive(F_p) x additive(F_r); multiplicative quadratic-residue orbits on each field factor"
+    },
+    {
+      "p": 11,
+      "r": 19,
+      "order": 5036,
+      "key_dimensions": 16,
+      "raw_pool_words": [
+        104976,
+        11664,
+        331776,
+        331776
+      ],
+      "considered": [
+        104976,
+        11664,
+        331776,
+        331776
+      ],
+      "pool_sizes": [
+        2848,
+        112,
+        12920,
+        13016
+      ],
+      "pool_complete": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "join_pool_permutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "AB_pairs_total": 168166720,
+      "AB_pairs_checked": 168166720,
+      "CD_pairs_raw": 318976,
+      "CD_pairs_hashed": 18592,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "exhausted",
+      "seconds": 0.577398,
+      "new_matrix_claimed": false,
+      "original_chart": {
+        "coarse_profile_index": 3,
+        "centered_rows": [
+          [
+            -9,
+            -9,
+            -9,
+            -9,
+            -9,
+            -9
+          ],
+          [
+            -9,
+            -7,
+            -7,
+            -9,
+            -7,
+            -7
+          ],
+          [
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          104976,
+          11664,
+          331776,
+          331776
+        ],
+        "total_raw_rows": 780192,
+        "best_balanced_raw_pair_box": 34828517376,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      },
+      "field_factors": [
+        11,
+        19
+      ],
+      "original_group": "C6 x additive(F_p) x additive(F_r); multiplicative quadratic-residue orbits on each field factor"
+    },
+    {
+      "p": 11,
+      "r": 19,
+      "order": 5036,
+      "key_dimensions": 16,
+      "raw_pool_words": [
+        34992,
+        11664,
+        331776,
+        331776
+      ],
+      "considered": [
+        34992,
+        11664,
+        331776,
+        331776
+      ],
+      "pool_sizes": [
+        384,
+        112,
+        12928,
+        13016
+      ],
+      "pool_complete": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "join_pool_permutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "AB_pairs_total": 168270848,
+      "AB_pairs_checked": 168270848,
+      "CD_pairs_raw": 43008,
+      "CD_pairs_hashed": 10800,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "exhausted",
+      "seconds": 0.666552,
+      "new_matrix_claimed": false,
+      "original_chart": {
+        "coarse_profile_index": 5,
+        "centered_rows": [
+          [
+            -9,
+            -9,
+            -7,
+            -9,
+            -7,
+            -9
+          ],
+          [
+            -7,
+            -9,
+            -9,
+            -7,
+            -9,
+            -9
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          34992,
+          11664,
+          331776,
+          331776
+        ],
+        "total_raw_rows": 710208,
+        "best_balanced_raw_pair_box": 11609505792,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      },
+      "field_factors": [
+        11,
+        19
+      ],
+      "original_group": "C6 x additive(F_p) x additive(F_r); multiplicative quadratic-residue orbits on each field factor"
+    }
+  ]
+}

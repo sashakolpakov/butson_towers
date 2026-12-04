@@ -1,0 +1,18 @@
+{
+  "requested_authors": [
+    {
+      "name": "Alexander Kolpakov",
+      "orcid": "0000-0002-6764-8894",
+      "affiliation": null
+    }
+  ],
+  "returned_authors": [
+    {
+      "affiliation": null,
+      "name": "Alexander Kolpakov",
+      "orcid": null
+    }
+  ],
+  "standing_preferences_unchanged": true,
+  "explanation": "The service projects the submitted ORCID to null, as observed on the companion article. The ORCID is present in the submitted metadata."
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "path": ".local/search-archives/paired-more-orders-stage-frozen.tar.gz",
+    "sha256": "6e44c558d49348c1f7a8f7efc2053c354c7dcdafaf40ed0abb6206fe2ccdb047",
+    "bytes": 53814
+  },
+  {
+    "path": ".local/search-archives/paired-priority-update-hexagon-full.tar.gz",
+    "sha256": "4f73ccbeacd3ef109c72120143e24e6e49a02a1e8a0d77c1847a7aafe9f27ab9",
+    "bytes": 4020344
+  }
+]

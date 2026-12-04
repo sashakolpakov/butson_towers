@@ -1,0 +1,3362 @@
+{
+  "schema": "continuous-quotient-source-campaign-v1",
+  "created_utc": "2026-11-29T04:28:43.662676+00:00",
+  "models": [
+    {
+      "id": "H2396-p9-r11-full-c7",
+      "order": 2396,
+      "s": 99,
+      "p": 9,
+      "r": 11,
+      "coarse_profile_index": 7,
+      "rows": [
+        [
+          -9,
+          -7,
+          -7,
+          -7,
+          -7,
+          -7
+        ],
+        [
+          -3,
+          -3,
+          -3,
+          -3,
+          -3,
+          -3
+        ],
+        [
+          -3,
+          -3,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -3,
+          -1,
+          -1,
+          -1,
+          -1,
+          1
+        ]
+      ],
+      "modes": "FFFF",
+      "orbit_weights": [
+        1,
+        5,
+        5,
+        4,
+        20,
+        20,
+        4,
+        20,
+        20
+      ],
+      "counts_per_coarse_entry": [
+        [
+          24,
+          12,
+          12,
+          12,
+          12,
+          12
+        ],
+        [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        [
+          6,
+          6,
+          30,
+          30,
+          30,
+          30
+        ],
+        [
+          6,
+          30,
+          30,
+          30,
+          30,
+          30
+        ]
+      ],
+      "raw_row_pool_sizes": [
+        5971968,
+        46656,
+        29160000,
+        145800000
+      ],
+      "total_raw_rows": 180978624,
+      "exact_unfiltered_quartet_box": 1184595334580404224000000000,
+      "minimum_raw_row_pool": 46656,
+      "maximum_raw_row_pool": 145800000,
+      "coarse_rows_have_vertex_reflection": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "nonvertex_coarse_row_count": 2,
+      "p_projection_energy_target": 2216,
+      "r_projection_energy_target": 2176,
+      "p_projection_energy_feasible": true,
+      "r_projection_energy_feasible": true,
+      "projection_feasible": true,
+      "previous_FFFF_exhaustion": false,
+      "previous_completed_work": "Narrower R/F and/or coupled R/P/S/B row modes only; proper subsets may overlap this FFFF chart.",
+      "source_listed_gap": true,
+      "sampling_priority_rank": 1
+    },
+    {
+      "id": "H2396-p9-r11-full-c8",
+      "order": 2396,
+      "s": 99,
+      "p": 9,
+      "r": 11,
+      "coarse_profile_index": 8,
+      "rows": [
+        [
+          -9,
+          -7,
+          -7,
+          -7,
+          -7,
+          -7
+        ],
+        [
+          -3,
+          -3,
+          -3,
+          -3,
+          -3,
+          -3
+        ],
+        [
+          -3,
+          -3,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -3,
+          1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "modes": "FFFF",
+      "orbit_weights": [
+        1,
+        5,
+        5,
+        4,
+        20,
+        20,
+        4,
+        20,
+        20
+      ],
+      "counts_per_coarse_entry": [
+        [
+          24,
+          12,
+          12,
+          12,
+          12,
+          12
+        ],
+        [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        [
+          6,
+          6,
+          30,
+          30,
+          30,
+          30
+        ],
+        [
+          6,
+          30,
+          30,
+          30,
+          30,
+          30
+        ]
+      ],
+      "raw_row_pool_sizes": [
+        5971968,
+        46656,
+        29160000,
+        145800000
+      ],
+      "total_raw_rows": 180978624,
+      "exact_unfiltered_quartet_box": 1184595334580404224000000000,
+      "minimum_raw_row_pool": 46656,
+      "maximum_raw_row_pool": 145800000,
+      "coarse_rows_have_vertex_reflection": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "nonvertex_coarse_row_count": 2,
+      "p_projection_energy_target": 2216,
+      "r_projection_energy_target": 2176,
+      "p_projection_energy_feasible": true,
+      "r_projection_energy_feasible": true,
+      "projection_feasible": true,
+      "previous_FFFF_exhaustion": false,
+      "previous_completed_work": "Narrower R/F and/or coupled R/P/S/B row modes only; proper subsets may overlap this FFFF chart.",
+      "source_listed_gap": true,
+      "sampling_priority_rank": 2
+    },
+    {
+      "id": "H2396-p9-r11-full-c10",
+      "order": 2396,
+      "s": 99,
+      "p": 9,
+      "r": 11,
+      "coarse_profile_index": 10,
+      "rows": [
+        [
+          -9,
+          -7,
+          -7,
+          -7,
+          -7,
+          -7
+        ],
+        [
+          -3,
+          -3,
+          -3,
+          -3,
+          -3,
+          -3
+        ],
+        [
+          -3,
+          -1,
+          -3,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -3,
+          -1,
+          -1,
+          -1,
+          1,
+          -1
+        ]
+      ],
+      "modes": "FFFF",
+      "orbit_weights": [
+        1,
+        5,
+        5,
+        4,
+        20,
+        20,
+        4,
+        20,
+        20
+      ],
+      "counts_per_coarse_entry": [
+        [
+          24,
+          12,
+          12,
+          12,
+          12,
+          12
+        ],
+        [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        [
+          6,
+          30,
+          6,
+          30,
+          30,
+          30
+        ],
+        [
+          6,
+          30,
+          30,
+          30,
+          30,
+          30
+        ]
+      ],
+      "raw_row_pool_sizes": [
+        5971968,
+        46656,
+        29160000,
+        145800000
+      ],
+      "total_raw_rows": 180978624,
+      "exact_unfiltered_quartet_box": 1184595334580404224000000000,
+      "minimum_raw_row_pool": 46656,
+      "maximum_raw_row_pool": 145800000,
+      "coarse_rows_have_vertex_reflection": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "nonvertex_coarse_row_count": 1,
+      "p_projection_energy_target": 2216,
+      "r_projection_energy_target": 2176,
+      "p_projection_energy_feasible": true,
+      "r_projection_energy_feasible": true,
+      "projection_feasible": true,
+      "previous_FFFF_exhaustion": false,
+      "previous_completed_work": "Narrower R/F and/or coupled R/P/S/B row modes only; proper subsets may overlap this FFFF chart.",
+      "source_listed_gap": true,
+      "sampling_priority_rank": 3
+    },
+    {
+      "id": "H2396-p9-r11-full-c11",
+      "order": 2396,
+      "s": 99,
+      "p": 9,
+      "r": 11,
+      "coarse_profile_index": 11,
+      "rows": [
+        [
+          -9,
+          -7,
+          -7,
+          -7,
+          -7,
+          -7
+        ],
+        [
+          -3,
+          -3,
+          -3,
+          -3,
+          -3,
+          -3
+        ],
+        [
+          -3,
+          -1,
+          -3,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -3,
+          -1,
+          1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "modes": "FFFF",
+      "orbit_weights": [
+        1,
+        5,
+        5,
+        4,
+        20,
+        20,
+        4,
+        20,
+        20
+      ],
+      "counts_per_coarse_entry": [
+        [
+          24,
+          12,
+          12,
+          12,
+          12,
+          12
+        ],
+        [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        [
+          6,
+          30,
+          6,
+          30,
+          30,
+          30
+        ],
+        [
+          6,
+          30,
+          30,
+          30,
+          30,
+          30
+        ]
+      ],
+      "raw_row_pool_sizes": [
+        5971968,
+        46656,
+        29160000,
+        145800000
+      ],
+      "total_raw_rows": 180978624,
+      "exact_unfiltered_quartet_box": 1184595334580404224000000000,
+      "minimum_raw_row_pool": 46656,
+      "maximum_raw_row_pool": 145800000,
+      "coarse_rows_have_vertex_reflection": [
+        true,
+        true,
+        true,
+        false
+      ],
+      "nonvertex_coarse_row_count": 1,
+      "p_projection_energy_target": 2216,
+      "r_projection_energy_target": 2176,
+      "p_projection_energy_feasible": true,
+      "r_projection_energy_feasible": true,
+      "projection_feasible": true,
+      "previous_FFFF_exhaustion": false,
+      "previous_completed_work": "Narrower R/F and/or coupled R/P/S/B row modes only; proper subsets may overlap this FFFF chart.",
+      "source_listed_gap": true,
+      "sampling_priority_rank": 4
+    },
+    {
+      "id": "H2396-p9-r11-full-c12",
+      "order": 2396,
+      "s": 99,
+      "p": 9,
+      "r": 11,
+      "coarse_profile_index": 12,
+      "rows": [
+        [
+          -9,
+          -7,
+          -7,
+          -7,
+          -7,
+          -7
+        ],
+        [
+          -3,
+          -3,
+          -3,
+          -3,
+          -3,
+          -3
+        ],
+        [
+          -3,
+          -1,
+          -1,
+          -3,
+          -1,
+          -1
+        ],
+        [
+          -3,
+          -1,
+          -1,
+          1,
+          -1,
+          -1
+        ]
+      ],
+      "modes": "FFFF",
+      "orbit_weights": [
+        1,
+        5,
+        5,
+        4,
+        20,
+        20,
+        4,
+        20,
+        20
+      ],
+      "counts_per_coarse_entry": [
+        [
+          24,
+          12,
+          12,
+          12,
+          12,
+          12
+        ],
+        [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        [
+          6,
+          30,
+          30,
+          6,
+          30,
+          30
+        ],
+        [
+          6,
+          30,
+          30,
+          30,
+          30,
+          30
+        ]
+      ],
+      "raw_row_pool_sizes": [
+        5971968,
+        46656,
+        29160000,
+        145800000
+      ],
+      "total_raw_rows": 180978624,
+      "exact_unfiltered_quartet_box": 1184595334580404224000000000,
+      "minimum_raw_row_pool": 46656,
+      "maximum_raw_row_pool": 145800000,
+      "coarse_rows_have_vertex_reflection": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "nonvertex_coarse_row_count": 0,
+      "p_projection_energy_target": 2216,
+      "r_projection_energy_target": 2176,
+      "p_projection_energy_feasible": true,
+      "r_projection_energy_feasible": true,
+      "projection_feasible": true,
+      "previous_FFFF_exhaustion": false,
+      "previous_completed_work": "Narrower R/F and/or coupled R/P/S/B row modes only; proper subsets may overlap this FFFF chart.",
+      "source_listed_gap": true,
+      "sampling_priority_rank": 5
+    },
+    {
+      "id": "H4124-p9-r19-full-c0",
+      "order": 4124,
+      "s": 171,
+      "p": 9,
+      "r": 19,
+      "coarse_profile_index": 0,
+      "rows": [
+        [
+          -11,
+          -7,
+          -7,
+          -7,
+          -7,
+          -7
+        ],
+        [
+          -9,
+          -7,
+          -7,
+          -7,
+          -7,
+          -7
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "modes": "FFFF",
+      "orbit_weights": [
+        1,
+        9,
+        9,
+        4,
+        36,
+        36,
+        4,
+        36,
+        36
+      ],
+      "counts_per_coarse_entry": [
+        [
+          6,
+          12,
+          12,
+          12,
+          12,
+          12
+        ],
+        [
+          18,
+          12,
+          12,
+          12,
+          12,
+          12
+        ],
+        [
+          24,
+          24,
+          24,
+          24,
+          24,
+          24
+        ],
+        [
+          24,
+          24,
+          24,
+          24,
+          24,
+          24
+        ]
+      ],
+      "raw_row_pool_sizes": [
+        1492992,
+        4478976,
+        191102976,
+        191102976
+      ],
+      "total_raw_rows": 388177920,
+      "exact_unfiltered_quartet_box": 244214314608816673177932398592,
+      "minimum_raw_row_pool": 1492992,
+      "maximum_raw_row_pool": 191102976,
+      "coarse_rows_have_vertex_reflection": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "nonvertex_coarse_row_count": 0,
+      "p_projection_energy_target": 3944,
+      "r_projection_energy_target": 3744,
+      "p_projection_energy_feasible": true,
+      "r_projection_energy_feasible": true,
+      "projection_feasible": true,
+      "previous_FFFF_exhaustion": false,
+      "previous_completed_work": "Narrower R/F and/or coupled R/P/S/B row modes only; proper subsets may overlap this FFFF chart.",
+      "source_listed_gap": true,
+      "sampling_priority_rank": 6
+    },
+    {
+      "id": "H5036-p11-r19-full-c4",
+      "order": 5036,
+      "s": 209,
+      "p": 11,
+      "r": 19,
+      "coarse_profile_index": 4,
+      "rows": [
+        [
+          -9,
+          -9,
+          -9,
+          -9,
+          -7,
+          -7
+        ],
+        [
+          -9,
+          -9,
+          -9,
+          -7,
+          -9,
+          -7
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          -1,
+          1,
+          1
+        ]
+      ],
+      "modes": "FFFF",
+      "orbit_weights": [
+        1,
+        9,
+        9,
+        5,
+        45,
+        45,
+        5,
+        45,
+        45
+      ],
+      "counts_per_coarse_entry": [
+        [
+          18,
+          18,
+          18,
+          18,
+          6,
+          6
+        ],
+        [
+          18,
+          18,
+          18,
+          6,
+          18,
+          6
+        ],
+        [
+          24,
+          24,
+          24,
+          24,
+          24,
+          24
+        ],
+        [
+          24,
+          24,
+          24,
+          24,
+          24,
+          24
+        ]
+      ],
+      "raw_row_pool_sizes": [
+        3779136,
+        3779136,
+        191102976,
+        191102976
+      ],
+      "total_raw_rows": 389764224,
+      "exact_unfiltered_quartet_box": 521578814501447328359509917696,
+      "minimum_raw_row_pool": 3779136,
+      "maximum_raw_row_pool": 191102976,
+      "coarse_rows_have_vertex_reflection": [
+        false,
+        true,
+        true,
+        false
+      ],
+      "nonvertex_coarse_row_count": 2,
+      "p_projection_energy_target": 4816,
+      "r_projection_energy_target": 4656,
+      "p_projection_energy_feasible": true,
+      "r_projection_energy_feasible": true,
+      "projection_feasible": true,
+      "previous_FFFF_exhaustion": false,
+      "previous_completed_work": "Narrower R/F and/or coupled R/P/S/B row modes only; proper subsets may overlap this FFFF chart.",
+      "source_listed_gap": true,
+      "sampling_priority_rank": 7
+    },
+    {
+      "id": "H5036-p11-r19-full-c5",
+      "order": 5036,
+      "s": 209,
+      "p": 11,
+      "r": 19,
+      "coarse_profile_index": 5,
+      "rows": [
+        [
+          -9,
+          -9,
+          -9,
+          -7,
+          -9,
+          -7
+        ],
+        [
+          -9,
+          -9,
+          -7,
+          -9,
+          -9,
+          -7
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "modes": "FFFF",
+      "orbit_weights": [
+        1,
+        9,
+        9,
+        5,
+        45,
+        45,
+        5,
+        45,
+        45
+      ],
+      "counts_per_coarse_entry": [
+        [
+          18,
+          18,
+          18,
+          6,
+          18,
+          6
+        ],
+        [
+          18,
+          18,
+          6,
+          18,
+          18,
+          6
+        ],
+        [
+          24,
+          24,
+          24,
+          24,
+          24,
+          24
+        ],
+        [
+          24,
+          24,
+          24,
+          24,
+          24,
+          24
+        ]
+      ],
+      "raw_row_pool_sizes": [
+        3779136,
+        3779136,
+        191102976,
+        191102976
+      ],
+      "total_raw_rows": 389764224,
+      "exact_unfiltered_quartet_box": 521578814501447328359509917696,
+      "minimum_raw_row_pool": 3779136,
+      "maximum_raw_row_pool": 191102976,
+      "coarse_rows_have_vertex_reflection": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "nonvertex_coarse_row_count": 0,
+      "p_projection_energy_target": 4816,
+      "r_projection_energy_target": 4656,
+      "p_projection_energy_feasible": true,
+      "r_projection_energy_feasible": true,
+      "projection_feasible": true,
+      "previous_FFFF_exhaustion": false,
+      "previous_completed_work": "Narrower R/F and/or coupled R/P/S/B row modes only; proper subsets may overlap this FFFF chart.",
+      "source_listed_gap": true,
+      "sampling_priority_rank": 8
+    },
+    {
+      "id": "H5036-p11-r19-full-c0",
+      "order": 5036,
+      "s": 209,
+      "p": 11,
+      "r": 19,
+      "coarse_profile_index": 0,
+      "rows": [
+        [
+          -9,
+          -9,
+          -9,
+          -9,
+          -9,
+          -9
+        ],
+        [
+          -9,
+          -9,
+          -7,
+          -7,
+          -7,
+          -7
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          1,
+          -1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          -1,
+          1,
+          1
+        ]
+      ],
+      "modes": "FFFF",
+      "orbit_weights": [
+        1,
+        9,
+        9,
+        5,
+        45,
+        45,
+        5,
+        45,
+        45
+      ],
+      "counts_per_coarse_entry": [
+        [
+          18,
+          18,
+          18,
+          18,
+          18,
+          18
+        ],
+        [
+          18,
+          18,
+          6,
+          6,
+          6,
+          6
+        ],
+        [
+          24,
+          24,
+          24,
+          24,
+          24,
+          24
+        ],
+        [
+          24,
+          24,
+          24,
+          24,
+          24,
+          24
+        ]
+      ],
+      "raw_row_pool_sizes": [
+        34012224,
+        419904,
+        191102976,
+        191102976
+      ],
+      "total_raw_rows": 416638080,
+      "exact_unfiltered_quartet_box": 521578814501447328359509917696,
+      "minimum_raw_row_pool": 419904,
+      "maximum_raw_row_pool": 191102976,
+      "coarse_rows_have_vertex_reflection": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "nonvertex_coarse_row_count": 2,
+      "p_projection_energy_target": 4816,
+      "r_projection_energy_target": 4656,
+      "p_projection_energy_feasible": true,
+      "r_projection_energy_feasible": true,
+      "projection_feasible": true,
+      "previous_FFFF_exhaustion": false,
+      "previous_completed_work": "Narrower R/F and/or coupled R/P/S/B row modes only; proper subsets may overlap this FFFF chart.",
+      "source_listed_gap": true,
+      "sampling_priority_rank": 9
+    },
+    {
+      "id": "H5036-p11-r19-full-c1",
+      "order": 5036,
+      "s": 209,
+      "p": 11,
+      "r": 19,
+      "coarse_profile_index": 1,
+      "rows": [
+        [
+          -9,
+          -9,
+          -9,
+          -9,
+          -9,
+          -9
+        ],
+        [
+          -9,
+          -7,
+          -9,
+          -7,
+          -7,
+          -7
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          -1,
+          1,
+          1
+        ]
+      ],
+      "modes": "FFFF",
+      "orbit_weights": [
+        1,
+        9,
+        9,
+        5,
+        45,
+        45,
+        5,
+        45,
+        45
+      ],
+      "counts_per_coarse_entry": [
+        [
+          18,
+          18,
+          18,
+          18,
+          18,
+          18
+        ],
+        [
+          18,
+          6,
+          18,
+          6,
+          6,
+          6
+        ],
+        [
+          24,
+          24,
+          24,
+          24,
+          24,
+          24
+        ],
+        [
+          24,
+          24,
+          24,
+          24,
+          24,
+          24
+        ]
+      ],
+      "raw_row_pool_sizes": [
+        34012224,
+        419904,
+        191102976,
+        191102976
+      ],
+      "total_raw_rows": 416638080,
+      "exact_unfiltered_quartet_box": 521578814501447328359509917696,
+      "minimum_raw_row_pool": 419904,
+      "maximum_raw_row_pool": 191102976,
+      "coarse_rows_have_vertex_reflection": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "nonvertex_coarse_row_count": 2,
+      "p_projection_energy_target": 4816,
+      "r_projection_energy_target": 4656,
+      "p_projection_energy_feasible": true,
+      "r_projection_energy_feasible": true,
+      "projection_feasible": true,
+      "previous_FFFF_exhaustion": false,
+      "previous_completed_work": "Narrower R/F and/or coupled R/P/S/B row modes only; proper subsets may overlap this FFFF chart.",
+      "source_listed_gap": true,
+      "sampling_priority_rank": 10
+    },
+    {
+      "id": "H5036-p11-r19-full-c2",
+      "order": 5036,
+      "s": 209,
+      "p": 11,
+      "r": 19,
+      "coarse_profile_index": 2,
+      "rows": [
+        [
+          -9,
+          -9,
+          -9,
+          -9,
+          -9,
+          -9
+        ],
+        [
+          -9,
+          -7,
+          -9,
+          -7,
+          -7,
+          -7
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          -1,
+          -1,
+          1
+        ]
+      ],
+      "modes": "FFFF",
+      "orbit_weights": [
+        1,
+        9,
+        9,
+        5,
+        45,
+        45,
+        5,
+        45,
+        45
+      ],
+      "counts_per_coarse_entry": [
+        [
+          18,
+          18,
+          18,
+          18,
+          18,
+          18
+        ],
+        [
+          18,
+          6,
+          18,
+          6,
+          6,
+          6
+        ],
+        [
+          24,
+          24,
+          24,
+          24,
+          24,
+          24
+        ],
+        [
+          24,
+          24,
+          24,
+          24,
+          24,
+          24
+        ]
+      ],
+      "raw_row_pool_sizes": [
+        34012224,
+        419904,
+        191102976,
+        191102976
+      ],
+      "total_raw_rows": 416638080,
+      "exact_unfiltered_quartet_box": 521578814501447328359509917696,
+      "minimum_raw_row_pool": 419904,
+      "maximum_raw_row_pool": 191102976,
+      "coarse_rows_have_vertex_reflection": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "nonvertex_coarse_row_count": 0,
+      "p_projection_energy_target": 4816,
+      "r_projection_energy_target": 4656,
+      "p_projection_energy_feasible": true,
+      "r_projection_energy_feasible": true,
+      "projection_feasible": true,
+      "previous_FFFF_exhaustion": false,
+      "previous_completed_work": "Narrower R/F and/or coupled R/P/S/B row modes only; proper subsets may overlap this FFFF chart.",
+      "source_listed_gap": true,
+      "sampling_priority_rank": 11
+    },
+    {
+      "id": "H5036-p11-r19-full-c3",
+      "order": 5036,
+      "s": 209,
+      "p": 11,
+      "r": 19,
+      "coarse_profile_index": 3,
+      "rows": [
+        [
+          -9,
+          -9,
+          -9,
+          -9,
+          -9,
+          -9
+        ],
+        [
+          -9,
+          -7,
+          -7,
+          -9,
+          -7,
+          -7
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          1,
+          -1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "modes": "FFFF",
+      "orbit_weights": [
+        1,
+        9,
+        9,
+        5,
+        45,
+        45,
+        5,
+        45,
+        45
+      ],
+      "counts_per_coarse_entry": [
+        [
+          18,
+          18,
+          18,
+          18,
+          18,
+          18
+        ],
+        [
+          18,
+          6,
+          6,
+          18,
+          6,
+          6
+        ],
+        [
+          24,
+          24,
+          24,
+          24,
+          24,
+          24
+        ],
+        [
+          24,
+          24,
+          24,
+          24,
+          24,
+          24
+        ]
+      ],
+      "raw_row_pool_sizes": [
+        34012224,
+        419904,
+        191102976,
+        191102976
+      ],
+      "total_raw_rows": 416638080,
+      "exact_unfiltered_quartet_box": 521578814501447328359509917696,
+      "minimum_raw_row_pool": 419904,
+      "maximum_raw_row_pool": 191102976,
+      "coarse_rows_have_vertex_reflection": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "nonvertex_coarse_row_count": 0,
+      "p_projection_energy_target": 4816,
+      "r_projection_energy_target": 4656,
+      "p_projection_energy_feasible": true,
+      "r_projection_energy_feasible": true,
+      "projection_feasible": true,
+      "previous_FFFF_exhaustion": false,
+      "previous_completed_work": "Narrower R/F and/or coupled R/P/S/B row modes only; proper subsets may overlap this FFFF chart.",
+      "source_listed_gap": true,
+      "sampling_priority_rank": 12
+    },
+    {
+      "id": "H2396-p9-r11-full-c6",
+      "order": 2396,
+      "s": 99,
+      "p": 9,
+      "r": 11,
+      "coarse_profile_index": 6,
+      "rows": [
+        [
+          -9,
+          -7,
+          -7,
+          -7,
+          -7,
+          -7
+        ],
+        [
+          -3,
+          -3,
+          -3,
+          -3,
+          -3,
+          -3
+        ],
+        [
+          -3,
+          -3,
+          -1,
+          -3,
+          1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "modes": "FFFF",
+      "orbit_weights": [
+        1,
+        5,
+        5,
+        4,
+        20,
+        20,
+        4,
+        20,
+        20
+      ],
+      "counts_per_coarse_entry": [
+        [
+          24,
+          12,
+          12,
+          12,
+          12,
+          12
+        ],
+        [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        [
+          6,
+          6,
+          30,
+          6,
+          30,
+          30
+        ],
+        [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ]
+      ],
+      "raw_row_pool_sizes": [
+        5971968,
+        46656,
+        5832000,
+        729000000
+      ],
+      "total_raw_rows": 740850624,
+      "exact_unfiltered_quartet_box": 1184595334580404224000000000,
+      "minimum_raw_row_pool": 46656,
+      "maximum_raw_row_pool": 729000000,
+      "coarse_rows_have_vertex_reflection": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "nonvertex_coarse_row_count": 1,
+      "p_projection_energy_target": 2216,
+      "r_projection_energy_target": 2176,
+      "p_projection_energy_feasible": true,
+      "r_projection_energy_feasible": true,
+      "projection_feasible": true,
+      "previous_FFFF_exhaustion": false,
+      "previous_completed_work": "Narrower R/F and/or coupled R/P/S/B row modes only; proper subsets may overlap this FFFF chart.",
+      "source_listed_gap": true,
+      "sampling_priority_rank": 13
+    },
+    {
+      "id": "H2396-p9-r11-full-c9",
+      "order": 2396,
+      "s": 99,
+      "p": 9,
+      "r": 11,
+      "coarse_profile_index": 9,
+      "rows": [
+        [
+          -9,
+          -7,
+          -7,
+          -7,
+          -7,
+          -7
+        ],
+        [
+          -3,
+          -3,
+          -3,
+          -3,
+          -3,
+          -3
+        ],
+        [
+          -3,
+          -3,
+          -1,
+          1,
+          -3,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "modes": "FFFF",
+      "orbit_weights": [
+        1,
+        5,
+        5,
+        4,
+        20,
+        20,
+        4,
+        20,
+        20
+      ],
+      "counts_per_coarse_entry": [
+        [
+          24,
+          12,
+          12,
+          12,
+          12,
+          12
+        ],
+        [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        [
+          6,
+          6,
+          30,
+          30,
+          6,
+          30
+        ],
+        [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ]
+      ],
+      "raw_row_pool_sizes": [
+        5971968,
+        46656,
+        5832000,
+        729000000
+      ],
+      "total_raw_rows": 740850624,
+      "exact_unfiltered_quartet_box": 1184595334580404224000000000,
+      "minimum_raw_row_pool": 46656,
+      "maximum_raw_row_pool": 729000000,
+      "coarse_rows_have_vertex_reflection": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "nonvertex_coarse_row_count": 1,
+      "p_projection_energy_target": 2216,
+      "r_projection_energy_target": 2176,
+      "p_projection_energy_feasible": true,
+      "r_projection_energy_feasible": true,
+      "projection_feasible": true,
+      "previous_FFFF_exhaustion": false,
+      "previous_completed_work": "Narrower R/F and/or coupled R/P/S/B row modes only; proper subsets may overlap this FFFF chart.",
+      "source_listed_gap": true,
+      "sampling_priority_rank": 14
+    },
+    {
+      "id": "H2396-p9-r11-full-c0",
+      "order": 2396,
+      "s": 99,
+      "p": 9,
+      "r": 11,
+      "coarse_profile_index": 0,
+      "rows": [
+        [
+          -9,
+          -9,
+          -7,
+          -7,
+          -7,
+          -7
+        ],
+        [
+          -3,
+          -3,
+          -1,
+          -3,
+          -1,
+          -1
+        ],
+        [
+          -3,
+          -1,
+          -3,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "modes": "FFFF",
+      "orbit_weights": [
+        1,
+        5,
+        5,
+        4,
+        20,
+        20,
+        4,
+        20,
+        20
+      ],
+      "counts_per_coarse_entry": [
+        [
+          24,
+          24,
+          12,
+          12,
+          12,
+          12
+        ],
+        [
+          6,
+          6,
+          30,
+          6,
+          30,
+          30
+        ],
+        [
+          6,
+          30,
+          6,
+          30,
+          30,
+          30
+        ],
+        [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ]
+      ],
+      "raw_row_pool_sizes": [
+        11943936,
+        5832000,
+        29160000,
+        729000000
+      ],
+      "total_raw_rows": 775935936,
+      "exact_unfiltered_quartet_box": 1480744168225505280000000000000,
+      "minimum_raw_row_pool": 5832000,
+      "maximum_raw_row_pool": 729000000,
+      "coarse_rows_have_vertex_reflection": [
+        false,
+        false,
+        true,
+        true
+      ],
+      "nonvertex_coarse_row_count": 2,
+      "p_projection_energy_target": 2216,
+      "r_projection_energy_target": 2176,
+      "p_projection_energy_feasible": true,
+      "r_projection_energy_feasible": true,
+      "projection_feasible": true,
+      "previous_FFFF_exhaustion": false,
+      "previous_completed_work": "Narrower R/F and/or coupled R/P/S/B row modes only; proper subsets may overlap this FFFF chart.",
+      "source_listed_gap": true,
+      "sampling_priority_rank": 15
+    },
+    {
+      "id": "H2396-p9-r11-full-c1",
+      "order": 2396,
+      "s": 99,
+      "p": 9,
+      "r": 11,
+      "coarse_profile_index": 1,
+      "rows": [
+        [
+          -9,
+          -9,
+          -7,
+          -7,
+          -7,
+          -7
+        ],
+        [
+          -3,
+          -3,
+          -1,
+          -1,
+          -3,
+          -1
+        ],
+        [
+          -3,
+          -1,
+          -3,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "modes": "FFFF",
+      "orbit_weights": [
+        1,
+        5,
+        5,
+        4,
+        20,
+        20,
+        4,
+        20,
+        20
+      ],
+      "counts_per_coarse_entry": [
+        [
+          24,
+          24,
+          12,
+          12,
+          12,
+          12
+        ],
+        [
+          6,
+          6,
+          30,
+          30,
+          6,
+          30
+        ],
+        [
+          6,
+          30,
+          6,
+          30,
+          30,
+          30
+        ],
+        [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ]
+      ],
+      "raw_row_pool_sizes": [
+        11943936,
+        5832000,
+        29160000,
+        729000000
+      ],
+      "total_raw_rows": 775935936,
+      "exact_unfiltered_quartet_box": 1480744168225505280000000000000,
+      "minimum_raw_row_pool": 5832000,
+      "maximum_raw_row_pool": 729000000,
+      "coarse_rows_have_vertex_reflection": [
+        false,
+        false,
+        true,
+        true
+      ],
+      "nonvertex_coarse_row_count": 2,
+      "p_projection_energy_target": 2216,
+      "r_projection_energy_target": 2176,
+      "p_projection_energy_feasible": true,
+      "r_projection_energy_feasible": true,
+      "projection_feasible": true,
+      "previous_FFFF_exhaustion": false,
+      "previous_completed_work": "Narrower R/F and/or coupled R/P/S/B row modes only; proper subsets may overlap this FFFF chart.",
+      "source_listed_gap": true,
+      "sampling_priority_rank": 16
+    },
+    {
+      "id": "H2396-p9-r11-full-c2",
+      "order": 2396,
+      "s": 99,
+      "p": 9,
+      "r": 11,
+      "coarse_profile_index": 2,
+      "rows": [
+        [
+          -9,
+          -7,
+          -9,
+          -7,
+          -7,
+          -7
+        ],
+        [
+          -3,
+          -3,
+          -3,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -3,
+          -1,
+          -1,
+          -3,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "modes": "FFFF",
+      "orbit_weights": [
+        1,
+        5,
+        5,
+        4,
+        20,
+        20,
+        4,
+        20,
+        20
+      ],
+      "counts_per_coarse_entry": [
+        [
+          24,
+          12,
+          24,
+          12,
+          12,
+          12
+        ],
+        [
+          6,
+          6,
+          6,
+          30,
+          30,
+          30
+        ],
+        [
+          6,
+          30,
+          30,
+          6,
+          30,
+          30
+        ],
+        [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ]
+      ],
+      "raw_row_pool_sizes": [
+        11943936,
+        5832000,
+        29160000,
+        729000000
+      ],
+      "total_raw_rows": 775935936,
+      "exact_unfiltered_quartet_box": 1480744168225505280000000000000,
+      "minimum_raw_row_pool": 5832000,
+      "maximum_raw_row_pool": 729000000,
+      "coarse_rows_have_vertex_reflection": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "nonvertex_coarse_row_count": 0,
+      "p_projection_energy_target": 2216,
+      "r_projection_energy_target": 2176,
+      "p_projection_energy_feasible": true,
+      "r_projection_energy_feasible": true,
+      "projection_feasible": true,
+      "previous_FFFF_exhaustion": false,
+      "previous_completed_work": "Narrower R/F and/or coupled R/P/S/B row modes only; proper subsets may overlap this FFFF chart.",
+      "source_listed_gap": true,
+      "sampling_priority_rank": 17
+    },
+    {
+      "id": "H2396-p9-r11-full-c3",
+      "order": 2396,
+      "s": 99,
+      "p": 9,
+      "r": 11,
+      "coarse_profile_index": 3,
+      "rows": [
+        [
+          -9,
+          -7,
+          -9,
+          -7,
+          -7,
+          -7
+        ],
+        [
+          -3,
+          -3,
+          -1,
+          -3,
+          -1,
+          -1
+        ],
+        [
+          -3,
+          -3,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "modes": "FFFF",
+      "orbit_weights": [
+        1,
+        5,
+        5,
+        4,
+        20,
+        20,
+        4,
+        20,
+        20
+      ],
+      "counts_per_coarse_entry": [
+        [
+          24,
+          12,
+          24,
+          12,
+          12,
+          12
+        ],
+        [
+          6,
+          6,
+          30,
+          6,
+          30,
+          30
+        ],
+        [
+          6,
+          6,
+          30,
+          30,
+          30,
+          30
+        ],
+        [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ]
+      ],
+      "raw_row_pool_sizes": [
+        11943936,
+        5832000,
+        29160000,
+        729000000
+      ],
+      "total_raw_rows": 775935936,
+      "exact_unfiltered_quartet_box": 1480744168225505280000000000000,
+      "minimum_raw_row_pool": 5832000,
+      "maximum_raw_row_pool": 729000000,
+      "coarse_rows_have_vertex_reflection": [
+        true,
+        false,
+        false,
+        true
+      ],
+      "nonvertex_coarse_row_count": 2,
+      "p_projection_energy_target": 2216,
+      "r_projection_energy_target": 2176,
+      "p_projection_energy_feasible": true,
+      "r_projection_energy_feasible": true,
+      "projection_feasible": true,
+      "previous_FFFF_exhaustion": false,
+      "previous_completed_work": "Narrower R/F and/or coupled R/P/S/B row modes only; proper subsets may overlap this FFFF chart.",
+      "source_listed_gap": true,
+      "sampling_priority_rank": 18
+    },
+    {
+      "id": "H2396-p9-r11-full-c4",
+      "order": 2396,
+      "s": 99,
+      "p": 9,
+      "r": 11,
+      "coarse_profile_index": 4,
+      "rows": [
+        [
+          -9,
+          -7,
+          -9,
+          -7,
+          -7,
+          -7
+        ],
+        [
+          -3,
+          -3,
+          -1,
+          -1,
+          -3,
+          -1
+        ],
+        [
+          -3,
+          -3,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "modes": "FFFF",
+      "orbit_weights": [
+        1,
+        5,
+        5,
+        4,
+        20,
+        20,
+        4,
+        20,
+        20
+      ],
+      "counts_per_coarse_entry": [
+        [
+          24,
+          12,
+          24,
+          12,
+          12,
+          12
+        ],
+        [
+          6,
+          6,
+          30,
+          30,
+          6,
+          30
+        ],
+        [
+          6,
+          6,
+          30,
+          30,
+          30,
+          30
+        ],
+        [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ]
+      ],
+      "raw_row_pool_sizes": [
+        11943936,
+        5832000,
+        29160000,
+        729000000
+      ],
+      "total_raw_rows": 775935936,
+      "exact_unfiltered_quartet_box": 1480744168225505280000000000000,
+      "minimum_raw_row_pool": 5832000,
+      "maximum_raw_row_pool": 729000000,
+      "coarse_rows_have_vertex_reflection": [
+        true,
+        false,
+        false,
+        true
+      ],
+      "nonvertex_coarse_row_count": 2,
+      "p_projection_energy_target": 2216,
+      "r_projection_energy_target": 2176,
+      "p_projection_energy_feasible": true,
+      "r_projection_energy_feasible": true,
+      "projection_feasible": true,
+      "previous_FFFF_exhaustion": false,
+      "previous_completed_work": "Narrower R/F and/or coupled R/P/S/B row modes only; proper subsets may overlap this FFFF chart.",
+      "source_listed_gap": true,
+      "sampling_priority_rank": 19
+    },
+    {
+      "id": "H2396-p9-r11-full-c5",
+      "order": 2396,
+      "s": 99,
+      "p": 9,
+      "r": 11,
+      "coarse_profile_index": 5,
+      "rows": [
+        [
+          -9,
+          -7,
+          -7,
+          -9,
+          -7,
+          -7
+        ],
+        [
+          -3,
+          -3,
+          -3,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -3,
+          -1,
+          -3,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "modes": "FFFF",
+      "orbit_weights": [
+        1,
+        5,
+        5,
+        4,
+        20,
+        20,
+        4,
+        20,
+        20
+      ],
+      "counts_per_coarse_entry": [
+        [
+          24,
+          12,
+          12,
+          24,
+          12,
+          12
+        ],
+        [
+          6,
+          6,
+          6,
+          30,
+          30,
+          30
+        ],
+        [
+          6,
+          30,
+          6,
+          30,
+          30,
+          30
+        ],
+        [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ]
+      ],
+      "raw_row_pool_sizes": [
+        11943936,
+        5832000,
+        29160000,
+        729000000
+      ],
+      "total_raw_rows": 775935936,
+      "exact_unfiltered_quartet_box": 1480744168225505280000000000000,
+      "minimum_raw_row_pool": 5832000,
+      "maximum_raw_row_pool": 729000000,
+      "coarse_rows_have_vertex_reflection": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "nonvertex_coarse_row_count": 0,
+      "p_projection_energy_target": 2216,
+      "r_projection_energy_target": 2176,
+      "p_projection_energy_feasible": true,
+      "r_projection_energy_feasible": true,
+      "projection_feasible": true,
+      "previous_FFFF_exhaustion": false,
+      "previous_completed_work": "Narrower R/F and/or coupled R/P/S/B row modes only; proper subsets may overlap this FFFF chart.",
+      "source_listed_gap": true,
+      "sampling_priority_rank": 20
+    },
+    {
+      "id": "H3452-p11-r13-full-c1",
+      "order": 3452,
+      "s": 143,
+      "p": 11,
+      "r": 13,
+      "coarse_profile_index": 1,
+      "rows": [
+        [
+          -11,
+          -11,
+          -9,
+          -9,
+          -9,
+          -9
+        ],
+        [
+          -3,
+          -1,
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1
+        ]
+      ],
+      "modes": "FFFF",
+      "orbit_weights": [
+        1,
+        6,
+        6,
+        5,
+        30,
+        30,
+        5,
+        30,
+        30
+      ],
+      "counts_per_coarse_entry": [
+        [
+          24,
+          24,
+          12,
+          12,
+          12,
+          12
+        ],
+        [
+          6,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ]
+      ],
+      "raw_row_pool_sizes": [
+        11943936,
+        145800000,
+        729000000,
+        729000000
+      ],
+      "total_raw_rows": 1615743936,
+      "exact_unfiltered_quartet_box": 925465105140940800000000000000000,
+      "minimum_raw_row_pool": 11943936,
+      "maximum_raw_row_pool": 729000000,
+      "coarse_rows_have_vertex_reflection": [
+        false,
+        false,
+        true,
+        true
+      ],
+      "nonvertex_coarse_row_count": 2,
+      "p_projection_energy_target": 3232,
+      "r_projection_energy_target": 3192,
+      "p_projection_energy_feasible": true,
+      "r_projection_energy_feasible": true,
+      "projection_feasible": true,
+      "previous_FFFF_exhaustion": false,
+      "previous_completed_work": "Narrower R/F and/or coupled R/P/S/B row modes only; proper subsets may overlap this FFFF chart.",
+      "source_listed_gap": true,
+      "sampling_priority_rank": 21
+    },
+    {
+      "id": "H3452-p11-r13-full-c2",
+      "order": 3452,
+      "s": 143,
+      "p": 11,
+      "r": 13,
+      "coarse_profile_index": 2,
+      "rows": [
+        [
+          -11,
+          -11,
+          -9,
+          -9,
+          -9,
+          -9
+        ],
+        [
+          -3,
+          1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1
+        ]
+      ],
+      "modes": "FFFF",
+      "orbit_weights": [
+        1,
+        6,
+        6,
+        5,
+        30,
+        30,
+        5,
+        30,
+        30
+      ],
+      "counts_per_coarse_entry": [
+        [
+          24,
+          24,
+          12,
+          12,
+          12,
+          12
+        ],
+        [
+          6,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ]
+      ],
+      "raw_row_pool_sizes": [
+        11943936,
+        145800000,
+        729000000,
+        729000000
+      ],
+      "total_raw_rows": 1615743936,
+      "exact_unfiltered_quartet_box": 925465105140940800000000000000000,
+      "minimum_raw_row_pool": 11943936,
+      "maximum_raw_row_pool": 729000000,
+      "coarse_rows_have_vertex_reflection": [
+        false,
+        false,
+        true,
+        true
+      ],
+      "nonvertex_coarse_row_count": 2,
+      "p_projection_energy_target": 3232,
+      "r_projection_energy_target": 3192,
+      "p_projection_energy_feasible": true,
+      "r_projection_energy_feasible": true,
+      "projection_feasible": true,
+      "previous_FFFF_exhaustion": false,
+      "previous_completed_work": "Narrower R/F and/or coupled R/P/S/B row modes only; proper subsets may overlap this FFFF chart.",
+      "source_listed_gap": true,
+      "sampling_priority_rank": 22
+    },
+    {
+      "id": "H3452-p11-r13-full-c3",
+      "order": 3452,
+      "s": 143,
+      "p": 11,
+      "r": 13,
+      "coarse_profile_index": 3,
+      "rows": [
+        [
+          -11,
+          -9,
+          -11,
+          -9,
+          -9,
+          -9
+        ],
+        [
+          -3,
+          -1,
+          -1,
+          -1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1
+        ]
+      ],
+      "modes": "FFFF",
+      "orbit_weights": [
+        1,
+        6,
+        6,
+        5,
+        30,
+        30,
+        5,
+        30,
+        30
+      ],
+      "counts_per_coarse_entry": [
+        [
+          24,
+          12,
+          24,
+          12,
+          12,
+          12
+        ],
+        [
+          6,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ]
+      ],
+      "raw_row_pool_sizes": [
+        11943936,
+        145800000,
+        729000000,
+        729000000
+      ],
+      "total_raw_rows": 1615743936,
+      "exact_unfiltered_quartet_box": 925465105140940800000000000000000,
+      "minimum_raw_row_pool": 11943936,
+      "maximum_raw_row_pool": 729000000,
+      "coarse_rows_have_vertex_reflection": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "nonvertex_coarse_row_count": 1,
+      "p_projection_energy_target": 3232,
+      "r_projection_energy_target": 3192,
+      "p_projection_energy_feasible": true,
+      "r_projection_energy_feasible": true,
+      "projection_feasible": true,
+      "previous_FFFF_exhaustion": false,
+      "previous_completed_work": "Narrower R/F and/or coupled R/P/S/B row modes only; proper subsets may overlap this FFFF chart.",
+      "source_listed_gap": true,
+      "sampling_priority_rank": 23
+    },
+    {
+      "id": "H3452-p11-r13-full-c4",
+      "order": 3452,
+      "s": 143,
+      "p": 11,
+      "r": 13,
+      "coarse_profile_index": 4,
+      "rows": [
+        [
+          -11,
+          -9,
+          -11,
+          -9,
+          -9,
+          -9
+        ],
+        [
+          -3,
+          -1,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "modes": "FFFF",
+      "orbit_weights": [
+        1,
+        6,
+        6,
+        5,
+        30,
+        30,
+        5,
+        30,
+        30
+      ],
+      "counts_per_coarse_entry": [
+        [
+          24,
+          12,
+          24,
+          12,
+          12,
+          12
+        ],
+        [
+          6,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ]
+      ],
+      "raw_row_pool_sizes": [
+        11943936,
+        145800000,
+        729000000,
+        729000000
+      ],
+      "total_raw_rows": 1615743936,
+      "exact_unfiltered_quartet_box": 925465105140940800000000000000000,
+      "minimum_raw_row_pool": 11943936,
+      "maximum_raw_row_pool": 729000000,
+      "coarse_rows_have_vertex_reflection": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "nonvertex_coarse_row_count": 1,
+      "p_projection_energy_target": 3232,
+      "r_projection_energy_target": 3192,
+      "p_projection_energy_feasible": true,
+      "r_projection_energy_feasible": true,
+      "projection_feasible": true,
+      "previous_FFFF_exhaustion": false,
+      "previous_completed_work": "Narrower R/F and/or coupled R/P/S/B row modes only; proper subsets may overlap this FFFF chart.",
+      "source_listed_gap": true,
+      "sampling_priority_rank": 24
+    },
+    {
+      "id": "H3452-p11-r13-full-c5",
+      "order": 3452,
+      "s": 143,
+      "p": 11,
+      "r": 13,
+      "coarse_profile_index": 5,
+      "rows": [
+        [
+          -11,
+          -9,
+          -11,
+          -9,
+          -9,
+          -9
+        ],
+        [
+          -3,
+          -1,
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1
+        ]
+      ],
+      "modes": "FFFF",
+      "orbit_weights": [
+        1,
+        6,
+        6,
+        5,
+        30,
+        30,
+        5,
+        30,
+        30
+      ],
+      "counts_per_coarse_entry": [
+        [
+          24,
+          12,
+          24,
+          12,
+          12,
+          12
+        ],
+        [
+          6,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ]
+      ],
+      "raw_row_pool_sizes": [
+        11943936,
+        145800000,
+        729000000,
+        729000000
+      ],
+      "total_raw_rows": 1615743936,
+      "exact_unfiltered_quartet_box": 925465105140940800000000000000000,
+      "minimum_raw_row_pool": 11943936,
+      "maximum_raw_row_pool": 729000000,
+      "coarse_rows_have_vertex_reflection": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "nonvertex_coarse_row_count": 1,
+      "p_projection_energy_target": 3232,
+      "r_projection_energy_target": 3192,
+      "p_projection_energy_feasible": true,
+      "r_projection_energy_feasible": true,
+      "projection_feasible": true,
+      "previous_FFFF_exhaustion": false,
+      "previous_completed_work": "Narrower R/F and/or coupled R/P/S/B row modes only; proper subsets may overlap this FFFF chart.",
+      "source_listed_gap": true,
+      "sampling_priority_rank": 25
+    },
+    {
+      "id": "H3452-p11-r13-full-c6",
+      "order": 3452,
+      "s": 143,
+      "p": 11,
+      "r": 13,
+      "coarse_profile_index": 6,
+      "rows": [
+        [
+          -11,
+          -9,
+          -11,
+          -9,
+          -9,
+          -9
+        ],
+        [
+          -3,
+          -1,
+          1,
+          -1,
+          1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "modes": "FFFF",
+      "orbit_weights": [
+        1,
+        6,
+        6,
+        5,
+        30,
+        30,
+        5,
+        30,
+        30
+      ],
+      "counts_per_coarse_entry": [
+        [
+          24,
+          12,
+          24,
+          12,
+          12,
+          12
+        ],
+        [
+          6,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ]
+      ],
+      "raw_row_pool_sizes": [
+        11943936,
+        145800000,
+        729000000,
+        729000000
+      ],
+      "total_raw_rows": 1615743936,
+      "exact_unfiltered_quartet_box": 925465105140940800000000000000000,
+      "minimum_raw_row_pool": 11943936,
+      "maximum_raw_row_pool": 729000000,
+      "coarse_rows_have_vertex_reflection": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "nonvertex_coarse_row_count": 0,
+      "p_projection_energy_target": 3232,
+      "r_projection_energy_target": 3192,
+      "p_projection_energy_feasible": true,
+      "r_projection_energy_feasible": true,
+      "projection_feasible": true,
+      "previous_FFFF_exhaustion": false,
+      "previous_completed_work": "Narrower R/F and/or coupled R/P/S/B row modes only; proper subsets may overlap this FFFF chart.",
+      "source_listed_gap": true,
+      "sampling_priority_rank": 26
+    },
+    {
+      "id": "H3452-p11-r13-full-c7",
+      "order": 3452,
+      "s": 143,
+      "p": 11,
+      "r": 13,
+      "coarse_profile_index": 7,
+      "rows": [
+        [
+          -11,
+          -9,
+          -11,
+          -9,
+          -9,
+          -9
+        ],
+        [
+          -3,
+          1,
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "modes": "FFFF",
+      "orbit_weights": [
+        1,
+        6,
+        6,
+        5,
+        30,
+        30,
+        5,
+        30,
+        30
+      ],
+      "counts_per_coarse_entry": [
+        [
+          24,
+          12,
+          24,
+          12,
+          12,
+          12
+        ],
+        [
+          6,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ]
+      ],
+      "raw_row_pool_sizes": [
+        11943936,
+        145800000,
+        729000000,
+        729000000
+      ],
+      "total_raw_rows": 1615743936,
+      "exact_unfiltered_quartet_box": 925465105140940800000000000000000,
+      "minimum_raw_row_pool": 11943936,
+      "maximum_raw_row_pool": 729000000,
+      "coarse_rows_have_vertex_reflection": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "nonvertex_coarse_row_count": 1,
+      "p_projection_energy_target": 3232,
+      "r_projection_energy_target": 3192,
+      "p_projection_energy_feasible": true,
+      "r_projection_energy_feasible": true,
+      "projection_feasible": true,
+      "previous_FFFF_exhaustion": false,
+      "previous_completed_work": "Narrower R/F and/or coupled R/P/S/B row modes only; proper subsets may overlap this FFFF chart.",
+      "source_listed_gap": true,
+      "sampling_priority_rank": 27
+    },
+    {
+      "id": "H3452-p11-r13-full-c8",
+      "order": 3452,
+      "s": 143,
+      "p": 11,
+      "r": 13,
+      "coarse_profile_index": 8,
+      "rows": [
+        [
+          -11,
+          -9,
+          -9,
+          -11,
+          -9,
+          -9
+        ],
+        [
+          -3,
+          -1,
+          -1,
+          1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1
+        ]
+      ],
+      "modes": "FFFF",
+      "orbit_weights": [
+        1,
+        6,
+        6,
+        5,
+        30,
+        30,
+        5,
+        30,
+        30
+      ],
+      "counts_per_coarse_entry": [
+        [
+          24,
+          12,
+          12,
+          24,
+          12,
+          12
+        ],
+        [
+          6,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ]
+      ],
+      "raw_row_pool_sizes": [
+        11943936,
+        145800000,
+        729000000,
+        729000000
+      ],
+      "total_raw_rows": 1615743936,
+      "exact_unfiltered_quartet_box": 925465105140940800000000000000000,
+      "minimum_raw_row_pool": 11943936,
+      "maximum_raw_row_pool": 729000000,
+      "coarse_rows_have_vertex_reflection": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "nonvertex_coarse_row_count": 0,
+      "p_projection_energy_target": 3232,
+      "r_projection_energy_target": 3192,
+      "p_projection_energy_feasible": true,
+      "r_projection_energy_feasible": true,
+      "projection_feasible": true,
+      "previous_FFFF_exhaustion": false,
+      "previous_completed_work": "Narrower R/F and/or coupled R/P/S/B row modes only; proper subsets may overlap this FFFF chart.",
+      "source_listed_gap": true,
+      "sampling_priority_rank": 28
+    },
+    {
+      "id": "H3452-p11-r13-full-c0",
+      "order": 3452,
+      "s": 143,
+      "p": 11,
+      "r": 13,
+      "coarse_profile_index": 0,
+      "rows": [
+        [
+          -13,
+          -9,
+          -9,
+          -9,
+          -9,
+          -9
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1
+        ]
+      ],
+      "modes": "FFFF",
+      "orbit_weights": [
+        1,
+        6,
+        6,
+        5,
+        30,
+        30,
+        5,
+        30,
+        30
+      ],
+      "counts_per_coarse_entry": [
+        [
+          12,
+          12,
+          12,
+          12,
+          12,
+          12
+        ],
+        [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ]
+      ],
+      "raw_row_pool_sizes": [
+        2985984,
+        729000000,
+        729000000,
+        729000000
+      ],
+      "total_raw_rows": 2189985984,
+      "exact_unfiltered_quartet_box": 1156831381426176000000000000000000,
+      "minimum_raw_row_pool": 2985984,
+      "maximum_raw_row_pool": 729000000,
+      "coarse_rows_have_vertex_reflection": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "nonvertex_coarse_row_count": 0,
+      "p_projection_energy_target": 3232,
+      "r_projection_energy_target": 3192,
+      "p_projection_energy_feasible": true,
+      "r_projection_energy_feasible": true,
+      "projection_feasible": true,
+      "previous_FFFF_exhaustion": false,
+      "previous_completed_work": "Narrower R/F and/or coupled R/P/S/B row modes only; proper subsets may overlap this FFFF chart.",
+      "source_listed_gap": true,
+      "sampling_priority_rank": 29
+    }
+  ],
+  "workers": 2,
+  "segment_seconds": 300,
+  "pool_cap": 6000,
+  "draw_cap_per_row": 1000000,
+  "stored_pair_cap": 2000000,
+  "base_seed": 2026112910000000,
+  "frozen_sha256": {
+    "H2396-p9-r11-full-c0.txt": "46acd1f158670bb92bd93a0eb2f15c5e0aa4e9c1dc912fcd846e576c372a36dd",
+    "H2396-p9-r11-full-c1.txt": "f5fca3a8cbd55a774501b25af20b22991df077a4c19e1e6d7ae564e5ca8d7d6d",
+    "H2396-p9-r11-full-c10.txt": "2b8d4d14b56396427c99ca5fb5b39144b3aba125d0e36df80c590ac3c9ebada3",
+    "H2396-p9-r11-full-c11.txt": "69b5543ff1fcdca2659c261e71d043aab5600b1f911f929bb88d85d92e74922e",
+    "H2396-p9-r11-full-c12.txt": "b026a9a604e6c15bcefb6a1e955cc7a29f22d00eee3cde0fde2a568a842dfcf5",
+    "H2396-p9-r11-full-c2.txt": "4d84bc3348eb95799aab7f167c7fb1a715e09b76d86221a0058a5dd168cbe48b",
+    "H2396-p9-r11-full-c3.txt": "f53f75867d518a5830abd2bfb89a4c38ad60ccdf5e70b7e57bbeb7a517c79a00",
+    "H2396-p9-r11-full-c4.txt": "5d78630e60b5c39115c311dbc4590220a5da3d44ddc355a3410dfdce248623e2",
+    "H2396-p9-r11-full-c5.txt": "4f72eed9ba957ed7b1e64f643b70225cf131b74087bf4943b83947f260fd8159",
+    "H2396-p9-r11-full-c6.txt": "d11fd78c50216a1f0dd9fa3d9689d5a1bec0c74b270329aef733c2e8103f4f87",
+    "H2396-p9-r11-full-c7.txt": "2c2d7b0fe054deaefb22f44d851e903135c89395b14ab5081d4b871693ed22aa",
+    "H2396-p9-r11-full-c8.txt": "2a6d7859a335accacb755ac1fa7602f13ba8b382ea6d2671cb54bcc6d9c15f2e",
+    "H2396-p9-r11-full-c9.txt": "215264d24ec43c1bde9d18313b3f497454589e9cf0485cc4f0bbd0ab4cff0bd6",
+    "H3452-p11-r13-full-c0.txt": "b2b73af7e0369c642b031cb2e85f40128694ba926903579c2c8c5c19bec3627b",
+    "H3452-p11-r13-full-c1.txt": "f68598d441551b345cb1c63bf44cfa27b49f993fd18635d85ab838f6a450995e",
+    "H3452-p11-r13-full-c2.txt": "a86053d6bf9c0d743d7ba7088ff71a2fe776add78c5d8bb362cdaab8c4226c38",
+    "H3452-p11-r13-full-c3.txt": "4f171dfe73ce534f8b85d119179e8d4dee7f910515c3344758b00cf300776e7a",
+    "H3452-p11-r13-full-c4.txt": "b04a452e25ad80cf47030e1a0f6762bb91f16fa738a980b8f15077f64e1cc9b6",
+    "H3452-p11-r13-full-c5.txt": "e4e593d34056166b61c4a71f94eb071818e9d67db8f74838a9eb3ec88f740ca6",
+    "H3452-p11-r13-full-c6.txt": "30be9403d5aca5208d30226ca3537cc2aa0eef6b11be0b3be9934559f59a19d8",
+    "H3452-p11-r13-full-c7.txt": "5994cab6141c5a3773c2d63e3b6fd7a013d3848dd59454bc9afb0ccd754d446c",
+    "H3452-p11-r13-full-c8.txt": "6387e8d3b6d203eeda483ba87a18387bfda26086e12c4c0b0f9b359534fd905e",
+    "H4124-p9-r19-full-c0.txt": "ea288af453613147f343efddf94470c3cd65f461c08bff8269b244049346c142",
+    "H5036-p11-r19-full-c0.txt": "401d34c57d924122bee91ef967030153f06dab4fc2363bae0f178a152dc16996",
+    "H5036-p11-r19-full-c1.txt": "a2ff8b74d5a8c8d56b67ddfb6925bbae6561d588072aef91e41e4433973235d3",
+    "H5036-p11-r19-full-c2.txt": "b37f00a2ca30a8501213692b5ad630a950371b4500a35b1f6c5c8dbf9d094019",
+    "H5036-p11-r19-full-c3.txt": "4d99f482a497b9c1c60377a7bfa81e0b698959b59a8349004982ff0438ce21d2",
+    "H5036-p11-r19-full-c4.txt": "adfcf6dee7f7c88da058995beff4026f209e49b7eebd9651b832bd356b0b8981",
+    "H5036-p11-r19-full-c5.txt": "0ab49051ed672a2f79930040a22505d4338a8b00c667f22bf5a1c719f4100d96",
+    "audited_search_full.cpp": "fe0adf1aec77cd80b9b0ccbbf32e36b3247a1520b4fe6718b2da6f7775a74886",
+    "continuous": "0064f25f1dca5da0fb267f9b3c7d5225555573ddd65b19f513c15edd72c467b9",
+    "continuous.cpp": "a1b862f577acfc4aad3de19d187b4ee3f0725afaa6505222032b008ce2b2eca6",
+    "finitefield_helpers.py": "310f8f3c1fcb9ba409d2ccdba990426069fa72a7015830db578330b771f8053d",
+    "quotient_campaign.py": "9739412a8d31dcfa80dfee20f695d81ce30344bfb257159290ee994fd46f7abe",
+    "selection.json": "d03d862f16f52238bf7f7d36aa19c91267bfec07c15520fe3880e47c20d134d5",
+    "verify_candidate.py": "4cd015171952ea07fe85427d43129b77be3330f203307b9c1d3e13db0d002efc"
+  },
+  "continue_after_source": true,
+  "whole_model_complete": false,
+  "source_scope": "C6 x additive(F_p) x additive(F_r), independent QR multipliers, all six quotient fibres free in every row.",
+  "coverage_policy": "Distinct raw indices within each row/batch; fresh seeds across batches may overlap. No exhaustive source or matrix classification.",
+  "discovery_policy": "Persist all exact-key candidates, replay literal full source correlations, retain verified cores for border completion and dated novelty audit; continue searching.",
+  "diagnostic_pool_policy": "Record SHA256 and byte count of regenerable sampled-pools.jsonl, then remove that derived file after the batch. Preserve seeds, counters, fingerprints, progress, all matches and replay evidence."
+}

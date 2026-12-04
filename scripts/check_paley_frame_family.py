@@ -6,7 +6,7 @@ import argparse
 import json
 from pathlib import Path
 
-from experiments.scalar_lift.paley_frame_family import build_paley_frame_family_report
+from search.code.paley_frame_family import build_paley_frame_family_report
 
 
 def main():

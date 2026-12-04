@@ -1,0 +1,1818 @@
+{
+  "scope": "Each independent sign row lies in the union of R/P/S/B coupled-action models at a fixed coarse row. Full-key PAF dedup inside that union preserves existence only. No Hadamard order exclusion or matrix equivalence classification.",
+  "source_sha256": "031756bccea07737660f1f94c515ce0b30d9b922b38dbe479c88674d32fa293d",
+  "seconds": 3.970547499950044,
+  "native_seconds": 3.9251673830000002,
+  "results": [
+    {
+      "p": 11,
+      "r": 9,
+      "order": 2396,
+      "modes": "UUUU",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 26,
+      "raw_pool_words": [
+        46080,
+        34560,
+        43200,
+        820800
+      ],
+      "considered": [
+        46080,
+        34560,
+        43200,
+        820800
+      ],
+      "accepted_literal_rows": [
+        1080,
+        464,
+        696,
+        27064
+      ],
+      "pool_sizes": [
+        493,
+        232,
+        146,
+        6027
+      ],
+      "pool_complete": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "join_pool_permutation": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "origin_mode_order": "RPSB",
+      "raw_per_row_mode": [
+        [
+          41472,
+          0,
+          4608,
+          0
+        ],
+        [
+          32400,
+          720,
+          720,
+          720
+        ],
+        [
+          32400,
+          3600,
+          3600,
+          3600
+        ],
+        [
+          810000,
+          3600,
+          3600,
+          3600
+        ]
+      ],
+      "accepted_per_row_mode": [
+        [
+          1064,
+          0,
+          16,
+          0
+        ],
+        [
+          384,
+          0,
+          0,
+          80
+        ],
+        [
+          376,
+          0,
+          0,
+          320
+        ],
+        [
+          26744,
+          0,
+          0,
+          320
+        ]
+      ],
+      "retained_origins_per_row_mode": [
+        [
+          489,
+          0,
+          4,
+          0
+        ],
+        [
+          192,
+          0,
+          0,
+          40
+        ],
+        [
+          76,
+          0,
+          0,
+          70
+        ],
+        [
+          5957,
+          0,
+          0,
+          70
+        ]
+      ],
+      "AB_pairs_total": 2971311,
+      "AB_pairs_checked": 2971311,
+      "CD_pairs_raw": 33872,
+      "CD_pairs_hashed": 0,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "exhausted",
+      "seconds": 0.119221,
+      "pool_representation": "one actual word with originating R/P/S/B mode per exact PAF key within a fixed coarse row; existence only",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "coarse_profile_index": 2,
+        "centered_rows": [
+          [
+            -7,
+            -9,
+            -7,
+            -7,
+            -7,
+            -9
+          ],
+          [
+            -3,
+            -3,
+            -1,
+            -1,
+            -1,
+            -3
+          ],
+          [
+            -3,
+            -1,
+            -1,
+            -3,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          41472,
+          32400,
+          32400,
+          810000
+        ],
+        "total_raw_rows": 916272,
+        "best_balanced_raw_pair_box": 26244000000,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      }
+    },
+    {
+      "p": 11,
+      "r": 9,
+      "order": 2396,
+      "modes": "UUUU",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 26,
+      "raw_pool_words": [
+        87552,
+        34560,
+        164160,
+        820800
+      ],
+      "considered": [
+        87552,
+        34560,
+        164160,
+        820800
+      ],
+      "accepted_literal_rows": [
+        2408,
+        464,
+        2888,
+        27064
+      ],
+      "pool_sizes": [
+        560,
+        232,
+        1390,
+        6027
+      ],
+      "pool_complete": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "join_pool_permutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "origin_mode_order": "RPSB",
+      "raw_per_row_mode": [
+        [
+          82944,
+          2304,
+          2304,
+          0
+        ],
+        [
+          32400,
+          720,
+          720,
+          720
+        ],
+        [
+          162000,
+          720,
+          720,
+          720
+        ],
+        [
+          810000,
+          3600,
+          3600,
+          3600
+        ]
+      ],
+      "accepted_per_row_mode": [
+        [
+          2392,
+          0,
+          16,
+          0
+        ],
+        [
+          384,
+          0,
+          0,
+          80
+        ],
+        [
+          2808,
+          0,
+          0,
+          80
+        ],
+        [
+          26744,
+          0,
+          0,
+          320
+        ]
+      ],
+      "retained_origins_per_row_mode": [
+        [
+          557,
+          0,
+          3,
+          0
+        ],
+        [
+          192,
+          0,
+          0,
+          40
+        ],
+        [
+          1350,
+          0,
+          0,
+          40
+        ],
+        [
+          5957,
+          0,
+          0,
+          70
+        ]
+      ],
+      "AB_pairs_total": 8377530,
+      "AB_pairs_checked": 8377530,
+      "CD_pairs_raw": 129920,
+      "CD_pairs_hashed": 5864,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "exhausted",
+      "seconds": 0.171505,
+      "pool_representation": "one actual word with originating R/P/S/B mode per exact PAF key within a fixed coarse row; existence only",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "coarse_profile_index": 5,
+        "centered_rows": [
+          [
+            -9,
+            -7,
+            -7,
+            -9,
+            -7,
+            -7
+          ],
+          [
+            -3,
+            -3,
+            -1,
+            -1,
+            -1,
+            -3
+          ],
+          [
+            -1,
+            -3,
+            -1,
+            -1,
+            -1,
+            -3
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          82944,
+          32400,
+          162000,
+          810000
+        ],
+        "total_raw_rows": 1087344,
+        "best_balanced_raw_pair_box": 26244000000,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      }
+    },
+    {
+      "p": 11,
+      "r": 9,
+      "order": 2396,
+      "modes": "UUUU",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 26,
+      "raw_pool_words": [
+        43776,
+        1728,
+        43200,
+        172800
+      ],
+      "considered": [
+        0,
+        1728,
+        0,
+        0
+      ],
+      "accepted_literal_rows": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_sizes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pool_complete": [
+        false,
+        true,
+        false,
+        false
+      ],
+      "join_pool_permutation": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "origin_mode_order": "RPSB",
+      "raw_per_row_mode": [
+        [
+          41472,
+          0,
+          2304,
+          0
+        ],
+        [
+          1296,
+          144,
+          144,
+          144
+        ],
+        [
+          32400,
+          3600,
+          3600,
+          3600
+        ],
+        [
+          162000,
+          3600,
+          3600,
+          3600
+        ]
+      ],
+      "accepted_per_row_mode": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "retained_origins_per_row_mode": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "AB_pairs_total": 0,
+      "AB_pairs_checked": 0,
+      "CD_pairs_raw": 0,
+      "CD_pairs_hashed": 0,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "empty_complete_pool",
+      "seconds": 0.000179083,
+      "pool_representation": "one actual word with originating R/P/S/B mode per exact PAF key within a fixed coarse row; existence only",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "coarse_profile_index": 12,
+        "centered_rows": [
+          [
+            -9,
+            -7,
+            -7,
+            -7,
+            -7,
+            -7
+          ],
+          [
+            -3,
+            -3,
+            -3,
+            -3,
+            -3,
+            -3
+          ],
+          [
+            -3,
+            -1,
+            -1,
+            -3,
+            -1,
+            -1
+          ],
+          [
+            -3,
+            -1,
+            -1,
+            1,
+            -1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          41472,
+          1296,
+          32400,
+          162000
+        ],
+        "total_raw_rows": 237168,
+        "best_balanced_raw_pair_box": 1343692800,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      }
+    },
+    {
+      "p": 11,
+      "r": 13,
+      "order": 3452,
+      "modes": "UUUU",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 26,
+      "raw_pool_words": [
+        20736,
+        820800,
+        820800,
+        820800
+      ],
+      "considered": [
+        20736,
+        820800,
+        820800,
+        820800
+      ],
+      "accepted_literal_rows": [
+        336,
+        24128,
+        24128,
+        25984
+      ],
+      "pool_sizes": [
+        156,
+        5464,
+        5464,
+        11304
+      ],
+      "pool_complete": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "join_pool_permutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "origin_mode_order": "RPSB",
+      "raw_per_row_mode": [
+        [
+          20736,
+          0,
+          0,
+          0
+        ],
+        [
+          810000,
+          3600,
+          3600,
+          3600
+        ],
+        [
+          810000,
+          3600,
+          3600,
+          3600
+        ],
+        [
+          810000,
+          3600,
+          3600,
+          3600
+        ]
+      ],
+      "accepted_per_row_mode": [
+        [
+          336,
+          0,
+          0,
+          0
+        ],
+        [
+          23808,
+          0,
+          0,
+          320
+        ],
+        [
+          23808,
+          0,
+          0,
+          320
+        ],
+        [
+          25684,
+          0,
+          0,
+          300
+        ]
+      ],
+      "retained_origins_per_row_mode": [
+        [
+          156,
+          0,
+          0,
+          0
+        ],
+        [
+          5394,
+          0,
+          0,
+          70
+        ],
+        [
+          5394,
+          0,
+          0,
+          70
+        ],
+        [
+          11200,
+          0,
+          0,
+          104
+        ]
+      ],
+      "AB_pairs_total": 61765056,
+      "AB_pairs_checked": 61765056,
+      "CD_pairs_raw": 852384,
+      "CD_pairs_hashed": 104818,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "exhausted",
+      "seconds": 1.4191,
+      "pool_representation": "one actual word with originating R/P/S/B mode per exact PAF key within a fixed coarse row; existence only",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "coarse_profile_index": 0,
+        "centered_rows": [
+          [
+            -13,
+            -9,
+            -9,
+            -9,
+            -9,
+            -9
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          20736,
+          810000,
+          810000,
+          810000
+        ],
+        "total_raw_rows": 2450736,
+        "best_balanced_raw_pair_box": 656100000000,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      }
+    },
+    {
+      "p": 11,
+      "r": 13,
+      "order": 3452,
+      "modes": "UUUU",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 26,
+      "raw_pool_words": [
+        46080,
+        172800,
+        820800,
+        820800
+      ],
+      "considered": [
+        46080,
+        172800,
+        820800,
+        820800
+      ],
+      "accepted_literal_rows": [
+        584,
+        5176,
+        24128,
+        24128
+      ],
+      "pool_sizes": [
+        268,
+        2384,
+        5464,
+        5464
+      ],
+      "pool_complete": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "join_pool_permutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "origin_mode_order": "RPSB",
+      "raw_per_row_mode": [
+        [
+          41472,
+          4608,
+          0,
+          0
+        ],
+        [
+          162000,
+          3600,
+          3600,
+          3600
+        ],
+        [
+          810000,
+          3600,
+          3600,
+          3600
+        ],
+        [
+          810000,
+          3600,
+          3600,
+          3600
+        ]
+      ],
+      "accepted_per_row_mode": [
+        [
+          584,
+          0,
+          0,
+          0
+        ],
+        [
+          4876,
+          0,
+          0,
+          300
+        ],
+        [
+          23808,
+          0,
+          0,
+          320
+        ],
+        [
+          23808,
+          0,
+          0,
+          320
+        ]
+      ],
+      "retained_origins_per_row_mode": [
+        [
+          268,
+          0,
+          0,
+          0
+        ],
+        [
+          2280,
+          0,
+          0,
+          104
+        ],
+        [
+          5394,
+          0,
+          0,
+          70
+        ],
+        [
+          5394,
+          0,
+          0,
+          70
+        ]
+      ],
+      "AB_pairs_total": 29855296,
+      "AB_pairs_checked": 29855296,
+      "CD_pairs_raw": 638912,
+      "CD_pairs_hashed": 80844,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "exhausted",
+      "seconds": 0.661816,
+      "pool_representation": "one actual word with originating R/P/S/B mode per exact PAF key within a fixed coarse row; existence only",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "coarse_profile_index": 6,
+        "centered_rows": [
+          [
+            -9,
+            -11,
+            -9,
+            -9,
+            -9,
+            -11
+          ],
+          [
+            -3,
+            -1,
+            1,
+            -1,
+            1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          41472,
+          162000,
+          810000,
+          810000
+        ],
+        "total_raw_rows": 1823472,
+        "best_balanced_raw_pair_box": 131220000000,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      }
+    },
+    {
+      "p": 11,
+      "r": 13,
+      "order": 3452,
+      "modes": "UUUU",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 26,
+      "raw_pool_words": [
+        87552,
+        172800,
+        820800,
+        820800
+      ],
+      "considered": [
+        87552,
+        172800,
+        820800,
+        820800
+      ],
+      "accepted_literal_rows": [
+        1224,
+        4588,
+        24128,
+        25984
+      ],
+      "pool_sizes": [
+        260,
+        2094,
+        5464,
+        11304
+      ],
+      "pool_complete": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "join_pool_permutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "origin_mode_order": "RPSB",
+      "raw_per_row_mode": [
+        [
+          82944,
+          2304,
+          2304,
+          0
+        ],
+        [
+          162000,
+          3600,
+          3600,
+          3600
+        ],
+        [
+          810000,
+          3600,
+          3600,
+          3600
+        ],
+        [
+          810000,
+          3600,
+          3600,
+          3600
+        ]
+      ],
+      "accepted_per_row_mode": [
+        [
+          1224,
+          0,
+          0,
+          0
+        ],
+        [
+          4288,
+          0,
+          0,
+          300
+        ],
+        [
+          23808,
+          0,
+          0,
+          320
+        ],
+        [
+          25684,
+          0,
+          0,
+          300
+        ]
+      ],
+      "retained_origins_per_row_mode": [
+        [
+          260,
+          0,
+          0,
+          0
+        ],
+        [
+          2000,
+          0,
+          0,
+          94
+        ],
+        [
+          5394,
+          0,
+          0,
+          70
+        ],
+        [
+          11200,
+          0,
+          0,
+          104
+        ]
+      ],
+      "AB_pairs_total": 61765056,
+      "AB_pairs_checked": 61765056,
+      "CD_pairs_raw": 544440,
+      "CD_pairs_hashed": 74972,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "exhausted",
+      "seconds": 1.04286,
+      "pool_representation": "one actual word with originating R/P/S/B mode per exact PAF key within a fixed coarse row; existence only",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "coarse_profile_index": 8,
+        "centered_rows": [
+          [
+            -11,
+            -9,
+            -9,
+            -11,
+            -9,
+            -9
+          ],
+          [
+            -3,
+            -1,
+            -1,
+            1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            1,
+            -1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          82944,
+          162000,
+          810000,
+          810000
+        ],
+        "total_raw_rows": 1864944,
+        "best_balanced_raw_pair_box": 131220000000,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      }
+    },
+    {
+      "p": 19,
+      "r": 9,
+      "order": 4124,
+      "modes": "UUUU",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 26,
+      "raw_pool_words": [
+        11520,
+        34560,
+        331776,
+        331776
+      ],
+      "considered": [
+        11520,
+        34560,
+        331776,
+        331776
+      ],
+      "accepted_literal_rows": [
+        168,
+        992,
+        10248,
+        10248
+      ],
+      "pool_sizes": [
+        84,
+        404,
+        1922,
+        1922
+      ],
+      "pool_complete": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "join_pool_permutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "origin_mode_order": "RPSB",
+      "raw_per_row_mode": [
+        [
+          10368,
+          0,
+          1152,
+          0
+        ],
+        [
+          31104,
+          0,
+          3456,
+          0
+        ],
+        [
+          331776,
+          0,
+          0,
+          0
+        ],
+        [
+          331776,
+          0,
+          0,
+          0
+        ]
+      ],
+      "accepted_per_row_mode": [
+        [
+          168,
+          0,
+          0,
+          0
+        ],
+        [
+          976,
+          0,
+          16,
+          0
+        ],
+        [
+          10248,
+          0,
+          0,
+          0
+        ],
+        [
+          10248,
+          0,
+          0,
+          0
+        ]
+      ],
+      "retained_origins_per_row_mode": [
+        [
+          84,
+          0,
+          0,
+          0
+        ],
+        [
+          400,
+          0,
+          4,
+          0
+        ],
+        [
+          1922,
+          0,
+          0,
+          0
+        ],
+        [
+          1922,
+          0,
+          0,
+          0
+        ]
+      ],
+      "AB_pairs_total": 3694084,
+      "AB_pairs_checked": 3694084,
+      "CD_pairs_raw": 33936,
+      "CD_pairs_hashed": 2344,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "exhausted",
+      "seconds": 0.0973033,
+      "pool_representation": "one actual word with originating R/P/S/B mode per exact PAF key within a fixed coarse row; existence only",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "coarse_profile_index": 0,
+        "centered_rows": [
+          [
+            -11,
+            -7,
+            -7,
+            -7,
+            -7,
+            -7
+          ],
+          [
+            -9,
+            -7,
+            -7,
+            -7,
+            -7,
+            -7
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          10368,
+          31104,
+          331776,
+          331776
+        ],
+        "total_raw_rows": 705024,
+        "best_balanced_raw_pair_box": 10319560704,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      }
+    },
+    {
+      "p": 11,
+      "r": 19,
+      "order": 5036,
+      "modes": "UUUU",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 24,
+      "raw_pool_words": [
+        119232,
+        5184,
+        331776,
+        331776
+      ],
+      "considered": [
+        119232,
+        5184,
+        331776,
+        331776
+      ],
+      "accepted_literal_rows": [
+        2888,
+        80,
+        13016,
+        13016
+      ],
+      "pool_sizes": [
+        710,
+        52,
+        2731,
+        2731
+      ],
+      "pool_complete": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "join_pool_permutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "origin_mode_order": "RPSB",
+      "raw_per_row_mode": [
+        [
+          104976,
+          11664,
+          1296,
+          1296
+        ],
+        [
+          3888,
+          432,
+          432,
+          432
+        ],
+        [
+          331776,
+          0,
+          0,
+          0
+        ],
+        [
+          331776,
+          0,
+          0,
+          0
+        ]
+      ],
+      "accepted_per_row_mode": [
+        [
+          2848,
+          0,
+          0,
+          40
+        ],
+        [
+          56,
+          0,
+          0,
+          24
+        ],
+        [
+          13016,
+          0,
+          0,
+          0
+        ],
+        [
+          13016,
+          0,
+          0,
+          0
+        ]
+      ],
+      "retained_origins_per_row_mode": [
+        [
+          690,
+          0,
+          0,
+          20
+        ],
+        [
+          28,
+          0,
+          0,
+          24
+        ],
+        [
+          2731,
+          0,
+          0,
+          0
+        ],
+        [
+          2731,
+          0,
+          0,
+          0
+        ]
+      ],
+      "AB_pairs_total": 7458361,
+      "AB_pairs_checked": 7458361,
+      "CD_pairs_raw": 36920,
+      "CD_pairs_hashed": 2150,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "exhausted",
+      "seconds": 0.125157,
+      "pool_representation": "one actual word with originating R/P/S/B mode per exact PAF key within a fixed coarse row; existence only",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "coarse_profile_index": 2,
+        "centered_rows": [
+          [
+            -9,
+            -9,
+            -9,
+            -9,
+            -9,
+            -9
+          ],
+          [
+            -7,
+            -9,
+            -7,
+            -7,
+            -7,
+            -9
+          ],
+          [
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            -1
+          ],
+          [
+            -1,
+            1,
+            1,
+            -1,
+            1,
+            1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          104976,
+          3888,
+          331776,
+          331776
+        ],
+        "total_raw_rows": 772416,
+        "best_balanced_raw_pair_box": 34828517376,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      }
+    },
+    {
+      "p": 11,
+      "r": 19,
+      "order": 5036,
+      "modes": "UUUU",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 24,
+      "raw_pool_words": [
+        119232,
+        13248,
+        331776,
+        331776
+      ],
+      "considered": [
+        119232,
+        13248,
+        331776,
+        331776
+      ],
+      "accepted_literal_rows": [
+        2888,
+        112,
+        12920,
+        13016
+      ],
+      "pool_sizes": [
+        710,
+        30,
+        4739,
+        2731
+      ],
+      "pool_complete": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "join_pool_permutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "origin_mode_order": "RPSB",
+      "raw_per_row_mode": [
+        [
+          104976,
+          11664,
+          1296,
+          1296
+        ],
+        [
+          11664,
+          1296,
+          144,
+          144
+        ],
+        [
+          331776,
+          0,
+          0,
+          0
+        ],
+        [
+          331776,
+          0,
+          0,
+          0
+        ]
+      ],
+      "accepted_per_row_mode": [
+        [
+          2848,
+          0,
+          0,
+          40
+        ],
+        [
+          112,
+          0,
+          0,
+          0
+        ],
+        [
+          12920,
+          0,
+          0,
+          0
+        ],
+        [
+          13016,
+          0,
+          0,
+          0
+        ]
+      ],
+      "retained_origins_per_row_mode": [
+        [
+          690,
+          0,
+          0,
+          20
+        ],
+        [
+          30,
+          0,
+          0,
+          0
+        ],
+        [
+          4739,
+          0,
+          0,
+          0
+        ],
+        [
+          2731,
+          0,
+          0,
+          0
+        ]
+      ],
+      "AB_pairs_total": 12942209,
+      "AB_pairs_checked": 12942209,
+      "CD_pairs_raw": 21300,
+      "CD_pairs_hashed": 1298,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "exhausted",
+      "seconds": 0.143187,
+      "pool_representation": "one actual word with originating R/P/S/B mode per exact PAF key within a fixed coarse row; existence only",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "coarse_profile_index": 3,
+        "centered_rows": [
+          [
+            -9,
+            -9,
+            -9,
+            -9,
+            -9,
+            -9
+          ],
+          [
+            -9,
+            -7,
+            -7,
+            -9,
+            -7,
+            -7
+          ],
+          [
+            -1,
+            -1,
+            1,
+            -1,
+            1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          104976,
+          11664,
+          331776,
+          331776
+        ],
+        "total_raw_rows": 780192,
+        "best_balanced_raw_pair_box": 34828517376,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      }
+    },
+    {
+      "p": 11,
+      "r": 19,
+      "order": 5036,
+      "modes": "UUUU",
+      "word_encoding": "six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder",
+      "key_dimensions": 24,
+      "raw_pool_words": [
+        39744,
+        15552,
+        331776,
+        331776
+      ],
+      "considered": [
+        39744,
+        15552,
+        331776,
+        331776
+      ],
+      "accepted_literal_rows": [
+        384,
+        152,
+        12928,
+        13016
+      ],
+      "pool_sizes": [
+        192,
+        50,
+        2703,
+        2731
+      ],
+      "pool_complete": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "join_pool_permutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "origin_mode_order": "RPSB",
+      "raw_per_row_mode": [
+        [
+          34992,
+          3888,
+          432,
+          432
+        ],
+        [
+          11664,
+          1296,
+          1296,
+          1296
+        ],
+        [
+          331776,
+          0,
+          0,
+          0
+        ],
+        [
+          331776,
+          0,
+          0,
+          0
+        ]
+      ],
+      "accepted_per_row_mode": [
+        [
+          384,
+          0,
+          0,
+          0
+        ],
+        [
+          112,
+          0,
+          0,
+          40
+        ],
+        [
+          12928,
+          0,
+          0,
+          0
+        ],
+        [
+          13016,
+          0,
+          0,
+          0
+        ]
+      ],
+      "retained_origins_per_row_mode": [
+        [
+          192,
+          0,
+          0,
+          0
+        ],
+        [
+          30,
+          0,
+          0,
+          20
+        ],
+        [
+          2703,
+          0,
+          0,
+          0
+        ],
+        [
+          2731,
+          0,
+          0,
+          0
+        ]
+      ],
+      "AB_pairs_total": 7381893,
+      "AB_pairs_checked": 7381893,
+      "CD_pairs_raw": 9600,
+      "CD_pairs_hashed": 2612,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "cell_exhausted": true,
+      "stop": "exhausted",
+      "seconds": 0.144839,
+      "pool_representation": "one actual word with originating R/P/S/B mode per exact PAF key within a fixed coarse row; existence only",
+      "new_matrix_claimed": false,
+      "selection_chart": {
+        "coarse_profile_index": 5,
+        "centered_rows": [
+          [
+            -9,
+            -9,
+            -7,
+            -9,
+            -7,
+            -9
+          ],
+          [
+            -7,
+            -9,
+            -9,
+            -7,
+            -9,
+            -9
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            -1
+          ]
+        ],
+        "raw_row_pool_sizes": [
+          34992,
+          11664,
+          331776,
+          331776
+        ],
+        "total_raw_rows": 710208,
+        "best_balanced_raw_pair_box": 11609505792,
+        "p_projection_energy_feasible": true,
+        "r_projection_energy_feasible": true
+      }
+    }
+  ]
+}

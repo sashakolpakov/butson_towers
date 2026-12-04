@@ -1,0 +1,77 @@
+{
+  "schema": "independent-c6-QR-Fourier-review-v1",
+  "success": true,
+  "scope": "Exact row-level Fourier filters and matching keys, not a core/border/Hadamard existence proof.",
+  "reflected_native_source_at_review": {
+    "path": "/tmp/q6-targeted-search/search.cpp",
+    "sha256_at_review": "bc6e11c5494d3a94fd37614509e80893fac161741ccee72e31e34e88284ad4a6"
+  },
+  "full_native_comparison": {
+    "success": true,
+    "reviewed_native_source_sha256": "fe0adf1aec77cd80b9b0ccbbf32e36b3247a1520b4fe6718b2da6f7775a74886",
+    "native_rows_tested": 12,
+    "native_fourier_cases_checked": 288,
+    "all_native_transform_and_norm_coefficients_match_exact_literal_field_correlations": true,
+    "native_source_unchanged_during_compile_and_check": true,
+    "scope": "diagnostic row spectra only; no core or matrix existence claim",
+    "compiler_probe_sha256": "dd2f4a16bc7b66783ccab505612ccd0944b6dcf5dfa0a8974ce229e129f0bd59",
+    "full_literal_report_sha256": "9605848ea7a17aa00969a9eabd8693bd1be123650ddfc657b5aeb1948671c624"
+  },
+  "formula_checks": {
+    "uniform_four_hat_scale": true,
+    "reflected_targets": "16H, with exceptional16*20=320",
+    "uniform_eight_hat_scale": true,
+    "full_Q_targets": "64H, with exceptional64*20=1280",
+    "mixed_norm_correct": true,
+    "both_imaginary_norm_correct": true,
+    "pure_factor_scaling_correct": true,
+    "both_real_general_formula_derived": true,
+    "full_ring_conjugation_and_cross_terms_correct": true,
+    "constant_and_individual_coefficient_PSD_bounds_necessary": true,
+    "single_free_W_coefficient_gate_valid_for_pointwise_Q_reflection": true,
+    "all_character_labels_retained_when_Gauss_roots_dependent": true
+  },
+  "source_hypotheses": {
+    "N": "additive F_p x F_r, each factor an odd prime power",
+    "orbit_action": "independent multiplicative quadratic-residue actions",
+    "prime_power_warning": "F9/F27 field charts, not cyclic Z9/Z27",
+    "reflected_Q_mode": "f(q,n)=f(-q,n) pointwise holding n fixed"
+  },
+  "reflected_exact_checks": {
+    "success": true,
+    "scope": "single-row finite-field Fourier diagnostics only; no core or matrix existence claim",
+    "checker_sha256": "e095d5efb012853bbae622e2b032974a059ed3b40e24f7bfa98dce8fb09a6410",
+    "exact_symbolic_norm_cases": 5000,
+    "literal_rows": 10,
+    "literal_shifts_checked": 10092,
+    "formal_frequency_cases_checked": 160,
+    "seconds": 0.24476925004273653
+  },
+  "full_Q_exact_checks": {
+    "success": true,
+    "scope": "Exact full-C6 eight-basis norm checks, including dependent Gauss roots.\n\nDiagnostic rows only. No source/core/Hadamard existence is claimed.",
+    "checker_sha256": "19c4c6956fe97f3a1cc8734010fc5c5a5d913d8bc7245121fd09f2ed99967ac3",
+    "exact_symbolic_norm_cases": 6000,
+    "literal_rows": 12,
+    "literal_shifts_checked": 10272,
+    "formal_frequency_cases_checked": 288,
+    "seconds": 0.5628318339586258
+  },
+  "witness_replay_requirement": "Undo join_pool_permutation; verify every literal finite-field correlation and flat border before any existence claim.",
+  "review_note_sha256": "dcf8587156db733f66d087949c1c719f9eb30bd39c0ccd12bf3a68d6a1d2c374",
+  "diagnostic_files": [
+    {
+      "path": "check_fourier_keys.py",
+      "sha256": "e095d5efb012853bbae622e2b032974a059ed3b40e24f7bfa98dce8fb09a6410"
+    },
+    {
+      "path": "check_full_q_fourier.py",
+      "sha256": "19c4c6956fe97f3a1cc8734010fc5c5a5d913d8bc7245121fd09f2ed99967ac3"
+    },
+    {
+      "path": "native_full_probe.cpp",
+      "sha256": "dd2f4a16bc7b66783ccab505612ccd0944b6dcf5dfa0a8974ce229e129f0bd59"
+    }
+  ],
+  "Lean_kernel_check_claimed": false
+}

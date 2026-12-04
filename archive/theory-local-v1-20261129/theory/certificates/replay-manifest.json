@@ -1,0 +1,30 @@
+{
+  "schema": "theory-finite-replay-manifest-v1",
+  "checked_at_utc": "2026-11-29T05:26:36.348332+00:00",
+  "files": [
+    {
+      "path": "theory/code/density_checks.py",
+      "sha256": "fa52eba76a4a40dbc21191e3805f807d9cce0bee6f015ea689e68a8ee8dfddbf"
+    },
+    {
+      "path": "theory/tests/test_density_checks.py",
+      "sha256": "21e8eb6a5bdec2cabe684989978f54ac1ff297abbeb1d7550e20bdfce1805cec"
+    },
+    {
+      "path": "theory/proofs/interval_coverage.md",
+      "sha256": "110a466856821bf42c574f64f5c0e6630e746a1eb99d9a8554643bd76d43fb0f"
+    },
+    {
+      "path": "theory/certificates/interval-counts.json",
+      "sha256": "1464f442dd3587c5a7565a47217a8118d83b42824b02313d1d13579d926ef4b8"
+    },
+    {
+      "path": "theory/manuscript/main.tex",
+      "sha256": "04be04275eab372a987867ed48891ee5ea23fd12de1d9f782c2ae7c8d2fbd0dc"
+    }
+  ],
+  "command": "python -m theory.code.density_checks --ledger certificates/scalar-lift/completed-order-inventory-v3.json --output /tmp/hadamard-interval-counts.json",
+  "fresh_report_matches_retained_report": true,
+  "focused_tests": "13 passed, including optimized-Python corruption rejection",
+  "scope": "Bounded arithmetic replay and declared input ledger; the asymptotic and all-parameter existence proofs are mathematical, not inferred from finite counts."
+}

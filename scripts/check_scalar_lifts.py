@@ -25,7 +25,7 @@ from hadamard.scalar_lift import (
 )
 
 ROOT = Path(__file__).resolve().parents[1]
-SNAPSHOT = ROOT / "experiments/scalar_lift/frontier_snapshot.json"
+SNAPSHOT = ROOT / "search/code/frontier_snapshot.json"
 
 
 def _load(relative):

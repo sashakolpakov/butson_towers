@@ -1,0 +1,15 @@
+{
+  "number": 1175,
+  "url": "https://github.com/1337isnot1337/solved-conjectures/pull/1175",
+  "state_at_creation": "OPEN",
+  "draft": true,
+  "base": "research",
+  "head": "sashakolpakov:review/cyclic-six-quotient-profiles",
+  "head_git_oid": "b925270bab6726eaa92bb8b7ca9c22972c98d668",
+  "mergeable_at_inspection": true,
+  "changed_files": 14,
+  "hosted_checks_observed": [],
+  "local_checks": "13 portable tests; independent catalogue replay; literal H1388 full Gram; Markdown delimiter/link checks and GitHub rendering checks.",
+  "contribution_scope": "Reusable exact compressed-profile preflight, attribution, internal review, complete catalogues and known positive control. No new source, matrix, border theorem or Lean result claimed by this contribution.",
+  "existing_programme_context": "49 orders new to the best of the author's knowledge and 17 explicit infinite families are already constructed in Butson Towers."
+}

@@ -1,0 +1,11 @@
+{
+  "success": true,
+  "reviewed_native_source_sha256": "fe0adf1aec77cd80b9b0ccbbf32e36b3247a1520b4fe6718b2da6f7775a74886",
+  "native_rows_tested": 12,
+  "native_fourier_cases_checked": 288,
+  "all_native_transform_and_norm_coefficients_match_exact_literal_field_correlations": true,
+  "native_source_unchanged_during_compile_and_check": true,
+  "scope": "diagnostic row spectra only; no core or matrix existence claim",
+  "compiler_probe_sha256": "dd2f4a16bc7b66783ccab505612ccd0944b6dcf5dfa0a8974ce229e129f0bd59",
+  "full_literal_report_sha256": "9605848ea7a17aa00969a9eabd8693bd1be123650ddfc657b5aeb1948671c624"
+}

@@ -1,0 +1,27 @@
+{
+  "audited_staged_sha256": "3f15af5d3808ba530a7a03278e3688d0c9ba1d1238844439bfa432cd22118b85",
+  "main_text_read_through": "\\clearpage before appendices",
+  "scalar_frame_proof_valid": true,
+  "uniform_Spence_induction_valid": true,
+  "cubic_tripling_expansion_valid": true,
+  "paired_block_mechanism_valid": true,
+  "Q_group_algebra_factor_formula_valid": true,
+  "finite_counting_union_verified_against_v3_ledger": true,
+  "count_partition": [
+    25,
+    1,
+    11,
+    12
+  ],
+  "claim_scope_drift_found": false,
+  "minor_corrections_recommended": [
+    "Explicitly assume A,B are sign matrices in the compressed cubic step.",
+    "Define Williamson-type by the norm and pairwise relations, or cite Proposition2 hypotheses at its first main-text use.",
+    "Avoid undefined H(n) notation in the cubic equality and paired-transfer conclusion."
+  ],
+  "staged_pagination_observed": {
+    "main_pages": 10,
+    "appendix_starts_page": 11,
+    "total_pages": 44
+  }
+}

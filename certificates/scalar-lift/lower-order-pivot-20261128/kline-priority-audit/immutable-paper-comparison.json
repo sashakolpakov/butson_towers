@@ -1,0 +1,35 @@
+{
+  "retrieved_utc": "2026-11-28T01:36:23.631140+00:00",
+  "papers": [
+    {
+      "url": "https://raw.githubusercontent.com/jeff-kline/hadamard-order-15896/v0.1.0/paper/main.tex",
+      "path": "/tmp/kline-priority-audit/hadamard-order-15896/paper-v0.1.0.tex",
+      "sha256": "6e8f8d2413914d0e10946bf6f48aa68a153c3cf2a7fd38fe9b7cad8b9dd30443",
+      "identical_to_main": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/jeff-kline/new-hadamard-orders-above-10000/v0.1.0/paper/main.tex",
+      "path": "/tmp/kline-priority-audit/new-hadamard-orders-above-10000/paper-v0.1.0.tex",
+      "sha256": "9b044b630b11a8730628ec96d82d2de80be178e571d40b349150a59953b9cae8",
+      "identical_to_main": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/jeff-kline/hadamard-order-4792/v0.1.0/paper/main.tex",
+      "path": "/tmp/kline-priority-audit/hadamard-order-4792/paper-v0.1.0.tex",
+      "sha256": "c3f104e87624e8e5d88ccc2ac9e0f8cb739eb7928ecf67cd68bd050a1c3afdd3",
+      "identical_to_main": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/jeff-kline/hadamard-orders-7516-14556-16012/v0.1.0/paper/main.tex",
+      "path": "/tmp/kline-priority-audit/hadamard-orders-7516-14556-16012/paper-v0.1.0.tex",
+      "sha256": "e87b49fd8b375c71af8cf018f3928cfc3b9d3ff22dac7491d619bfbb9b6bd7ca",
+      "identical_to_main": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/jeff-kline/hadamard-orders-5164-and-8332/v0.1.0/paper/main.tex",
+      "path": "/tmp/kline-priority-audit/hadamard-orders-5164-and-8332/paper-v0.1.0.tex",
+      "sha256": "f272d4c1706ec54293229a0ba05ba8bb0552a4865c40cd1147ba544a30968f68",
+      "identical_to_main": false
+    }
+  ]
+}

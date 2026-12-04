@@ -1,0 +1,196 @@
+[
+  {
+    "p": 13,
+    "m": 4,
+    "mu": 5,
+    "action": "identity",
+    "target": [
+      5,
+      -3,
+      -3,
+      -3
+    ],
+    "status": "OPTIMAL",
+    "model": {
+      "model_seconds": 0.002928375033661723,
+      "orbit_count": 3,
+      "pair_variables": 3,
+      "target_orbit_nets": [
+        -1,
+        0,
+        0,
+        0
+      ],
+      "gauges_enabled": true
+    },
+    "wall_seconds": 0.013720000000000001,
+    "branches": 0,
+    "conflicts": 0,
+    "additional_symmetry": "S3 tail-label first-occurrence precedence",
+    "new_order_claimed": false,
+    "axes": [
+      0,
+      1,
+      1
+    ],
+    "signs": [
+      -1,
+      -1,
+      1
+    ],
+    "rows": [
+      [
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      [
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        -1
+      ],
+      [
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "independent_verification": {
+      "row_sums": [
+        5,
+        -3,
+        -3,
+        -3
+      ],
+      "entry_alphabet": [
+        -1,
+        1
+      ],
+      "component_order": 13,
+      "vector_dimension": 4,
+      "all_integer_correlations": [
+        52,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "all_expanded_periodic_correlations_verified": true,
+      "sign_entries": true,
+      "symmetry": true,
+      "product_theorem_condition": true,
+      "pairwise_amicability": true,
+      "amicability_coefficients_checked": 78,
+      "full_sum_of_matrix_Grams": true,
+      "dense_matrix_products_performed": false,
+      "source_Gram_identity": "sum_j W_j W_j^T=52I_13",
+      "source_summed_Gram_scale": 52,
+      "weighted_coordinate_correlation_scale": 13,
+      "coordinate_transform": "F=(J4-2I4)b; b(0)=ones/2 and b(x)=signed unit axis off zero",
+      "transformation_Gram_scale": 4,
+      "actual_off_zero_vectors": [
+        [
+          -1,
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          -1,
+          1,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "p": 463,
+    "m": 22,
+    "mu": 38,
+    "action": "identity",
+    "target": [
+      23,
+      -21,
+      -21,
+      -21
+    ],
+    "status": "UNKNOWN",
+    "model": {
+      "model_seconds": 0.019695374998264015,
+      "orbit_count": 21,
+      "pair_variables": 210,
+      "target_orbit_nets": [
+        -1,
+        0,
+        0,
+        0
+      ],
+      "gauges_enabled": true
+    },
+    "wall_seconds": 20.001265,
+    "branches": 526670,
+    "conflicts": 12161,
+    "additional_symmetry": "S3 tail-label first-occurrence precedence",
+    "new_order_claimed": false
+  }
+]

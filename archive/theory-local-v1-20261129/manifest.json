@@ -1,0 +1,34 @@
+{
+  "schema": "local-theory-first-draft-archive-v1",
+  "scope": "First ten-page local theory draft before the density and bootstrap audit; never submitted or published.",
+  "files": [
+    {
+      "path": "theory/manuscript/main.tex",
+      "sha256": "04be04275eab372a987867ed48891ee5ea23fd12de1d9f782c2ae7c8d2fbd0dc"
+    },
+    {
+      "path": "theory/manuscript/build/main.pdf",
+      "sha256": "08ae8c42778294af705e2f3b2e4da3cb7f35b1ac01dd385011f00474f86c9e20"
+    },
+    {
+      "path": "theory/manuscript/README.md",
+      "sha256": "462e24eb3b0c41b7d4beb872692931ef44d62d8af57ba16016aa69a2dd800dbd"
+    },
+    {
+      "path": "theory/docs/manuscript_review.md",
+      "sha256": "b2a54ceababb72518ea642547b3727dde816cdaf14e50d83ba9204bfbdd916a3"
+    },
+    {
+      "path": "theory/docs/manuscript_validation.json",
+      "sha256": "1ad21a7c4223604075613a8919b088f86da3669f380c42a90960cd3767cab72f"
+    },
+    {
+      "path": "theory/README.md",
+      "sha256": "feee278064a98cab20c97f6ecad2c4f1d7c0518c7885cea249030dfa4a89e8bd"
+    },
+    {
+      "path": "theory/certificates/replay-manifest.json",
+      "sha256": "ffa1e50e0adb7e84db455e99eca66dbdae3bc7ab9d2310cbda70f377733a973a"
+    }
+  ]
+}

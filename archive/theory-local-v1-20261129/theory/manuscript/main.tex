@@ -1,0 +1,715 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage{microtype}
+\usepackage{hyperref}
+\hypersetup{pdftitle={Uniform Hadamard constructions and their interval coverage},pdfauthor={Alexander Kolpakov},colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}\newtheorem{remark}[theorem]{Remark}
+\newcommand{\F}{\mathbb F}
+\newcommand{\N}{\mathbb N}
+\newcommand{\Ccal}{\mathcal C}
+\newcommand{\Fcal}{\mathcal F}
+\newcommand{\Acal}{\mathcal A}
+\newcommand{\vtt}{v_2}
+\newcommand{\HH}{\operatorname{H}}
+\title{Uniform Hadamard constructions\\and their interval coverage}
+\author{Alexander Kolpakov}
+\date{29 November 2026\\\small Local first-version draft; not submitted}
+\begin{document}
+\maketitle
+\begin{abstract}
+A fixed orthogonal design of order $2524$, combined with Turyn's starters
+and Spence's recurrence, gives real Hadamard matrices of order
+$1262(q+1)q^r$ for every prime power $q\equiv1\pmod4$ and every $r\geq0$.
+We give the uniform construction and count its distinct orders: for each
+fixed $\lambda>1$, their number in $[N,\lambda N]$ is asymptotic to
+$(\lambda-1)N/(2524\log N)$. Classical products give explicit families with
+arbitrarily many independent prime-power parameters. We also determine
+the least power-of-two overhead obtainable from the two-, four-, and
+twelve-input product rules: $k$ source orders $4a_i$ give an output of
+order $2^{2+\lceil7(k-1)/11\rceil}\prod_i a_i$.
+\end{abstract}
+
+\section{The family and the counting question}
+
+A real Hadamard matrix of order $n$ is an $n\times n$ matrix $H$ with
+entries in $\{1,-1\}$ such that $HH^{\mathsf T}=nI_n$. Write $\HH(n)$
+when such a matrix exists. Apart from $1$ and $2$, its order must be
+divisible by four. The Hadamard conjecture asserts that this necessary
+condition is sufficient.
+
+Our companion construction paper~\cite{companion} gives finite matrices
+and several explicit infinite families. Here we explain its uniform
+prime-power construction and determine how many distinct
+orders it supplies in a large interval. We also collect its consequences
+under three classical multiplication theorems. The source construction
+and those multiplication theorems are attributed below; our count does
+not imply that every order counted was previously unknown.
+
+Put
+\begin{equation}\label{eq:F}
+ \Fcal_{631}=\{1262(q+1)q^r:
+       q\text{ a prime power},\ q\equiv1\pmod4,\ r\geq0\}.
+\end{equation}
+The subscript records the weight of the fixed design used in the
+construction. The set contains orders, so repeated parameterizations
+are counted only once.
+
+\begin{theorem}\label{thm:main}
+Every order in $\Fcal_{631}$ admits a real Hadamard matrix. For every
+fixed real $\lambda>1$,
+\begin{equation}\label{eq:count}
+ \#\bigl(\Fcal_{631}\cap[N,\lambda N]\bigr)
+ \sim \frac{(\lambda-1)N}{2524\log N}
+ \qquad(N\longrightarrow\infty).
+\end{equation}
+In particular, every sufficiently large interval $[N,\lambda N]$
+contains an order in this family.
+\end{theorem}
+
+The conclusion is for each fixed $\lambda$; we do not claim
+a uniform estimate when $\lambda$ approaches one with $N$, or give an
+explicit starting value of $N$.
+
+Counting known construction orders has a substantial history. De Launey
+and Gordon~\cite{density} give a stronger lower bound for the total
+number of known Hadamard orders than the count of this one family. Their
+analysis also shows how little several further classical constructions
+change the asymptotic scale. Our purpose is to give a precise count for
+the scalar-restriction family and to give its explicit multiparameter
+product constructions.
+
+\section{A uniform construction}
+
+We first state the fixed ingredient separately. This makes clear which
+part is supplied by the finite construction and which part holds for
+all prime powers.
+
+\subsection{The fixed design and substitution}
+
+For a positive integer $t$, suppose that $X_0,X_1,X_2,X_3$ are matrices
+of order $4t$, with entries in $\{0,1,-1\}$, satisfying
+\begin{align}
+ X_iX_i^{\mathsf T}&=tI_{4t},\label{eq:Xi}\\
+ X_iX_j^{\mathsf T}+X_jX_i^{\mathsf T}&=0\quad(i\ne j).\label{eq:Xcross}
+\end{align}
+At every position, require exactly one of the four matrices to have a
+nonzero entry. Equivalently, $\sum_i x_iX_i$ is a full orthogonal design
+of type $(t,t,t,t)$. The companion paper~\cite{companion} constructs such
+a quadruple for $t=631$ from a literal periodic T-matrix witness. Its
+finite witness and exact verification are separate from the induction
+below.
+
+\begin{proposition}[Cooper--Wallis substitution]\label{prop:sub}
+Suppose \eqref{eq:Xi}--\eqref{eq:Xcross} hold. Let $A_0,A_1,A_2,A_3$
+be symmetric, pairwise commuting sign matrices of order $w$ such that
+\begin{equation}\label{eq:Asum}
+ \sum_{i=0}^3 A_i^2=4wI_w.
+\end{equation}
+Then
+\begin{equation}\label{eq:sub}
+ H=\sum_{i=0}^3X_i\otimes A_i
+\end{equation}
+is a real Hadamard matrix of order $4tw$.
+\end{proposition}
+
+\begin{proof}
+Each entry has exactly one nonzero summand, which is a product of two
+signs. For $i\ne j$, symmetry and commutativity give
+$A_iA_j^{\mathsf T}=A_jA_i^{\mathsf T}$. The two corresponding terms
+in $HH^{\mathsf T}$ therefore cancel by \eqref{eq:Xcross}. The diagonal
+terms give
+\[
+ HH^{\mathsf T}
+ =tI_{4t}\otimes\sum_i A_iA_i^{\mathsf T}
+ =4twI_{4tw}.
+\]
+\end{proof}
+
+This is the classical substitution of Cooper and Wallis~\cite[Theorem~3]{cw}.
+For group-developed inputs it can also be read as restriction of scalars
+from a rational group algebra: multiplication by a group polynomial
+becomes its regular-action matrix. Formula \eqref{eq:sub} retains the
+whole action and gives the final signs directly. No entrywise flatness
+claim is inferred merely from preservation of a norm.
+
+\subsection{The finite-field core}
+
+Fix a prime power $q\equiv1\pmod4$. Let $\chi$ be the quadratic
+character of $\F_q$, extended by $\chi(0)=0$, and define
+\[
+ K_{x,y}=\chi(y-x)\qquad(x,y\in\F_q).
+\]
+Write $J$ for the all-one matrix of order $q$. The needed identities are
+\begin{equation}\label{eq:Paley}
+ K^{\mathsf T}=K,\qquad K^2=qI-J,\qquad KJ=JK=0,\qquad J^2=qJ.
+\end{equation}
+Here $K$ has zero diagonal and signs elsewhere. Symmetry follows from
+$\chi(-1)=1$, and the row sum is zero because exactly half the nonzero
+field elements are squares.
+
+For completeness, the character sum behind the second identity is
+\[
+ \sum_{s\in\F_q}\chi\bigl(s(s+1)\bigr)=-1.
+\]
+Indeed the number of solutions of $y^2=s(s+1)$ is both $q$ plus this
+sum and $q-1$: the change of variables
+$u=2s+1-2y$, $v=2s+1+2y$ identifies the solutions with $uv=1$.
+Rescaling the summation variable gives inner product $-1$ for distinct
+rows of $K$; a row has squared norm $q-1$. Hence $KK^{\mathsf T}=qI-J$,
+as required. These calculations use only that the characteristic is odd.
+
+\subsection{Strong starters and Spence's recurrence}
+
+Turyn's theorem~\cite{turyn}, in the form recorded by Seberry and
+Balonin~\cite[Theorem~2 and Lemma~1]{sb}, supplies symmetric commuting
+circulants $R,S$ of order $w_0=(q+1)/2$ such that $S,R+I,R-I$ have sign
+entries and
+\begin{equation}\label{eq:RS}
+ R^2+S^2=qI.
+\end{equation}
+Begin with the four sign matrices
+\[
+ D_0=E_0=S,\qquad F_0=R+I,\qquad G_0=R-I.
+\]
+They satisfy two identities, stronger than their total Williamson norm:
+\begin{align}
+ M_0 &:=(D_0-E_0)^2+(F_0-G_0)^2=4I,\label{eq:M0}\\
+ P_0 &:=(D_0+E_0)^2+(F_0+G_0)^2=4qI.\label{eq:P0}
+\end{align}
+These follow at once from \eqref{eq:RS}. Keeping both identities is the
+point that allows the recurrence to work for every stage.
+
+For a pair $(U,V)$ define
+\begin{equation}\label{eq:rec}
+ \begin{split}
+ U'&=\frac{U-V}{2}\otimes J+
+                \frac{U+V}{2}\otimes(K+I),\\
+ V'&=\frac{U-V}{2}\otimes J+
+                \frac{U+V}{2}\otimes(K-I).
+ \end{split}
+\end{equation}
+Apply this to $(D_r,E_r)$ and $(F_r,G_r)$ to obtain the next four
+matrices. This is Spence's recurrence~\cite[Theorem~4]{spence}. Each step
+multiplies their common order by $q$, so their order at stage $r$ is
+\begin{equation}\label{eq:wr}
+ w_r=\frac{q+1}{2}q^r.
+\end{equation}
+
+\begin{lemma}\label{lem:rec}
+For every $r\geq0$, the four matrices are symmetric commuting sign
+matrices, and
+\begin{equation}\label{eq:MP}
+ \begin{split}
+ M_r &:=(D_r-E_r)^2+(F_r-G_r)^2=4q^rI_{w_r},\\
+ P_r &:=(D_r+E_r)^2+(F_r+G_r)^2=4q^{r+1}I_{w_r}.
+ \end{split}
+\end{equation}
+Consequently their squared matrices sum to $4w_rI_{w_r}$.
+\end{lemma}
+
+\begin{proof}
+For two corresponding signs $u,v$, exactly one of $(u-v)/2$ and
+$(u+v)/2$ is nonzero, and that value is a sign. The matrices $J,K+I,K-I$
+all have sign entries. Thus \eqref{eq:rec} gives signs. The first tensor
+factors belong to the commutative algebra generated by the old four
+matrices, and the second factors belong to the commutative algebra
+generated by $I,J,K$. Symmetry and commutativity are therefore preserved.
+
+Adding and subtracting \eqref{eq:rec} gives
+\[
+ U'-V'=(U+V)\otimes I,\qquad
+ U'+V'=(U-V)\otimes J+(U+V)\otimes K.
+\]
+The mixed products in the square of the latter expression vanish by
+$JK=KJ=0$. Applying \eqref{eq:Paley} to both pairs yields
+\begin{equation}\label{eq:MPstep}
+ \begin{split}
+ M_{r+1}&=P_r\otimes I,\\
+ P_{r+1}&=qP_r\otimes I+(qM_r-P_r)\otimes J.
+ \end{split}
+\end{equation}
+Equations \eqref{eq:M0}--\eqref{eq:P0} start the induction. Under
+\eqref{eq:MP}, the coefficient $qM_r-P_r$ is zero, proving the next
+stage. Finally,
+\[
+ D_r^2+E_r^2+F_r^2+G_r^2
+ =\tfrac12(M_r+P_r)=2(q+1)q^rI_{w_r}=4w_rI_{w_r}.
+\]
+\end{proof}
+
+An arbitrary Williamson quadruple cannot replace the starter above:
+its total norm need not give $P_0=qM_0$, and the $J$ term in
+\eqref{eq:MPstep} would then remain. The strong starter condition is
+part of the construction.
+
+\begin{theorem}\label{thm:uniform}
+Whenever the fixed design \eqref{eq:Xi}--\eqref{eq:Xcross} exists,
+\[
+ \HH\bigl(2t(q+1)q^r\bigr)
+ \quad\text{for all prime powers }q\equiv1\pmod4\text{ and }r\geq0.
+\]
+In particular this holds for $t=631$.
+\end{theorem}
+
+\begin{proof}
+Use Lemma~\ref{lem:rec} in Proposition~\ref{prop:sub} and substitute
+\eqref{eq:wr}. The sign condition and the Gram identity have both been
+proved, and the Gram scale equals the resulting order $4tw_r$.
+\end{proof}
+
+The theorem uses Turyn's and Spence's classical source constructions
+and the fixed design proved in the companion paper. It neither assumes
+nor proves the existence of T-matrices at arbitrary lengths $t$.
+
+\section{How many distinct orders does the family supply?}
+
+The same count works for any fixed positive integer $t$ for which the
+design exists. Define
+\[
+ \Fcal_t=\{2t(q+1)q^r:q\equiv1\pmod4\text{ a prime power},\ r\geq0\}.
+\]
+
+\begin{proposition}\label{prop:count}
+For every fixed $t\geq1$ and $\lambda>1$,
+\[
+ \#\bigl(\Fcal_t\cap[N,\lambda N]\bigr)
+ \sim\frac{(\lambda-1)N}{4t\log N}.
+\]
+This counts distinct integers, regardless of whether a design for $t$
+has been supplied.
+\end{proposition}
+
+\begin{proof}
+First take $r=0$ and $q=p$ prime. The map $p\mapsto2t(p+1)$ is
+injective. The prime number theorem in the fixed progression
+$1\pmod4$~\cite[Theorem~5.10]{kedlaya} says
+\[
+ \pi(x;4,1)\sim\frac{x}{2\log x}.
+\]
+Its difference at $\lambda N/(2t)-1$ and $N/(2t)-1$ is
+$(\lambda-1)N/(4t\log N)$ asymptotically. Subtraction is valid here
+because the two arguments have a fixed ratio greater than one and each
+error is $o(N/\log N)$.
+
+We bound all remaining parameter choices up to $X=\lambda N$. The
+number of nonprime prime powers $q\leq X$ is at most
+\[
+ \sum_{2\leq e\leq\log_2 X}X^{1/e}=O(\sqrt X\log X).
+\]
+This covers the remaining $r=0$ choices, after harmless changes of the
+constant depending on $t$. If $r\geq1$, then
+$q^{r+1}\leq X/(2t)$. Since $q\geq5$, there are only $O(\log X)$
+possible stages, and the number of ordered pairs $(q,r)$ is at most
+\[
+ \sum_{1\leq r\leq O(\log X)}(X/(2t))^{1/(r+1)}
+ =O_t(\sqrt X\log X).
+\]
+These are upper bounds on parameter choices, so they remain valid when
+two choices give the same order. The prime, stage-zero subset supplies
+the lower bound; adding all other orders changes its count by
+$o(N/\log N)$. This proves the assertion for distinct orders.
+\end{proof}
+
+Theorem~\ref{thm:main} follows from Theorem~\ref{thm:uniform} and
+Proposition~\ref{prop:count}. Repeated parameterizations really occur:
+$(q,r)=(5,1)$ and $(29,0)$ both give $60t$. They do not affect the
+asymptotic, because at least one parameterization lies in the error
+term just estimated.
+
+No search statistics enter this proof. The analytic input is the prime
+number theorem in one fixed arithmetic progression; the other estimates
+are elementary. In particular, Dirichlet's infinitude theorem alone
+would not give the stated constant or interval count.
+
+Every member of $\Fcal_t$ has $\vtt(n)=2+\vtt(t)$, because
+$q+1\equiv2\pmod4$ and $q$ is odd. Thus the construction supplies
+orders within a single two-adic stratum for each fixed $t$; for $t=631$
+they are all congruent to $4$ modulo $8$.
+
+\section{Families with independent parameters}
+
+There are several ways to combine the source orders. We use exactly
+the following classical rules, with positive integer parameters:
+\begin{equation}\label{eq:products}
+ \begin{array}{c@{\quad\Longrightarrow\quad}l}
+ \HH(4a),\ \HH(4b)&\HH(8ab),\\
+ \HH(4a_1),\ldots,\HH(4a_4)&\HH(16a_1a_2a_3a_4),\\
+ \HH(4a_1),\ldots,\HH(4a_{12})&\HH(512\prod_{i=1}^{12}a_i).
+ \end{array}
+\end{equation}
+The first is the Agayan--Sarukhanyan product, as proved in
+de Launey~\cite[Section~2]{twelve}. The second is due to Craigen,
+Seberry and Zhang~\cite[Theorem~1]{four}; the third is due to
+de Launey~\cite[Section~3]{twelve}. Repeated inputs are allowed, and
+there is no coprimality, oddness or symmetry assumption. We also allow
+ordinary Kronecker products and doubling.
+
+\subsection{The exact power-of-two cost}
+
+Normalize a source order as $4a$. Combining $s$ normalized orders by
+the three rules in \eqref{eq:products} gives $4\cdot2^d\prod a_i$,
+where
+\[
+ (s,d)=(2,1),\ (4,2),\ (12,7).
+\]
+Each such operation reduces the number of remaining factors by $s-1$.
+For $k\geq1$, let
+\begin{equation}\label{eq:cost}
+ \begin{split}
+ c(k)=\min\{u_2+2u_4+7u_{12}:\;&u_2,u_4,u_{12}\geq0,\\
+                         &u_2+3u_4+11u_{12}=k-1\}.
+ \end{split}
+\end{equation}
+The minimum is over nonnegative integers and exists because binary
+operations alone suffice. It has a simple closed form:
+\begin{equation}\label{eq:dp}
+ c(k)=\left\lceil\frac{7(k-1)}{11}\right\rceil.
+\end{equation}
+To see this, each cost is at least $7/11$ times the corresponding leaf
+reduction, giving the lower bound. Write $k-1=11s+r$, $0\leq r\leq10$.
+Choose $s$ twelve-input nodes, $\lfloor r/3\rfloor$ four-input nodes
+and $r\bmod3$ binary nodes. Their cost is
+\[
+ 7s+2\lfloor r/3\rfloor+(r\bmod3)
+ =7s+\lceil7r/11\rceil,
+\]
+where the equality is checked for the eleven possible remainders.
+This attains the lower bound.
+
+\begin{proposition}\label{prop:cost}
+Given $k$ separately established source orders $4a_1,\ldots,4a_k$,
+the least output obtainable using every source once and the rules above
+is
+\begin{equation}\label{eq:output}
+ 2^{2+c(k)}\prod_{i=1}^ka_i
+ =2^{2+\lceil7(k-1)/11\rceil}\prod_{i=1}^ka_i.
+\end{equation}
+All its doublings are also obtainable. This minimum is relative to the
+listed rules.
+\end{proposition}
+
+\begin{proof}
+A tree with $k$ leaves and the indicated internal arities satisfies
+$\sum(s-1)u_s=k-1$. Its powers of two multiply, giving the cost in
+\eqref{eq:cost}. Conversely any such internal-node counts can be
+realized: begin with one leaf and repeatedly replace a leaf by a node
+with its prescribed number of children. Labels can then be assigned to
+the resulting $k$ leaves in any order. This proves attainability of the
+minimum. A Kronecker operation on two normalized inputs has cost two;
+replacing it by the binary rule of cost one and a doubling gives the
+same order. Kronecker nodes and extra doublings therefore cannot improve
+the minimum.
+\end{proof}
+
+For example,
+\[
+\begin{array}{c|rrrrrr}
+ k&1&2&3&4&12&64\\\hline
+ 2+c(k)&2&3&4&4&9&43
+\end{array}
+\]
+This is a statement about construction expressions, not a lower bound
+on orders at which some other method might construct a matrix.
+
+\subsection{Applying the products to the uniform family}
+
+\begin{corollary}\label{cor:multi}
+Fix a value of $t$ admitting the design above. Choose independently
+prime powers $q_i\equiv1\pmod4$ and integers $r_i\geq0$, for
+$1\leq i\leq k$. There is a real Hadamard matrix of order
+\begin{equation}\label{eq:multi}
+ 2^{2+c(k)-k}t^k\prod_{i=1}^k(q_i+1)q_i^{r_i}.
+\end{equation}
+In particular, four inputs give order
+\[
+ t^4\prod_{i=1}^4(q_i+1)q_i^{r_i},
+\]
+and twelve inputs give order
+\[
+ \frac{t^{12}}8\prod_{i=1}^{12}(q_i+1)q_i^{r_i}.
+\]
+The formulas hold for $t=631$, with no requirement that the $q_i$ be
+distinct.
+\end{corollary}
+
+\begin{proof}
+Theorem~\ref{thm:uniform} supplies the source order $4a_i$, where
+$a_i=t(q_i+1)q_i^{r_i}/2$ is an integer. Substitute these values in
+\eqref{eq:output}. The displayed fractions thus always give integers.
+\end{proof}
+
+These formulas organize unbounded multiparameter consequences of the
+source theorem. They do not assert a new multiplication law, uniqueness
+of the output parameterization, or novelty of each individual order.
+The four- and twelve-input products can improve the power-of-two factor
+relative to repeated binary products. The gain does not by itself
+settle any order congruent to $4$ modulo $8$: every nontrivial product
+in \eqref{eq:products} is divisible by eight.
+
+\section{Using further fixed designs}
+
+A further verified design of type $(t,t,t,t)$ supplies a complete
+prime-power family through Theorem~\ref{thm:uniform}. Its order $4t$
+determines the multiplier $2t$ in the output, and the interval count
+has leading constant $1/(4t)$. Corollary~\ref{cor:multi} then allows any
+number of independently chosen source parameters. Thus a new finite
+design can be used throughout an infinite construction, rather than
+only at the first parameter value.
+
+For each such use, the fixed design must have its own complete witness
+and Gram proof. The substitution also admits other symmetric commuting
+sign quadruples satisfying \eqref{eq:Asum}; Turyn's starters and Spence's
+recurrence give one uniform supply. A new source construction satisfying
+those same identities can be substituted without changing the fixed
+design. Appendix~\ref{app:density} analyzes the scope of repeated
+products of the present source families.
+
+\appendix
+\section{A density bound for the stated product closure}\label{app:density}
+
+This appendix concerns only orders certified by specified inputs and
+rules. It makes no assertion that a Hadamard matrix fails to exist at
+any other admissible order. All logarithms are natural.
+
+There are $(\lambda-1)N/4+O(1)$ admissible multiples of four in
+$[N,\lambda N]$. By Theorem~\ref{thm:main}, the proportion supplied by
+$\Fcal_{631}$ alone is asymptotic to $1/(631\log N)$. This tends to
+zero, although the number supplied tends to infinity. We now examine
+the larger set obtained by combining its orders with the stated products.
+
+Small gaps and positive density must also be distinguished. A recent
+preprint of Mark~\cite{mark}, using sparse multi-base representations and
+Golay constructions, gives exact Hadamard gaps of size $x^{o(1)}$.
+That is an existing result about the full known existence set, not a
+consequence of the family studied here. A set with such gaps can still
+have density zero. We make no claim to improve the best general gap
+or density bounds.
+
+\subsection{A bound on the number of sources}
+
+Let $\Acal\subseteq\N$ contain $1$, and suppose $\HH(4a)$ has been
+established for each $a\in\Acal$. Write
+\[
+ A(x)=\#\{a\in\Acal:a\leq x\}.
+\]
+Our assumption will be
+\begin{equation}\label{eq:thin}
+ A(x)=O\bigl(x/\log(2x)\bigr).
+\end{equation}
+It holds if the source orders consist of the whole family
+$\Fcal_{631}$, any finite list of completed orders, and all Paley
+orders. Indeed Proposition~\ref{prop:count}, or its proof with an upper
+cutoff, gives the required estimate for $\Fcal_{631}$. The normalized
+Paley parameters are $(q+1)/4$ for prime powers $q\equiv3\pmod4$ and
+$(q+1)/2$ for prime powers $q\equiv1\pmod4$. Prime counting and the
+elementary bound for nonprime prime powers give \eqref{eq:thin} for
+each. A finite set adds $O(1)$ to the count. A fixed finite collection
+of geometric families, such as an additional family $u\,3^r$, adds
+only $O(\log x)$ terms and can be included as well.
+
+The normalization uses the full integer $a=n/4$, not just the odd part
+of the order. Removing unbounded powers of two from the inputs would
+change the set to which the counting hypothesis applies.
+
+\subsection{Powers of two bound the number of leaves}
+
+Let $\Ccal(\Acal)$ be the smallest set of orders containing all $4a$,
+$a\in\Acal$, and closed under \eqref{eq:products}, Kronecker products,
+and doubling. Factors of orders $1$ and $2$ are absorbed by the identity
+operation and doubling.
+
+\begin{lemma}\label{lem:budget}
+Every construction expression with $k$ source leaves has the form
+\begin{equation}\label{eq:budgetform}
+ n=4\cdot2^b\prod_{i=1}^ka_i,
+ \qquad a_i\in\Acal,\qquad b\geq\frac7{11}(k-1).
+\end{equation}
+Consequently, if $\vtt(n)=j\geq2$, then
+\begin{equation}\label{eq:budget}
+ k\leq1+\left\lfloor\frac{11(j-2)}7\right\rfloor.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+The ratios of cost to leaf reduction for the three rules are $1$,
+$2/3$, and $7/11$. The Kronecker ratio is $2$; doubling adds cost
+without adding leaves. Summing over the tree gives \eqref{eq:budgetform}.
+Since every $a_i$ is an integer, $b\leq j-2$, which proves
+\eqref{eq:budget}.
+\end{proof}
+
+The leaf bound is sharp for this arithmetic model. Given an integer
+budget $B=7s+r$, $0\leq r\leq6$, use $s$ twelve-input nodes,
+$\lfloor r/2\rfloor$ four-input nodes and $r\bmod2$ binary nodes.
+Their leaf reduction is
+\[
+ 11s+3\lfloor r/2\rfloor+(r\bmod2)=\lfloor11B/7\rfloor.
+\]
+The last equality follows by checking $r=0,\ldots,6$. Assigning the
+known source $\HH(4)$ to every leaf realizes equality with odd normalized
+inputs. Extra factors of two in an input consume part of the same budget.
+
+\subsection{A fixed number of factors remains sparse}
+
+\begin{lemma}\label{lem:productsparse}
+Under \eqref{eq:thin}, for every fixed $k\geq1$ and $\lambda>1$,
+\[
+ \#\{a_1\cdots a_k\in[N,\lambda N]:a_i\in\Acal\}
+ =O_{\Acal,k,\lambda}\!\left(
+       \frac N{\log N}(\log\log N)^{k-1}\right).
+\]
+\end{lemma}
+
+\begin{proof}
+Partial summation in \eqref{eq:thin} gives
+\[
+ S(X):=\sum_{\substack{a\in\Acal\\a\leq X}}\frac1a
+       =O_{\Acal}(\log\log(3X)).
+\]
+It suffices to count ordered tuples. A tuple with product at least
+$N$ has a largest factor at least $N^{1/k}$. Choose its position in
+at most $k$ ways and denote the product of the other factors by $B$.
+Then $B\leq\lambda N^{1-1/k}$, so the largest factor has at most
+\[
+ A(\lambda N/B)\leq
+ O_{\Acal,\lambda}\!\left(\frac{kN}{B\log N}\right)
+\]
+possibilities. Sum this bound over the other factors. Enlarging each of
+their ranges to $[1,\lambda N]$ bounds the sum of their reciprocal
+products by $S(\lambda N)^{k-1}$. Thus the number of tuples is at most
+$O_{\Acal,\lambda}(k^2N S(\lambda N)^{k-1}/\log N)$, which proves
+the assertion for fixed $k$. Ties for the largest factor only overcount.
+\end{proof}
+
+\begin{theorem}\label{thm:zero}
+If \eqref{eq:thin} holds, then for every fixed $\lambda>1$,
+\[
+ \#\bigl(\Ccal(\Acal)\cap[N,\lambda N]\bigr)=o(N).
+\]
+Equivalently, the fraction of admissible multiples of four certified by
+this closure tends to zero in every such interval.
+\end{theorem}
+
+\begin{proof}
+First fix $j\geq2$ and count outputs for which $\vtt(n)=j$.
+By Lemma~\ref{lem:budget}, both $b$ and $k$ in
+\eqref{eq:budgetform} range over finite sets depending only on $j$.
+For each choice, the product of the $a_i$ lies in
+\[
+ \left[\frac N{4\cdot2^b},
+       \frac{\lambda N}{4\cdot2^b}\right].
+\]
+Lemma~\ref{lem:productsparse} gives $o(N)$ possibilities. Summing over
+these finite choices proves the same bound in each fixed $j$ stratum.
+
+Now fix $J\geq3$. The finitely many strata $2\leq j<J$ contribute
+$o(N)$ in total. Every remaining order is divisible by $2^J$, so there
+are at most $(\lambda-1)N/2^J+O(1)$ of them in the interval. Divide by
+$(\lambda-1)N/4+O(1)$, the number of admissible multiples of four. The
+limiting upper fraction is at most $2^{2-J}$. Letting $J$ tend to
+infinity gives zero.
+\end{proof}
+
+In particular, Theorem~\ref{thm:zero} allows all generic Paley seeds as
+well as the complete uniform family. A fixed factor such as $631$ is
+not the reason for the zero-density conclusion. The proof instead uses
+the source count and the positive cost of combining more sources.
+This conclusion belongs to the broader study of construction monoids
+in~\cite{density}; no priority claim is made for the general phenomenon.
+
+The theorem shows that iterating these particular products cannot
+establish an almost-all theorem. A route past this obstruction must
+change a hypothesis, for example by providing a source set with a
+larger counting function, or a composition law without a fixed positive
+two-adic cost per added source. Either change would require a separate
+proof of what it covers.
+
+\section{Reproduction and proof scope}\label{app:scope}
+
+From the repository root, run the finite arithmetic checks with Python~3:
+\begin{verbatim}
+python -m theory.code.density_checks \
+  --ledger certificates/scalar-lift/completed-order-inventory-v3.json \
+  --output /tmp/hadamard-interval-counts.json
+\end{verbatim}
+The default parameters are $t=631$ and maximum order $10^9$. The
+program counts distinct orders, records collisions, checks their exact
+powers of two, and independently verifies the leaf budget through 128
+and the minimum-cost formula through 256 leaves. Passing a different
+\texttt{--t} changes the conditional arithmetic family; it does not
+verify a design at that parameter. To compile this manuscript, run
+\begin{verbatim}
+latexmk -cd -pdf -interaction=nonstopmode -halt-on-error \
+  -outdir=build theory/manuscript/main.tex
+\end{verbatim}
+
+The all-parameter induction and the analytic asymptotic are proved in
+the text. The fixed $t=631$ design and its exact source witness are
+proved in~\cite{companion}. Its completed-order ledger and original
+formalization retain their recorded scopes; this note adds no Lean
+kernel-checked theorem or individually audited new order.
+
+\begin{thebibliography}{99}
+\bibitem{companion}
+A.~Kolpakov, \emph{Butson towers and high-rank Hadamard matrices},
+companion manuscript, HexagonMath 2611.01070, 2026.
+\url{https://hexagonmath.org/2611.01070}.
+
+\bibitem{cw}
+J.~Cooper and J.~Wallis, \emph{A construction for Hadamard arrays},
+Bull. Austral. Math. Soc. \textbf{7} (1972), 269--277.
+\url{https://doi.org/10.1017/S0004972700045019}.
+
+\bibitem{turyn}
+R.~J.~Turyn, \emph{An infinite class of Williamson matrices},
+J. Combin. Theory Ser. A \textbf{12} (1972), 319--321.
+\url{https://doi.org/10.1016/0097-3165(72)90095-7}.
+
+\bibitem{sb}
+J.~Seberry and N.~A.~Balonin,
+\emph{Two infinite families of symmetric Hadamard matrices},
+Australas. J. Combin. \textbf{69} (2017), 349--357.
+\url{https://ajc.maths.uq.edu.au/pdf/69/ajc_v69_p349.pdf}.
+
+\bibitem{spence}
+E.~Spence, \emph{An infinite family of Williamson matrices},
+J. Austral. Math. Soc. Ser. A \textbf{24} (1977), 252--256.
+\url{https://doi.org/10.1017/S1446788700020255}.
+
+\bibitem{kedlaya}
+K.~S.~Kedlaya, \emph{Analytic Number Theory}, Chapter~5,
+Theorem~5.10, online lecture notes, consulted 29 November 2026.
+\url{https://kskedlaya.org/ant/chapter-5.html}.
+
+\bibitem{four}
+R.~Craigen, J.~Seberry and X.-M.~Zhang,
+\emph{Product of four Hadamard matrices},
+J. Combin. Theory Ser. A \textbf{59} (1992), 318--320.
+\url{https://documents.uow.edu.au/~jennie/WEBPDF/168_1992.pdf}.
+
+\bibitem{twelve}
+W.~de~Launey, \emph{A product for twelve Hadamard matrices},
+Australas. J. Combin. \textbf{7} (1993), 123--127.
+\url{https://ajc.maths.uq.edu.au/pdf/7/ocr-ajc-v7-p123.pdf}.
+
+\bibitem{density}
+W.~de~Launey and D.~M.~Gordon,
+\emph{On the density of the set of known Hadamard orders},
+Cryptogr. Commun. \textbf{2} (2010), 233--246.
+\url{https://arxiv.org/abs/1004.4872v1}.
+
+\bibitem{mark}
+J.~Mark, \emph{Sparse multi-base representations and asymptotic
+existence of Hadamard matrices}, aiXiv/Hexagon 2611.00465v1,
+5 November 2026, Theorems~4.2 and~6.1.
+\url{https://aixiv.online/abs/2611.00465v1}.
+Author repository, checked at
+\href{https://github.com/L-iet/HadamardBound/tree/971eea9a79de3e3977f03c9c4dabea01532e83c8}{commit \texttt{971eea9}}.
+\end{thebibliography}
+\end{document}

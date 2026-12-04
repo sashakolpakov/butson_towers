@@ -45,7 +45,7 @@ def expected_trees():
             codes.append(2 * channel + int(column[channel] < 0))
         parts.append(f"def t{p}Tree : LiteralTree ℕ :=\n  {tree(codes)}\n"
                      f"def t{p}CodesFast : ℕ → ℕ := treeAt t{p}Tree\n")
-    for item in load("experiments/scalar_lift/williamson_inputs.json")["entries"]:
+    for item in load("search/code/williamson_inputs.json")["entries"]:
         rows = signs(item["first_rows_pm"])
         parts.append(f'def williamson{item["order"]}Trees : Fin 4 → LiteralTree ℤ :=\n  !['
                      + ",\n    ".join(tree(row) for row in rows) + "]\n")
@@ -62,7 +62,7 @@ def expected_trees():
 
 
 def expected_unreal_trees():
-    seed = load("experiments/scalar_lift/bh13_6_seed.json")
+    seed = load("search/code/bh13_6_seed.json")
     e = seed["exponents"]
     r, c = seed["unreal_row_phase_shifts"], seed["unreal_column_phase_shifts"]
     assert len(e) == len(r) == len(c) == 13 and all(len(row) == 13 for row in e)

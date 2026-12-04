@@ -41,6 +41,16 @@ def check_seeds():
             raise ValueError("seed commutation identity failed")
 
 
+def reflected_pair_channels(a, b, q, start):
+    """Place a on its interval, b on its reflection, then form the two channels."""
+    plus = [0] * (2*q)
+    minus = [0] * (2*q)
+    for u, (x, y) in enumerate(zip(a, b, strict=True), start):
+        plus[u], plus[-u] = x, y
+        minus[q+u], minus[q-u] = x, -y
+    return plus, minus
+
+
 def golay_circulants(pairs):
     """Tile Z/(2q) by the two singletons and two channels per Golay pair."""
     pairs = tuple(pairs)
@@ -59,13 +69,7 @@ def golay_circulants(pairs):
         for lag in range(1, length):
             if sum(s[i] * s[i + lag] for s in (a, b) for i in range(length - lag)):
                 raise ValueError("input pair is not Golay complementary")
-        plus = [0] * n
-        minus = [0] * n
-        for j in range(length):
-            u = start + j
-            plus[u], plus[-u] = a[j], b[j]
-            minus[q + u], minus[q - u] = a[j], -b[j]
-        channels.extend((plus, minus))
+        channels.extend(reflected_pair_channels(a, b, q, start))
         start += length
     return channels
 
@@ -78,7 +82,39 @@ def anticommuting_words(count):
     return ["G" * i + "F" + "E" * (slots - i - 1) for i in range(slots)] + ["G" * slots]
 
 
-def blocks(channels):
+def _odd_clique_words(even_count, odd_count):
+    """Restrict the odd cover in Buchanan et al., arXiv:2408.08598, Theorem 12."""
+    even_pairs = even_count // 2
+    pair_count = even_pairs + odd_count // 2
+    words = []
+    for count, start, stop in ((even_count, 0, even_pairs),
+                               (odd_count, even_pairs, pair_count)):
+        # Each family has a distinguished vertex and two vertices per pair.
+        distinguished = "".join("G" if start <= j < stop else "E" for j in range(pair_count))
+        family = [distinguished + "E"]
+        for pair in range(start, stop):
+            for endpoint in (0, 1):
+                letters = ["E"] * pair_count
+                for j in range(pair_count):
+                    if endpoint == int(start <= j < pair):
+                        letters[j] = "G"
+                letters[pair] = "F"
+                family.append("".join(letters) + "FG"[endpoint])
+        words.extend(family[:count])
+    return words
+
+
+def _channel_words(even_count, odd_count, compact):
+    even_slots = max(0, even_count - 1)
+    odd_slots = max(0, odd_count - 1)
+    odd_cover_slots = even_count // 2 + odd_count // 2 + 1
+    if compact and odd_cover_slots < even_slots + odd_slots:
+        return _odd_clique_words(even_count, odd_count)
+    return ([w + "E" * odd_slots for w in anticommuting_words(even_count)]
+            + ["E" * even_slots + w for w in anticommuting_words(odd_count)])
+
+
+def blocks(channels, *, compact=False):
     """Return the signed tensor word at each cyclic index of the symmetric array."""
     if not channels or not channels[0]:
         raise ValueError("expected a nonempty list of nonempty cyclic channels")
@@ -97,8 +133,7 @@ def blocks(channels):
         if any(skew):
             odd.append(skew)
 
-    words = [w + "E" * max(0, len(odd) - 1) for w in anticommuting_words(len(even))]
-    words += ["E" * max(0, len(even) - 1) + w for w in anticommuting_words(len(odd))]
+    words = _channel_words(len(even), len(odd), compact)
     result = []
     for j in range(n):
         occupied = [(s[j], w) for s, w in zip(even + odd, words) if s[j]]
@@ -236,7 +271,7 @@ class SymmetricOrder:
             raise ValueError("order metadata is inconsistent with the verified tensor words")
 
 
-def construct(q, exponent=None):
+def construct(q, exponent=None, *, compact=False):
     """Construct the greedy symmetric order and retain an indexed entry recipe."""
     if q < 1 or q % 2 == 0:
         raise ValueError("q must be a positive odd integer")
@@ -246,7 +281,7 @@ def construct(q, exponent=None):
         base_exponent = 0
     else:
         pairs = (golay_pair(length) for length in lengths)
-        words = tuple(blocks(golay_circulants(pairs)))
+        words = tuple(blocks(golay_circulants(pairs), compact=compact))
         base_exponent = 1 + 4 * len(words[0][1])
     if exponent is None:
         exponent = base_exponent
@@ -263,19 +298,21 @@ def main():
     parser.add_argument("--entry", nargs=2, type=int, action="append", metavar=("ROW", "COL"),
                         help="return a zero-based indexed entry; can be repeated")
     parser.add_argument("--verify", action="store_true", help="check every unpadded cyclic Gram block")
+    parser.add_argument("--compact", action="store_true",
+                        help="use shorter tensor words when they reduce the base exponent")
     args = parser.parse_args()
     if args.q is None:
         if args.exponent is not None or args.entry or args.verify:
             parser.error("supply --q for an indexed or verified construction")
         for q in (3, 5):
-            matrix = construct(q)
+            matrix = construct(q, compact=args.compact)
             matrix.verify()
             print(f"Golay length {matrix.lengths[0]}, symmetric Hadamard order {matrix.order}")
         return
     if not 1 <= args.q <= 511 or (args.exponent is not None and not 0 <= args.exponent <= 4096):
         parser.error("the bounded CLI accepts 1 <= q <= 511 and 0 <= exponent <= 4096")
     try:
-        matrix = construct(args.q, args.exponent)
+        matrix = construct(args.q, args.exponent, compact=args.compact)
         if args.verify:
             matrix.verify()
         entries = [{"row": i, "col": j, "value": matrix.entry(i, j)} for i, j in args.entry or ()]

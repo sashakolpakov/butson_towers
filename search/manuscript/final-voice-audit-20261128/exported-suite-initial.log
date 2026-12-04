@@ -1,0 +1,153 @@
+...............................EEF.E.................................... [ 13%]
+........................................................................ [ 27%]
+........................................................................ [ 41%]
+........................................................................ [ 54%]
+.................................................................... [ 67%]
+........................................................................ [ 81%]
+........................................................................ [ 95%]
+..........................                                               [100%]
+==================================== ERRORS ====================================
+___ ERROR at setup of test_published_463_products_cannot_be_announced_as_new ___
+
+    @pytest.fixture(scope='module')
+>   def report():return current.build_report()
+                        ^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_current_source_preflight.py:8: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+experiments/scalar_lift/current_source_preflight.py:117: in build_report
+    source=published_source_check(root)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+experiments/scalar_lift/current_source_preflight.py:84: in published_source_check
+    record=json.loads(path.read_text())
+                      ^^^^^^^^^^^^^^^^
+/Users/sasha/butson_towers/.venv/lib/python3.12/pathlib.py:1027: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/private/tmp/butson-v4-code-snapshot-final/checkout/artifacts/published-t463/source.json')
+mode = 'r', buffering = -1, encoding = 'locale', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/butson-v4-code-snapshot-final/checkout/artifacts/published-t463/source.json'
+
+/Users/sasha/butson_towers/.venv/lib/python3.12/pathlib.py:1013: FileNotFoundError
+_ ERROR at setup of test_latest_frontier_and_selected_chart_exclusion_are_scoped _
+
+    @pytest.fixture(scope='module')
+>   def report():return current.build_report()
+                        ^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_current_source_preflight.py:8: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+experiments/scalar_lift/current_source_preflight.py:117: in build_report
+    source=published_source_check(root)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+experiments/scalar_lift/current_source_preflight.py:84: in published_source_check
+    record=json.loads(path.read_text())
+                      ^^^^^^^^^^^^^^^^
+/Users/sasha/butson_towers/.venv/lib/python3.12/pathlib.py:1027: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/private/tmp/butson-v4-code-snapshot-final/checkout/artifacts/published-t463/source.json')
+mode = 'r', buffering = -1, encoding = 'locale', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/butson-v4-code-snapshot-final/checkout/artifacts/published-t463/source.json'
+
+/Users/sasha/butson_towers/.venv/lib/python3.12/pathlib.py:1013: FileNotFoundError
+_ ERROR at setup of test_agaian_uses_existing_endpoints_without_waiting_for_new_T_source _
+
+    @pytest.fixture(scope='module')
+>   def report():return current.build_report()
+                        ^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_current_source_preflight.py:8: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+experiments/scalar_lift/current_source_preflight.py:117: in build_report
+    source=published_source_check(root)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+experiments/scalar_lift/current_source_preflight.py:84: in published_source_check
+    record=json.loads(path.read_text())
+                      ^^^^^^^^^^^^^^^^
+/Users/sasha/butson_towers/.venv/lib/python3.12/pathlib.py:1027: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/private/tmp/butson-v4-code-snapshot-final/checkout/artifacts/published-t463/source.json')
+mode = 'r', buffering = -1, encoding = 'locale', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/butson-v4-code-snapshot-final/checkout/artifacts/published-t463/source.json'
+
+/Users/sasha/butson_towers/.venv/lib/python3.12/pathlib.py:1013: FileNotFoundError
+=================================== FAILURES ===================================
+__________________ test_literal_source_corruption_is_rejected __________________
+
+tmp_path = PosixPath('/private/var/folders/k4/mr2vlpl51tg_2kqbrym30f980000gn/T/pytest-of-sasha/pytest-341/test_literal_source_corruption0')
+
+    def test_literal_source_corruption_is_rejected(tmp_path):
+        target=tmp_path/current.T463;target.parent.mkdir(parents=True)
+>       source=json.loads((current.ROOT/current.T463).read_text())
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_current_source_preflight.py:29: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/Users/sasha/butson_towers/.venv/lib/python3.12/pathlib.py:1027: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/private/tmp/butson-v4-code-snapshot-final/checkout/artifacts/published-t463/source.json')
+mode = 'r', buffering = -1, encoding = 'locale', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/butson-v4-code-snapshot-final/checkout/artifacts/published-t463/source.json'
+
+/Users/sasha/butson_towers/.venv/lib/python3.12/pathlib.py:1013: FileNotFoundError
+=========================== short test summary info ============================
+ERROR tests/test_current_source_preflight.py::test_published_463_products_cannot_be_announced_as_new
+ERROR tests/test_current_source_preflight.py::test_latest_frontier_and_selected_chart_exclusion_are_scoped
+ERROR tests/test_current_source_preflight.py::test_agaian_uses_existing_endpoints_without_waiting_for_new_T_source
+FAILED tests/test_current_source_preflight.py::test_literal_source_corruption_is_rejected
+1 failed, 522 passed, 3 errors, 4 subtests passed in 401.34s (0:06:41)

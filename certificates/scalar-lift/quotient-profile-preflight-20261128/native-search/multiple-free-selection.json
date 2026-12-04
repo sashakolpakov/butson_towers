@@ -1,0 +1,160 @@
+{
+  "schema": "C6-mixed-field-product-work-selection-v1",
+  "scope": "Exact arithmetic and raw-pool work selection for mixed/free C6 field-product cells.\n\nThis enumerates necessary quotient data and projected energies only. It runs\nno binary core matching and makes no Hadamard existence/nonexistence claim.",
+  "caps": {
+    "max_raw_row_pool": 5000000,
+    "max_total_raw_rows": 15000000
+  },
+  "source_capture": "2026-11-28T01:15:17.847383+00:00",
+  "counts": {
+    "complete_mixed_coarse_models": 256,
+    "models_not_selected_by_raw_work_cap": 222,
+    "models_excluded_by_projected_energy": 32,
+    "models_selected_for_exact_binary_pool_generation": 2
+  },
+  "models": [
+    {
+      "order": 4124,
+      "s": 171,
+      "p": 9,
+      "r": 19,
+      "coarse_profile_index": 0,
+      "rows": [
+        [
+          -11,
+          -7,
+          -7,
+          -7,
+          -7,
+          -7
+        ],
+        [
+          -9,
+          -7,
+          -7,
+          -7,
+          -7,
+          -7
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "free_rows": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "free_row_count": 2,
+      "raw_row_pool_sizes": [
+        1492992,
+        4478976,
+        331776,
+        331776
+      ],
+      "total_raw_rows": 6635520,
+      "orbit_weights": [
+        1,
+        9,
+        9,
+        4,
+        36,
+        36,
+        4,
+        36,
+        36
+      ],
+      "p_projection_energy_target": 3944,
+      "r_projection_energy_target": 3744,
+      "p_projection_energy_feasible": true,
+      "r_projection_energy_feasible": true,
+      "scope": "Necessary mixed-symmetry feasibility only. Free rows have all six Q fibres independent; other rows use quotient inversion."
+    },
+    {
+      "order": 5036,
+      "s": 209,
+      "p": 11,
+      "r": 19,
+      "coarse_profile_index": 5,
+      "rows": [
+        [
+          -9,
+          -9,
+          -9,
+          -7,
+          -9,
+          -7
+        ],
+        [
+          -9,
+          -9,
+          -7,
+          -9,
+          -9,
+          -7
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          -1
+        ]
+      ],
+      "free_rows": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "free_row_count": 2,
+      "raw_row_pool_sizes": [
+        3779136,
+        3779136,
+        331776,
+        331776
+      ],
+      "total_raw_rows": 8221824,
+      "orbit_weights": [
+        1,
+        9,
+        9,
+        5,
+        45,
+        45,
+        5,
+        45,
+        45
+      ],
+      "p_projection_energy_target": 4816,
+      "r_projection_energy_target": 4656,
+      "p_projection_energy_feasible": true,
+      "r_projection_energy_feasible": true,
+      "scope": "Necessary mixed-symmetry feasibility only. Free rows have all six Q fibres independent; other rows use quotient inversion."
+    }
+  ],
+  "seconds": 0.18984550004824996
+}

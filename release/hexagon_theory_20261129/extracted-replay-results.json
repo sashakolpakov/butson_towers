@@ -1,0 +1,62 @@
+{
+  "schema": "theory-finite-capsule-run-v1",
+  "completed_at_utc": "2026-11-29T18:17:02.972359+00:00",
+  "commands": [
+    {
+      "arguments": [
+        "-m",
+        "theory.code.density_checks",
+        "--ledger",
+        "certificates/scalar-lift/completed-order-inventory-v3.json",
+        "--output",
+        "/private/tmp/theory-submit-20261129/extracted-source-v2/anc/replay/results/interval-counts.json"
+      ],
+      "exit_code": 0
+    },
+    {
+      "arguments": [
+        "-m",
+        "theory.code.structured_sources",
+        "--output",
+        "/private/tmp/theory-submit-20261129/extracted-source-v2/anc/replay/results/structured-sources.json"
+      ],
+      "exit_code": 0
+    },
+    {
+      "arguments": [
+        "-m",
+        "theory.code.paley_t_product",
+        "--prime",
+        "43",
+        "--order-count-limit",
+        "1000000000",
+        "--output",
+        "/private/tmp/theory-submit-20261129/extracted-source-v2/anc/replay/results/paley-t-product.json"
+      ],
+      "exit_code": 0
+    },
+    {
+      "arguments": [
+        "-m",
+        "theory.code.block_bootstrap",
+        "--output",
+        "/private/tmp/theory-submit-20261129/extracted-source-v2/anc/replay/results/block-bootstrap.json"
+      ],
+      "exit_code": 0
+    },
+    {
+      "arguments": [
+        "-m",
+        "pytest",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        "theory/tests"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "all_passed": true,
+  "tests_requested": true,
+  "scope": "Bounded exact controls; no analytic theorem or additional formal proof is established by these runs."
+}

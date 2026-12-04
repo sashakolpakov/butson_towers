@@ -1,0 +1,565 @@
+{
+  "scope": "Portable replay arguments for final bounded source-model cells; regions overlap.",
+  "cases": [
+    {
+      "source": "search-v1.cpp",
+      "p": 11,
+      "r": 9,
+      "modes": null,
+      "input": "H2396-p11-r9-c2/input.txt",
+      "result": "H2396-p11-r9-c2/result.json",
+      "seconds": 30,
+      "raw_cap": 2000000
+    },
+    {
+      "source": "search-v1.cpp",
+      "p": 11,
+      "r": 9,
+      "modes": null,
+      "input": "H2396-p11-r9-c5/input.txt",
+      "result": "H2396-p11-r9-c5/result.json",
+      "seconds": 30,
+      "raw_cap": 2000000
+    },
+    {
+      "source": "search-v1.cpp",
+      "p": 11,
+      "r": 9,
+      "modes": null,
+      "input": "H2396-p11-r9-c12/input.txt",
+      "result": "H2396-p11-r9-c12/result.json",
+      "seconds": 30,
+      "raw_cap": 2000000
+    },
+    {
+      "source": "search.cpp",
+      "p": 11,
+      "r": 13,
+      "modes": null,
+      "input": "H3452-c0-extended/input.txt",
+      "result": "H3452-c0-extended/result.json",
+      "seconds": 30,
+      "raw_cap": 2000000
+    },
+    {
+      "source": "search-v1.cpp",
+      "p": 11,
+      "r": 13,
+      "modes": null,
+      "input": "H3452-p11-r13-c6/input.txt",
+      "result": "H3452-p11-r13-c6/result.json",
+      "seconds": 30,
+      "raw_cap": 2000000
+    },
+    {
+      "source": "search.cpp",
+      "p": 11,
+      "r": 13,
+      "modes": null,
+      "input": "H3452-c8-extended/input.txt",
+      "result": "H3452-c8-extended/result.json",
+      "seconds": 30,
+      "raw_cap": 2000000
+    },
+    {
+      "source": "search-v1.cpp",
+      "p": 19,
+      "r": 9,
+      "modes": null,
+      "input": "H4124-p19-r9-c0/input.txt",
+      "result": "H4124-p19-r9-c0/result.json",
+      "seconds": 30,
+      "raw_cap": 2000000
+    },
+    {
+      "source": "search-v1.cpp",
+      "p": 11,
+      "r": 19,
+      "modes": null,
+      "input": "H5036-p11-r19-c2/input.txt",
+      "result": "H5036-p11-r19-c2/result.json",
+      "seconds": 30,
+      "raw_cap": 2000000
+    },
+    {
+      "source": "search-v1.cpp",
+      "p": 11,
+      "r": 19,
+      "modes": null,
+      "input": "H5036-p11-r19-c3/input.txt",
+      "result": "H5036-p11-r19-c3/result.json",
+      "seconds": 30,
+      "raw_cap": 2000000
+    },
+    {
+      "source": "search-v1.cpp",
+      "p": 11,
+      "r": 19,
+      "modes": null,
+      "input": "H5036-p11-r19-c5/input.txt",
+      "result": "H5036-p11-r19-c5/result.json",
+      "seconds": 30,
+      "raw_cap": 2000000
+    },
+    {
+      "source": "search_full.cpp",
+      "p": 11,
+      "r": 9,
+      "modes": "RFRR",
+      "input": "mixed-H2396-p11-r9-c12-RFRR/input.txt",
+      "result": "mixed-H2396-p11-r9-c12-RFRR/result.json",
+      "seconds": 40,
+      "raw_cap": 5000000
+    },
+    {
+      "source": "search_full.cpp",
+      "p": 11,
+      "r": 19,
+      "modes": "RFRR",
+      "input": "mixed-H5036-p11-r19-c2-RFRR/input.txt",
+      "result": "mixed-H5036-p11-r19-c2-RFRR/result.json",
+      "seconds": 40,
+      "raw_cap": 5000000
+    },
+    {
+      "source": "search_full.cpp",
+      "p": 11,
+      "r": 19,
+      "modes": "RFRR",
+      "input": "mixed-H5036-p11-r19-c3-RFRR/input.txt",
+      "result": "mixed-H5036-p11-r19-c3-RFRR/result.json",
+      "seconds": 40,
+      "raw_cap": 5000000
+    },
+    {
+      "source": "search_full.cpp",
+      "p": 19,
+      "r": 9,
+      "modes": "FRRR",
+      "input": "mixed-H4124-p19-r9-c0-FRRR/input.txt",
+      "result": "mixed-H4124-p19-r9-c0-FRRR/result.json",
+      "seconds": 40,
+      "raw_cap": 5000000
+    },
+    {
+      "source": "search_dedup.cpp",
+      "p": 19,
+      "r": 9,
+      "modes": "FFRR",
+      "input": "dedup-multiple-H4124-p19-r9-c0-FFRR/input.txt",
+      "result": "dedup-multiple-H4124-p19-r9-c0-FFRR/result.json",
+      "seconds": 40,
+      "raw_cap": 5000000
+    },
+    {
+      "source": "search_dedup.cpp",
+      "p": 11,
+      "r": 19,
+      "modes": "FFRR",
+      "input": "dedup-multiple-H5036-p11-r19-c5-FFRR/input.txt",
+      "result": "dedup-multiple-H5036-p11-r19-c5-FFRR/result.json",
+      "seconds": 40,
+      "raw_cap": 5000000
+    },
+    {
+      "source": "search_twisted.cpp",
+      "p": 11,
+      "r": 9,
+      "modes": "PPPP",
+      "input": "twist-H2396-c2-PPPP/input.txt",
+      "result": "twist-H2396-c2-PPPP/result.json",
+      "seconds": 20,
+      "raw_cap": 5000000
+    },
+    {
+      "source": "search_twisted.cpp",
+      "p": 11,
+      "r": 9,
+      "modes": "SSSS",
+      "input": "twist-H2396-c2-SSSS/input.txt",
+      "result": "twist-H2396-c2-SSSS/result.json",
+      "seconds": 20,
+      "raw_cap": 5000000
+    },
+    {
+      "source": "search_twisted.cpp",
+      "p": 11,
+      "r": 9,
+      "modes": "BBBB",
+      "input": "twist-H2396-c2-BBBB/input.txt",
+      "result": "twist-H2396-c2-BBBB/result.json",
+      "seconds": 20,
+      "raw_cap": 5000000
+    },
+    {
+      "source": "search_twisted.cpp",
+      "p": 11,
+      "r": 9,
+      "modes": "PPPP",
+      "input": "twist-H2396-c5-PPPP/input.txt",
+      "result": "twist-H2396-c5-PPPP/result.json",
+      "seconds": 20,
+      "raw_cap": 5000000
+    },
+    {
+      "source": "search_twisted.cpp",
+      "p": 11,
+      "r": 9,
+      "modes": "SSSS",
+      "input": "twist-H2396-c5-SSSS/input.txt",
+      "result": "twist-H2396-c5-SSSS/result.json",
+      "seconds": 20,
+      "raw_cap": 5000000
+    },
+    {
+      "source": "search_twisted.cpp",
+      "p": 11,
+      "r": 9,
+      "modes": "BBBB",
+      "input": "twist-H2396-c5-BBBB/input.txt",
+      "result": "twist-H2396-c5-BBBB/result.json",
+      "seconds": 20,
+      "raw_cap": 5000000
+    },
+    {
+      "source": "search_twisted.cpp",
+      "p": 11,
+      "r": 9,
+      "modes": "PPPP",
+      "input": "twist-H2396-c12-PPPP/input.txt",
+      "result": "twist-H2396-c12-PPPP/result.json",
+      "seconds": 20,
+      "raw_cap": 5000000
+    },
+    {
+      "source": "search_twisted.cpp",
+      "p": 11,
+      "r": 9,
+      "modes": "SSSS",
+      "input": "twist-H2396-c12-SSSS/input.txt",
+      "result": "twist-H2396-c12-SSSS/result.json",
+      "seconds": 20,
+      "raw_cap": 5000000
+    },
+    {
+      "source": "search_twisted.cpp",
+      "p": 11,
+      "r": 9,
+      "modes": "BBBB",
+      "input": "twist-H2396-c12-BBBB/input.txt",
+      "result": "twist-H2396-c12-BBBB/result.json",
+      "seconds": 20,
+      "raw_cap": 5000000
+    },
+    {
+      "source": "search_twisted.cpp",
+      "p": 11,
+      "r": 13,
+      "modes": "PPPP",
+      "input": "twist-H3452-c0-PPPP/input.txt",
+      "result": "twist-H3452-c0-PPPP/result.json",
+      "seconds": 20,
+      "raw_cap": 5000000
+    },
+    {
+      "source": "search_twisted.cpp",
+      "p": 11,
+      "r": 13,
+      "modes": "SSSS",
+      "input": "twist-H3452-c0-SSSS/input.txt",
+      "result": "twist-H3452-c0-SSSS/result.json",
+      "seconds": 20,
+      "raw_cap": 5000000
+    },
+    {
+      "source": "search_twisted.cpp",
+      "p": 11,
+      "r": 13,
+      "modes": "BBBB",
+      "input": "twist-H3452-c0-BBBB/input.txt",
+      "result": "twist-H3452-c0-BBBB/result.json",
+      "seconds": 20,
+      "raw_cap": 5000000
+    },
+    {
+      "source": "search_twisted.cpp",
+      "p": 11,
+      "r": 13,
+      "modes": "PPPP",
+      "input": "twist-H3452-c6-PPPP/input.txt",
+      "result": "twist-H3452-c6-PPPP/result.json",
+      "seconds": 20,
+      "raw_cap": 5000000
+    },
+    {
+      "source": "search_twisted.cpp",
+      "p": 11,
+      "r": 13,
+      "modes": "SSSS",
+      "input": "twist-H3452-c6-SSSS/input.txt",
+      "result": "twist-H3452-c6-SSSS/result.json",
+      "seconds": 20,
+      "raw_cap": 5000000
+    },
+    {
+      "source": "search_twisted.cpp",
+      "p": 11,
+      "r": 13,
+      "modes": "BBBB",
+      "input": "twist-H3452-c6-BBBB/input.txt",
+      "result": "twist-H3452-c6-BBBB/result.json",
+      "seconds": 20,
+      "raw_cap": 5000000
+    },
+    {
+      "source": "search_twisted.cpp",
+      "p": 11,
+      "r": 13,
+      "modes": "PPPP",
+      "input": "twist-H3452-c8-PPPP/input.txt",
+      "result": "twist-H3452-c8-PPPP/result.json",
+      "seconds": 20,
+      "raw_cap": 5000000
+    },
+    {
+      "source": "search_twisted.cpp",
+      "p": 11,
+      "r": 13,
+      "modes": "SSSS",
+      "input": "twist-H3452-c8-SSSS/input.txt",
+      "result": "twist-H3452-c8-SSSS/result.json",
+      "seconds": 20,
+      "raw_cap": 5000000
+    },
+    {
+      "source": "search_twisted.cpp",
+      "p": 11,
+      "r": 13,
+      "modes": "BBBB",
+      "input": "twist-H3452-c8-BBBB/input.txt",
+      "result": "twist-H3452-c8-BBBB/result.json",
+      "seconds": 20,
+      "raw_cap": 5000000
+    },
+    {
+      "source": "search_twisted.cpp",
+      "p": 19,
+      "r": 9,
+      "modes": "PPPP",
+      "input": "twist-H4124-c0-PPPP/input.txt",
+      "result": "twist-H4124-c0-PPPP/result.json",
+      "seconds": 20,
+      "raw_cap": 5000000
+    },
+    {
+      "source": "search_twisted.cpp",
+      "p": 19,
+      "r": 9,
+      "modes": "SSSS",
+      "input": "twist-H4124-c0-SSSS/input.txt",
+      "result": "twist-H4124-c0-SSSS/result.json",
+      "seconds": 20,
+      "raw_cap": 5000000
+    },
+    {
+      "source": "search_twisted.cpp",
+      "p": 19,
+      "r": 9,
+      "modes": "BBBB",
+      "input": "twist-H4124-c0-BBBB/input.txt",
+      "result": "twist-H4124-c0-BBBB/result.json",
+      "seconds": 20,
+      "raw_cap": 5000000
+    },
+    {
+      "source": "search_twisted.cpp",
+      "p": 11,
+      "r": 19,
+      "modes": "PPPP",
+      "input": "twist-H5036-c2-PPPP/input.txt",
+      "result": "twist-H5036-c2-PPPP/result.json",
+      "seconds": 20,
+      "raw_cap": 5000000
+    },
+    {
+      "source": "search_twisted.cpp",
+      "p": 11,
+      "r": 19,
+      "modes": "SSSS",
+      "input": "twist-H5036-c2-SSSS/input.txt",
+      "result": "twist-H5036-c2-SSSS/result.json",
+      "seconds": 20,
+      "raw_cap": 5000000
+    },
+    {
+      "source": "search_twisted.cpp",
+      "p": 11,
+      "r": 19,
+      "modes": "BBBB",
+      "input": "twist-H5036-c2-BBBB/input.txt",
+      "result": "twist-H5036-c2-BBBB/result.json",
+      "seconds": 20,
+      "raw_cap": 5000000
+    },
+    {
+      "source": "search_twisted.cpp",
+      "p": 11,
+      "r": 19,
+      "modes": "PPPP",
+      "input": "twist-H5036-c3-PPPP/input.txt",
+      "result": "twist-H5036-c3-PPPP/result.json",
+      "seconds": 20,
+      "raw_cap": 5000000
+    },
+    {
+      "source": "search_twisted.cpp",
+      "p": 11,
+      "r": 19,
+      "modes": "SSSS",
+      "input": "twist-H5036-c3-SSSS/input.txt",
+      "result": "twist-H5036-c3-SSSS/result.json",
+      "seconds": 20,
+      "raw_cap": 5000000
+    },
+    {
+      "source": "search_twisted.cpp",
+      "p": 11,
+      "r": 19,
+      "modes": "BBBB",
+      "input": "twist-H5036-c3-BBBB/input.txt",
+      "result": "twist-H5036-c3-BBBB/result.json",
+      "seconds": 20,
+      "raw_cap": 5000000
+    },
+    {
+      "source": "search_twisted.cpp",
+      "p": 11,
+      "r": 19,
+      "modes": "PPPP",
+      "input": "twist-H5036-c5-PPPP/input.txt",
+      "result": "twist-H5036-c5-PPPP/result.json",
+      "seconds": 20,
+      "raw_cap": 5000000
+    },
+    {
+      "source": "search_twisted.cpp",
+      "p": 11,
+      "r": 19,
+      "modes": "SSSS",
+      "input": "twist-H5036-c5-SSSS/input.txt",
+      "result": "twist-H5036-c5-SSSS/result.json",
+      "seconds": 20,
+      "raw_cap": 5000000
+    },
+    {
+      "source": "search_twisted.cpp",
+      "p": 11,
+      "r": 19,
+      "modes": "BBBB",
+      "input": "twist-H5036-c5-BBBB/input.txt",
+      "result": "twist-H5036-c5-BBBB/result.json",
+      "seconds": 20,
+      "raw_cap": 5000000
+    },
+    {
+      "source": "search_union.cpp",
+      "p": 11,
+      "r": 9,
+      "modes": "UUUU",
+      "input": "union-H2396-c2/input.txt",
+      "result": "union-H2396-c2/result.json",
+      "seconds": 20,
+      "raw_cap": 5000000
+    },
+    {
+      "source": "search_union.cpp",
+      "p": 11,
+      "r": 9,
+      "modes": "UUUU",
+      "input": "union-H2396-c5/input.txt",
+      "result": "union-H2396-c5/result.json",
+      "seconds": 20,
+      "raw_cap": 5000000
+    },
+    {
+      "source": "search_union.cpp",
+      "p": 11,
+      "r": 9,
+      "modes": "UUUU",
+      "input": "union-H2396-c12/input.txt",
+      "result": "union-H2396-c12/result.json",
+      "seconds": 20,
+      "raw_cap": 5000000
+    },
+    {
+      "source": "search_union.cpp",
+      "p": 11,
+      "r": 13,
+      "modes": "UUUU",
+      "input": "union-H3452-c0/input.txt",
+      "result": "union-H3452-c0/result.json",
+      "seconds": 20,
+      "raw_cap": 5000000
+    },
+    {
+      "source": "search_union.cpp",
+      "p": 11,
+      "r": 13,
+      "modes": "UUUU",
+      "input": "union-H3452-c6/input.txt",
+      "result": "union-H3452-c6/result.json",
+      "seconds": 20,
+      "raw_cap": 5000000
+    },
+    {
+      "source": "search_union.cpp",
+      "p": 11,
+      "r": 13,
+      "modes": "UUUU",
+      "input": "union-H3452-c8/input.txt",
+      "result": "union-H3452-c8/result.json",
+      "seconds": 20,
+      "raw_cap": 5000000
+    },
+    {
+      "source": "search_union.cpp",
+      "p": 19,
+      "r": 9,
+      "modes": "UUUU",
+      "input": "union-H4124-c0/input.txt",
+      "result": "union-H4124-c0/result.json",
+      "seconds": 20,
+      "raw_cap": 5000000
+    },
+    {
+      "source": "search_union.cpp",
+      "p": 11,
+      "r": 19,
+      "modes": "UUUU",
+      "input": "union-H5036-c2/input.txt",
+      "result": "union-H5036-c2/result.json",
+      "seconds": 20,
+      "raw_cap": 5000000
+    },
+    {
+      "source": "search_union.cpp",
+      "p": 11,
+      "r": 19,
+      "modes": "UUUU",
+      "input": "union-H5036-c3/input.txt",
+      "result": "union-H5036-c3/result.json",
+      "seconds": 20,
+      "raw_cap": 5000000
+    },
+    {
+      "source": "search_union.cpp",
+      "p": 11,
+      "r": 19,
+      "modes": "UUUU",
+      "input": "union-H5036-c5/input.txt",
+      "result": "union-H5036-c5/result.json",
+      "seconds": 20,
+      "raw_cap": 5000000
+    }
+  ]
+}

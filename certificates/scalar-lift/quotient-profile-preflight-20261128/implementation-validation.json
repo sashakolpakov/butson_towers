@@ -1,0 +1,31 @@
+{
+  "files": [
+    {
+      "path": "quotient_profiles.py",
+      "sha256": "16e89bbd03bf0f619d67ecdb4666be66f7c4783b8e8dc3fd8e2f65b1b262a22c",
+      "bytes": 16351
+    },
+    {
+      "path": "test_quotient_profiles.py",
+      "sha256": "df33a90aae628e6ebf0f7f49b36c4ad765524616dd4a4a1e4252a5104544d256",
+      "bytes": 8324
+    }
+  ],
+  "tests": {
+    "command": "python3 -m unittest -v test_quotient_profiles",
+    "passed": 11,
+    "failed": 0
+  },
+  "math_scope": "Complete necessary compressed-profile catalogue in declared quotient/parity/bounds/orbit-sum model; no binary lifts or new matrix existence claimed",
+  "counts": {
+    "C6_s57": 92,
+    "C6_s119": 184,
+    "C6_s119_orbit_weights_1_8_8_3_24_24_3_24_24": 4,
+    "C6_s119_weighted_all_rows_vertex_reflective": 2,
+    "C6_s119_weighted_with_extra_common_inversion": 3,
+    "C4_s149": 14,
+    "C2xC2_s149": 14,
+    "C3_s238_defect5": 95,
+    "C2_s357_defect5": 47
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schema": "continuous-quotient-source-campaign-v1",
+  "phase": "running",
+  "updated_utc": "2026-11-29T04:28:43.740093+00:00",
+  "supervisor_pid": 85068,
+  "active_workers": 2,
+  "configured_workers": 2,
+  "candidate_orders": [
+    2396,
+    3452,
+    4124,
+    5036
+  ],
+  "model_counts": {
+    "active": 22,
+    "excluded": 7
+  },
+  "job_counts": {
+    "running": 2
+  },
+  "candidate_counts": {},
+  "active_searches": [
+    {
+      "job_id": 1,
+      "pid": 85069,
+      "model_id": "H4124-p9-r19-full-c0",
+      "candidate_order": 4124,
+      "seed": 2026112910000001,
+      "native_progress": null
+    },
+    {
+      "job_id": 2,
+      "pid": 85070,
+      "model_id": "H5036-p11-r19-full-c4",
+      "candidate_order": 5036,
+      "seed": 2026112910000002,
+      "native_progress": null
+    }
+  ],
+  "continue_after_source": true,
+  "new_matrix_claimed": false,
+  "scope": "C6 x additive(F_p) x additive(F_r), independent QR multipliers, all six quotient fibres free in every row."
+}

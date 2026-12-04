@@ -1,0 +1,12 @@
+{
+  "pid": 85068,
+  "command": [
+    "/Users/sasha/butson_towers/.venv/bin/python",
+    "-B",
+    "/Users/sasha/butson_towers/.local/source-campaigns/quotient-guided-20261129-v2/frozen/quotient_campaign.py",
+    "serve",
+    "--output",
+    "/Users/sasha/butson_towers/.local/source-campaigns/quotient-guided-20261129-v2"
+  ],
+  "started_utc": "2026-11-29T04:28:43.679557+00:00"
+}

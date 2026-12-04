@@ -1,0 +1,15 @@
+{
+  "schema": "q6-2876-profile1-expanded-D-q0-obstruction-v1",
+  "all_ordered_raw_words_checked": 93312,
+  "distinct_Qfrequency0_power_aggregates": 238,
+  "Qfrequency0_survivors": 0,
+  "first_failed_Nfrequency_class_counts": {
+    "(1, 0)": 46920,
+    "(0, 1)": 46392
+  },
+  "independent_integer_length119_PAF_controls": 99,
+  "all_q0_aggregate_controls_match": true,
+  "seconds": 1.280842209002003,
+  "script_sha256": "ea3c4d8173d25632531da18f44f7f89e8ff626d74b483071b29f1af486aedc89",
+  "scope": "Complete D-block exclusion for fixed coset profile[7,9,9,9,9,9] under N=C3xC8 symmetry; no Q-reflection assumption. No other profiles or Hadamard orders excluded."
+}

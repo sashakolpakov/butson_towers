@@ -1,0 +1,44 @@
+{
+  "results": [
+    {
+      "order": 26968,
+      "WT_width": 337,
+      "paired_input_order": 6740,
+      "Paley_q": 3371,
+      "input_Gram_coefficients": 134800,
+      "seconds": 1.0464540830580518,
+      "novelty_status": "unassessed; not a new-order claim"
+    },
+    {
+      "order": 41368,
+      "WT_width": 517,
+      "paired_input_order": 10340,
+      "Paley_q": 5171,
+      "input_Gram_coefficients": 206800,
+      "seconds": 1.954771832912229,
+      "novelty_status": "Prior published real-Hadamard existence claim: Thomas Pender, Balanced Group Matrices: Theory and Applications (2020 university-hosted work), printed p79, explicitly lists5171(3). Individual old recipe parameters not yet recovered; retired from novelty queue."
+    },
+    {
+      "order": 42808,
+      "WT_width": 535,
+      "paired_input_order": 10700,
+      "Paley_q": 5351,
+      "input_Gram_coefficients": 214000,
+      "seconds": 2.043338416959159,
+      "novelty_status": "unassessed; not a new-order claim"
+    },
+    {
+      "order": 43768,
+      "WT_width": 547,
+      "paired_input_order": 10940,
+      "Paley_q": 5471,
+      "input_Gram_coefficients": 218800,
+      "seconds": 2.3302633749553934,
+      "novelty_status": "Already known by the old MiyamotoIII gate (q5471 and2q-3=10939 prime); engineering positive control only."
+    }
+  ],
+  "three_unassessed_total_seconds": 5.04456433292944,
+  "dense_final_matrices_allocated": false,
+  "new_orders_claimed": [],
+  "priority_status_updated_after_primary_audit": true
+}

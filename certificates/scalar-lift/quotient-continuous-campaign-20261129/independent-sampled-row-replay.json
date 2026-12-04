@@ -1,0 +1,62 @@
+{
+  "success": true,
+  "scope": "All saved sampled row indices, packed words and coarse sums replayed; literal correlations and full exact keys checked only for the explicitly listed sample. No source or Hadamard existence claim.",
+  "p": 9,
+  "r": 11,
+  "saved_rows_replayed": 1500,
+  "saved_rows_per_pool": [
+    500,
+    0,
+    500,
+    500
+  ],
+  "selected_literal_rows": [
+    {
+      "pool": 0,
+      "raw_index": 2341024,
+      "word": 8258051256268125,
+      "all_key_coordinates_match_literal_correlations": true,
+      "literal_shifts_checked": 594
+    },
+    {
+      "pool": 0,
+      "raw_index": 2671428,
+      "word": 8319623698241822,
+      "all_key_coordinates_match_literal_correlations": true,
+      "literal_shifts_checked": 594
+    },
+    {
+      "pool": 2,
+      "raw_index": 21925570,
+      "word": 12017364053667623,
+      "all_key_coordinates_match_literal_correlations": true,
+      "literal_shifts_checked": 594
+    },
+    {
+      "pool": 2,
+      "raw_index": 20682301,
+      "word": 11938932834520727,
+      "all_key_coordinates_match_literal_correlations": true,
+      "literal_shifts_checked": 594
+    },
+    {
+      "pool": 3,
+      "raw_index": 16414473,
+      "word": 4095910012136727,
+      "all_key_coordinates_match_literal_correlations": true,
+      "literal_shifts_checked": 594
+    },
+    {
+      "pool": 3,
+      "raw_index": 129963471,
+      "word": 13956465805839639,
+      "all_key_coordinates_match_literal_correlations": true,
+      "literal_shifts_checked": 594
+    }
+  ],
+  "total_literal_shifts_checked": 3564,
+  "sampled_pool_sha256": "3271ac7ae36e6d97d8cdedc6632a36faa4193a70f8380c0930c6a4dab11eb82c",
+  "input_sha256": "2c2d7b0fe054deaefb22f44d851e903135c89395b14ab5081d4b871693ed22aa",
+  "checker_sha256": "97f241187346f23ca89b90b3e1805897a75f5575a2bd096ec349c8db4a52480e",
+  "seconds": 0.10584379197098315
+}

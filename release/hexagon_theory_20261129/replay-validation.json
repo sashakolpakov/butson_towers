@@ -1,0 +1,33 @@
+{
+  "schema": "theory-replay-capsule-validation-v1",
+  "payload_files": 68,
+  "payload_bytes": 727926,
+  "manifest_sha256": "f831f3cfcabae7999af8ffca09309fc2e8e6bc0e072acf82214dbcf44e1bcd8d",
+  "repository_files_copied_verbatim": 60,
+  "all_four_cli_commands_passed": true,
+  "theory_tests_passed": 69,
+  "theory_test_seconds": 3.25,
+  "clean_capsule_root": "/tmp/theory-submit-20261129/replay",
+  "run_summary": "clean-replay-results/run-summary.json",
+  "source_repository_not_modified": true,
+  "optional_scalar_seed_entry_replayed": {
+    "entry": [
+      0,
+      0
+    ],
+    "value": -1,
+    "large_dense_output_allocated": false
+  },
+  "upload_extensions": [
+    ".py",
+    ".json"
+  ],
+  "scope": "Finite exact controls and inherited rank-certificate checks; analytic and all-parameter theorems remain mathematical proofs in the manuscript.",
+  "packaged_empty_initializers_made_nonempty": [
+    "theory/__init__.py",
+    "search/__init__.py",
+    "search/code/__init__.py",
+    "theory/code/__init__.py"
+  ],
+  "standalone_test_instruction_corrected": true
+}

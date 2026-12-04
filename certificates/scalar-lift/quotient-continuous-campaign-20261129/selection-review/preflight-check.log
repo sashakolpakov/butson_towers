@@ -1,0 +1,247 @@
+{
+  "schema": "C6-FFFF-independent-preflight-check-v1",
+  "success": true,
+  "scope": "Literal finite C7xC17 projected energy and ordinary-set DP, independent of selector bitset DP. This excludes the fixed independent-QR7xQR17 source model, not the Hadamard order or other symmetry actions.",
+  "N119_all512_literal_fibres_expanded": true,
+  "N119_complete_weighted_coarse_profiles_checked": 4,
+  "N119_FFFF_models_excluded_by_projection_energy": true,
+  "N119": [
+    {
+      "id": "H2876-p7-r17-full-c1",
+      "rows": [
+        [
+          -9,
+          -9,
+          -7,
+          -7,
+          -7,
+          -5
+        ],
+        [
+          -5,
+          -5,
+          -5,
+          -5,
+          -5,
+          -5
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          1,
+          -1,
+          1
+        ]
+      ],
+      "gates": [
+        {
+          "axis": "p",
+          "target": 2736,
+          "minimum_energy": 816,
+          "target_reachable": true,
+          "nearest_below": 2544,
+          "nearest_above": 2928
+        },
+        {
+          "axis": "r",
+          "target": 2536,
+          "minimum_energy": 616,
+          "target_reachable": false,
+          "nearest_below": 2344,
+          "nearest_above": 3304
+        }
+      ]
+    },
+    {
+      "id": "H2876-p7-r17-full-c2",
+      "rows": [
+        [
+          -9,
+          -9,
+          -5,
+          -7,
+          -7,
+          -7
+        ],
+        [
+          -5,
+          -5,
+          -5,
+          -5,
+          -5,
+          -5
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          1,
+          -1,
+          1
+        ]
+      ],
+      "gates": [
+        {
+          "axis": "p",
+          "target": 2736,
+          "minimum_energy": 816,
+          "target_reachable": true,
+          "nearest_below": 2544,
+          "nearest_above": 2928
+        },
+        {
+          "axis": "r",
+          "target": 2536,
+          "minimum_energy": 616,
+          "target_reachable": false,
+          "nearest_below": 2344,
+          "nearest_above": 3304
+        }
+      ]
+    },
+    {
+      "id": "H2876-p7-r17-full-c3",
+      "rows": [
+        [
+          -9,
+          -7,
+          -9,
+          -7,
+          -5,
+          -7
+        ],
+        [
+          -5,
+          -5,
+          -5,
+          -5,
+          -5,
+          -5
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          1,
+          -1,
+          1
+        ]
+      ],
+      "gates": [
+        {
+          "axis": "p",
+          "target": 2736,
+          "minimum_energy": 816,
+          "target_reachable": true,
+          "nearest_below": 2544,
+          "nearest_above": 2928
+        },
+        {
+          "axis": "r",
+          "target": 2536,
+          "minimum_energy": 616,
+          "target_reachable": false,
+          "nearest_below": 2344,
+          "nearest_above": 3304
+        }
+      ]
+    },
+    {
+      "id": "H2876-p7-r17-full-c0",
+      "rows": [
+        [
+          -9,
+          -9,
+          -9,
+          -9,
+          -9,
+          -7
+        ],
+        [
+          -5,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      ],
+      "gates": [
+        {
+          "axis": "p",
+          "target": 2736,
+          "minimum_energy": 720,
+          "target_reachable": false,
+          "nearest_below": 2640,
+          "nearest_above": 2832
+        },
+        {
+          "axis": "r",
+          "target": 2536,
+          "minimum_energy": 1288,
+          "target_reachable": false,
+          "nearest_below": 1288,
+          "nearest_above": 2632
+        }
+      ]
+    }
+  ],
+  "H1388": {
+    "known_printed_core_PAF_all342_shifts_verified": true,
+    "QR19_generator": 4,
+    "all57_N_translation_origins_checked_for_each_row": true,
+    "row_origins_with_QR19_invariance": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "supported_in_same_independent_QR_model": false,
+    "recommended_sampler_control": "Injected positive collision drawn from the sampler word domain; label synthetic, not a Hadamard source."
+  },
+  "manifest_sha256": "d03d862f16f52238bf7f7d36aa19c91267bfec07c15520fe3880e47c20d134d5",
+  "printed_control_source_sha256": "7bba4ede81bb8b2b8e3ac77aca5876bc45b350bb8820c44cb9e356af6224311b",
+  "checker_sha256": "9896513604682f16a5af3e246f90d546a59481702675c3a8803ef12ac731fecb",
+  "seconds": 0.19580229208804667
+}

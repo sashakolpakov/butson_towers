@@ -1,0 +1,15 @@
+{
+  "schema": "independent-four-block-row-obstruction-v1",
+  "rows_checked": 65536,
+  "entry_alphabet": [
+    -1,
+    1
+  ],
+  "first_constraint": "||a-b-c+d||^2=36",
+  "second_constraint": "||a+2b-c-2d||^2=36",
+  "first_only_survivors": 2304,
+  "both_survivors": 0,
+  "all_sign_assignments_checked": true,
+  "scope": "One row of four sign blocks for the n=m=3 repeated-value quaternion source; not a Hadamard order nonexistence result.",
+  "python_source": "NumPy uint32 enumeration of all16 bits, int16 signs, int32 squared norms"
+}

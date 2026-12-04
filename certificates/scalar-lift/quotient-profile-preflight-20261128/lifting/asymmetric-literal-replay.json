@@ -1,0 +1,24 @@
+{
+  "all_complete_independent_checks_passed": true,
+  "cases": [
+    {
+      "profile": 1,
+      "raw_words_checked": 746496,
+      "exact_PAF_symmetry_passed": 3380,
+      "literal_714_shift_spectrum_checks": 3380,
+      "exact_PSD_passed": 24,
+      "seconds": 2.9447486250428483,
+      "pool_sha256": "eab35662b112da35b50beb0300ace60e3fc7e1ea8beedb956e3f295b4bb168a8"
+    },
+    {
+      "profile": 0,
+      "raw_words_checked": 746496,
+      "exact_PAF_symmetry_passed": 3380,
+      "literal_714_shift_spectrum_checks": 3380,
+      "exact_PSD_passed": 24,
+      "seconds": 2.9624726669862866,
+      "pool_sha256": "63dfdab3379b19ab4391de5475df9a16c8ebf2bea5760fe3b0e79af9e03be57d"
+    }
+  ],
+  "scope": "New nonreflective coarse profile, remaining three rows Q-reflective. Complete single-row checks only; no matrix or source claimed."
+}

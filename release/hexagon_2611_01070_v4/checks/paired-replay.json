@@ -1,0 +1,107 @@
+[
+  {
+    "endpoint_order": 26168,
+    "status": "new_to_best_of_authors_knowledge",
+    "complete_algebraic_endpoint_Gram_verified": true,
+    "dense_final_Gram_replayed": false,
+    "proof_assistant_checked": false
+  },
+  {
+    "endpoint_order": 26968,
+    "status": "new_to_best_of_authors_knowledge",
+    "complete_algebraic_endpoint_Gram_verified": true,
+    "dense_final_Gram_replayed": false,
+    "proof_assistant_checked": false
+  },
+  {
+    "endpoint_order": 42808,
+    "status": "new_to_best_of_authors_knowledge",
+    "complete_algebraic_endpoint_Gram_verified": true,
+    "dense_final_Gram_replayed": false,
+    "proof_assistant_checked": false
+  },
+  {
+    "endpoint_order": 44728,
+    "status": "new_to_best_of_authors_knowledge",
+    "complete_algebraic_endpoint_Gram_verified": true,
+    "dense_final_Gram_replayed": false,
+    "proof_assistant_checked": false
+  },
+  {
+    "endpoint_order": 54968,
+    "status": "known",
+    "complete_algebraic_endpoint_Gram_verified": true,
+    "dense_final_Gram_replayed": false,
+    "proof_assistant_checked": false
+  },
+  {
+    "endpoint_order": 55288,
+    "status": "new_to_best_of_authors_knowledge",
+    "complete_algebraic_endpoint_Gram_verified": true,
+    "dense_final_Gram_replayed": false,
+    "proof_assistant_checked": false
+  },
+  {
+    "endpoint_order": 66328,
+    "status": "new_to_best_of_authors_knowledge",
+    "complete_algebraic_endpoint_Gram_verified": true,
+    "dense_final_Gram_replayed": false,
+    "proof_assistant_checked": false
+  },
+  {
+    "endpoint_order": 75128,
+    "status": "new_to_best_of_authors_knowledge",
+    "complete_algebraic_endpoint_Gram_verified": true,
+    "dense_final_Gram_replayed": false,
+    "proof_assistant_checked": false
+  },
+  {
+    "endpoint_order": 80728,
+    "status": "new_to_best_of_authors_knowledge",
+    "complete_algebraic_endpoint_Gram_verified": true,
+    "dense_final_Gram_replayed": false,
+    "proof_assistant_checked": false
+  },
+  {
+    "endpoint_order": 82168,
+    "status": "new_to_best_of_authors_knowledge",
+    "complete_algebraic_endpoint_Gram_verified": true,
+    "dense_final_Gram_replayed": false,
+    "proof_assistant_checked": false
+  },
+  {
+    "endpoint_order": 86168,
+    "status": "new_to_best_of_authors_knowledge",
+    "complete_algebraic_endpoint_Gram_verified": true,
+    "dense_final_Gram_replayed": false,
+    "proof_assistant_checked": false
+  },
+  {
+    "endpoint_order": 88568,
+    "status": "known",
+    "complete_algebraic_endpoint_Gram_verified": true,
+    "dense_final_Gram_replayed": false,
+    "proof_assistant_checked": false
+  },
+  {
+    "endpoint_order": 91288,
+    "status": "new_to_best_of_authors_knowledge",
+    "complete_algebraic_endpoint_Gram_verified": true,
+    "dense_final_Gram_replayed": false,
+    "proof_assistant_checked": false
+  },
+  {
+    "endpoint_order": 91768,
+    "status": "new_to_best_of_authors_knowledge",
+    "complete_algebraic_endpoint_Gram_verified": true,
+    "dense_final_Gram_replayed": false,
+    "proof_assistant_checked": false
+  },
+  {
+    "endpoint_order": 91928,
+    "status": "known",
+    "complete_algebraic_endpoint_Gram_verified": true,
+    "dense_final_Gram_replayed": false,
+    "proof_assistant_checked": false
+  }
+]

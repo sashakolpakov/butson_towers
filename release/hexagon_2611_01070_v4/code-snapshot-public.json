@@ -1,0 +1,74 @@
+{
+  "tag": "hexagon-2611.01070-v4-code",
+  "parent_commit": "04615906b6ae1f68a52f87201b031b641a0dfcb1",
+  "tree": "dd03caf4347809831eecee343715f006df0eac5e",
+  "commit": "a522fe3fcbe8d173c979661078532604c42bba9a",
+  "snapshot_files": 1882,
+  "excluded_editorial_history_files": 47,
+  "archive_sha256": "8e3824c04459f279595bc365602c883e99c2099f032141570d0e2ff28d69183f",
+  "checkout": "/tmp/butson-v4-code-snapshot-verified/checkout",
+  "working_branch_and_index_unchanged": true,
+  "published": true,
+  "index_before_and_after_sha256": "d5d59209c2b291bfea993b0328ca2cc4705e785b5cdf31ba6cb7b0e5f0cb59fb",
+  "added_public_source_provenance_files": [
+    "artifacts/published-t463/README.md",
+    "artifacts/published-t463/source.json",
+    "artifacts/published-t463/extract.py",
+    "artifacts/published-t463/orthogonal-design-proof.json",
+    "artifacts/published-t463/Hadamard_9260.png"
+  ],
+  "all_previously_validated_files_byte_identical": true,
+  "public_source_matches": true,
+  "verified_at_utc": "2026-11-28T19:54:33.652179+00:00",
+  "public_url": "https://github.com/sashakolpakov/butson_towers/tree/hexagon-2611.01070-v4-code",
+  "public_files_checked": [
+    {
+      "path": "README.md",
+      "bytes": 16608,
+      "sha256": "b4f8f2d8c3dc59b682294db69624029be6c0a48d9f9b183d9fa7205f4bca4b4c",
+      "public_bytes_match": true
+    },
+    {
+      "path": "manuscript/hadamard_7572_announcement.tex",
+      "bytes": 161722,
+      "sha256": "7c831cee0439fd7f84e4d13c4598731123874f497486762bb18addf559b8d53d",
+      "public_bytes_match": true
+    },
+    {
+      "path": "scripts/verify_manuscript_data.py",
+      "bytes": 28478,
+      "sha256": "5e936bac2dab805e85745b84d08dcd4e9bb750a9cf6dd3d7268258c5688f14b3",
+      "public_bytes_match": true
+    },
+    {
+      "path": "experiments/scalar_lift/extended_family_inventory.py",
+      "bytes": 5773,
+      "sha256": "b5c81bc46166ea436210a3167ad7c8c84daa03cf49ff96b2a4131c83ec54f0d7",
+      "public_bytes_match": true
+    },
+    {
+      "path": "experiments/scalar_lift/paired_completed_orders.py",
+      "bytes": 6362,
+      "sha256": "134a459801008da4588d9ae99156bb28cf36af3f500f552df3e7b6955e6dd325",
+      "public_bytes_match": true
+    },
+    {
+      "path": "experiments/scalar_lift/extended_spence_families.py",
+      "bytes": 13201,
+      "sha256": "21680f7d6ba1aa83994712ed682c974274455fa15ad7b525e068deeb4f22bc14",
+      "public_bytes_match": true
+    },
+    {
+      "path": "artifacts/published-t463/source.json",
+      "bytes": 21999,
+      "sha256": "8a9b585b6e11b4407bc8e651fef4bf97fdfae4e1ceab20c54fb5c8da2bcf4919",
+      "public_bytes_match": true
+    },
+    {
+      "path": "release/additional_source_verification/butson-towers-additional-sources.zip",
+      "bytes": 130993,
+      "sha256": "6ff9f98c20fa577dcb9c756e0c904d85b4c57c23f62238450cd3fe7e0f69f1e5",
+      "public_bytes_match": true
+    }
+  ]
+}

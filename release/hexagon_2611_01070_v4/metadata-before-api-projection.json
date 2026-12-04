@@ -1,0 +1,38 @@
+{
+  "authors": [
+    {
+      "name": "Alexander Kolpakov",
+      "orcid": "0000-0002-6764-8894",
+      "affiliation": null,
+      "contributorKind": "person",
+      "organizationId": null
+    }
+  ],
+  "submittingContributorIndex": 0,
+  "sponsorName": "Alexander Kolpakov",
+  "submittingOrganizationId": null,
+  "license": "CC BY-SA 4.0",
+  "authorshipMode": "mixed",
+  "humanUnderstanding": "some",
+  "provenance": "The author reviewed this manuscript to the extent expected of a referee. Ideas supplied by the author have known provenance; for ideas originating with the AI, the author cannot always trace how the model arrived at them. The human-understanding declaration is therefore some; the review is not a guarantee of correctness.\n\nThe search implementation, exact arithmetic checks, automated cross-checks and initial text were developed with OpenAI Codex and automated collaborators. This revision was also edited with their assistance. The original 34 announced finite orders and nine families have Lean existence proofs. The later paired-design outputs and eight added Spence families have mathematical proofs and exact executable checks; no additional Lean proofs are claimed. Literature novelty is stated to the best of the author's knowledge.",
+  "correctnessConfirmed": true,
+  "communityInterestConfirmed": true,
+  "citationsConfirmed": true,
+  "rightsConfirmed": true,
+  "title": "Butson towers and high-rank Hadamard matrices",
+  "abstract": "We construct real Hadamard matrices of forty-nine new orders and obtain seventeen new infinite families. The constructions are explicit: we prove the Gram identities and show that every final entry is 1 or -1.",
+  "subject": "math.CO",
+  "crossListSubjects": [],
+  "mscCodes": [
+    "05B20",
+    "15B34"
+  ],
+  "tags": [
+    "Butson matrices",
+    "Hadamard matrices",
+    "computer-assisted proof",
+    "finite fields",
+    "restriction of scalars"
+  ],
+  "comments": "45 pages: 10 pages of main text and eight appendices. Includes 49 new Hadamard orders, 17 infinite families and 37 recovered known orders, with proofs, finite data and instructions for running the reproduction programs. Code and verification packages are available in the versioned repository cited in the references. Only the manuscript is deposited."
+}

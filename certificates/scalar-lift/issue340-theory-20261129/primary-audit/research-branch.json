@@ -1,0 +1,99 @@
+{
+  "name": "research",
+  "commit": {
+    "sha": "346b9520efcbefa3ffe5605d7662624abb648ad1",
+    "node_id": "C_kwDOVyjcxNoAKDM0NmI5NTIwZWZjYmVmYTNmZmU1NjA1ZDc2NjI2MjRhYmI2NDhhZDE",
+    "commit": {
+      "author": {
+        "name": "Cinna Davis",
+        "email": "cinnajdavis@gmail.com",
+        "date": "2026-11-29T04:14:49Z"
+      },
+      "committer": {
+        "name": "Cinna Davis",
+        "email": "cinnajdavis@gmail.com",
+        "date": "2026-11-29T04:14:49Z"
+      },
+      "message": "Prove Gallai lift bounds for once-subdivided triangle-free cores",
+      "tree": {
+        "sha": "491824177b5e92fc3eff7fd5de5f253b11086ec9",
+        "url": "https://api.github.com/repos/1337isnot1337/solved-conjectures/git/trees/491824177b5e92fc3eff7fd5de5f253b11086ec9"
+      },
+      "url": "https://api.github.com/repos/1337isnot1337/solved-conjectures/git/commits/346b9520efcbefa3ffe5605d7662624abb648ad1",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/1337isnot1337/solved-conjectures/commits/346b9520efcbefa3ffe5605d7662624abb648ad1",
+    "html_url": "https://github.com/1337isnot1337/solved-conjectures/commit/346b9520efcbefa3ffe5605d7662624abb648ad1",
+    "comments_url": "https://api.github.com/repos/1337isnot1337/solved-conjectures/commits/346b9520efcbefa3ffe5605d7662624abb648ad1/comments",
+    "author": {
+      "login": "1337isnot1337",
+      "id": 164028474,
+      "node_id": "U_kgDOCcbgOg",
+      "avatar_url": "https://avatars.githubusercontent.com/u/164028474?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/1337isnot1337",
+      "html_url": "https://github.com/1337isnot1337",
+      "followers_url": "https://api.github.com/users/1337isnot1337/followers",
+      "following_url": "https://api.github.com/users/1337isnot1337/following{/other_user}",
+      "gists_url": "https://api.github.com/users/1337isnot1337/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/1337isnot1337/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/1337isnot1337/subscriptions",
+      "organizations_url": "https://api.github.com/users/1337isnot1337/orgs",
+      "repos_url": "https://api.github.com/users/1337isnot1337/repos",
+      "events_url": "https://api.github.com/users/1337isnot1337/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/1337isnot1337/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "1337isnot1337",
+      "id": 164028474,
+      "node_id": "U_kgDOCcbgOg",
+      "avatar_url": "https://avatars.githubusercontent.com/u/164028474?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/1337isnot1337",
+      "html_url": "https://github.com/1337isnot1337",
+      "followers_url": "https://api.github.com/users/1337isnot1337/followers",
+      "following_url": "https://api.github.com/users/1337isnot1337/following{/other_user}",
+      "gists_url": "https://api.github.com/users/1337isnot1337/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/1337isnot1337/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/1337isnot1337/subscriptions",
+      "organizations_url": "https://api.github.com/users/1337isnot1337/orgs",
+      "repos_url": "https://api.github.com/users/1337isnot1337/repos",
+      "events_url": "https://api.github.com/users/1337isnot1337/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/1337isnot1337/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "72ed43622c91b1e39b19f5ebaf94be1b0aa85bc1",
+        "url": "https://api.github.com/repos/1337isnot1337/solved-conjectures/commits/72ed43622c91b1e39b19f5ebaf94be1b0aa85bc1",
+        "html_url": "https://github.com/1337isnot1337/solved-conjectures/commit/72ed43622c91b1e39b19f5ebaf94be1b0aa85bc1"
+      }
+    ]
+  },
+  "_links": {
+    "self": "https://api.github.com/repos/1337isnot1337/solved-conjectures/branches/research",
+    "html": "https://github.com/1337isnot1337/solved-conjectures/tree/research"
+  },
+  "protected": false,
+  "protection": {
+    "enabled": false,
+    "required_status_checks": {
+      "enforcement_level": "off",
+      "contexts": [],
+      "checks": []
+    }
+  },
+  "protection_url": "https://api.github.com/repos/1337isnot1337/solved-conjectures/branches/research/protection"
+}

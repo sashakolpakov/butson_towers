@@ -1,0 +1,493 @@
+{
+  "scope": "Capacity benchmarks only. Compatible-pair product is a search-space proxy, not a count of distinct matrices or success probability.",
+  "models": [
+    {
+      "sample_pool_logging": false,
+      "p": 9,
+      "r": 11,
+      "order": 2396,
+      "seed": 8765432100000000,
+      "modes": "FFFF",
+      "sampled": true,
+      "whole_model_complete": false,
+      "cell_exhausted": false,
+      "empty_complete_row_excludes_model": false,
+      "sampling_method": "uniform online sparse Fisher-Yates without replacement within each row and batch",
+      "raw_population_per_row": [
+        11943936,
+        5832000,
+        29160000,
+        729000000
+      ],
+      "drawn_per_row": [
+        150470,
+        1000000,
+        670471,
+        136797
+      ],
+      "accepted_per_row": [
+        6039,
+        5850,
+        6078,
+        6005
+      ],
+      "pool_sizes": [
+        6000,
+        5837,
+        6000,
+        6000
+      ],
+      "raw_index_fingerprint_per_row": [
+        16880002810080899677,
+        10299013532278355521,
+        11513238241337491765,
+        12318515095418028086
+      ],
+      "raw_population_fully_sampled_per_row": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "join_pool_permutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "key_dimensions": 26,
+      "CD_pairs_total": 35022000,
+      "CD_pairs_checked": 35022000,
+      "CD_pairs_eligible": 357339,
+      "CD_pairs_stored": 357339,
+      "CD_pair_reservoir_sampled": false,
+      "CD_generation_complete": true,
+      "AB_pairs_total": 36000000,
+      "AB_pairs_checked": 36000000,
+      "AB_pairs_eligible": 2169191,
+      "AB_matching_complete": true,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "stop": "sampled_pools_join_exhausted",
+      "seconds": 7.27809,
+      "pool_cap": 6000,
+      "draw_cap_per_row": 1000000,
+      "stored_pair_cap": 2000000,
+      "hash_bits": 64,
+      "new_matrix_claimed": false,
+      "measured_cpu_seconds": 7.1080689999999995,
+      "measured_wall_seconds": 7.2860210839426145,
+      "same_seed_2000_result": {
+        "sample_pool_logging": true,
+        "p": 9,
+        "r": 11,
+        "order": 2396,
+        "seed": 8765432100000000,
+        "modes": "FFFF",
+        "sampled": true,
+        "whole_model_complete": false,
+        "cell_exhausted": false,
+        "empty_complete_row_excludes_model": false,
+        "sampling_method": "uniform online sparse Fisher-Yates without replacement within each row and batch",
+        "raw_population_per_row": [
+          11943936,
+          5832000,
+          29160000,
+          729000000
+        ],
+        "drawn_per_row": [
+          49843,
+          340760,
+          222648,
+          45480
+        ],
+        "accepted_per_row": [
+          2005,
+          2001,
+          2009,
+          2001
+        ],
+        "pool_sizes": [
+          2000,
+          2000,
+          2000,
+          2000
+        ],
+        "raw_index_fingerprint_per_row": [
+          14793341350012301630,
+          5698968539829342981,
+          18307801291992244313,
+          17996806521826253113
+        ],
+        "raw_population_fully_sampled_per_row": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "join_pool_permutation": [
+          2,
+          3,
+          0,
+          1
+        ],
+        "key_dimensions": 26,
+        "CD_pairs_total": 4000000,
+        "CD_pairs_checked": 4000000,
+        "CD_pairs_eligible": 37953,
+        "CD_pairs_stored": 37953,
+        "CD_pair_reservoir_sampled": false,
+        "CD_generation_complete": true,
+        "AB_pairs_total": 4000000,
+        "AB_pairs_checked": 4000000,
+        "AB_pairs_eligible": 253362,
+        "AB_matching_complete": true,
+        "coordinate_hash_hits": 0,
+        "exact_matches": 0,
+        "stop": "sampled_pools_join_exhausted",
+        "seconds": 1.39294,
+        "pool_cap": 2000,
+        "draw_cap_per_row": 1000000,
+        "stored_pair_cap": 2000000,
+        "hash_bits": 64,
+        "new_matrix_claimed": false,
+        "measured_wall_seconds": 1.4002925829263404,
+        "measured_cpu_seconds": 1.102241
+      },
+      "compatible_pair_product": 775136542749,
+      "old_compatible_pair_product": 9615847986,
+      "compatible_pair_product_ratio": 80.61031579092602,
+      "cpu_ratio": 6.4487430607280976,
+      "compatible_pair_product_per_cpu_gain": 12.500159338310603,
+      "fair_same_seed_2000_result": {
+        "sample_pool_logging": false,
+        "p": 9,
+        "r": 11,
+        "order": 2396,
+        "seed": 8765432100000000,
+        "modes": "FFFF",
+        "sampled": true,
+        "whole_model_complete": false,
+        "cell_exhausted": false,
+        "empty_complete_row_excludes_model": false,
+        "sampling_method": "uniform online sparse Fisher-Yates without replacement within each row and batch",
+        "raw_population_per_row": [
+          11943936,
+          5832000,
+          29160000,
+          729000000
+        ],
+        "drawn_per_row": [
+          49843,
+          340760,
+          222648,
+          45480
+        ],
+        "accepted_per_row": [
+          2005,
+          2001,
+          2009,
+          2001
+        ],
+        "pool_sizes": [
+          2000,
+          2000,
+          2000,
+          2000
+        ],
+        "raw_index_fingerprint_per_row": [
+          14793341350012301630,
+          5698968539829342981,
+          18307801291992244313,
+          17996806521826253113
+        ],
+        "raw_population_fully_sampled_per_row": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "join_pool_permutation": [
+          2,
+          3,
+          0,
+          1
+        ],
+        "key_dimensions": 26,
+        "CD_pairs_total": 4000000,
+        "CD_pairs_checked": 4000000,
+        "CD_pairs_eligible": 37953,
+        "CD_pairs_stored": 37953,
+        "CD_pair_reservoir_sampled": false,
+        "CD_generation_complete": true,
+        "AB_pairs_total": 4000000,
+        "AB_pairs_checked": 4000000,
+        "AB_pairs_eligible": 253362,
+        "AB_matching_complete": true,
+        "coordinate_hash_hits": 0,
+        "exact_matches": 0,
+        "stop": "sampled_pools_join_exhausted",
+        "seconds": 0.920347,
+        "pool_cap": 2000,
+        "draw_cap_per_row": 1000000,
+        "stored_pair_cap": 2000000,
+        "hash_bits": 64,
+        "new_matrix_claimed": false,
+        "measured_cpu_seconds": 0.921933,
+        "measured_wall_seconds": 0.9314632080495358,
+        "implicit_quartet_proxy": 151812000000
+      },
+      "implicit_quartet_proxy": 12864204000000,
+      "implicit_quartet_proxy_ratio": 84.73772824282665,
+      "fair_cpu_ratio": 7.709962654552988,
+      "implicit_quartet_proxy_per_cpu_gain": 10.990679467531042,
+      "fair_compatible_pair_product_per_cpu_gain": 10.455344520160933
+    },
+    {
+      "sample_pool_logging": false,
+      "p": 11,
+      "r": 13,
+      "order": 3452,
+      "seed": 8765432100000100,
+      "modes": "FFFF",
+      "sampled": true,
+      "whole_model_complete": false,
+      "cell_exhausted": false,
+      "empty_complete_row_excludes_model": false,
+      "sampling_method": "uniform online sparse Fisher-Yates without replacement within each row and batch",
+      "raw_population_per_row": [
+        2985984,
+        729000000,
+        729000000,
+        729000000
+      ],
+      "drawn_per_row": [
+        813869,
+        172592,
+        168449,
+        164328
+      ],
+      "accepted_per_row": [
+        7148,
+        6016,
+        6007,
+        6000
+      ],
+      "pool_sizes": [
+        6000,
+        6000,
+        6000,
+        6000
+      ],
+      "raw_index_fingerprint_per_row": [
+        7241358370020029803,
+        7350149976392173309,
+        18232247693479876709,
+        6367373029797101361
+      ],
+      "raw_population_fully_sampled_per_row": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "join_pool_permutation": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "key_dimensions": 26,
+      "CD_pairs_total": 36000000,
+      "CD_pairs_checked": 36000000,
+      "CD_pairs_eligible": 1645389,
+      "CD_pairs_stored": 1645389,
+      "CD_pair_reservoir_sampled": false,
+      "CD_generation_complete": true,
+      "AB_pairs_total": 36000000,
+      "AB_pairs_checked": 36000000,
+      "AB_pairs_eligible": 2041484,
+      "AB_matching_complete": true,
+      "coordinate_hash_hits": 0,
+      "exact_matches": 0,
+      "stop": "sampled_pools_join_exhausted",
+      "seconds": 8.15214,
+      "pool_cap": 6000,
+      "draw_cap_per_row": 1000000,
+      "stored_pair_cap": 2000000,
+      "hash_bits": 64,
+      "new_matrix_claimed": false,
+      "measured_cpu_seconds": 7.8995890000000015,
+      "measured_wall_seconds": 8.165876999963075,
+      "same_seed_2000_result": {
+        "sample_pool_logging": true,
+        "p": 11,
+        "r": 13,
+        "order": 3452,
+        "seed": 8765432100000100,
+        "modes": "FFFF",
+        "sampled": true,
+        "whole_model_complete": false,
+        "cell_exhausted": false,
+        "empty_complete_row_excludes_model": false,
+        "sampling_method": "uniform online sparse Fisher-Yates without replacement within each row and batch",
+        "raw_population_per_row": [
+          2985984,
+          729000000,
+          729000000,
+          729000000
+        ],
+        "drawn_per_row": [
+          244597,
+          58801,
+          55186,
+          56042
+        ],
+        "accepted_per_row": [
+          2114,
+          2003,
+          2001,
+          2000
+        ],
+        "pool_sizes": [
+          2000,
+          2000,
+          2000,
+          2000
+        ],
+        "raw_index_fingerprint_per_row": [
+          3194102594556596665,
+          17529685094873877182,
+          10848440463340360650,
+          3779822514680255390
+        ],
+        "raw_population_fully_sampled_per_row": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "join_pool_permutation": [
+          2,
+          3,
+          0,
+          1
+        ],
+        "key_dimensions": 26,
+        "CD_pairs_total": 4000000,
+        "CD_pairs_checked": 4000000,
+        "CD_pairs_eligible": 175512,
+        "CD_pairs_stored": 175512,
+        "CD_pair_reservoir_sampled": false,
+        "CD_generation_complete": true,
+        "AB_pairs_total": 4000000,
+        "AB_pairs_checked": 4000000,
+        "AB_pairs_eligible": 230369,
+        "AB_matching_complete": true,
+        "coordinate_hash_hits": 0,
+        "exact_matches": 0,
+        "stop": "sampled_pools_join_exhausted",
+        "seconds": 1.26779,
+        "pool_cap": 2000,
+        "draw_cap_per_row": 1000000,
+        "stored_pair_cap": 2000000,
+        "hash_bits": 64,
+        "new_matrix_claimed": false,
+        "measured_wall_seconds": 1.2769209169782698,
+        "measured_cpu_seconds": 1.0656130000000001
+      },
+      "compatible_pair_product": 3359035317276,
+      "old_compatible_pair_product": 40432523928,
+      "compatible_pair_product_ratio": 83.07755714823998,
+      "cpu_ratio": 7.413187526803822,
+      "compatible_pair_product_per_cpu_gain": 11.206725426526296,
+      "fair_same_seed_2000_result": {
+        "sample_pool_logging": false,
+        "p": 11,
+        "r": 13,
+        "order": 3452,
+        "seed": 8765432100000100,
+        "modes": "FFFF",
+        "sampled": true,
+        "whole_model_complete": false,
+        "cell_exhausted": false,
+        "empty_complete_row_excludes_model": false,
+        "sampling_method": "uniform online sparse Fisher-Yates without replacement within each row and batch",
+        "raw_population_per_row": [
+          2985984,
+          729000000,
+          729000000,
+          729000000
+        ],
+        "drawn_per_row": [
+          244597,
+          58801,
+          55186,
+          56042
+        ],
+        "accepted_per_row": [
+          2114,
+          2003,
+          2001,
+          2000
+        ],
+        "pool_sizes": [
+          2000,
+          2000,
+          2000,
+          2000
+        ],
+        "raw_index_fingerprint_per_row": [
+          3194102594556596665,
+          17529685094873877182,
+          10848440463340360650,
+          3779822514680255390
+        ],
+        "raw_population_fully_sampled_per_row": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "join_pool_permutation": [
+          2,
+          3,
+          0,
+          1
+        ],
+        "key_dimensions": 26,
+        "CD_pairs_total": 4000000,
+        "CD_pairs_checked": 4000000,
+        "CD_pairs_eligible": 175512,
+        "CD_pairs_stored": 175512,
+        "CD_pair_reservoir_sampled": false,
+        "CD_generation_complete": true,
+        "AB_pairs_total": 4000000,
+        "AB_pairs_checked": 4000000,
+        "AB_pairs_eligible": 230369,
+        "AB_matching_complete": true,
+        "coordinate_hash_hits": 0,
+        "exact_matches": 0,
+        "stop": "sampled_pools_join_exhausted",
+        "seconds": 1.07432,
+        "pool_cap": 2000,
+        "draw_cap_per_row": 1000000,
+        "stored_pair_cap": 2000000,
+        "hash_bits": 64,
+        "new_matrix_claimed": false,
+        "measured_cpu_seconds": 1.050717,
+        "measured_wall_seconds": 1.0824998749885708,
+        "implicit_quartet_proxy": 702048000000
+      },
+      "implicit_quartet_proxy": 59234004000000,
+      "implicit_quartet_proxy_ratio": 84.37315397237796,
+      "fair_cpu_ratio": 7.518284181182946,
+      "implicit_quartet_proxy_per_cpu_gain": 11.222394889455012,
+      "fair_compatible_pair_product_per_cpu_gain": 11.05006875853
+    }
+  ],
+  "cpu_seconds": 15.007658000000001,
+  "fair_baseline_cpu_seconds": 1.9726499999999998,
+  "total_audit_benchmark_cpu_seconds": 22.985778,
+  "maxrss_across_fair_baseline_native_units": 38305792
+}

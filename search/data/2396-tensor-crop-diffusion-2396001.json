@@ -1,0 +1,87 @@
+{
+  "schema": "paley-crop-rectangle-diffusion-v1",
+  "order": 2396,
+  "core_size": 2395,
+  "margin": 1197,
+  "paley_source_order": 600,
+  "crop_kind": "H4 tensor dephased Paley core",
+  "parent_order": 2400,
+  "seed": 2396001,
+  "requested_steps": 20000,
+  "completed_steps": 20000,
+  "candidates_per_step": 24,
+  "candidates_scored": 97811,
+  "diffusion_excursions": 2817,
+  "returned_to_start": 1434,
+  "moved_to_other_vertex": 1383,
+  "diffusion": "deterministic travel to midpoint; exact unbiased Brownian exit from [0,1]; downhill edges selected by exact vertex energy",
+  "energy_definition": "ordered sum of squared off-diagonal binary row intersection errors",
+  "source_crop_edits": 1196,
+  "initial_rows": {
+    "energy": 2873016,
+    "failed_pairs": 1208029,
+    "max_absolute_intersection_defect": 3
+  },
+  "history": [
+    {
+      "step": 0,
+      "energy": 2873016
+    },
+    {
+      "step": 2000,
+      "energy": 2832304
+    },
+    {
+      "step": 4000,
+      "energy": 2824056
+    },
+    {
+      "step": 6000,
+      "energy": 2819800
+    },
+    {
+      "step": 8000,
+      "energy": 2817972
+    },
+    {
+      "step": 10000,
+      "energy": 2816136
+    },
+    {
+      "step": 12000,
+      "energy": 2814600
+    },
+    {
+      "step": 14000,
+      "energy": 2813252
+    },
+    {
+      "step": 16000,
+      "energy": 2812292
+    },
+    {
+      "step": 18000,
+      "energy": 2811564
+    },
+    {
+      "step": 20000,
+      "energy": 2810864
+    }
+  ],
+  "final_rows": {
+    "energy": 2810864,
+    "failed_pairs": 1207870,
+    "max_absolute_intersection_defect": 3
+  },
+  "final_columns": {
+    "energy": 2810864,
+    "failed_pairs": 1207935,
+    "max_absolute_intersection_defect": 3
+  },
+  "final_sign_gram_energy": 44973824,
+  "margins_verified": true,
+  "zero_energy": false,
+  "numpy_version": "2.5.1",
+  "final_core_sha256": "464cd13fa0f80909861c70fa8a34de6a87436be479916e1362024ce8641596eb",
+  "final_binary_rows_hex": null
+}

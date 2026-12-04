@@ -1,0 +1,15 @@
+{
+  "order": 1196,
+  "source_url": "https://raw.githubusercontent.com/jeff-kline/hadamard-order-4792/main/evidence/sh598.sp2",
+  "source_sha256": "a7e2e4ce8b817cb281c8cd95268939d64242177e78923714134c66ac508ce217",
+  "literal_sign_int8_sha256": "71acd9f535e49b1e5555e74712504edcdb3c20646968de2fabd7fad28a70d036",
+  "all_rows_signs": true,
+  "consecutive_row_and_column_pairing_verified": true,
+  "two_by_two_blocks_checked": 357604,
+  "every_block_product": -1,
+  "all_distinct_row_pairs_checked": 714610,
+  "required_Hamming_distance": 598,
+  "full_integer_Gram_verified": true,
+  "seconds": 0.15623516705818474,
+  "scope": "Known-order paired1196 control only; noH1436pairingclaim."
+}

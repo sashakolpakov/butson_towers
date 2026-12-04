@@ -1,0 +1,28 @@
+{
+  "all_complete_independent_checks_passed": true,
+  "cases": [
+    {
+      "profile": 1,
+      "raw_words_checked": 93312,
+      "exact_PAF_symmetry_passed": 3200,
+      "literal_714_shift_spectrum_checks": 3200,
+      "exact_PSD_passed": 0,
+      "old_reflected_D_count": 0,
+      "new_D_patterns": 0,
+      "seconds": 1.3798023749841377,
+      "pool_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "profile": 0,
+      "raw_words_checked": 746496,
+      "exact_PAF_symmetry_passed": 16400,
+      "literal_714_shift_spectrum_checks": 16400,
+      "exact_PSD_passed": 520,
+      "old_reflected_D_count": 368,
+      "new_D_patterns": 152,
+      "seconds": 7.392992999986745,
+      "pool_sha256": "8539a856c46b4c8327f0567f546cc13fbfc0f8416d4fa085ddfb675603ae8564"
+    }
+  ],
+  "scope": "Fixed coarse profiles, only D reflection released. No matrix or source found by this replay."
+}

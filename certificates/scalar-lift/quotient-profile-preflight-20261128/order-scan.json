@@ -1,0 +1,273 @@
+{
+  "scope": "Only complete compressed C6 profiles for entries in the dated source-listed gap ledger. No binary core, flat border or new matrix is claimed. Source-listed status is not an independent current priority assessment.",
+  "source_capture": "2026-11-28T01:15:17.847383+00:00",
+  "source_ledger": "current-source-preflight-v3-20261128.json",
+  "source_listed_order_count": 44,
+  "rows": [
+    {
+      "order": 2396,
+      "fibre_size": 99,
+      "compressed_profiles": 133,
+      "seconds": 0.044778874958865345
+    },
+    {
+      "order": 2876,
+      "fibre_size": 119,
+      "compressed_profiles": 184,
+      "seconds": 0.053420042037032545
+    },
+    {
+      "order": 3452,
+      "fibre_size": 143,
+      "compressed_profiles": 220,
+      "seconds": 0.05789816693868488
+    },
+    {
+      "order": 3788,
+      "fibre_size": 157,
+      "compressed_profiles": 231,
+      "seconds": 0.06960741698276252
+    },
+    {
+      "order": 3884,
+      "fibre_size": 161,
+      "compressed_profiles": 231,
+      "seconds": 0.06829645799007267
+    },
+    {
+      "order": 4076,
+      "fibre_size": 169,
+      "compressed_profiles": 238,
+      "seconds": 0.07222295796964318
+    },
+    {
+      "order": 4124,
+      "fibre_size": 171,
+      "compressed_profiles": 255,
+      "seconds": 0.07577324996236712
+    },
+    {
+      "order": 4412,
+      "fibre_size": 183,
+      "compressed_profiles": 250,
+      "seconds": 0.08171912503894418
+    },
+    {
+      "order": 4460,
+      "fibre_size": 185,
+      "compressed_profiles": 317,
+      "seconds": 0.08975883293896914
+    },
+    {
+      "order": 4676,
+      "fibre_size": 194,
+      "compressed_profiles": 380,
+      "seconds": 0.0967358750058338
+    },
+    {
+      "order": 4748,
+      "fibre_size": 197,
+      "compressed_profiles": 303,
+      "seconds": 0.08361920900642872
+    },
+    {
+      "order": 4892,
+      "fibre_size": 203,
+      "compressed_profiles": 285,
+      "seconds": 0.09041499998420477
+    },
+    {
+      "order": 5036,
+      "fibre_size": 209,
+      "compressed_profiles": 333,
+      "seconds": 0.09791029198095202
+    },
+    {
+      "order": 5132,
+      "fibre_size": 213,
+      "compressed_profiles": 302,
+      "seconds": 0.09236629097722471
+    },
+    {
+      "order": 5276,
+      "fibre_size": 219,
+      "compressed_profiles": 309,
+      "seconds": 0.09129383403342217
+    },
+    {
+      "order": 5468,
+      "fibre_size": 227,
+      "compressed_profiles": 333,
+      "seconds": 0.11086400004569441
+    },
+    {
+      "order": 5708,
+      "fibre_size": 237,
+      "compressed_profiles": 328,
+      "seconds": 0.10770774993579835
+    },
+    {
+      "order": 5756,
+      "fibre_size": 239,
+      "compressed_profiles": 324,
+      "seconds": 0.1042533750878647
+    },
+    {
+      "order": 5804,
+      "fibre_size": 241,
+      "compressed_profiles": 332,
+      "seconds": 0.10468004201538861
+    },
+    {
+      "order": 5948,
+      "fibre_size": 247,
+      "compressed_profiles": 388,
+      "seconds": 0.11531641590408981
+    },
+    {
+      "order": 5996,
+      "fibre_size": 249,
+      "compressed_profiles": 356,
+      "seconds": 0.11305495898704976
+    },
+    {
+      "order": 6236,
+      "fibre_size": 259,
+      "compressed_profiles": 379,
+      "seconds": 0.11707791697699577
+    },
+    {
+      "order": 6284,
+      "fibre_size": 261,
+      "compressed_profiles": 365,
+      "seconds": 0.11647316603921354
+    },
+    {
+      "order": 6332,
+      "fibre_size": 263,
+      "compressed_profiles": 386,
+      "seconds": 0.11439533391967416
+    },
+    {
+      "order": 6476,
+      "fibre_size": 269,
+      "compressed_profiles": 378,
+      "seconds": 0.10560062504373491
+    },
+    {
+      "order": 6668,
+      "fibre_size": 277,
+      "compressed_profiles": 385,
+      "seconds": 0.10871904192026705
+    },
+    {
+      "order": 7148,
+      "fibre_size": 297,
+      "compressed_profiles": 441,
+      "seconds": 0.11597708298359066
+    },
+    {
+      "order": 7388,
+      "fibre_size": 307,
+      "compressed_profiles": 441,
+      "seconds": 0.1134550420101732
+    },
+    {
+      "order": 7484,
+      "fibre_size": 311,
+      "compressed_profiles": 436,
+      "seconds": 0.12132766703143716
+    },
+    {
+      "order": 7628,
+      "fibre_size": 317,
+      "compressed_profiles": 461,
+      "seconds": 0.12515870796050876
+    },
+    {
+      "order": 7916,
+      "fibre_size": 329,
+      "compressed_profiles": 481,
+      "seconds": 0.13200987491291016
+    },
+    {
+      "order": 8108,
+      "fibre_size": 337,
+      "compressed_profiles": 477,
+      "seconds": 0.12814129202160984
+    },
+    {
+      "order": 8156,
+      "fibre_size": 339,
+      "compressed_profiles": 459,
+      "seconds": 0.1298027909360826
+    },
+    {
+      "order": 8252,
+      "fibre_size": 343,
+      "compressed_profiles": 476,
+      "seconds": 0.13143645809032023
+    },
+    {
+      "order": 8348,
+      "fibre_size": 347,
+      "compressed_profiles": 499,
+      "seconds": 0.14122429199051112
+    },
+    {
+      "order": 8396,
+      "fibre_size": 349,
+      "compressed_profiles": 538,
+      "seconds": 0.13486091594677418
+    },
+    {
+      "order": 8684,
+      "fibre_size": 361,
+      "compressed_profiles": 573,
+      "seconds": 0.14344641601201147
+    },
+    {
+      "order": 8828,
+      "fibre_size": 367,
+      "compressed_profiles": 534,
+      "seconds": 0.14165033295284957
+    },
+    {
+      "order": 9308,
+      "fibre_size": 387,
+      "compressed_profiles": 609,
+      "seconds": 0.1549279160099104
+    },
+    {
+      "order": 9356,
+      "fibre_size": 389,
+      "compressed_profiles": 558,
+      "seconds": 0.15022912493441254
+    },
+    {
+      "order": 9596,
+      "fibre_size": 399,
+      "compressed_profiles": 554,
+      "seconds": 0.15142754197586328
+    },
+    {
+      "order": 9692,
+      "fibre_size": 403,
+      "compressed_profiles": 587,
+      "seconds": 0.15584558295086026
+    },
+    {
+      "order": 9716,
+      "fibre_size": 404,
+      "compressed_profiles": 728,
+      "seconds": 0.17639029200654477
+    },
+    {
+      "order": 9836,
+      "fibre_size": 409,
+      "compressed_profiles": 579,
+      "seconds": 0.15624029200989753
+    }
+  ],
+  "seconds": 4.909770583966747
+}

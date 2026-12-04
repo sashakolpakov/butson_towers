@@ -1,0 +1,55 @@
+{
+  "schema": "independent-quaternion-bridge-math-review-v1",
+  "approved": true,
+  "reviewed_source_sha256": "c2eca9b29048d90137fbfa8b50b16d043d1ba038a9e978b999f32b2d078adb6d",
+  "reviewed_theory_document_sha256": "edd08d1154dd971c11fdea09c2ce5098a53376c9b4bcc9a92a653f155cc9e3f5",
+  "scope": "Universal fixed position-independent symbol-pair rule with square d-by-d real sign blocks for every pair of P-valued quaternion Hadamard arrays of odd sizes>1. No restriction claimed on nonlocal or position-dependent rules.",
+  "independent_exact_controls": {
+    "chi_homomorphism_pairs": 576,
+    "chi_adjoint_cases": 24,
+    "gamma_half_unit_cases": 16,
+    "local_sign_blocks": 256,
+    "independent_coordinate_counting_DP": {
+      "assignments": 65536,
+      "first_norm_survivors": 2304,
+      "second_norm_survivors": 5120,
+      "joint_survivors": 0
+    },
+    "literal_five_seven_PAFs": 35,
+    "actual_used_palette_size": 12,
+    "ordered_odd_relations": 8,
+    "lower_bound_source_quaternion_Gram_blocks": 9,
+    "positive_dense_matrices": [
+      {
+        "order": 72,
+        "distinct_row_pairs_checked": 2556,
+        "literal_int8_sha256": "c45819ee7151b7db852fa37e00d9637ca000125ba7a2ce893e4a65e2b2010661"
+      },
+      {
+        "order": 120,
+        "distinct_row_pairs_checked": 7140,
+        "literal_int8_sha256": "757fe57bc5a70a16459ffd997e7ffabdab66ea998057b66cd76b1d88fd4fbd8c"
+      }
+    ]
+  },
+  "normalization_review": {
+    "chi": "Complex *-homomorphism, no norm scaling.",
+    "gamma": "Multiply by complex scalar1+i: order2n and Gram2nI with fourth-root entries.",
+    "tensor": "Two Gamma sources give BH(4nm,4).",
+    "realification": "rho is norm-preserving; right frameI tensorF2 doubles Gram to8nmI and order to8nm.",
+    "block_order_note": "The global tensor and entrywise Phi descriptions differ by a fixed tensor-coordinate shuffle, which preserves Gram and sign entries."
+  },
+  "universal_minimum_review": {
+    "minimum_d": 8,
+    "necessary_small_d": "n=m=3 forces4|d, so onlyd=4 remains below8.",
+    "dimension4_proof": "The two forced normalized row norms have no common sign assignment; both the written squares/parity proof and the independent counting DP establish this.",
+    "upper_bound": "Explicit fixed bilinear Phi succeeds for all ordered half-unit pairs and all quaternion Hadamard inputs."
+  },
+  "actual_product_review": "The literal rotated published witnesses are perfect; raw product has all35 correct PAFs and an actual three-term palette relation, proving failure of real-linear dense-sign flattening at every dimension.",
+  "mathematical_blockers_found": [],
+  "novelty_claim": false,
+  "matrix_order_claim": false,
+  "Lean_check_claim": false,
+  "checker_sha256": "39ca438d1fd33ef5ee21d054c9dd1683b803d1338c33133eb7895aed64baa09e",
+  "seconds": 0.49966195796150714
+}

@@ -1,0 +1,411 @@
+{
+  "schema": "extended-Spence-family-and-finite-order-status-v1",
+  "checked_date": "2026-11-28",
+  "status_convention": "new to the best of the author's knowledge",
+  "classical_attribution": "The Turyn starters, Spence recurrence and Cooper-Wallis substitution are classical; the fixed T631 outputs use the retained exact project witness.",
+  "primary_audit": {
+    "path": "certificates/scalar-lift/extended-spence-families-20261128/primary-audit/audit.json",
+    "sha256": "74dd93520c9e0e85c10f7c8f82c0f587337894b770b096f738acf471467f0d58"
+  },
+  "independent_audit": {
+    "path": "certificates/scalar-lift/extended-spence-families-20261128/independent-audit/final-staging-comparison.json",
+    "sha256": "8f3b06621fd10886d68ace99b6abcc2a275d2cdef62df54fb11baf8a13106b2a"
+  },
+  "families": [
+    {
+      "q": 25,
+      "base": 32812,
+      "formula": "32812*25^r",
+      "status": "new_to_best_of_authors_knowledge",
+      "parameter_range": "every integer r>=0",
+      "recurrence_mechanism_new": false,
+      "every_member_order_claimed_new": false,
+      "proof_assistant_checked": false
+    },
+    {
+      "q": 73,
+      "base": 93388,
+      "formula": "93388*73^r",
+      "status": "new_to_best_of_authors_knowledge",
+      "parameter_range": "every integer r>=0",
+      "recurrence_mechanism_new": false,
+      "every_member_order_claimed_new": false,
+      "proof_assistant_checked": false
+    },
+    {
+      "q": 157,
+      "base": 199396,
+      "formula": "199396*157^r",
+      "status": "new_to_best_of_authors_knowledge",
+      "parameter_range": "every integer r>=0",
+      "recurrence_mechanism_new": false,
+      "every_member_order_claimed_new": false,
+      "proof_assistant_checked": false
+    },
+    {
+      "q": 181,
+      "base": 229684,
+      "formula": "229684*181^r",
+      "status": "new_to_best_of_authors_knowledge",
+      "parameter_range": "every integer r>=0",
+      "recurrence_mechanism_new": false,
+      "every_member_order_claimed_new": false,
+      "proof_assistant_checked": false
+    },
+    {
+      "q": 193,
+      "base": 244828,
+      "formula": "244828*193^r",
+      "status": "new_to_best_of_authors_knowledge",
+      "parameter_range": "every integer r>=0",
+      "recurrence_mechanism_new": false,
+      "every_member_order_claimed_new": false,
+      "proof_assistant_checked": false
+    },
+    {
+      "q": 233,
+      "base": 295308,
+      "formula": "295308*233^r",
+      "status": "new_to_best_of_authors_knowledge",
+      "parameter_range": "every integer r>=0",
+      "recurrence_mechanism_new": false,
+      "every_member_order_claimed_new": false,
+      "proof_assistant_checked": false
+    },
+    {
+      "q": 10301,
+      "base": 13001124,
+      "formula": "13001124*10301^r",
+      "status": "new_to_best_of_authors_knowledge",
+      "parameter_range": "every integer r>=0",
+      "recurrence_mechanism_new": false,
+      "every_member_order_claimed_new": false,
+      "proof_assistant_checked": false
+    },
+    {
+      "q": 30757,
+      "base": 38816596,
+      "formula": "38816596*30757^r",
+      "status": "new_to_best_of_authors_knowledge",
+      "parameter_range": "every integer r>=0",
+      "recurrence_mechanism_new": false,
+      "every_member_order_claimed_new": false,
+      "proof_assistant_checked": false
+    }
+  ],
+  "uniform_theorem_counted_as_additional_family": false,
+  "orders": [
+    {
+      "order": 820300,
+      "q": 25,
+      "r": 1,
+      "status": "known",
+      "positive_gate_record": {
+        "order": 820300,
+        "factorization": {
+          "2": 2,
+          "5": 2,
+          "13": 1,
+          "631": 1
+        },
+        "positive_recipes": [
+          {
+            "construction": "Paley-II",
+            "q": 410149
+          },
+          {
+            "construction": "Cooper-Wallis-Turyn-Spence",
+            "t": 1,
+            "s": 205075,
+            "q": 410149,
+            "r": 0
+          },
+          {
+            "construction": "Paley-sixteen-block-T-product",
+            "t": 65,
+            "s": 3155,
+            "q": 12619
+          }
+        ],
+        "direct_parameters": {
+          "N_minus1": {
+            "3": 1,
+            "273433": 1
+          },
+          "N_over2_minus1": {
+            "410149": 1
+          },
+          "Yamada_q": 205073,
+          "Yamada_q_factorization": {
+            "11": 1,
+            "103": 1,
+            "181": 1
+          },
+          "Yamada_q_mod8": 1,
+          "Yamada_q_prime_power": false,
+          "Yamada_auxiliary_order": 102538,
+          "Yamada_auxiliary_order_factorization": {
+            "2": 1,
+            "167": 1,
+            "307": 1
+          }
+        }
+      },
+      "positive_prior_construction": {
+        "construction": "Paley II",
+        "q": 410149,
+        "reference": "https://doi.org/10.1002/sapm1933121311"
+      }
+    },
+    {
+      "order": 6817324,
+      "q": 73,
+      "r": 1,
+      "status": "known",
+      "positive_gate_record": {
+        "order": 6817324,
+        "factorization": {
+          "2": 2,
+          "37": 1,
+          "73": 1,
+          "631": 1
+        },
+        "positive_recipes": [
+          {
+            "construction": "Paley-II",
+            "q": 3408661
+          },
+          {
+            "construction": "Cooper-Wallis-Turyn-Spence",
+            "t": 1,
+            "s": 1704331,
+            "q": 3408661,
+            "r": 0
+          },
+          {
+            "construction": "Spence-quadratic-shape-needs-condition",
+            "q": 1305
+          }
+        ],
+        "direct_parameters": {
+          "N_minus1": {
+            "3": 1,
+            "17": 1,
+            "133673": 1
+          },
+          "N_over2_minus1": {
+            "3408661": 1
+          },
+          "Yamada_q": 1704329,
+          "Yamada_q_factorization": {
+            "11": 1,
+            "41": 1,
+            "3779": 1
+          },
+          "Yamada_q_mod8": 1,
+          "Yamada_q_prime_power": false,
+          "Yamada_auxiliary_order": 852166,
+          "Yamada_auxiliary_order_factorization": {
+            "2": 1,
+            "7": 1,
+            "60869": 1
+          }
+        }
+      },
+      "positive_prior_construction": {
+        "construction": "Paley II",
+        "q": 3408661,
+        "reference": "https://doi.org/10.1002/sapm1933121311"
+      }
+    },
+    {
+      "order": 31305172,
+      "q": 157,
+      "r": 1,
+      "status": "new_to_best_of_authors_knowledge",
+      "positive_gate_record": {
+        "order": 31305172,
+        "factorization": {
+          "2": 2,
+          "79": 1,
+          "157": 1,
+          "631": 1
+        },
+        "positive_recipes": [],
+        "direct_parameters": {
+          "N_minus1": {
+            "3": 1,
+            "10435057": 1
+          },
+          "N_over2_minus1": {
+            "5": 1,
+            "13": 1,
+            "257": 1,
+            "937": 1
+          },
+          "Yamada_q": 7826291,
+          "Yamada_q_factorization": {
+            "11": 1,
+            "31": 1,
+            "59": 1,
+            "389": 1
+          },
+          "Yamada_q_mod8": 3,
+          "Yamada_q_prime_power": false,
+          "Yamada_auxiliary_order": 3913147,
+          "Yamada_auxiliary_order_factorization": {
+            "7": 1,
+            "239": 1,
+            "2339": 1
+          }
+        }
+      }
+    },
+    {
+      "order": 41572804,
+      "q": 181,
+      "r": 1,
+      "status": "known",
+      "positive_gate_record": {
+        "order": 41572804,
+        "factorization": {
+          "2": 2,
+          "7": 1,
+          "13": 1,
+          "181": 1,
+          "631": 1
+        },
+        "positive_recipes": [
+          {
+            "construction": "Cooper-Wallis-Turyn-Spence",
+            "t": 13,
+            "s": 799477,
+            "q": 1598953,
+            "r": 0
+          },
+          {
+            "construction": "Cooper-Wallis-Turyn-Spence",
+            "t": 91,
+            "s": 114211,
+            "q": 228421,
+            "r": 0
+          }
+        ],
+        "direct_parameters": {
+          "N_minus1": {
+            "3": 1,
+            "17": 1,
+            "887": 1,
+            "919": 1
+          },
+          "N_over2_minus1": {
+            "79": 1,
+            "263119": 1
+          },
+          "Yamada_q": 10393199,
+          "Yamada_q_factorization": {
+            "10393199": 1
+          },
+          "Yamada_q_mod8": 7,
+          "Yamada_q_prime_power": true,
+          "Yamada_auxiliary_order": 5196601,
+          "Yamada_auxiliary_order_factorization": {
+            "5196601": 1
+          }
+        }
+      },
+      "positive_prior_construction": {
+        "construction": "Cooper-Wallis with Turyn Williamson input",
+        "T_order": 13,
+        "Williamson_order": 799477,
+        "Turyn_prime_power": 1598953,
+        "references": [
+          "https://doi.org/10.1017/S0004972700045019",
+          "https://ajc.maths.uq.edu.au/pdf/69/ajc_v69_p349.pdf"
+        ]
+      }
+    },
+    {
+      "order": 47251804,
+      "q": 193,
+      "r": 1,
+      "status": "new_to_best_of_authors_knowledge",
+      "positive_gate_record": {
+        "order": 47251804,
+        "factorization": {
+          "2": 2,
+          "97": 1,
+          "193": 1,
+          "631": 1
+        },
+        "positive_recipes": [],
+        "direct_parameters": {
+          "N_minus1": {
+            "3": 1,
+            "19": 1,
+            "41": 1,
+            "20219": 1
+          },
+          "N_over2_minus1": {
+            "13": 1,
+            "59": 1,
+            "30803": 1
+          },
+          "Yamada_q": 11812949,
+          "Yamada_q_factorization": {
+            "79": 1,
+            "149531": 1
+          },
+          "Yamada_q_mod8": 5,
+          "Yamada_q_prime_power": false,
+          "Yamada_auxiliary_order": 5906476,
+          "Yamada_auxiliary_order_factorization": {
+            "2": 2,
+            "349": 1,
+            "4231": 1
+          }
+        }
+      }
+    },
+    {
+      "order": 68806764,
+      "q": 233,
+      "r": 1,
+      "status": "new_to_best_of_authors_knowledge",
+      "positive_gate_record": {
+        "order": 68806764,
+        "factorization": {
+          "2": 2,
+          "3": 2,
+          "13": 1,
+          "233": 1,
+          "631": 1
+        },
+        "positive_recipes": [],
+        "direct_parameters": {
+          "N_minus1": {
+            "29": 1,
+            "31": 1,
+            "76537": 1
+          },
+          "N_over2_minus1": {
+            "6763": 1,
+            "5087": 1
+          },
+          "Yamada_q": 17201689,
+          "Yamada_q_factorization": {
+            "97": 1,
+            "177337": 1
+          },
+          "Yamada_q_mod8": 1,
+          "Yamada_q_prime_power": false,
+          "Yamada_auxiliary_order": 8600846,
+          "Yamada_auxiliary_order_factorization": {
+            "2": 1,
+            "4300423": 1
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "checked_utc": "2026-11-28T05:01:38.837154+00:00",
+  "revision_scope": "Expository restructuring with complete thematic appendices and practical reproduction instructions",
+  "pagination": {
+    "previous_main_through_page": 31,
+    "previous_total_pages": 38,
+    "main_pages": 10,
+    "appendices_start_page": 11,
+    "total_pages": 45,
+    "appendix_locations": {
+      "app:t-data": 11,
+      "app:scalar-details": 14,
+      "app:commuting-details": 17,
+      "app:spence-details": 21,
+      "app:cubic-details": 32,
+      "app:paired-details": 35,
+      "app:comparisons": 38,
+      "app:verification-details": 42,
+      "app:running-checks": 42
+    }
+  },
+  "source_sha256": "395f6c572c20e557118bb74477b0624777404264d1036c604a0b75522f4dc20b",
+  "PDF_sha256": "a3574431c1b021220c04f27d6d1bf53e812a5614c046d4397dfea159dcd144d3",
+  "preserved_source_sha256": "16207e2d66618fa7ed52c03334e10ad01535815eb8e47d5a61d33741ecb6a74c",
+  "preserved_PDF_sha256": "f655c812c114395c7aad4c7a19099850b9a3da8c3156adc74fffaac6d26df085",
+  "preservation": {
+    "baseline_sha256": "16207e2d66618fa7ed52c03334e10ad01535815eb8e47d5a61d33741ecb6a74c",
+    "staged_sha256": "395f6c572c20e557118bb74477b0624777404264d1036c604a0b75522f4dc20b",
+    "main_source_lines": 867,
+    "total_source_lines": 3851,
+    "all_original_math_fragments_preserved": true,
+    "original_math_fragments": 1602,
+    "all_original_display_tables_equations_and_code_preserved": true,
+    "all_original_labels_preserved": true,
+    "labels": 82,
+    "all_reference_targets_defined": true,
+    "bibliography_unchanged": true,
+    "main_theorem_unchanged": true,
+    "paired_summary_rows": 15,
+    "claim_counts": {
+      "new_orders": 49,
+      "known_orders": 37,
+      "finite_inventory": 86,
+      "families": 17,
+      "Lean_finite_orders": 34,
+      "Lean_families": 9
+    },
+    "appendices": [
+      "Finite T-matrices and coefficient calculations",
+      "Trace metrics and sixth-root action",
+      "Finite commuting sources",
+      "Spence starters and arithmetic",
+      "Cubic seed and tripling",
+      "Paired-design data",
+      "Earlier constructions and comparisons",
+      "Formal verification"
+    ]
+  },
+  "checks": {
+    "portable_structure_builder_reproduces_current_source": true,
+    "all_prior_construction_code_data_and_ledger_hashes_unchanged": true,
+    "original_printed_code_blocks_unchanged": true,
+    "finite_data_checker_all_checks_passed": true,
+    "finite_order_partition": [
+      25,
+      1,
+      11,
+      12
+    ],
+    "partition_matches_current_49_order_ledger": true,
+    "final_PDF_build_passed": true,
+    "undefined_references_or_citations": false,
+    "overfull_boxes": false,
+    "frozen_release_and_formal_files_unchanged": true
+  },
+  "reproducibility_guide": {
+    "appendix": "H.1",
+    "fragment_sha256": "8d44274840148f3423cf97e778d7a26fa047fc8429ae03a27285b4f55f155d2c",
+    "fresh_portable_archive_payload_check_passed": true,
+    "payload_check_kernel_checked": false,
+    "repository_inventory_replay_passed": true,
+    "full_Lean_build_rerun": false,
+    "notes": "The command checks are recorded in repro-guide-audit.json. The final guide clarifies prerequisite placement and formalization scope without changing those commands."
+  },
+  "independent_review": {
+    "record": "independent-review.json",
+    "mathematical_scope_drift_found": false,
+    "corrections_applied": [
+      "Cubic inputs explicitly sign matrices",
+      "Williamson-type defined in main text",
+      "Undefined H(n) shorthand removed",
+      "Relocated section/subsection references corrected",
+      "Appendix calculation transitions completed"
+    ]
+  },
+  "unchanged_test_scope": "Construction code and data retain the preceding validation hashes and its 526-test/four-subtest record. This manuscript-only revision was checked by exact preservation invariants, finite-data replay, an independent mathematical/navigation review, fresh portable-package payload verification and clean PDF compilation."
+}

@@ -1,0 +1,513 @@
+{
+  "schema": "independent-five-Spence-family-audit-v1",
+  "passed": true,
+  "source_module_sha256": "21680f7d6ba1aa83994712ed682c974274455fa15ad7b525e068deeb4f22bc14",
+  "source_certificate_sha256": "9f32b501fc3e6afed6037c152709ec36dedc4638786efb957df4bca51f2ad3e5",
+  "dense_starter_strong_Gram_checks": 5,
+  "independent_Paley_checks": [
+    {
+      "q": 25,
+      "independent_character_method": "actual GF25 twocoordinate exponent12",
+      "all_Paley_Gram_entries_checked": 625
+    },
+    {
+      "q": 73,
+      "independent_character_method": "enumerated nonzero squares",
+      "all_Paley_Gram_entries_checked": 5329
+    },
+    {
+      "q": 157,
+      "independent_character_method": "enumerated nonzero squares",
+      "all_Paley_Gram_entries_checked": 24649
+    },
+    {
+      "q": 181,
+      "independent_character_method": "enumerated nonzero squares",
+      "all_Paley_Gram_entries_checked": 32761
+    },
+    {
+      "q": 193,
+      "independent_character_method": "enumerated nonzero squares",
+      "all_Paley_Gram_entries_checked": 37249
+    }
+  ],
+  "independent_all_group_shift_checks": [
+    {
+      "q": 25,
+      "r": 1,
+      "source_order": 325,
+      "all_group_shifts_checked": 325,
+      "strong_minus_Gram_scale": 100,
+      "strong_plus_Gram_scale": 2500,
+      "method": "exact ternary sign/support bitset intersections, no NTT or floating-point Fourier arithmetic"
+    },
+    {
+      "q": 73,
+      "r": 1,
+      "source_order": 2701,
+      "all_group_shifts_checked": 2701,
+      "strong_minus_Gram_scale": 292,
+      "strong_plus_Gram_scale": 21316,
+      "method": "exact ternary sign/support bitset intersections, no NTT or floating-point Fourier arithmetic"
+    },
+    {
+      "q": 157,
+      "r": 1,
+      "source_order": 12403,
+      "all_group_shifts_checked": 12403,
+      "strong_minus_Gram_scale": 628,
+      "strong_plus_Gram_scale": 98596,
+      "method": "exact ternary sign/support bitset intersections, no NTT or floating-point Fourier arithmetic"
+    },
+    {
+      "q": 181,
+      "r": 1,
+      "source_order": 16471,
+      "all_group_shifts_checked": 16471,
+      "strong_minus_Gram_scale": 724,
+      "strong_plus_Gram_scale": 131044,
+      "method": "exact ternary sign/support bitset intersections, no NTT or floating-point Fourier arithmetic"
+    },
+    {
+      "q": 193,
+      "r": 1,
+      "source_order": 18721,
+      "all_group_shifts_checked": 18721,
+      "strong_minus_Gram_scale": 772,
+      "strong_plus_Gram_scale": 148996,
+      "method": "exact ternary sign/support bitset intersections, no NTT or floating-point Fourier arithmetic"
+    },
+    {
+      "q": 25,
+      "r": 2,
+      "source_order": 8125,
+      "all_group_shifts_checked": 8125,
+      "strong_minus_Gram_scale": 2500,
+      "strong_plus_Gram_scale": 62500,
+      "method": "exact ternary sign/support bitset intersections, no NTT or floating-point Fourier arithmetic"
+    }
+  ],
+  "nonreparametrization_checks": [
+    {
+      "base": 32812,
+      "multiplier": 25,
+      "not_an_infinite_reparametrization_of_any_existing_family": true,
+      "comparisons": [
+        {
+          "old_base": 7572,
+          "old_multiplier": 5,
+          "reason": "same growth prime but base quotient has a nonzero outside-prime valuation; no intersection"
+        },
+        {
+          "old_base": 17668,
+          "old_multiplier": 13,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 22716,
+          "old_multiplier": 17,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 32812,
+          "old_multiplier": 3,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 78244,
+          "old_multiplier": 61,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 128724,
+          "old_multiplier": 101,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 153964,
+          "old_multiplier": 121,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 174156,
+          "old_multiplier": 137,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 15131380,
+          "old_multiplier": 109,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        }
+      ]
+    },
+    {
+      "base": 93388,
+      "multiplier": 73,
+      "not_an_infinite_reparametrization_of_any_existing_family": true,
+      "comparisons": [
+        {
+          "old_base": 7572,
+          "old_multiplier": 5,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 17668,
+          "old_multiplier": 13,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 22716,
+          "old_multiplier": 17,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 32812,
+          "old_multiplier": 3,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 78244,
+          "old_multiplier": 61,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 128724,
+          "old_multiplier": 101,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 153964,
+          "old_multiplier": 121,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 174156,
+          "old_multiplier": 137,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 15131380,
+          "old_multiplier": 109,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        }
+      ]
+    },
+    {
+      "base": 199396,
+      "multiplier": 157,
+      "not_an_infinite_reparametrization_of_any_existing_family": true,
+      "comparisons": [
+        {
+          "old_base": 7572,
+          "old_multiplier": 5,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 17668,
+          "old_multiplier": 13,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 22716,
+          "old_multiplier": 17,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 32812,
+          "old_multiplier": 3,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 78244,
+          "old_multiplier": 61,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 128724,
+          "old_multiplier": 101,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 153964,
+          "old_multiplier": 121,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 174156,
+          "old_multiplier": 137,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 15131380,
+          "old_multiplier": 109,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        }
+      ]
+    },
+    {
+      "base": 229684,
+      "multiplier": 181,
+      "not_an_infinite_reparametrization_of_any_existing_family": true,
+      "comparisons": [
+        {
+          "old_base": 7572,
+          "old_multiplier": 5,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 17668,
+          "old_multiplier": 13,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 22716,
+          "old_multiplier": 17,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 32812,
+          "old_multiplier": 3,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 78244,
+          "old_multiplier": 61,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 128724,
+          "old_multiplier": 101,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 153964,
+          "old_multiplier": 121,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 174156,
+          "old_multiplier": 137,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 15131380,
+          "old_multiplier": 109,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        }
+      ]
+    },
+    {
+      "base": 244828,
+      "multiplier": 193,
+      "not_an_infinite_reparametrization_of_any_existing_family": true,
+      "comparisons": [
+        {
+          "old_base": 7572,
+          "old_multiplier": 5,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 17668,
+          "old_multiplier": 13,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 22716,
+          "old_multiplier": 17,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 32812,
+          "old_multiplier": 3,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 78244,
+          "old_multiplier": 61,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 128724,
+          "old_multiplier": 101,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 153964,
+          "old_multiplier": 121,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 174156,
+          "old_multiplier": 137,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 15131380,
+          "old_multiplier": 109,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        }
+      ]
+    },
+    {
+      "base": 295308,
+      "multiplier": 233,
+      "not_an_infinite_reparametrization_of_any_existing_family": true,
+      "comparisons": [
+        {
+          "old_base": 7572,
+          "old_multiplier": 5,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 17668,
+          "old_multiplier": 13,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 22716,
+          "old_multiplier": 17,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 32812,
+          "old_multiplier": 3,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 78244,
+          "old_multiplier": 61,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 128724,
+          "old_multiplier": 101,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 153964,
+          "old_multiplier": 121,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 174156,
+          "old_multiplier": 137,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 15131380,
+          "old_multiplier": 109,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        }
+      ]
+    },
+    {
+      "base": 13001124,
+      "multiplier": 10301,
+      "not_an_infinite_reparametrization_of_any_existing_family": true,
+      "comparisons": [
+        {
+          "old_base": 7572,
+          "old_multiplier": 5,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 17668,
+          "old_multiplier": 13,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 22716,
+          "old_multiplier": 17,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 32812,
+          "old_multiplier": 3,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 78244,
+          "old_multiplier": 61,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 128724,
+          "old_multiplier": 101,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 153964,
+          "old_multiplier": 121,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 174156,
+          "old_multiplier": 137,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 15131380,
+          "old_multiplier": 109,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        }
+      ]
+    },
+    {
+      "base": 38816596,
+      "multiplier": 30757,
+      "not_an_infinite_reparametrization_of_any_existing_family": true,
+      "comparisons": [
+        {
+          "old_base": 7572,
+          "old_multiplier": 5,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 17668,
+          "old_multiplier": 13,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 22716,
+          "old_multiplier": 17,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 32812,
+          "old_multiplier": 3,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 78244,
+          "old_multiplier": 61,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 128724,
+          "old_multiplier": 101,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 153964,
+          "old_multiplier": 121,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 174156,
+          "old_multiplier": 137,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        },
+        {
+          "old_base": 15131380,
+          "old_multiplier": 109,
+          "reason": "multipliers have different prime support; at most finitely many intersections"
+        }
+      ]
+    }
+  ],
+  "all_parameter_proof_review": "Valid: Mnext=P tensor I; Pnext=qP tensor I+(qM-P)tensorJ, from Q\u00b2=qI-J, QJ=JQ=0 and commuting symmetric inputs. BaseM4I,P4qI givesMr4q^rI,Pr4q^(r+1)I, fourcomponentnorm4w_rI. Half-sum/half-difference supports prove sign flatness for every stage. T631 disjoint coefficient substitution has endpointorder/Gram2524w_r.",
+  "source_recursion_attribution": "Classical Spence1977Theorem4; five output fixed-parameter sequences are separate author-knowledge status decisions.",
+  "no_additional_Lean_proof_claimed": true,
+  "no_global_novelty_proof_claimed": true,
+  "cpu_seconds": 1.438837
+}

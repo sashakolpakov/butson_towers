@@ -1,0 +1,37 @@
+{
+  "authors": [
+    {
+      "name": "Alexander Kolpakov",
+      "orcid": "0000-0002-6764-8894",
+      "affiliation": null
+    }
+  ],
+  "submittingContributorIndex": 0,
+  "sponsorName": "Alexander Kolpakov",
+  "submittingOrganizationId": null,
+  "license": "CC BY-SA 4.0",
+  "authorshipMode": "mixed",
+  "humanUnderstanding": "some",
+  "provenance": "The author reviewed this manuscript to the extent expected of a referee. Ideas supplied by the author have known provenance; for ideas originating with the AI, the author cannot always trace how the model arrived at them. The human-understanding declaration is therefore some; the review is not a guarantee of correctness.",
+  "correctnessConfirmed": true,
+  "communityInterestConfirmed": true,
+  "citationsConfirmed": true,
+  "rightsConfirmed": true,
+  "title": "Hadamard orders in short intervals",
+  "abstract": "For every sufficiently large $x$, the interval $(x,x+2^{C3^{\\log^*x}}]$ contains the order of a real Hadamard matrix. Here $C$ is absolute and $\\log^*x$ counts the base-two logarithms needed to reach two or less. The interval length grows more slowly than every fixed iterated logarithm of $x$. We prove that every positive odd integer $q$ is the odd part of a Hadamard order $2^e q$ with $e\\le C'3^{\\log^*q}$. The proof uses a theorem of Drappeau and Shao on sums of three integers with small prime factors. Multiplying polynomial matrices for these factors introduces extra powers of two in their length. We recover the prescribed length by matching its low binary digits.",
+  "subject": "math.CO",
+  "crossListSubjects": [
+    "math.NT"
+  ],
+  "mscCodes": [
+    "05B20",
+    "11N25"
+  ],
+  "tags": [
+    "Hadamard matrices",
+    "short intervals",
+    "smooth numbers",
+    "complementary sequences"
+  ],
+  "comments": "9 pages. Includes proofs for real and symmetric Hadamard matrices and a bound on the number of inequivalent matrices at a nearby order."
+}

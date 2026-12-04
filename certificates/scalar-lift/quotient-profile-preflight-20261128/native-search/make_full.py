@@ -1,0 +1,116 @@
+from pathlib import Path
+old=Path('/tmp/q6-targeted-search/search.cpp').read_text()
+head=old[:old.index('class Model{')].replace('std::array<int32_t,20>','std::array<int32_t,32>').replace('struct Part{int offset,len;I radical;};','struct Part{int offset,len;std::vector<I> radicals;};')
+model=r'''
+class Model{
+public:
+ int p,r,n,dim,ep,er;bool singlefree;I target;std::vector<Part>parts;std::vector<std::vector<int>>termlists;
+ Key total{};Z F[512][2][2];std::map<int,std::vector<int>>choice;std::array<int,8>star{};std::array<I,8>rad{};
+ Model(int a,int b,bool onefree=false):p(a),r(b),n(24*a*b+20),ep(a%4==1?1:-1),er(b%4==1?1:-1),singlefree(onefree),target(64LL*n){
+  req(p>=3&&r>=3&&p%2&&r%2&&target<=INT32_MAX,"bad field sizes or key scale");
+  for(int k=0;k<8;k++){star[k]=((k&1)?ep:1)*((k&2)?er:1)*((k&4)?-1:1);rad[k]=((k&1)?p:1LL)*((k&2)?r:1LL)*((k&4)?3:1LL);}
+  int mp=(p-1)/2,mr=(r-1)/2,w[9]={1,mr,mr,mp,mp*mr,mp*mr,mp,mp*mr,mp*mr};
+  for(int mask=0;mask<512;mask++){
+   int sum=0;for(int k=0;k<9;k++)sum+=(1-2*((mask>>k)&1))*w[k];choice[sum].push_back(mask);
+   for(int b=0;b<2;b++)for(int c=0;c<2;c++){
+    Z z;for(int i=0;i<3;i++)for(int j=0;j<3;j++){
+     int sign=1-2*((mask>>(3*i+j))&1);
+     I u0=i==0?2:b?-1:p-1,u1=(b&&i)?(i==1?1:-1):0;
+     I v0=j==0?2:c?-1:r-1,v1=(c&&j)?(j==1?1:-1):0;
+     z.a+=sign*u0*v0;z.b+=sign*u0*v1;z.c+=sign*u1*v0;z.d+=sign*u1*v1;
+    }F[mask][b][c]=z;
+   }
+  }
+  int k=0;for(int qf=0;qf<4;qf++)for(int b=0;b<2;b++)for(int c=0;c<2;c++){
+   if(!b&&!c)continue;
+   int active=(b?1:0)|(c?2:0)|((qf==1||qf==2)?4:0);std::vector<int>terms;std::vector<I>rr;
+   for(int mask=0;mask<8;mask++)if((mask&~active)==0&&star[mask]==1){terms.push_back(mask);rr.push_back(rad[mask]);}
+   termlists.push_back(terms);parts.push_back({k,int(terms.size()),rr});total[k]=target;k+=terms.size();
+  }dim=k;req(dim<=32,"key dimensions exceeded");
+ }
+ std::array<I,8> norm(const std::array<I,8>&x){
+  std::array<I,8>ans{};
+  for(int i=0;i<8;i++)ans[0]+=x[i]*x[i]*rad[i];
+  for(int i=0;i<8;i++)if(x[i])for(int j=i+1;j<8;j++)if(x[j]&&star[i]==star[j]){
+   int shared=i&j;I scale=((shared&1)?ep*p:1LL)*((shared&2)?er*r:1LL)*((shared&4)?-3:1LL);
+   ans[i^j]+=2*star[i]*x[i]*x[j]*scale;
+  }
+  return ans;
+ }
+ bool coeffAllowed(const std::array<I,8>&v,I T){
+  I gap=T-v[0];if(gap<0)return false;
+  for(int k=1;k<8;k++)if(star[k]==1&&v[k]&&__int128(gap)*gap<__int128(rad[k])*v[k]*v[k])return false;
+  return true;
+ }
+ bool spectrum(const int words[6],Key&key,bool isfree){
+  const int zeta[6][2]={{2,0},{1,1},{-1,1},{-2,0},{-1,-1},{1,-1}};int k=0;
+  for(int a=0;a<4;a++)for(int b=0;b<2;b++)for(int c=0;c<2;c++){
+   std::array<I,8>x{};
+   for(int q=0;q<6;q++){
+    auto z=F[words[q]][b][c];I four[4]={z.a,z.c,z.b,z.d};auto coeff=zeta[(a*q)%6];
+    for(int j=0;j<4;j++){x[j]+=four[j]*coeff[0];x[j|4]+=four[j]*coeff[1];}
+   }
+   auto psd=norm(x);I T=(!b&&!c&&a)?1280:target;
+   if(!coeffAllowed(psd,T))return false;
+   if(singlefree&&isfree)for(int j=4;j<8;j++)if(star[j]==1&&psd[j])return false;
+   if(!b&&!c)continue;
+   int active=(b?1:0)|(c?2:0)|((a==1||a==2)?4:0);
+   for(int j=0;j<8;j++)if((j&~active)==0&&star[j]==1){req(std::abs(psd[j])<=INT32_MAX,"key overflow");key[k++]=psd[j];}
+  }
+  req(k==dim,"key packing mismatch");return true;
+ }
+ bool pairAllowed(const Item&a,const Item&b){
+  for(auto z:parts){I E=I(a.key[z.offset])+b.key[z.offset],gap=target-E;if(gap<0)return false;
+   for(int j=1;j<z.len;j++){I F=I(a.key[z.offset+j])+b.key[z.offset+j];if(__int128(gap)*gap<__int128(z.radicals[j])*F*F)return false;}
+  }return true;
+ }
+};
+'''
+join=old[old.index('JoinResult join('):old.index('void selftest()')].replace('std::array<uint64_t,20>','std::array<uint64_t,32>')
+# Same exact hash join; only the spectral keys and safe bounds change.
+selftest=old[old.index('void selftest()'):old.index('int main(')]
+main=r'''
+int main(int argc,char**argv){try{
+ if(argc==2&&std::string(argv[1])=="--selftest"){selftest();return 0;}
+ req(argc==8,"usage: search_full P R MODES PROFILE_TEXT OUTPUTDIR SECONDS RAWCAP");
+ int p=std::stoi(argv[1]),r=std::stoi(argv[2]);std::string modes=argv[3];req(modes.size()==4,"four row modes required");
+ for(char c:modes)req(c=='R'||c=='F',"mode must be R or F");Model m(p,r,std::count(modes.begin(),modes.end(),'F')==1);
+ std::filesystem::path out=argv[5];std::filesystem::create_directories(out);double budget=std::stod(argv[6]);uint64_t rawcap=std::stoull(argv[7]);
+ int profiles[4][6];std::ifstream input(argv[4]);for(auto&row:profiles)for(int&x:row)input>>x;req(bool(input),"bad full coarse profile");
+ std::array<uint64_t,4>raw{};for(int i=0;i<4;i++){if(modes[i]=='R')req(profiles[i][4]==profiles[i][2]&&profiles[i][5]==profiles[i][1],"R row coarse profile not inversion fixed");raw[i]=1;for(int j=0;j<(modes[i]=='F'?6:4);j++)raw[i]*=m.choice[profiles[i][j]].size();}
+ std::array<int,4>order{0,1,2,3};std::sort(order.begin(),order.end(),[&](int i,int j){return raw[i]<raw[j];});
+ std::array<std::vector<Item>,4>pools;std::array<uint64_t,4>considered{};std::array<bool,4>complete{};std::string stop="";auto start=Clock::now();
+ for(int i:order){
+  if(raw[i]>rawcap){stop="raw_pool_cap";break;}bool capped=false;int freewords[6]{};
+  auto dfs=[&](auto&&self,int pos)->void{
+   if(capped)return;
+   int length=modes[i]=='F'?6:4;
+   if(pos==length){
+    if((considered[i]&4095)==0&&std::chrono::duration<double>(Clock::now()-start).count()>budget){capped=true;stop="pool_generation_budget";return;}
+    considered[i]++;int words[6];for(int q=0;q<6;q++)words[q]=freewords[modes[i]=='F'?q:(q<4?q:6-q)];Item item;
+    for(int q=0;q<6;q++)item.word|=uint64_t(words[q])<<(9*q);
+    if(m.spectrum(words,item.key,modes[i]=='F')){if(pools[i].size()>=150000){capped=true;stop="pool_memory_cap";return;}pools[i].push_back(item);}return;
+   }
+   for(int word:m.choice[profiles[i][pos]]){freewords[pos]=word;self(self,pos+1);if(capped)return;}
+  };dfs(dfs,0);
+  complete[i]=!capped&&considered[i]==raw[i];if(!complete[i])break;if(pools[i].empty()){stop="empty_complete_pool";break;}
+ }
+ bool empty=false,all=true;for(int i=0;i<4;i++){empty|=complete[i]&&pools[i].empty();all&=complete[i];}
+ JoinResult j;std::array<int,4>permutation{0,1,2,3};
+ if(all&&!empty){
+  uint64_t best=~0ULL;for(int c=0;c<4;c++)for(int d=c+1;d<4;d++){
+   uint64_t score=uint64_t(pools[c].size())*pools[d].size();if(score>=best)continue;best=score;int k=0;for(int i=0;i<4;i++)if(i!=c&&i!=d)permutation[k++]=i;permutation[2]=c;permutation[3]=d;
+  }
+  std::array<std::vector<Item>,4>pp;for(int i=0;i<4;i++)pp[i]=std::move(pools[permutation[i]]);
+  double remaining=budget-std::chrono::duration<double>(Clock::now()-start).count();if(remaining>0)j=join(m,pp,remaining,10000000,64,out/"matches.jsonl");else j.reason="total_budget";
+  for(int i=0;i<4;i++)pools[permutation[i]]=std::move(pp[i]);stop=j.reason;
+ }
+ double elapsed=std::chrono::duration<double>(Clock::now()-start).count();std::ofstream f(out/"result.json");
+ f<<"{\"p\":"<<p<<",\"r\":"<<r<<",\"order\":"<<m.n<<",\"modes\":\""<<modes<<"\",\"word_encoding\":\"six9bitNwords at shifts9q, q0..5, injoinpoolpermutationorder\",\"key_dimensions\":"<<m.dim<<",\"raw_pool_words\":[";
+ for(int i=0;i<4;i++){if(i)f<<',';f<<raw[i];}f<<"],\"considered\":[";for(int i=0;i<4;i++){if(i)f<<',';f<<considered[i];}f<<"],\"pool_sizes\":[";for(int i=0;i<4;i++){if(i)f<<',';f<<pools[i].size();}f<<"],\"pool_complete\":[";for(int i=0;i<4;i++){if(i)f<<',';f<<(complete[i]?"true":"false");}
+ f<<"],\"join_pool_permutation\":[";for(int i=0;i<4;i++){if(i)f<<',';f<<permutation[i];}
+ f<<"],\"AB_pairs_total\":"<<j.total<<",\"AB_pairs_checked\":"<<j.cursor<<",\"CD_pairs_raw\":"<<j.cdraw<<",\"CD_pairs_hashed\":"<<j.cdkept<<",\"coordinate_hash_hits\":"<<j.hits<<",\"exact_matches\":"<<j.matches<<",\"cell_exhausted\":"<<((empty||(all&&j.complete))?"true":"false")<<",\"stop\":\""<<stop<<"\",\"seconds\":"<<elapsed<<",\"new_matrix_claimed\":false}\n";
+ std::cout<<m.n<<" "<<modes<<" "<<stop<<" matches="<<j.matches<<" seconds="<<elapsed<<std::endl;return 0;
+}catch(const std::exception&e){std::cerr<<e.what()<<'\n';return 1;}}
+'''
+Path('/tmp/q6-targeted-search/search_full.cpp').write_text(head+model+join+selftest+main)

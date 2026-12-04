@@ -2,7 +2,16 @@
 
 Suppose $q>1$ is odd and $(q-1)/2$ is a sum of $s$ lengths of
 binary Golay pairs. There is a real symmetric Hadamard matrix of order
-$2^tq$ for every $t\ge 16s+1$.
+$2^tq$ for every $t\ge\min(16s+1,8s+9)$. The two tensor-word
+constructions are given in the short-interval paper. The first one
+is replayed below. The second uses an odd cover of two disjoint
+complete graphs. To replay it at $q=47$, including all cyclic
+Gram identities, run this command from the repository root.
+[Short-interval paper, symmetric matrices](../../release/hexagon_short_intervals_20261204/manuscript.pdf)
+
+```sh
+env PYTHONPATH=src:. .venv/bin/python -m theory.code.symmetric_hadamard_orders --q 47 --compact --verify
+```
 
 For each odd $q>1$ we can take $s=O(\log q/\log\log q)$. Thus for every sufficiently
 large $L$ there is a symmetric Hadamard order $h$ satisfying
@@ -157,7 +166,7 @@ order-655,360 matrix symbolically, reducing tensor products only by the
 integer seed identities. Both orders are known Hadamard orders.
 The nearby-order argument for ordinary matrices uses the same sparse
 Golay lengths. The additional property proved here is symmetry.
-This note makes no priority claim.
+This note makes no priority claim. [Ordinary nearby-order construction](cropped_core.md)
 
 
 To construct the matrix for a particular odd part, run from the repository root.

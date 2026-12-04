@@ -10,12 +10,12 @@ from pathlib import Path
 
 from sympy import I, Matrix, eye, simplify, totient
 
-from experiments.scalar_lift.cyclotomic_towers import (
+from search.code.cyclotomic_towers import (
     auxiliary_degree_167_subfield,
     cyclotomic_orders_with_degree_dividing,
     target_factor_audit,
 )
-from experiments.scalar_lift.inverse_blocks import (
+from search.code.inverse_blocks import (
     known_order_thirteen_source,
     triple_unreal_source,
 )

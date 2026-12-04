@@ -1,0 +1,677 @@
+{
+  "schema": "q4-odd-field-product-chart-selection-v1",
+  "scope": "Exact arithmetic and raw-pool work selection for V4 field-product cells.\n\nThis enumerates necessary quotient data and projected energies only. It runs\nno binary core matching and makes no Hadamard existence/nonexistence claim.",
+  "source_capture": "2026-11-28T01:15:17.847383+00:00",
+  "source_ledger_sha256": "cc32e6fc8b139a1d4ecf2d5814f541c262b261a09045c2879e9b9fe645229264",
+  "generator_sha256": "16e89bbd03bf0f619d67ecdb4666be66f7c4783b8e8dc3fd8e2f65b1b262a22c",
+  "source_listed_V4_compatible_orders": 68,
+  "elapsed_seconds": 0.050018792040646076,
+  "cells": [
+    {
+      "order": 3004,
+      "s": 187,
+      "p": 11,
+      "r": 17,
+      "orbit_weights": [
+        1,
+        8,
+        8,
+        5,
+        40,
+        40,
+        5,
+        40,
+        40
+      ],
+      "weighted_coarse_profiles": 3,
+      "profiles": [
+        {
+          "coarse_profile_index": 0,
+          "centered_rows": [
+            [
+              -11,
+              -9,
+              -9,
+              -9
+            ],
+            [
+              -9,
+              -9,
+              -9,
+              -7
+            ],
+            [
+              -5,
+              -5,
+              -5,
+              -5
+            ],
+            [
+              -1,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "raw_row_pool_sizes": [
+            20736,
+            10368,
+            1296,
+            331776
+          ],
+          "total_raw_rows": 364176,
+          "best_balanced_raw_pair_box": 429981696,
+          "p_projection_energy_feasible": false,
+          "r_projection_energy_feasible": false
+        },
+        {
+          "coarse_profile_index": 1,
+          "centered_rows": [
+            [
+              -11,
+              -9,
+              -9,
+              -9
+            ],
+            [
+              -7,
+              -7,
+              -7,
+              -5
+            ],
+            [
+              -7,
+              -5,
+              -5,
+              -5
+            ],
+            [
+              -5,
+              -5,
+              -5,
+              -5
+            ]
+          ],
+          "raw_row_pool_sizes": [
+            20736,
+            1296,
+            1296,
+            1296
+          ],
+          "total_raw_rows": 24624,
+          "best_balanced_raw_pair_box": 26873856,
+          "p_projection_energy_feasible": false,
+          "r_projection_energy_feasible": false
+        },
+        {
+          "coarse_profile_index": 2,
+          "centered_rows": [
+            [
+              -9,
+              -9,
+              -9,
+              -7
+            ],
+            [
+              -9,
+              -9,
+              -9,
+              -7
+            ],
+            [
+              -7,
+              -7,
+              -7,
+              -5
+            ],
+            [
+              -1,
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          "raw_row_pool_sizes": [
+            10368,
+            10368,
+            1296,
+            331776
+          ],
+          "total_raw_rows": 353808,
+          "best_balanced_raw_pair_box": 429981696,
+          "p_projection_energy_feasible": true,
+          "r_projection_energy_feasible": false
+        }
+      ],
+      "projected_p_energy_target": 2872,
+      "projected_r_energy_target": 2800,
+      "source_group": "V4 x (F_11,+) x (F_17,+)",
+      "scope": "Fixed rows under independent quadratic-residue multipliers; quotient V4 has identity inversion, and all four quotient fibres are independent.",
+      "all_quotient_coarse_profiles": 3,
+      "projection_energy_surviving_profiles": 0,
+      "cheapest_raw_row_generation_total": null
+    },
+    {
+      "order": 3452,
+      "s": 215,
+      "p": 5,
+      "r": 43,
+      "orbit_weights": [
+        1,
+        21,
+        21,
+        2,
+        42,
+        42,
+        2,
+        42,
+        42
+      ],
+      "weighted_coarse_profiles": 0,
+      "profiles": [],
+      "projected_p_energy_target": 3392,
+      "projected_r_energy_target": 2936,
+      "source_group": "V4 x (F_5,+) x (F_43,+)",
+      "scope": "Fixed rows under independent quadratic-residue multipliers; quotient V4 has identity inversion, and all four quotient fibres are independent.",
+      "all_quotient_coarse_profiles": 0,
+      "projection_energy_surviving_profiles": 0,
+      "cheapest_raw_row_generation_total": null
+    },
+    {
+      "order": 4156,
+      "s": 259,
+      "p": 7,
+      "r": 37,
+      "orbit_weights": [
+        1,
+        18,
+        18,
+        3,
+        54,
+        54,
+        3,
+        54,
+        54
+      ],
+      "weighted_coarse_profiles": 0,
+      "profiles": [],
+      "projected_p_energy_target": 4072,
+      "projected_r_energy_target": 3712,
+      "source_group": "V4 x (F_7,+) x (F_37,+)",
+      "scope": "Fixed rows under independent quadratic-residue multipliers; quotient V4 has identity inversion, and all four quotient fibres are independent.",
+      "all_quotient_coarse_profiles": 0,
+      "projection_energy_surviving_profiles": 0,
+      "cheapest_raw_row_generation_total": null
+    },
+    {
+      "order": 4412,
+      "s": 275,
+      "p": 11,
+      "r": 25,
+      "orbit_weights": [
+        1,
+        12,
+        12,
+        5,
+        60,
+        60,
+        5,
+        60,
+        60
+      ],
+      "weighted_coarse_profiles": 0,
+      "profiles": [],
+      "projected_p_energy_target": 4280,
+      "projected_r_energy_target": 4112,
+      "source_group": "V4 x (F_11,+) x (F_25,+)",
+      "scope": "Fixed rows under independent quadratic-residue multipliers; quotient V4 has identity inversion, and all four quotient fibres are independent.",
+      "all_quotient_coarse_profiles": 0,
+      "projection_energy_surviving_profiles": 0,
+      "cheapest_raw_row_generation_total": null
+    },
+    {
+      "order": 4892,
+      "s": 305,
+      "p": 5,
+      "r": 61,
+      "orbit_weights": [
+        1,
+        30,
+        30,
+        2,
+        60,
+        60,
+        2,
+        60,
+        60
+      ],
+      "weighted_coarse_profiles": 0,
+      "profiles": [],
+      "projected_p_energy_target": 4832,
+      "projected_r_energy_target": 4160,
+      "source_group": "V4 x (F_5,+) x (F_61,+)",
+      "scope": "Fixed rows under independent quadratic-residue multipliers; quotient V4 has identity inversion, and all four quotient fibres are independent.",
+      "all_quotient_coarse_profiles": 0,
+      "projection_energy_surviving_profiles": 0,
+      "cheapest_raw_row_generation_total": null
+    },
+    {
+      "order": 5276,
+      "s": 329,
+      "p": 7,
+      "r": 47,
+      "orbit_weights": [
+        1,
+        23,
+        23,
+        3,
+        69,
+        69,
+        3,
+        69,
+        69
+      ],
+      "weighted_coarse_profiles": 0,
+      "profiles": [],
+      "projected_p_energy_target": 5192,
+      "projected_r_energy_target": 4712,
+      "source_group": "V4 x (F_7,+) x (F_47,+)",
+      "scope": "Fixed rows under independent quadratic-residue multipliers; quotient V4 has identity inversion, and all four quotient fibres are independent.",
+      "all_quotient_coarse_profiles": 0,
+      "projection_energy_surviving_profiles": 0,
+      "cheapest_raw_row_generation_total": null
+    },
+    {
+      "order": 5468,
+      "s": 341,
+      "p": 11,
+      "r": 31,
+      "orbit_weights": [
+        1,
+        15,
+        15,
+        5,
+        75,
+        75,
+        5,
+        75,
+        75
+      ],
+      "weighted_coarse_profiles": 1,
+      "profiles": [
+        {
+          "coarse_profile_index": 0,
+          "centered_rows": [
+            [
+              -11,
+              -11,
+              -11,
+              -11
+            ],
+            [
+              -11,
+              -11,
+              -11,
+              -9
+            ],
+            [
+              -11,
+              -11,
+              -11,
+              -9
+            ],
+            [
+              -1,
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "raw_row_pool_sizes": [
+            20736,
+            20736,
+            20736,
+            331776
+          ],
+          "total_raw_rows": 393984,
+          "best_balanced_raw_pair_box": 6879707136,
+          "p_projection_energy_feasible": false,
+          "r_projection_energy_feasible": false
+        }
+      ],
+      "projected_p_energy_target": 5336,
+      "projected_r_energy_target": 5096,
+      "source_group": "V4 x (F_11,+) x (F_31,+)",
+      "scope": "Fixed rows under independent quadratic-residue multipliers; quotient V4 has identity inversion, and all four quotient fibres are independent.",
+      "all_quotient_coarse_profiles": 1,
+      "projection_energy_surviving_profiles": 0,
+      "cheapest_raw_row_generation_total": null
+    },
+    {
+      "order": 5692,
+      "s": 355,
+      "p": 5,
+      "r": 71,
+      "orbit_weights": [
+        1,
+        35,
+        35,
+        2,
+        70,
+        70,
+        2,
+        70,
+        70
+      ],
+      "weighted_coarse_profiles": 0,
+      "profiles": [],
+      "projected_p_energy_target": 5632,
+      "projected_r_energy_target": 4840,
+      "source_group": "V4 x (F_5,+) x (F_71,+)",
+      "scope": "Fixed rows under independent quadratic-residue multipliers; quotient V4 has identity inversion, and all four quotient fibres are independent.",
+      "all_quotient_coarse_profiles": 0,
+      "projection_energy_surviving_profiles": 0,
+      "cheapest_raw_row_generation_total": null
+    },
+    {
+      "order": 5948,
+      "s": 371,
+      "p": 7,
+      "r": 53,
+      "orbit_weights": [
+        1,
+        26,
+        26,
+        3,
+        78,
+        78,
+        3,
+        78,
+        78
+      ],
+      "weighted_coarse_profiles": 0,
+      "profiles": [],
+      "projected_p_energy_target": 5864,
+      "projected_r_energy_target": 5312,
+      "source_group": "V4 x (F_7,+) x (F_53,+)",
+      "scope": "Fixed rows under independent quadratic-residue multipliers; quotient V4 has identity inversion, and all four quotient fibres are independent.",
+      "all_quotient_coarse_profiles": 0,
+      "projection_energy_surviving_profiles": 0,
+      "cheapest_raw_row_generation_total": null
+    },
+    {
+      "order": 6268,
+      "s": 391,
+      "p": 17,
+      "r": 23,
+      "orbit_weights": [
+        1,
+        11,
+        11,
+        8,
+        88,
+        88,
+        8,
+        88,
+        88
+      ],
+      "weighted_coarse_profiles": 1,
+      "profiles": [
+        {
+          "coarse_profile_index": 0,
+          "centered_rows": [
+            [
+              -17,
+              -17,
+              -17,
+              -17
+            ],
+            [
+              -7,
+              -7,
+              -7,
+              -5
+            ],
+            [
+              -7,
+              -5,
+              -5,
+              -5
+            ],
+            [
+              -7,
+              -5,
+              -5,
+              -5
+            ]
+          ],
+          "raw_row_pool_sizes": [
+            20736,
+            1296,
+            1296,
+            1296
+          ],
+          "total_raw_rows": 24624,
+          "best_balanced_raw_pair_box": 26873856,
+          "p_projection_energy_feasible": false,
+          "r_projection_energy_feasible": true
+        }
+      ],
+      "projected_p_energy_target": 6064,
+      "projected_r_energy_target": 5992,
+      "source_group": "V4 x (F_17,+) x (F_23,+)",
+      "scope": "Fixed rows under independent quadratic-residue multipliers; quotient V4 has identity inversion, and all four quotient fibres are independent.",
+      "all_quotient_coarse_profiles": 1,
+      "projection_energy_surviving_profiles": 0,
+      "cheapest_raw_row_generation_total": null
+    },
+    {
+      "order": 6332,
+      "s": 395,
+      "p": 5,
+      "r": 79,
+      "orbit_weights": [
+        1,
+        39,
+        39,
+        2,
+        78,
+        78,
+        2,
+        78,
+        78
+      ],
+      "weighted_coarse_profiles": 0,
+      "profiles": [],
+      "projected_p_energy_target": 6272,
+      "projected_r_energy_target": 5384,
+      "source_group": "V4 x (F_5,+) x (F_79,+)",
+      "scope": "Fixed rows under independent quadratic-residue multipliers; quotient V4 has identity inversion, and all four quotient fibres are independent.",
+      "all_quotient_coarse_profiles": 0,
+      "projection_energy_surviving_profiles": 0,
+      "cheapest_raw_row_generation_total": null
+    },
+    {
+      "order": 6652,
+      "s": 415,
+      "p": 5,
+      "r": 83,
+      "orbit_weights": [
+        1,
+        41,
+        41,
+        2,
+        82,
+        82,
+        2,
+        82,
+        82
+      ],
+      "weighted_coarse_profiles": 0,
+      "profiles": [],
+      "projected_p_energy_target": 6592,
+      "projected_r_energy_target": 5656,
+      "source_group": "V4 x (F_5,+) x (F_83,+)",
+      "scope": "Fixed rows under independent quadratic-residue multipliers; quotient V4 has identity inversion, and all four quotient fibres are independent.",
+      "all_quotient_coarse_profiles": 0,
+      "projection_energy_surviving_profiles": 0,
+      "cheapest_raw_row_generation_total": null
+    },
+    {
+      "order": 7132,
+      "s": 445,
+      "p": 5,
+      "r": 89,
+      "orbit_weights": [
+        1,
+        44,
+        44,
+        2,
+        88,
+        88,
+        2,
+        88,
+        88
+      ],
+      "weighted_coarse_profiles": 0,
+      "profiles": [],
+      "projected_p_energy_target": 7072,
+      "projected_r_energy_target": 6064,
+      "source_group": "V4 x (F_5,+) x (F_89,+)",
+      "scope": "Fixed rows under independent quadratic-residue multipliers; quotient V4 has identity inversion, and all four quotient fibres are independent.",
+      "all_quotient_coarse_profiles": 0,
+      "projection_energy_surviving_profiles": 0,
+      "cheapest_raw_row_generation_total": null
+    },
+    {
+      "order": 8252,
+      "s": 515,
+      "p": 5,
+      "r": 103,
+      "orbit_weights": [
+        1,
+        51,
+        51,
+        2,
+        102,
+        102,
+        2,
+        102,
+        102
+      ],
+      "weighted_coarse_profiles": 0,
+      "profiles": [],
+      "projected_p_energy_target": 8192,
+      "projected_r_energy_target": 7016,
+      "source_group": "V4 x (F_5,+) x (F_103,+)",
+      "scope": "Fixed rows under independent quadratic-residue multipliers; quotient V4 has identity inversion, and all four quotient fibres are independent.",
+      "all_quotient_coarse_profiles": 0,
+      "projection_energy_surviving_profiles": 0,
+      "cheapest_raw_row_generation_total": null
+    },
+    {
+      "order": 8828,
+      "s": 551,
+      "p": 19,
+      "r": 29,
+      "orbit_weights": [
+        1,
+        14,
+        14,
+        9,
+        126,
+        126,
+        9,
+        126,
+        126
+      ],
+      "weighted_coarse_profiles": 0,
+      "profiles": [],
+      "projected_p_energy_target": 8600,
+      "projected_r_energy_target": 8480,
+      "source_group": "V4 x (F_19,+) x (F_29,+)",
+      "scope": "Fixed rows under independent quadratic-residue multipliers; quotient V4 has identity inversion, and all four quotient fibres are independent.",
+      "all_quotient_coarse_profiles": 0,
+      "projection_energy_surviving_profiles": 0,
+      "cheapest_raw_row_generation_total": null
+    },
+    {
+      "order": 8860,
+      "s": 553,
+      "p": 7,
+      "r": 79,
+      "orbit_weights": [
+        1,
+        39,
+        39,
+        3,
+        117,
+        117,
+        3,
+        117,
+        117
+      ],
+      "weighted_coarse_profiles": 0,
+      "profiles": [],
+      "projected_p_energy_target": 8776,
+      "projected_r_energy_target": 7912,
+      "source_group": "V4 x (F_7,+) x (F_79,+)",
+      "scope": "Fixed rows under independent quadratic-residue multipliers; quotient V4 has identity inversion, and all four quotient fibres are independent.",
+      "all_quotient_coarse_profiles": 0,
+      "projection_energy_surviving_profiles": 0,
+      "cheapest_raw_row_generation_total": null
+    },
+    {
+      "order": 9308,
+      "s": 581,
+      "p": 7,
+      "r": 83,
+      "orbit_weights": [
+        1,
+        41,
+        41,
+        3,
+        123,
+        123,
+        3,
+        123,
+        123
+      ],
+      "weighted_coarse_profiles": 0,
+      "profiles": [],
+      "projected_p_energy_target": 9224,
+      "projected_r_energy_target": 8312,
+      "source_group": "V4 x (F_7,+) x (F_83,+)",
+      "scope": "Fixed rows under independent quadratic-residue multipliers; quotient V4 has identity inversion, and all four quotient fibres are independent.",
+      "all_quotient_coarse_profiles": 0,
+      "projection_energy_surviving_profiles": 0,
+      "cheapest_raw_row_generation_total": null
+    },
+    {
+      "order": 9692,
+      "s": 605,
+      "p": 5,
+      "r": 121,
+      "orbit_weights": [
+        1,
+        60,
+        60,
+        2,
+        120,
+        120,
+        2,
+        120,
+        120
+      ],
+      "weighted_coarse_profiles": 0,
+      "profiles": [],
+      "projected_p_energy_target": 9632,
+      "projected_r_energy_target": 8240,
+      "source_group": "V4 x (F_5,+) x (F_121,+)",
+      "scope": "Fixed rows under independent quadratic-residue multipliers; quotient V4 has identity inversion, and all four quotient fibres are independent.",
+      "all_quotient_coarse_profiles": 0,
+      "projection_energy_surviving_profiles": 0,
+      "cheapest_raw_row_generation_total": null
+    }
+  ]
+}

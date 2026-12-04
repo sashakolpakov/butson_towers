@@ -1,0 +1,13 @@
+{
+  "before_sha256": "395f6c572c20e557118bb74477b0624777404264d1036c604a0b75522f4dc20b",
+  "after_sha256": "7c831cee0439fd7f84e4d13c4598731123874f497486762bb18addf559b8d53d",
+  "original_math_fragments": 1845,
+  "all_existing_math_preserved": true,
+  "added_notation_definition": "$B$",
+  "original_tables_equations_and_code_preserved": true,
+  "original_main_theorem_unchanged": true,
+  "all_reference_targets_defined": true,
+  "bibliography_change": "Pinned the cited repository and reproduction instructions to the audited v4 code snapshot.",
+  "prose_edits_in_independent_passes": 78,
+  "source_snapshot_tag": "hexagon-2611.01070-v4-code"
+}

@@ -1,0 +1,43 @@
+{
+  "success": true,
+  "coordinate_scale": 2,
+  "source_words": [
+    "x+JJ+",
+    "YJ+--+J"
+  ],
+  "source_lengths": [
+    5,
+    7
+  ],
+  "source_and_product_PAFs_verified": true,
+  "product_group": [
+    5,
+    7
+  ],
+  "used_palette_size": 12,
+  "sparse_palette_symbols": 5,
+  "half_integral_palette_symbols": 7,
+  "odd_three_term_relations": 8,
+  "example_relation_scaled_by_two": [
+    [
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    [
+      0,
+      0,
+      2,
+      0
+    ],
+    [
+      -1,
+      -1,
+      1,
+      -1
+    ]
+  ],
+  "consequence": "No fixed real-linear map of this actual product palette to sign blocks in any dimension.",
+  "scope": "Finite exact controls and scalar-linearity obstruction only; no new Hadamard matrix, no unrestricted nonexistence, no replay of length35 nonexistence."
+}

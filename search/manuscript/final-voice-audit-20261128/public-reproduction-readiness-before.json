@@ -1,0 +1,55 @@
+{
+  "checked_utc": "2026-11-28T19:39:48.026023+00:00",
+  "repository": "https://github.com/sashakolpakov/butson_towers",
+  "default_branch_observed": "main",
+  "files": [
+    {
+      "path": "scripts/verify_manuscript_data.py",
+      "url": "https://raw.githubusercontent.com/sashakolpakov/butson_towers/main/scripts/verify_manuscript_data.py",
+      "local_bytes": 28478,
+      "local_sha256": "5e936bac2dab805e85745b84d08dcd4e9bb750a9cf6dd3d7268258c5688f14b3",
+      "http_status": 200,
+      "remote_bytes": 15437,
+      "remote_sha256": "abde132cf9dd94f7c2710565fcd9848adb3b2cd810277e42bb7254e680ce3a0d",
+      "matches_local": false
+    },
+    {
+      "path": "experiments/scalar_lift/extended_family_inventory.py",
+      "url": "https://raw.githubusercontent.com/sashakolpakov/butson_towers/main/experiments/scalar_lift/extended_family_inventory.py",
+      "local_bytes": 5773,
+      "local_sha256": "b5c81bc46166ea436210a3167ad7c8c84daa03cf49ff96b2a4131c83ec54f0d7",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "matches_local": false
+    },
+    {
+      "path": "experiments/scalar_lift/paired_completed_orders.py",
+      "url": "https://raw.githubusercontent.com/sashakolpakov/butson_towers/main/experiments/scalar_lift/paired_completed_orders.py",
+      "local_bytes": 6362,
+      "local_sha256": "134a459801008da4588d9ae99156bb28cf36af3f500f552df3e7b6955e6dd325",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "matches_local": false
+    },
+    {
+      "path": "experiments/scalar_lift/extended_spence_families.py",
+      "url": "https://raw.githubusercontent.com/sashakolpakov/butson_towers/main/experiments/scalar_lift/extended_spence_families.py",
+      "local_bytes": 13201,
+      "local_sha256": "21680f7d6ba1aa83994712ed682c974274455fa15ad7b525e068deeb4f22bc14",
+      "http_status": 404,
+      "error": "HTTP Error 404: Not Found",
+      "matches_local": false
+    },
+    {
+      "path": "release/additional_source_verification/butson-towers-additional-sources.zip",
+      "url": "https://raw.githubusercontent.com/sashakolpakov/butson_towers/main/release/additional_source_verification/butson-towers-additional-sources.zip",
+      "local_bytes": 130993,
+      "local_sha256": "6ff9f98c20fa577dcb9c756e0c904d85b4c57c23f62238450cd3fe7e0f69f1e5",
+      "http_status": 200,
+      "remote_bytes": 130993,
+      "remote_sha256": "6ff9f98c20fa577dcb9c756e0c904d85b4c57c23f62238450cd3fe7e0f69f1e5",
+      "matches_local": true
+    }
+  ],
+  "read_only": true
+}

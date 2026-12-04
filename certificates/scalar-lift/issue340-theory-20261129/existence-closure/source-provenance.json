@@ -1,0 +1,43 @@
+{
+  "status": "Primary product-rule hypotheses and constants checked; no new product theorem claimed",
+  "rules": [
+    {
+      "arity": 2,
+      "inputs": "H(4a),H(4b), a,b positive integers",
+      "output": "H(8ab)",
+      "attribution": "Agayan–Sarukhanyan product, rederived in de Launey (1993), Section 2, pages124–125",
+      "url": "https://ajc.maths.uq.edu.au/pdf/7/ocr-ajc-v7-p123.pdf",
+      "pdf_sha256": "34be6a687ee97adf83d7f01f824e484d9295ece62726f25ac9f905d310490d8f"
+    },
+    {
+      "arity": 4,
+      "inputs": "Four H(4a_i), a_i positive integers",
+      "output": "H(16 product(a_i))",
+      "attribution": "R. Craigen, J. Seberry and X.-M. Zhang, Product of four Hadamard matrices, JCTA59(1992),318–320, Theorem1 page319",
+      "url": "https://documents.uow.edu.au/~jennie/WEBPDF/168_1992.pdf",
+      "pdf_sha256": "11536f5f8d42da53fbe02cdab074ea920ca2ae393a49bee822a5987ed1c399f4"
+    },
+    {
+      "arity": 12,
+      "inputs": "Twelve H(4a_i), a_i positive integers",
+      "output": "An orthogonal pair of order256 product(a_i), hence H(512 product(a_i))",
+      "attribution": "Warwick de Launey, A Product for Twelve Hadamard Matrices, AJC7(1993),123–127, unnumbered theorem Section3 page125",
+      "url": "https://ajc.maths.uq.edu.au/pdf/7/ocr-ajc-v7-p123.pdf",
+      "pdf_sha256": "34be6a687ee97adf83d7f01f824e484d9295ece62726f25ac9f905d310490d8f",
+      "additional_hypotheses": "No parity, coprimality, distinctness, symmetry or Williamson-type assumptions"
+    }
+  ],
+  "uniform_source_theorem": {
+    "formula": "H(1262(q+1)q^r), q=1mod4 a prime power, r>=0",
+    "local_proof": "docs/SPENCE_SCALAR_FAMILIES.md",
+    "status": "Existing Butson Towers theorem; not new in this assessment"
+  },
+  "quaternionic_boundary": {
+    "url": "https://arxiv.org/html/2601.22337v1",
+    "claims_used": "QT5 andQT7 exist; QT35 does not; Q+-perfect sequences correspond toQT sequences; circulate QT blocks are pairwise amicable",
+    "locations": "Theorems4,5,9; Table1; Section1.1; Section1.3"
+  },
+  "global_optimality_claimed": false,
+  "new_order_or_family_count_claimed": false,
+  "Lean_verification_claimed": false
+}

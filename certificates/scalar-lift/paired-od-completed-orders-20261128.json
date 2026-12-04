@@ -1,0 +1,762 @@
+{
+  "schema": "completed-paired-real-Hadamard-orders-v1",
+  "checked_date": "2026-11-28",
+  "status_convention": "new to the best of the author's knowledge",
+  "scope": "Completed real sign matrices; exact structural Gram proofs. Neither dense final replay nor additional Lean proofs are claimed. Dated exploratory priority labels are superseded only for these completed orders.",
+  "orders": [
+    {
+      "endpoint_order": 26168,
+      "output_order": 26168,
+      "status": "new_to_best_of_authors_knowledge",
+      "construction_complete": true,
+      "alphabet": [
+        -1,
+        1
+      ],
+      "gram_scale": 26168,
+      "complete_algebraic_endpoint_Gram_verified": true,
+      "dense_final_Gram_replayed": false,
+      "proof_assistant_checked": false,
+      "construction_certificate": {
+        "path": "certificates/scalar-lift/paired-od-extension-20261128/evidence/H26168-compact.json",
+        "sha256": "f4533de296ed1287144fbf62722d9abbc732e7027db4810f1df39338c10c2b4d"
+      },
+      "compact_payload": {
+        "path": "certificates/scalar-lift/paired-od-extension-20261128/evidence/H26168-compact.npz",
+        "sha256": "23cb95b70f41da3e2caf611ecfb5e4b758d9543f432be2b8c69d1e2f61906ab2"
+      },
+      "finite_parameters": {
+        "q": 653,
+        "width": 327,
+        "quadratic_field_nonsquare": 2,
+        "primitive_generator": [
+          2,
+          1
+        ],
+        "primitive_order": 426408,
+        "prime_factors": [
+          2,
+          3,
+          109,
+          163
+        ],
+        "denominator": [
+          0,
+          1
+        ]
+      },
+      "verification_method": "Complete cyclic input Gram, every outer paired block, all Paley cyclic and half-row identities, and the exact noncommutative transfer and border identities.",
+      "literature_status": "New to the best of the author's knowledge after the dated scoped Hexagon and Alpoge checks plus the retained sufficient prior-construction gates."
+    },
+    {
+      "endpoint_order": 26968,
+      "output_order": 26968,
+      "status": "new_to_best_of_authors_knowledge",
+      "construction_complete": true,
+      "alphabet": [
+        -1,
+        1
+      ],
+      "gram_scale": 26968,
+      "complete_algebraic_endpoint_Gram_verified": true,
+      "dense_final_Gram_replayed": false,
+      "proof_assistant_checked": false,
+      "construction_certificate": {
+        "path": "certificates/scalar-lift/paired-od-pilot-20261128/compact/H26968-compact.json",
+        "sha256": "44b94f541ce39daabd68ba396e66f1e90b25cde23633db6cb2ea230dd09a3a0c"
+      },
+      "compact_payload": {
+        "path": "certificates/scalar-lift/paired-od-pilot-20261128/compact/H26968-compact.npz",
+        "sha256": "cff9b21dccd7c55f3f5be1d762843c5ca98d832c73e4e96003583d6b82053c99"
+      },
+      "finite_parameters": {
+        "q": 673,
+        "width": 337,
+        "quadratic_field_nonsquare": 5,
+        "primitive_generator": [
+          4,
+          1
+        ],
+        "primitive_order": 452928,
+        "prime_factors": [
+          2,
+          3,
+          7,
+          337
+        ],
+        "denominator": [
+          0,
+          230
+        ]
+      },
+      "verification_method": "Complete cyclic input Gram, every outer paired block, all Paley cyclic and half-row identities, and the exact noncommutative transfer and border identities.",
+      "literature_status": "New to the best of the author's knowledge after the dated scoped Hexagon and Alpoge checks plus the retained sufficient prior-construction gates."
+    },
+    {
+      "endpoint_order": 42808,
+      "output_order": 42808,
+      "status": "new_to_best_of_authors_knowledge",
+      "construction_complete": true,
+      "alphabet": [
+        -1,
+        1
+      ],
+      "gram_scale": 42808,
+      "complete_algebraic_endpoint_Gram_verified": true,
+      "dense_final_Gram_replayed": false,
+      "proof_assistant_checked": false,
+      "construction_certificate": {
+        "path": "certificates/scalar-lift/paired-od-pilot-20261128/compact/H42808-compact.json",
+        "sha256": "f1c1d63886f6f45c8e34356e60cd28d7c51e9ab24b376ab542a892c91eb92be6"
+      },
+      "compact_payload": {
+        "path": "certificates/scalar-lift/paired-od-pilot-20261128/compact/H42808-compact.npz",
+        "sha256": "fa1668b75b06c22b0828b4d701dc542b9ea670fd6e0837e80e78bc2bac3a00a3"
+      },
+      "finite_parameters": {
+        "q": 1069,
+        "width": 535,
+        "quadratic_field_nonsquare": 2,
+        "primitive_generator": [
+          3,
+          1
+        ],
+        "primitive_order": 1142760,
+        "prime_factors": [
+          2,
+          3,
+          5,
+          89,
+          107
+        ],
+        "denominator": [
+          0,
+          730
+        ]
+      },
+      "verification_method": "Complete cyclic input Gram, every outer paired block, all Paley cyclic and half-row identities, and the exact noncommutative transfer and border identities.",
+      "literature_status": "New to the best of the author's knowledge after the dated scoped Hexagon and Alpoge checks plus the retained sufficient prior-construction gates."
+    },
+    {
+      "endpoint_order": 44728,
+      "output_order": 44728,
+      "status": "new_to_best_of_authors_knowledge",
+      "construction_complete": true,
+      "alphabet": [
+        -1,
+        1
+      ],
+      "gram_scale": 44728,
+      "complete_algebraic_endpoint_Gram_verified": true,
+      "dense_final_Gram_replayed": false,
+      "proof_assistant_checked": false,
+      "construction_certificate": {
+        "path": "certificates/scalar-lift/paired-od-extension-20261128/evidence/H44728-compact.json",
+        "sha256": "c8003a5c2a9711d998755eeb297bf957d5e353e6b26c3da0a9751ba698081ab5"
+      },
+      "compact_payload": {
+        "path": "certificates/scalar-lift/paired-od-extension-20261128/evidence/H44728-compact.npz",
+        "sha256": "cbde9ad0d11464587757c44287007b509dad2645e7933276bd94b9ededae3be6"
+      },
+      "finite_parameters": {
+        "q": 1117,
+        "width": 559,
+        "quadratic_field_nonsquare": 2,
+        "primitive_generator": [
+          2,
+          1
+        ],
+        "primitive_order": 1247688,
+        "prime_factors": [
+          2,
+          3,
+          13,
+          31,
+          43
+        ],
+        "denominator": [
+          0,
+          1
+        ]
+      },
+      "verification_method": "Complete cyclic input Gram, every outer paired block, all Paley cyclic and half-row identities, and the exact noncommutative transfer and border identities.",
+      "literature_status": "New to the best of the author's knowledge after the dated scoped Hexagon and Alpoge checks plus the retained sufficient prior-construction gates."
+    },
+    {
+      "endpoint_order": 54968,
+      "output_order": 54968,
+      "status": "known",
+      "construction_complete": true,
+      "alphabet": [
+        -1,
+        1
+      ],
+      "gram_scale": 54968,
+      "complete_algebraic_endpoint_Gram_verified": true,
+      "dense_final_Gram_replayed": false,
+      "proof_assistant_checked": false,
+      "construction_certificate": {
+        "path": "certificates/scalar-lift/paired-od-extension-20261128/evidence/H54968-compact.json",
+        "sha256": "b2837433f00fd9ae907931eee0811670d991909cd17426576c32a6fe25464e2e"
+      },
+      "compact_payload": {
+        "path": "certificates/scalar-lift/paired-od-extension-20261128/evidence/H54968-compact.npz",
+        "sha256": "05239eae1ee83d8a71df906e8f0db8be722a06e3e7c07dc07ce5e89eeab6af82"
+      },
+      "finite_parameters": {
+        "q": 1373,
+        "width": 687,
+        "quadratic_field_nonsquare": 2,
+        "primitive_generator": [
+          12,
+          1
+        ],
+        "primitive_order": 1885128,
+        "prime_factors": [
+          2,
+          3,
+          7,
+          229
+        ],
+        "denominator": [
+          0,
+          1335
+        ]
+      },
+      "verification_method": "Complete cyclic input Gram, every outer paired block, all Paley cyclic and half-row identities, and the exact noncommutative transfer and border identities.",
+      "literature_status": "Known: an actual positive prior Williamson/Turyn recipe was located and its integer hypotheses checked.",
+      "positive_prior_construction": {
+        "family": "Seberry-Yamada from Williamson-type input",
+        "q": 6871,
+        "Williamson_width": 3435,
+        "Turyn_prime_power": 6869,
+        "primary_reference": "https://arxiv.org/html/2610.27175v2#S4.T4"
+      },
+      "prior_representative_certificate": {
+        "path": "certificates/scalar-lift/paired-od-extension-20261128/prior-controls/H54968-classical.json",
+        "sha256": "eb1699eff6ccb1c8a754338a1962ba1c9d5f82240e1c030d9cb80c4318212d60"
+      },
+      "prior_representative_payload": {
+        "path": "certificates/scalar-lift/paired-od-extension-20261128/prior-controls/H54968-classical.npz",
+        "sha256": "f48aead2b9bf0b62988b7b743c0d3e3f0f28ac4d46d85e09276b4e3bce711b1b"
+      },
+      "representative_comparison": "Normalized labelled arrays differ at a recorded entry; Hadamard monomial equivalence is unresolved."
+    },
+    {
+      "endpoint_order": 55288,
+      "output_order": 55288,
+      "status": "new_to_best_of_authors_knowledge",
+      "construction_complete": true,
+      "alphabet": [
+        -1,
+        1
+      ],
+      "gram_scale": 55288,
+      "complete_algebraic_endpoint_Gram_verified": true,
+      "dense_final_Gram_replayed": false,
+      "proof_assistant_checked": false,
+      "construction_certificate": {
+        "path": "certificates/scalar-lift/paired-od-extension-20261128/evidence/H55288-compact.json",
+        "sha256": "473e32e83efdf2229cf42f6cddabe76a04ef1c40abeff613c5c73c92bcde44ab"
+      },
+      "compact_payload": {
+        "path": "certificates/scalar-lift/paired-od-extension-20261128/evidence/H55288-compact.npz",
+        "sha256": "9a9f7712d5fef90d56995e6d314ba7d54e20592b6a661709668133600595184d"
+      },
+      "finite_parameters": {
+        "q": 1381,
+        "width": 691,
+        "quadratic_field_nonsquare": 2,
+        "primitive_generator": [
+          2,
+          1
+        ],
+        "primitive_order": 1907160,
+        "prime_factors": [
+          2,
+          3,
+          5,
+          23,
+          691
+        ],
+        "denominator": [
+          0,
+          1380
+        ]
+      },
+      "verification_method": "Complete cyclic input Gram, every outer paired block, all Paley cyclic and half-row identities, and the exact noncommutative transfer and border identities.",
+      "literature_status": "New to the best of the author's knowledge after the dated scoped Hexagon and Alpoge checks plus the retained sufficient prior-construction gates."
+    },
+    {
+      "endpoint_order": 66328,
+      "output_order": 66328,
+      "status": "new_to_best_of_authors_knowledge",
+      "construction_complete": true,
+      "alphabet": [
+        -1,
+        1
+      ],
+      "gram_scale": 66328,
+      "complete_algebraic_endpoint_Gram_verified": true,
+      "dense_final_Gram_replayed": false,
+      "proof_assistant_checked": false,
+      "construction_certificate": {
+        "path": "certificates/scalar-lift/paired-od-extension-20261128/evidence/H66328-compact.json",
+        "sha256": "19ff4e3d112bc44df05d218cc1c521da0fefb3c1ae912930ecc19e893d4d814a"
+      },
+      "compact_payload": {
+        "path": "certificates/scalar-lift/paired-od-extension-20261128/evidence/H66328-compact.npz",
+        "sha256": "25dc0073b49f2b59446cde0a40d8065209f2663d780136297fce775d0cdda974"
+      },
+      "finite_parameters": {
+        "q": 1657,
+        "width": 829,
+        "quadratic_field_nonsquare": 5,
+        "primitive_generator": [
+          4,
+          1
+        ],
+        "primitive_order": 2745648,
+        "prime_factors": [
+          2,
+          3,
+          23,
+          829
+        ],
+        "denominator": [
+          0,
+          365
+        ]
+      },
+      "verification_method": "Complete cyclic input Gram, every outer paired block, all Paley cyclic and half-row identities, and the exact noncommutative transfer and border identities.",
+      "literature_status": "New to the best of the author's knowledge after the dated scoped Hexagon and Alpoge checks plus the retained sufficient prior-construction gates."
+    },
+    {
+      "endpoint_order": 75128,
+      "output_order": 75128,
+      "status": "new_to_best_of_authors_knowledge",
+      "construction_complete": true,
+      "alphabet": [
+        -1,
+        1
+      ],
+      "gram_scale": 75128,
+      "complete_algebraic_endpoint_Gram_verified": true,
+      "dense_final_Gram_replayed": false,
+      "proof_assistant_checked": false,
+      "construction_certificate": {
+        "path": "certificates/scalar-lift/paired-od-extension-20261128/evidence/H75128-compact.json",
+        "sha256": "1bdf8921749f285533ac7333a5212ca4a383cc064fff7af3b1e5243eccc73c96"
+      },
+      "compact_payload": {
+        "path": "certificates/scalar-lift/paired-od-extension-20261128/evidence/H75128-compact.npz",
+        "sha256": "5bb27bb2e9a8411e36cdaa9177c62899ff4ee6327a92d69956485b9040b32bab"
+      },
+      "finite_parameters": {
+        "q": 1877,
+        "width": 939,
+        "quadratic_field_nonsquare": 2,
+        "primitive_generator": [
+          2,
+          1
+        ],
+        "primitive_order": 3523128,
+        "prime_factors": [
+          2,
+          3,
+          7,
+          67,
+          313
+        ],
+        "denominator": [
+          0,
+          1876
+        ]
+      },
+      "verification_method": "Complete cyclic input Gram, every outer paired block, all Paley cyclic and half-row identities, and the exact noncommutative transfer and border identities.",
+      "literature_status": "New to the best of the author's knowledge after the dated scoped Hexagon and Alpoge checks plus the retained sufficient prior-construction gates."
+    },
+    {
+      "endpoint_order": 80728,
+      "output_order": 80728,
+      "status": "new_to_best_of_authors_knowledge",
+      "construction_complete": true,
+      "alphabet": [
+        -1,
+        1
+      ],
+      "gram_scale": 80728,
+      "complete_algebraic_endpoint_Gram_verified": true,
+      "dense_final_Gram_replayed": false,
+      "proof_assistant_checked": false,
+      "construction_certificate": {
+        "path": "certificates/scalar-lift/paired-od-extension-20261128/evidence/H80728-compact.json",
+        "sha256": "2ca7f340aa704b42598ddb98d4d736d6a61cb633caeeee3ba5091b7342dfa255"
+      },
+      "compact_payload": {
+        "path": "certificates/scalar-lift/paired-od-extension-20261128/evidence/H80728-compact.npz",
+        "sha256": "9840aa211848a0ab0dcf6185c41686c801554c32bb70a14e2d22ff34d2badbcb"
+      },
+      "finite_parameters": {
+        "q": 2017,
+        "width": 1009,
+        "quadratic_field_nonsquare": 5,
+        "primitive_generator": [
+          5,
+          1
+        ],
+        "primitive_order": 4068288,
+        "prime_factors": [
+          2,
+          3,
+          7,
+          1009
+        ],
+        "denominator": [
+          0,
+          2
+        ]
+      },
+      "verification_method": "Complete cyclic input Gram, every outer paired block, all Paley cyclic and half-row identities, and the exact noncommutative transfer and border identities.",
+      "literature_status": "New to the best of the author's knowledge after the dated scoped Hexagon and Alpoge checks plus the retained sufficient prior-construction gates."
+    },
+    {
+      "endpoint_order": 82168,
+      "output_order": 82168,
+      "status": "new_to_best_of_authors_knowledge",
+      "construction_complete": true,
+      "alphabet": [
+        -1,
+        1
+      ],
+      "gram_scale": 82168,
+      "complete_algebraic_endpoint_Gram_verified": true,
+      "dense_final_Gram_replayed": false,
+      "proof_assistant_checked": false,
+      "construction_certificate": {
+        "path": "certificates/scalar-lift/paired-od-extension-20261128/evidence/H82168-compact.json",
+        "sha256": "055f80e77d5042dd58a3898cfa13118ca1c1e74b5baf6d39bcb33d00b04c1bfa"
+      },
+      "compact_payload": {
+        "path": "certificates/scalar-lift/paired-od-extension-20261128/evidence/H82168-compact.npz",
+        "sha256": "76f67920543e797f5aa91f2a6890e767cae70831b4010b16ac41b112006c41bc"
+      },
+      "finite_parameters": {
+        "q": 2053,
+        "width": 1027,
+        "quadratic_field_nonsquare": 2,
+        "primitive_generator": [
+          2,
+          1
+        ],
+        "primitive_order": 4214808,
+        "prime_factors": [
+          2,
+          3,
+          13,
+          19,
+          79
+        ],
+        "denominator": [
+          0,
+          2052
+        ]
+      },
+      "verification_method": "Complete cyclic input Gram, every outer paired block, all Paley cyclic and half-row identities, and the exact noncommutative transfer and border identities.",
+      "literature_status": "New to the best of the author's knowledge after the dated scoped Hexagon and Alpoge checks plus the retained sufficient prior-construction gates."
+    },
+    {
+      "endpoint_order": 86168,
+      "output_order": 86168,
+      "status": "new_to_best_of_authors_knowledge",
+      "construction_complete": true,
+      "alphabet": [
+        -1,
+        1
+      ],
+      "gram_scale": 86168,
+      "complete_algebraic_endpoint_Gram_verified": true,
+      "dense_final_Gram_replayed": false,
+      "proof_assistant_checked": false,
+      "construction_certificate": {
+        "path": "certificates/scalar-lift/paired-od-extension-20261128/evidence/H86168-compact.json",
+        "sha256": "28f26669c14942508734183177fd41faec43b26f5930201bb7ddd1ef558fcfd8"
+      },
+      "compact_payload": {
+        "path": "certificates/scalar-lift/paired-od-extension-20261128/evidence/H86168-compact.npz",
+        "sha256": "2c140efec890e4f64b5707e1810c59d1048f8a30a785684195aa301355d0da9f"
+      },
+      "finite_parameters": {
+        "q": 2153,
+        "width": 1077,
+        "quadratic_field_nonsquare": 3,
+        "primitive_generator": [
+          5,
+          1
+        ],
+        "primitive_order": 4635408,
+        "prime_factors": [
+          2,
+          3,
+          269,
+          359
+        ],
+        "denominator": [
+          0,
+          1906
+        ]
+      },
+      "verification_method": "Complete cyclic input Gram, every outer paired block, all Paley cyclic and half-row identities, and the exact noncommutative transfer and border identities.",
+      "literature_status": "New to the best of the author's knowledge after the dated scoped Hexagon and Alpoge checks plus the retained sufficient prior-construction gates."
+    },
+    {
+      "endpoint_order": 88568,
+      "output_order": 88568,
+      "status": "known",
+      "construction_complete": true,
+      "alphabet": [
+        -1,
+        1
+      ],
+      "gram_scale": 88568,
+      "complete_algebraic_endpoint_Gram_verified": true,
+      "dense_final_Gram_replayed": false,
+      "proof_assistant_checked": false,
+      "construction_certificate": {
+        "path": "certificates/scalar-lift/paired-od-extension-20261128/evidence/H88568-compact.json",
+        "sha256": "a7eb95986997231bb0734ba3aec1711b14f2effb15096d1a4d5953806e220448"
+      },
+      "compact_payload": {
+        "path": "certificates/scalar-lift/paired-od-extension-20261128/evidence/H88568-compact.npz",
+        "sha256": "a937d8c10d1cf146a52b3b87282b07418e818cd384590ccdcd6ee939e2774937"
+      },
+      "finite_parameters": {
+        "q": 2213,
+        "width": 1107,
+        "quadratic_field_nonsquare": 2,
+        "primitive_generator": [
+          2,
+          1
+        ],
+        "primitive_order": 4897368,
+        "prime_factors": [
+          2,
+          3,
+          7,
+          41,
+          79
+        ],
+        "denominator": [
+          0,
+          2212
+        ]
+      },
+      "verification_method": "Complete cyclic input Gram, every outer paired block, all Paley cyclic and half-row identities, and the exact noncommutative transfer and border identities.",
+      "literature_status": "Known: an actual positive prior Williamson/Turyn recipe was located and its integer hypotheses checked.",
+      "positive_prior_construction": {
+        "family": "Seberry-Yamada from Williamson-type input",
+        "q": 11071,
+        "Williamson_width": 5535,
+        "Turyn_prime_power": 11069,
+        "primary_reference": "https://arxiv.org/html/2610.27175v2#S4.T4"
+      },
+      "prior_representative_certificate": {
+        "path": "certificates/scalar-lift/paired-od-extension-20261128/prior-controls/H88568-classical.json",
+        "sha256": "0fc1da16406d47b00722942c12fc30a8a1319df1b3928e4a2d83a011b898995e"
+      },
+      "prior_representative_payload": {
+        "path": "certificates/scalar-lift/paired-od-extension-20261128/prior-controls/H88568-classical.npz",
+        "sha256": "c64b4e47351da8faebd9ed44aa4dff3acfa0b2f1983f517cb0d0fb6300065276"
+      },
+      "representative_comparison": "Normalized labelled arrays differ at a recorded entry; Hadamard monomial equivalence is unresolved."
+    },
+    {
+      "endpoint_order": 91288,
+      "output_order": 91288,
+      "status": "new_to_best_of_authors_knowledge",
+      "construction_complete": true,
+      "alphabet": [
+        -1,
+        1
+      ],
+      "gram_scale": 91288,
+      "complete_algebraic_endpoint_Gram_verified": true,
+      "dense_final_Gram_replayed": false,
+      "proof_assistant_checked": false,
+      "construction_certificate": {
+        "path": "certificates/scalar-lift/paired-od-extension-20261128/evidence/H91288-compact.json",
+        "sha256": "f13b4613d666013f89df907266fe27dbf2cd87968a0458f1420b98f293915997"
+      },
+      "compact_payload": {
+        "path": "certificates/scalar-lift/paired-od-extension-20261128/evidence/H91288-compact.npz",
+        "sha256": "2414d4ed7f6ae2a1e2954d7925ffa501fa435ecdc24d6eca14977154fb2bef45"
+      },
+      "finite_parameters": {
+        "q": 2281,
+        "width": 1141,
+        "quadratic_field_nonsquare": 7,
+        "primitive_generator": [
+          9,
+          1
+        ],
+        "primitive_order": 5202960,
+        "prime_factors": [
+          2,
+          3,
+          5,
+          7,
+          19,
+          163
+        ],
+        "denominator": [
+          0,
+          434
+        ]
+      },
+      "verification_method": "Complete cyclic input Gram, every outer paired block, all Paley cyclic and half-row identities, and the exact noncommutative transfer and border identities.",
+      "literature_status": "New to the best of the author's knowledge after the dated scoped Hexagon and Alpoge checks plus the retained sufficient prior-construction gates."
+    },
+    {
+      "endpoint_order": 91768,
+      "output_order": 91768,
+      "status": "new_to_best_of_authors_knowledge",
+      "construction_complete": true,
+      "alphabet": [
+        -1,
+        1
+      ],
+      "gram_scale": 91768,
+      "complete_algebraic_endpoint_Gram_verified": true,
+      "dense_final_Gram_replayed": false,
+      "proof_assistant_checked": false,
+      "construction_certificate": {
+        "path": "certificates/scalar-lift/paired-od-extension-20261128/evidence/H91768-compact.json",
+        "sha256": "4f67ed1e6abefd01e2c13c43beafc0c7b9cb6741d654f47b265dd5d99af5630b"
+      },
+      "compact_payload": {
+        "path": "certificates/scalar-lift/paired-od-extension-20261128/evidence/H91768-compact.npz",
+        "sha256": "33d3b94e320dcd4474289bc5ae51c12a2fd2bb9d7f3fc78fbbbe85ce8058ba0e"
+      },
+      "finite_parameters": {
+        "q": 2293,
+        "width": 1147,
+        "quadratic_field_nonsquare": 2,
+        "primitive_generator": [
+          2,
+          1
+        ],
+        "primitive_order": 5257848,
+        "prime_factors": [
+          2,
+          3,
+          31,
+          37,
+          191
+        ],
+        "denominator": [
+          0,
+          2292
+        ]
+      },
+      "verification_method": "Complete cyclic input Gram, every outer paired block, all Paley cyclic and half-row identities, and the exact noncommutative transfer and border identities.",
+      "literature_status": "New to the best of the author's knowledge after the dated scoped Hexagon and Alpoge checks plus the retained sufficient prior-construction gates."
+    },
+    {
+      "endpoint_order": 91928,
+      "output_order": 91928,
+      "status": "known",
+      "construction_complete": true,
+      "alphabet": [
+        -1,
+        1
+      ],
+      "gram_scale": 91928,
+      "complete_algebraic_endpoint_Gram_verified": true,
+      "dense_final_Gram_replayed": false,
+      "proof_assistant_checked": false,
+      "construction_certificate": {
+        "path": "certificates/scalar-lift/paired-od-extension-20261128/evidence/H91928-compact.json",
+        "sha256": "c5cbe29e2084fcc937ea1c0cf038db451d0f81ef1c9798c6d084db1508970f3c"
+      },
+      "compact_payload": {
+        "path": "certificates/scalar-lift/paired-od-extension-20261128/evidence/H91928-compact.npz",
+        "sha256": "c6e5a18b0db4f1978c91f5a4113d099e539e4983a460793b7509e0a51f9e6c7a"
+      },
+      "finite_parameters": {
+        "q": 2297,
+        "width": 1149,
+        "quadratic_field_nonsquare": 3,
+        "primitive_generator": [
+          7,
+          1
+        ],
+        "primitive_order": 5276208,
+        "prime_factors": [
+          2,
+          3,
+          7,
+          41,
+          383
+        ],
+        "denominator": [
+          0,
+          416
+        ]
+      },
+      "verification_method": "Complete cyclic input Gram, every outer paired block, all Paley cyclic and half-row identities, and the exact noncommutative transfer and border identities.",
+      "literature_status": "Known: an actual positive prior Williamson/Turyn recipe was located and its integer hypotheses checked.",
+      "positive_prior_construction": {
+        "family": "Seberry-Yamada from Williamson-type input",
+        "q": 11491,
+        "Williamson_width": 5745,
+        "Turyn_prime_power": 11489,
+        "primary_reference": "https://arxiv.org/html/2610.27175v2#S4.T4"
+      },
+      "prior_representative_certificate": {
+        "path": "certificates/scalar-lift/paired-od-extension-20261128/prior-controls/H91928-classical.json",
+        "sha256": "079b14c2d97d973c70a835f3ab61eb95772953026ef9af61c91901e792aec8ee"
+      },
+      "prior_representative_payload": {
+        "path": "certificates/scalar-lift/paired-od-extension-20261128/prior-controls/H91928-classical.npz",
+        "sha256": "4f9d7a37258b935aaa764560aad2b717fd51c5e573ae2f56a417c8cfb8f05b54"
+      },
+      "representative_comparison": "Normalized labelled arrays differ at a recorded entry; Hadamard monomial equivalence is unresolved."
+    }
+  ],
+  "literature_audits": [
+    {
+      "path": "certificates/scalar-lift/paired-od-extension-20261128/primary-hexagon/audit.json",
+      "sha256": "ace4fe680ac4169bf217d35b924c31e6f805e25e3e59fc2a559f1dcb8a892481"
+    },
+    {
+      "path": "certificates/scalar-lift/paired-od-extension-20261128/primary-alpoge/audit.json",
+      "sha256": "d429bbf439cb62454a4142efe025da3835d336414daea0fa7dfe2b4ddd2a190a"
+    },
+    {
+      "path": "certificates/scalar-lift/paired-od-extension-20261128/additional-primary-checks.json",
+      "sha256": "1ad87fea4426e0956ad74aa94b417ecb9aa839b914e4f080f8d6a044afcbedf5"
+    },
+    {
+      "path": "certificates/scalar-lift/paired-od-extension-20261128/knownness-correction.json",
+      "sha256": "08fe0ac4303a6a01c4d10ab8c2435cb9d9f07592c68a98c9b371ec58286a119a"
+    },
+    {
+      "path": "certificates/scalar-lift/paired-od-extension-20261128/independent-audit/audit.json",
+      "sha256": "bf7e9fad48c348daeb4e778bb098513a3514cb21d5f720dfea79b3211342e7e1"
+    }
+  ],
+  "not_counted": [
+    {
+      "order": 41368,
+      "reason": "Earlier published Pender existence claim cited; prior representative and usable recipe not recovered, so comparison unresolved."
+    },
+    {
+      "order": 43768,
+      "reason": "Known Miyamoto-III construction; engineering control."
+    }
+  ],
+  "proof_backend": {
+    "path": "experiments/scalar_lift/paired_od.py",
+    "sha256": "9eac094aaa1c06ec4233c6c21b2517f15c4ced8b1afcccc10c8833cea575b828"
+  }
+}

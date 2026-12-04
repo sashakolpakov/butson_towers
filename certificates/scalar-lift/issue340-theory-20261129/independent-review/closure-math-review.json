@@ -1,0 +1,130 @@
+{
+  "schema": "independent-Hadamard-existence-closure-math-review-v1",
+  "approved": true,
+  "review_utc": "2026-11-29T04:59:40.525925+00:00",
+  "review_type": "Internal independent Codex mathematical/source audit; no external refereeing or Lean kernel check.",
+  "reviewed_installed_source_sha256": {
+    "experiments/scalar_lift/existence_product_closure.py": "eb81cf8695464fada4df45dd81c0bdfd63e81ca4b903422c7963c4124a5092c7",
+    "docs/QUATERNION_COMPOSITION_EXISTENCE.md": "edd08d1154dd971c11fdea09c2ce5098a53376c9b4bcc9a92a653f155cc9e3f5"
+  },
+  "reviewed_sources_unchanged_during_controls": true,
+  "published_rule_constants": {
+    "binary": "H(4a),H(4b) -> H(8ab)",
+    "four": "four H(4a_i) -> H(16 product(a_i))",
+    "twelve": "twelve H(4a_i) -> H(512 product(a_i))"
+  },
+  "primary_source_check": {
+    "url": "https://ajc.maths.uq.edu.au/pdf/7/ocr-ajc-v7-p123.pdf",
+    "locations": "Introduction and Section 2 explain the binary/four products; Section 3 states and proves the twelve product.",
+    "no_extra_oddness_symmetry_coprimality_or_distinctness_hypothesis": true
+  },
+  "mathematical_derivation": {
+    "internal_node_cost": "Applying an arity-k rule with output exponent v changes sum(child E) to sum(child E)+v-2k.",
+    "normalized_costs": {
+      "2": 1,
+      "4": 2,
+      "12": 7
+    },
+    "full_tree_leaf_identity": "k-1=u2+3*u4+11*u12",
+    "all_nonnegative_rule_count_triples_realizable_by_successive_leaf_expansion": true,
+    "recurrence": "c(1)=0; c(k)=min(1+c(k-1),2+c(k-3),7+c(k-11)); E=2+c",
+    "optimality_scope": "Only the explicitly declared three product-tree rules, not all Hadamard constructions."
+  },
+  "independent_controls": {
+    "separate_coin_DP_counts_checked": 64,
+    "separate_emitted_tree_evaluations": 64,
+    "exact_exponents": {
+      "1": 2,
+      "2": 3,
+      "4": 4,
+      "12": 9,
+      "64": 43
+    },
+    "uniform_source_specializations": [
+      {
+        "q": [
+          5,
+          9,
+          25,
+          49
+        ],
+        "r": [
+          0,
+          1,
+          2,
+          1
+        ],
+        "integer_and_closed_form_agree": true
+      },
+      {
+        "q": [
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9
+        ],
+        "r": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "integer_and_closed_form_agree": true
+      },
+      {
+        "q": [
+          13
+        ],
+        "r": [
+          5
+        ],
+        "integer_and_closed_form_agree": true
+      }
+    ],
+    "four_factor_sorted_tuples": 66838,
+    "largest_observed_smallest_pair": 72,
+    "captured_known_prefix_through_order": 780
+  },
+  "source_assumptions": {
+    "generic_checker_assumes_separately_established_input_existence": true,
+    "source_uniform_formula": "H(1262*(q+1)*q^r) for q=1mod4 an odd prime power and r>=0",
+    "uniform_input_parameter": "a_i=631*((q_i+1)/2)*q_i^r_i",
+    "uniform_output": "2^(E(k)-k)*631^k*product((q_i+1)*q_i^r_i)",
+    "four_input_formula_correct": true,
+    "twelve_input_formula_correct": true,
+    "every_q_plus_one_even_makes_all_rational_looking_factors_integral": true,
+    "independent_repeated_or_non_coprime_q_values_allowed": true,
+    "prime_power_examples_9_25_49_checked": true,
+    "field_scope": "Each uniform input uses its own actual finite field in the retained Turyn/Spence theorem. Product closure acts only on completed real Hadamards and introduces no new common-field requirement.",
+    "no_finite_parameter_census_inferred_as_uniform_proof": true
+  },
+  "documentation_scope_checks": {
+    "classical_products_attributed": true,
+    "new_finite_order_or_selected_family_claim": false,
+    "new_Lean_claim": false,
+    "generic_arithmetic_certificates_not_mislabeled_as_matrix_existence_verification": true,
+    "QT_to_amicability_extension_limited_to_finite_abelian_groups": true,
+    "T631_lift_conditional_on_actual_complete_perfect_array": true,
+    "quaternion_palette_and_fixed_rule_obstructions_correctly_scoped": true,
+    "bounded_100000_redundancy_proof_correct_conditional_on_captured_baseline": true,
+    "current_4mod8_targets_not_claimed_settled_by_8_divisible_products": true
+  },
+  "mathematical_concerns": [],
+  "no_matrix_or_order_novelty_review_claimed": true
+}

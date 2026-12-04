@@ -14,8 +14,8 @@ dist/
 .venv/
 .native-env/
 .micromamba/
-manuscript/build/
-docs/_build/
+search/manuscript/build/
+search/docs/_build/
 runs/
 .DS_Store
 *.local
@@ -45,8 +45,15 @@ runs/
 !/artifacts/t-matrices-127/certificate.json
 !/artifacts/t-matrices-127/novelty.json
 !/artifacts/t-matrices-127/independent-audit.json
+!/artifacts/published-t463/
+/artifacts/published-t463/*
+!/artifacts/published-t463/README.md
+!/artifacts/published-t463/Hadamard_9260.png
+!/artifacts/published-t463/extract.py
+!/artifacts/published-t463/source.json
+!/artifacts/published-t463/orthogonal-design-proof.json
 /search-state/
-/experiments/scalar_lift/search-state/
+/search/code/search-state/
 
 # Proof-assistant build products and local migration/runtime caches.
 .lake/
