@@ -45,7 +45,7 @@ quaternion terms cancel in both Grams. The resulting scalar matrix is
 \(((P+I)^2+(P-I)^2+2S^2)/4=MI\). Thus \(AA^*=A^*A=MI\), where
 \(*\) denotes conjugate transpose. Off the diagonal the signs occur in
 two equal pairs. On the diagonal they are \(+,-,\sigma,\sigma\), with
-\(\sigma=S_{00}\). [Turyn, pp. 319–320](https://doi.org/10.1016/0097-3165(72)90095-7) · [Seberry and Balonin, p. 352](https://ajc.maths.uq.edu.au/pdf/69/ajc_v69_p349.pdf#page=4) · [Williamson identities used here](../manuscript/main.tex)
+\(\sigma=S_{00}\). [Turyn, pp. 319–320](https://doi.org/10.1016/0097-3165(72)90095-7) · [Seberry and Balonin, p. 352](https://ajc.maths.uq.edu.au/pdf/69/ajc_v69_p349.pdf#page=4) · [Williamson identities used here](../../manuscripts/new_hadamard_orders_via_multiplicative_functions.tex)
 
 ### Choosing the added rows and columns
 

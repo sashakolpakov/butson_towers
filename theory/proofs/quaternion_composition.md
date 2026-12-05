@@ -1015,7 +1015,7 @@ sign words. The Goethals–Seidel array gives \(H(4u)\) in either case.
 The small-factor case actually requires only \(H(4u)\) itself.
 Doubling handles even indices with odd part above \(K\). The finitely
 many smaller odd parts are covered at sufficiently high exponents by
-the [dyadic existence theorem](../manuscript/friable_orders.tex).
+the [dyadic existence theorem](../../manuscripts/hadamard_orders_in_short_intervals.tex).
 
 The number of possible input orders in \(B_K\) up to \(X\) is
 \(O_K(X/\sqrt{\log X})\). To see this, put

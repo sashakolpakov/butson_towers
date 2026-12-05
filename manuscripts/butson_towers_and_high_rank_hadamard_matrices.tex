@@ -3575,9 +3575,9 @@ repository's runtime dependencies, NumPy and SymPy:
 python3 -m venv .venv
 . .venv/bin/activate
 python -m pip install -e .
-python -m search.code.extended_family_inventory
-python -m search.code.paired_completed_orders
-python -m search.code.extended_spence_families \
+python -m experiments.scalar_lift.extended_family_inventory
+python -m experiments.scalar_lift.paired_completed_orders
+python -m experiments.scalar_lift.extended_spence_families \
   --output /tmp/extended-spence.json
 \end{verbatim}
 The inventory check reports 86 distinct orders, comprising 49 new and

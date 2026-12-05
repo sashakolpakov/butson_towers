@@ -12,7 +12,7 @@ For each $i\in K$, let $W_i[x,y]$ be the sign of $(i,y-x)$, for $x,y\in G$. Thes
 \[
   \sum_{i\in K} W_i^2=4gI.
 \]
-They therefore give a symmetric Williamson-type quadruple. The case $u=1$ uses four scalar signs. Substitution in the full $OD(2524;631,631,631,631)$ gives the claimed order by the manuscript's substitution proposition. The result also holds with $631$ replaced by any positive $t$ for which an $OD(4t;t,t,t,t)$ is given. [Manuscript, section on orthogonal designs and Williamson-type matrices](../manuscript/main.tex)
+They therefore give a symmetric Williamson-type quadruple. The case $u=1$ uses four scalar signs. Substitution in the full $OD(2524;631,631,631,631)$ gives the claimed order by the manuscript's substitution proposition. The result also holds with $631$ replaced by any positive $t$ for which an $OD(4t;t,t,t,t)$ is given. [Manuscript, section on orthogonal designs and Williamson-type matrices](../../manuscripts/new_hadamard_orders_via_multiplicative_functions.tex)
 
 ## A second family at the same power of two
 

@@ -13,7 +13,7 @@ give only \(O_{v,\epsilon}(X^\epsilon)\) distinct orders through \(X\)
 with two-adic valuation \(v\). Here each projection preserves the full
 Gram matrix and the final width is a power of two. The last section
 counts what happens when we add more seed lengths.
-[Packet definition, operations and Walsh spreading](../manuscript/friable_orders.tex)
+[Packet definition, operations and Walsh spreading](../../manuscripts/hadamard_orders_in_short_intervals.tex)
 
 ## What is preserved
 

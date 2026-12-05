@@ -272,7 +272,7 @@ this is \(o(\log m)\), so \(\tau(h)\le v+2\) for sufficiently large
 \(m\). Sylvester doubling gives order \(2^{v+2}h=4m\). This branch
 supplies the matrix itself. The four-word assertion in the other
 branch establishes only its stated Fourier equations.
-[Friable-orders manuscript, Theorem 1](../manuscript/friable_orders.tex)
+[Friable-orders manuscript, Theorem 1](../../manuscripts/hadamard_orders_in_short_intervals.tex)
 
 The degree argument forces a full identity if the same words pass every
 order through \((\pi\sqrt{2/3}+\epsilon)\sqrt m\). Establishing it at

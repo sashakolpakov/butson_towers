@@ -27,7 +27,7 @@ Here \(P\) has zero diagonal. In each Spence step, a pair of sign matrices
 where \(\chi(0)=0\). After \(k\) steps let \(A_0,\ldots,A_3\) be the
 four resulting matrices, of width \(h=w_0q^k\). They are symmetric and
 commuting, with \(\sum A_i^2=4hI\). The [Spence recurrence and its
-norm calculation](../manuscript/main.tex) give these identities.
+norm calculation](../../manuscripts/new_hadamard_orders_via_multiplicative_functions.tex) give these identities.
 
 For any prime \(s\equiv3\pmod8\), put \(t=s^2\). T-matrices of order
 \(t\) give four disjoint coefficient matrices \(X_i\) of a full

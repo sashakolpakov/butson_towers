@@ -1,23 +1,14 @@
 # Butson Towers
 
-This repository has two research areas. The constructive work builds and
-checks particular Hadamard matrices and source families. The theoretical
-work studies which orders occur and how far apart they can be. Each
-area has its own manuscripts, proofs, code and tests.
+The three papers are in [manuscripts/](manuscripts/README.md). Each PDF sits beside its title-named LaTeX source. The index gives the build commands, proof and reproduction guides, and Hexagon editions.
 
-[Project history, current results and searches as of 4 December 2026](theory/docs/PROJECT_STATUS_20261204.md)
+| Paper | PDF | LaTeX source |
+|---|---|---|
+| Hadamard orders in short intervals | [9 pages](manuscripts/hadamard_orders_in_short_intervals.pdf) | [Source](manuscripts/hadamard_orders_in_short_intervals.tex) |
+| New Hadamard orders via multiplicative functions | [20 pages](manuscripts/new_hadamard_orders_via_multiplicative_functions.pdf) | [Source](manuscripts/new_hadamard_orders_via_multiplicative_functions.tex) |
+| Butson towers and high-rank Hadamard matrices | [45 pages](manuscripts/butson_towers_and_high_rank_hadamard_matrices.pdf) | [Source](manuscripts/butson_towers_and_high_rank_hadamard_matrices.tex) |
 
-Version 0.2.0 brings the constructive search and the existence theory
-into separate directories. The three manuscript PDFs are available here.
-
-- [Butson towers and high-rank Hadamard matrices](release/hexagon_2611_01070_v4/manuscript.pdf), the 86-order construction paper.
-- [New Hadamard orders via multiplicative functions](release/hexagon_theory_20261129/manuscript.pdf), on the orders obtained from a fixed design and products.
-- [Hadamard orders in short intervals](release/hexagon_short_intervals_20261204/manuscript.pdf), on the gap above every sufficiently large real number. [Hexagon submission history](release/hexagon_short_intervals_20261204/README.md)
-
-| Area | Start here | Manuscript | Python package |
-|---|---|---|---|
-| Constructive search | [Results and reproduction guide](search/README.md) | [Butson towers and high-rank Hadamard matrices](search/manuscript/main.tex) | `search.code` |
-| Existence theory | [Scope and replay guide](theory/README.md) | [New Hadamard orders via multiplicative functions](theory/manuscript/main.tex) · [Hadamard orders in short intervals](theory/manuscript/friable_orders.tex) | `theory.code` |
+The [search guide](search/README.md) covers explicit matrices, source families and computational verification. The [theory guide](theory/README.md) covers existence proofs, counts of orders and short intervals. The [project history](theory/docs/PROJECT_STATUS_20261204.md) records results and searches through 4 December 2026.
 
 The constructive ledger contains 86 completed orders: 49 new to the best of
 the author's knowledge and 37 with earlier existence constructions. Its
@@ -45,9 +36,7 @@ python -m pip install -e '.[dev,native,search]'
 ./scripts/run_tests.sh             # both areas
 make test-search                  # constructive tests
 make test-theory                  # existence and counting tests
-make paper-search                 # requires latexmk
-make paper-theory
-make paper-theory-intervals
+make papers                       # build the three PDFs with latexmk
 ```
 
 The [construction manual](search/docs/sphinx/index.md) explains the
@@ -60,8 +49,9 @@ Shared infrastructure remains at the repository root:
 - [src/hadamard](src/hadamard/) supplies exact arithmetic.
 - [scripts](scripts/) contains common build and verification commands.
 - [formal](formal/) contains the existing Lean development.
-- [artifacts](artifacts/), [certificates](certificates/) and [release](release/)
-  retain literal inputs, dated evidence and frozen submission packets.
+- [artifacts](artifacts/) and [certificates](certificates/) contain literal inputs and dated evidence.
+- [release](release/README.md) lists submitted editions and verification packages.
+- [archive](archive/README.md) lists earlier local drafts, editorial audits and the code snapshot from before the directory split.
 
 The directory split changes active imports and commands. Historical
 certificates retain their original paths and digests. The

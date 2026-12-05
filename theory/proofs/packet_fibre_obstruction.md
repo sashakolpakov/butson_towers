@@ -276,7 +276,7 @@ and nonzero scalars. Both exclude all the required dimensions.
 Right Walsh spreading preserves proportional pairs and output images,
 takes spanning input images to spanning input images, and conjugates
 the relative products up to a common scalar. Choosing the exterior
-by the [exact-length theorem](../manuscript/friable_orders.tex) gives
+by the [exact-length theorem](../../manuscripts/hadamard_orders_in_short_intervals.tex) gives
 a donor width with logarithm \(O(3^{\log^*m})\) in both constructions.
 Thus knowing this width bound alone cannot justify a descent of an
 individual donor to order \(4m\).
@@ -368,7 +368,7 @@ correlations by exact polynomial multiplication, using
 precompute the \(W_e\) by these products on the signed indicator words
 of the labels. Trying all \(k\) rows keeps the same asymptotic bound.
 This cost is for deciding the readout and returning four words.
-[Exact width bound](../manuscript/friable_orders.tex)
+[Exact width bound](../../manuscripts/hadamard_orders_in_short_intervals.tex)
 
 For a sufficient condition, put an edge at \(e\) when \(W_e\ne0\).
 If both colour graphs are bipartite, use a bipartition for the bits

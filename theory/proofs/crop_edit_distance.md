@@ -412,7 +412,7 @@ the other factor. Since Walsh bits are the dot products of binary
 labels, \(r(H)\le\log_2 t+r(H_h)\le \log_2 t+h=o(n)\).
 This particular choice forces edit rank at least \(n-o(n)\). The
 tensor factor is introduced here by doubling the smaller donor.
-[Short-interval theorem](../manuscript/friable_orders.tex)
+[Short-interval theorem](../../manuscripts/hadamard_orders_in_short_intervals.tex)
 
 Each sign flip on a row-set times a column-set adds one binary
 rank-one mask. Consequently at least \(\max(0,n-2-r(H))\) such
@@ -454,7 +454,7 @@ more fiber. For two distinct surviving rows, the error is the negative
 inner product on the deleted columns. The full donor bounds the
 squared operator norm by \(N\), and the \(n-d\) surviving directions
 perpendicular to the deleted rows attain \(N\).
-[Short-interval bound](../manuscript/friable_orders.tex)
+[Short-interval bound](../../manuscripts/hadamard_orders_in_short_intervals.tex)
 
 Fix \(1\le k\le w\). If the two Walsh row labels differ on their
 lowest \(k\) bits, their product character sums to zero on every

@@ -220,4 +220,4 @@ orthogonal design of type $(t,t,t,t)$, giving order $16tkq$. The
 unrestricted cubic upper bound for the dyadic exponent of an ordinary
 Hadamard order remains the one in the packet theorem.
 [Packet width and symmetric orders](complementary_matrix_orders.md) ·
-[Four-variable design substitution](../manuscript/main.tex)
+[Four-variable design substitution](../../manuscripts/new_hadamard_orders_via_multiplicative_functions.tex)

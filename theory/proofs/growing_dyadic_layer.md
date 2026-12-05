@@ -205,4 +205,4 @@ fixed finite set. Restricting to primes $3\bmod8$ and replacing each
 $p+1$ by $(p+1)/4$ falls outside that direct application. Formula (1)
 places its entire lower bound in the valuation specified in advance by
 $b$ and $X$. [Ford, Theorems 1, 4 and 14](https://www.ford126.web.illinois.edu/wwwpapers/totients.pdf) ·
-[The manuscript's application](../manuscript/main.tex)
+[The manuscript's application](../../manuscripts/new_hadamard_orders_via_multiplicative_functions.tex)

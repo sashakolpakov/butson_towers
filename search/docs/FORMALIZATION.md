@@ -6,6 +6,7 @@ nine families: eight from Spence sources
 and one from the cubic recurrence. The statements
 construct rational sign matrices with the exact Gram identity and the
 specified positive order; no dense high-order Gram calculation is needed.
+[Construction manuscript (PDF)](../../manuscripts/butson_towers_and_high_rank_hadamard_matrices.pdf)
 
 The fifteen later paired-design orders, eight added Spence families and six
 newly audited first expansions have mathematical proofs and independent exact

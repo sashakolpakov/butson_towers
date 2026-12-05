@@ -12,6 +12,8 @@ The two theory papers ask how many distinct orders the constructions
 give and how close the next Hadamard order must be.
 [New Hadamard orders via multiplicative functions (PDF)](https://sashakolpakov.github.io/butson_towers/multiplicative-functions.pdf) ·
 [Hadamard orders in short intervals (PDF)](https://sashakolpakov.github.io/butson_towers/hadamard-orders-in-short-intervals.pdf).
+The {repo-file}`manuscript index <manuscripts/README.md>` links each PDF
+to its LaTeX source and reproduction instructions.
 
 Begin with {ref}`getting-started` to reconstruct a small complete example.
 Then follow {ref}`scalar-restriction` and {ref}`construction` for the

@@ -170,7 +170,7 @@ this half-order. The repeated Williamson block in the construction
 above then gives a symmetric matrix of order \(4p\).
 With Kumar's block construction, an ordinary half-order input
 already suffices, reducing the required modulus to \(2Q\).
-[Symmetric order theorem](../manuscript/friable_orders.tex)
+[Symmetric order theorem](../../manuscripts/hadamard_orders_in_short_intervals.tex)
 · [Symmetric half-order construction](#the-matrix-input-and-its-symmetry)
 · [Proof with an ordinary half-order input](#three-consecutive-admissible-orders)
 
@@ -280,7 +280,7 @@ particular this symmetry at the prime index costs only one additional
 power of two in the sufficient progression modulus for ordinary
 orders. The argument uses Kumar's symmetric refinement of Yamada's
 construction with an ordinary input of order \((p-1)/2\).
-[Working paper on the dyadic exponent](../manuscript/friable_orders.tex) ·
+[Working paper on the dyadic exponent](../../manuscripts/hadamard_orders_in_short_intervals.tex) ·
 [Kumar, Theorem A and its block proof](https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/symmetric/PROPUS_WEIGHING.md)
 
 Indeed the divisibility \(Q\mid p-1\) supplies \(H(p-1)\). Doubling
@@ -337,7 +337,7 @@ Indeed both moduli are powers of two of size \((\log X)^{o(1)}\).
 Apply (1) to each of the nested progressions and use
 \(2^{E-E'}\to0\). This counts centers outside the earlier sufficient
 progression. Other constructions can also give symmetric matrices at
-those orders. [Symmetric construction](../manuscript/friable_orders.tex)
+those orders. [Symmetric construction](../../manuscripts/hadamard_orders_in_short_intervals.tex)
 
 ### How often the conference test can extend the triple
 
@@ -418,7 +418,7 @@ matrix, and Paley supplies the symmetric right matrix. This saves a
 factor of eight in the sufficient modulus \(2^{E_s+1}\) above for
 large \(X\). Each of the three moduli satisfies \(T=(\log X)^{o(1)}\).
 [Triple constructions](#three-consecutive-admissible-orders) ·
-[Symmetric exponent](../manuscript/friable_orders.tex)
+[Symmetric exponent](../../manuscripts/hadamard_orders_in_short_intervals.tex)
 
 Let \(L=L(X)\to\infty\), with \(L\le\log X\), and put
 \[

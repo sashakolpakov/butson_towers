@@ -2,7 +2,9 @@
 
 The repository has two active areas: `search/` for constructions and source
 searches, and `theory/` for existence consequences and interval coverage.
-Each has its own manuscript, proofs, code and tests. For theoretical work,
+Each has its own proofs, code and tests. Current papers and PDFs live in
+`manuscripts/` under title-based filenames. Use `manuscripts/README.md`
+for their build commands and versioned submission packets. For theoretical work,
 read `theory/README.md` and state the construction grammar and hypotheses
 explicitly. Counts of its outputs do not bound all Hadamard existence orders;
 finite replays and analytic proofs establish different claims.

@@ -1,10 +1,18 @@
 # Hadamard existence, coverage and matrix production
 
-This area has its own [manuscript](manuscript/main.tex),
-[submitted PDF](../release/hexagon_theory_20261129/manuscript.pdf), [code](code/) and [tests](tests/).
-The published manuscript, *New Hadamard orders via multiplicative functions*, has 20 pages,
-with main text through page 11.
-[Proof explanation and audit](docs/manuscript_review.md) describe its scope.
+*New Hadamard orders via multiplicative functions* counts orders obtained
+from fixed designs and their products. It has 20 pages, with the main
+text through page 11. [PDF](../manuscripts/new_hadamard_orders_via_multiplicative_functions.pdf) ·
+[LaTeX source](../manuscripts/new_hadamard_orders_via_multiplicative_functions.tex) ·
+[Proof explanation and audit](docs/manuscript_review.md)
+
+*Hadamard orders in short intervals* bounds the distance to the next
+Hadamard order. [PDF](../manuscripts/hadamard_orders_in_short_intervals.pdf) ·
+[LaTeX source](../manuscripts/hadamard_orders_in_short_intervals.tex)
+
+The [manuscript index](../manuscripts/README.md) gives the build and
+reproduction instructions for each paper. The theory [code](code/) and
+[tests](tests/) are in this directory.
 
 For the proofs about Paley matrices used in the random pair tests, see
 the [support estimates and integer minors](proofs/paley_sampler_inputs.md)
@@ -35,6 +43,7 @@ Run from the repository root:
 ```sh
 make test-theory
 make paper-theory
+make paper-theory-intervals
 python -m theory.code.structured_sources --output /tmp/structured-sources.json
 python -m theory.code.paley_t_product --prime 43 \
   --order-count-limit 1000000000 --output /tmp/paley-t-product.json
@@ -85,7 +94,7 @@ digits of the desired length to absorb those powers of two and reach
 the length exactly. The paper also gives symmetric matrices
 at every integer exponent \(e\ge 2^{C''3^{\log^*q}}\).
 Existence at \(4q\) for all sufficiently large odd \(q\) remains open.
-[*Hadamard orders in short intervals*](../release/hexagon_short_intervals_20261204/manuscript.pdf) ·
+[*Hadamard orders in short intervals*](../manuscripts/hadamard_orders_in_short_intervals.pdf) ·
 [Hexagon submission 2612.00445v1](../release/hexagon_short_intervals_20261204/README.md) ·
 [Proof](proofs/friable_packet_orders.md) ·
 [Finite replay](code/doubling_block_packets.py) ·

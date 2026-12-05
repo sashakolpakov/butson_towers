@@ -78,7 +78,7 @@ When \(d=n=N\), there are none.
 
 ## Choosing the smaller order
 
-The odd-part theorem in [Hadamard orders in short intervals](../manuscript/friable_orders.tex)
+The odd-part theorem in [Hadamard orders in short intervals](../../manuscripts/hadamard_orders_in_short_intervals.tex)
 gives a constant \(C_0\) such that \(2^e q\) is a Hadamard order for
 each odd \(q\ge1\) and each integer \(e\ge C_0 3^{\log^*q}\).
 Put \(Q=2^{\lceil C_0 3^{\log^* d}\rceil}\). Every positive multiple

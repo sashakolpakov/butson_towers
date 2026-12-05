@@ -61,7 +61,8 @@ known order from an equivalence claim about a particular representative.
 
 | Material | Purpose |
 |---|---|
-| {repo-file}`Manuscript source <search/manuscript/main.tex>` | Definitions, constructions, complete finite inputs and mathematical proofs |
+| {repo-file}`Construction paper (PDF) <manuscripts/butson_towers_and_high_rank_hadamard_matrices.pdf>` and {repo-file}`LaTeX source <manuscripts/butson_towers_and_high_rank_hadamard_matrices.tex>` | Definitions, constructions, complete finite inputs and mathematical proofs |
+| {repo-file}`Manuscript index <manuscripts/README.md>` | All three papers, their sources, builds and reproduction instructions |
 | [Published article](https://hexagonmath.org/api/v1/works/2611.01070) | Hexagon's record for version 4 |
 | {repo-file}`Original submitted PDF <release/butson_towers_v3/announcement.pdf>` | Frozen first-version manuscript |
 | {repo-file}`Version 4 release <release/hexagon_2611_01070_v4/README.md>` | Manuscript, build record and link to the tagged reproduction package |

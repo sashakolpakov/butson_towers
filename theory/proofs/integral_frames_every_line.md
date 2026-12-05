@@ -245,7 +245,7 @@ the odd-index estimate applies with this same \(Q\). Doubling gives
    =O\!\left(n^{4/5}(2^jQ)^{1/5}\right)
    =O\!\left(n^{4/5}Q^{2/5}\right).
 \]
-The [symmetric order bound](../manuscript/friable_orders.tex) permits
+The [symmetric order bound](../../manuscripts/hadamard_orders_in_short_intervals.tex) permits
 \(Q=2^{\lceil 2^{C3^{\log^* n}}\rceil}\) for an absolute \(C\). For each
 fixed \(r\ge1\), \(3^{\log^* n}=o(\log^{(r+2)}n)\), hence
 \(Q=(\log^{(r)}n)^{o(1)}\). In particular, for every fixed \(r\ge1\)

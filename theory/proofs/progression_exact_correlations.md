@@ -281,7 +281,7 @@ magnitude $O_\delta(\sqrt{nk}(\log n)^{1/2+\delta})$.
 
 Write $m=dh$ with $h$ odd and $d$ a power of two. When
 $2+\log_2 d\ge C3^{\log^* h}$ the
-[short-interval theorem](../manuscript/friable_orders.tex) gives a full
+[short-interval theorem](../../manuscripts/hadamard_orders_in_short_intervals.tex) gives a full
 matrix, and any progression of distinct positive shifts below $m/2$
 of the required size works. Otherwise $h$ tends to infinity with $n$
 and $d\ll_\eta(\log h)^\eta$ for every fixed $\eta>0$.

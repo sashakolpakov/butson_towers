@@ -1,4 +1,4 @@
-.PHONY: test test-search test-theory formal docs paper-search paper-theory paper-theory-intervals
+.PHONY: test test-search test-theory formal docs papers paper-search paper-theory paper-theory-intervals
 
 test:
 	./scripts/run_tests.sh
@@ -16,11 +16,17 @@ test-theory:
 docs:
 	./scripts/build_docs.sh html
 
-paper-search:
-	cd search/manuscript && latexmk -pdf -interaction=nonstopmode -halt-on-error -outdir=build main.tex
+papers: paper-search paper-theory paper-theory-intervals
 
-paper-theory:
-	cd theory/manuscript && latexmk -pdf -interaction=nonstopmode -halt-on-error -outdir=build main.tex
+paper-search: PAPER := butson_towers_and_high_rank_hadamard_matrices
+paper-theory: PAPER := new_hadamard_orders_via_multiplicative_functions
+paper-theory-intervals: PAPER := hadamard_orders_in_short_intervals
 
-paper-theory-intervals:
-	cd theory/manuscript && latexmk -pdf -interaction=nonstopmode -halt-on-error -outdir=build friable_orders.tex
+# Use each manuscript's printed date (UTC) for reproducible PDF metadata.
+paper-search: export SOURCE_DATE_EPOCH ?= 1795824000
+paper-theory: export SOURCE_DATE_EPOCH ?= 1795910400
+paper-theory-intervals: export SOURCE_DATE_EPOCH ?= 1796342400
+
+paper-search paper-theory paper-theory-intervals:
+	cd manuscripts && latexmk -pdf -interaction=nonstopmode -halt-on-error -outdir=build "$(PAPER).tex"
+	cd manuscripts && { cmp -s "build/$(PAPER).pdf" "$(PAPER).pdf" || cp "build/$(PAPER).pdf" "$(PAPER).pdf"; }

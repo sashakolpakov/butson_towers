@@ -286,7 +286,7 @@ each square at index \(v\) with the same Sylvester matrix of order
 \(2^a\). Unequal Sylvester labels give zero on either axis, and
 equal labels give the old test. For each of the finitely many
 remaining odd parts \(v\), some fixed dyadic multiple is an ordinary
-Hadamard order by the [packet construction](../manuscript/friable_orders.tex).
+Hadamard order by the [packet construction](../../manuscripts/hadamard_orders_in_short_intervals.tex).
 Tensor doubling covers all sufficiently large orders with that odd
 part. At odd index every labeling has exactly \(|D|\) failed
 displacements, since multiplication by a unit permutes the residues.

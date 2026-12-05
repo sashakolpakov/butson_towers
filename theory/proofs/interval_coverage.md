@@ -294,7 +294,7 @@ in the short-interval paper, this gives at least \(x/(\log x)^\epsilon\)
 distinct orders **outside** \(\mathcal C\) in \([x,cx]\), for every fixed
 \(\epsilon>0\) and large \(x\). Indeed use the grid count with exponent
 \(\min(\delta,\epsilon)/2\) and subtract the displayed upper bound.
-[Short-interval paper](../manuscript/friable_orders.tex)
+[Short-interval paper](../../manuscripts/hadamard_orders_in_short_intervals.tex)
 
 Let \(S(u)=\sum_{a\in A,\,a\le u}1/a\le K\log\log u\) for large \(u\),
 by partial summation. Write \(W_r(u)\) for the reciprocal sum over

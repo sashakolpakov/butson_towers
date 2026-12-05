@@ -26,7 +26,7 @@ Use the uniform dyadic order bound to choose a power of two
 $M\ge8$ tending to infinity with $M=(\log n)^{o(1)}$ for which every
 multiple of $M$ in $[n,2n]$ is a Hadamard order.
 [Uniform grid proof](friable_packet_orders.md#the-uniform-bound) ·
-[Manuscript](../manuscript/friable_orders.tex)
+[Manuscript](../../manuscripts/hadamard_orders_in_short_intervals.tex)
 
 Take the representative $b\in[M,2M)$ congruent to $-n-1$ modulo
 $M$. It is odd. Linnik's theorem gives a prime $p\equiv b\pmod{2M}$

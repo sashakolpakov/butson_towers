@@ -209,7 +209,7 @@ their nearest signs is \(O((v-L(v)+\sqrt v)/v)\): in the
 order-\(4v\) square each word coefficient occurs \(4v\) times
 up to sign, and tensoring leaves the mean unchanged. For each
 of the finitely many odd parts below any fixed threshold the
-[packet theorem](../manuscript/friable_orders.tex) gives a full
+[packet theorem](../../manuscripts/hadamard_orders_in_short_intervals.tex) gives a full
 Hadamard matrix after enough doublings. It follows that the
 mean squared distance can tend to zero along all admissible
 orders, including sequences whose odd parts stay bounded.

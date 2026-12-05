@@ -7,7 +7,7 @@ uniformly in \(X^{17/30+\delta}\le H\le X\), there are
 \(m\equiv a\bmod D\) for which a real Hadamard matrix of order \(4m\)
 exists. The indices counted here can all be taken outside the
 completed-matrix product family based on the fixed design at 631 in
-[the preceding manuscript, Appendix on the product closure](../manuscript/main.tex).
+[the preceding manuscript, Appendix on the product closure](../../manuscripts/new_hadamard_orders_via_multiplicative_functions.tex).
 Each order has exact two-adic valuation two.
 
 More generally, let \(L\) be an admissible exponent in Linnik's
@@ -46,7 +46,7 @@ one another and with their transposes, and group inversion tensored
 with the reversing permutation of the negacyclic coordinates takes
 each to its transpose. The Goethals–Seidel array therefore gives
 order \(4bw\). Both constructions yield \(H(4m)\) at
-\(m=b(q+1)/k\). [Williamson substitution and the four-block Paley proof](../manuscript/main.tex) · [Seberry and Yamada, Theorem 4](https://documents.uow.edu.au/~jennie/WEBPDF/139_1990.pdf#page=9)
+\(m=b(q+1)/k\). [Williamson substitution and the four-block Paley proof](../../manuscripts/new_hadamard_orders_via_multiplicative_functions.tex) · [Seberry and Yamada, Theorem 4](https://documents.uow.edu.au/~jennie/WEBPDF/139_1990.pdf#page=9)
 
 ## Placing the index and excluding the fixed sources
 

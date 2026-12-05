@@ -24,7 +24,7 @@ rows have rank at most \(d\) on the retained columns, so at least
 real update of rank less than \(n-d\) has a nonzero kernel vector in
 that subspace and cannot reduce the operator norm. These facts give no
 uniform constant bound for the excess.
-[Short-interval theorem](../manuscript/friable_orders.tex) · [Sign-edit bounds](crop_edit_distance.md)
+[Short-interval theorem](../../manuscripts/hadamard_orders_in_short_intervals.tex) · [Sign-edit bounds](crop_edit_distance.md)
 
 ## The strict bound and the four-column completion
 

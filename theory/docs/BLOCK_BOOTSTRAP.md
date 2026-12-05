@@ -2,7 +2,7 @@
 
 `block_bootstrap` supplies implicit entries and bounded row access. It
 combines independently chosen Hadamard blocks using a Sylvester matrix.
-The [manuscript](../manuscript/main.tex) proves the Gram and rank identities.
+The [manuscript](../../manuscripts/new_hadamard_orders_via_multiplicative_functions.tex) proves the Gram and rank identities.
 The replay checks full H72 and H144 integer Grams and directly computes
 ranks modulo 3, using H36 seeds of ranks 16 and 18.
 

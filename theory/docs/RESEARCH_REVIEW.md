@@ -1,7 +1,7 @@
 # Research review and recovery guide
 
 30 November 2026. The completed construction and counting results remain in
-the [theory manuscript](../manuscript/main.tex) and the
+the [theory manuscript](../../manuscripts/new_hadamard_orders_via_multiplicative_functions.tex) and the
 [constructive ledger](../../search/docs/RESULTS_SCOPE.md). The subsequent
 general-existence experiments produced useful criteria and counterexamples,
 but no new order or theorem covering all sufficiently large orders.

@@ -17,8 +17,8 @@ This repository accompanies
 Alexander Kolpakov's manuscript
 *Butson towers and high-rank Hadamard matrices*.
 
-[Read the paper (PDF)](https://sashakolpakov.github.io/butson_towers/butson-towers-paper.pdf) ·
-[LaTeX source](manuscript/main.tex) ·
+[Read the paper (PDF)](../manuscripts/butson_towers_and_high_rank_hadamard_matrices.pdf) ·
+[LaTeX source](../manuscripts/butson_towers_and_high_rank_hadamard_matrices.tex) ·
 [Audited version-4 submission](../release/hexagon_2611_01070_v4/README.md) ·
 [Lean proofs and scope](docs/FORMALIZATION.md)
 
@@ -48,8 +48,9 @@ the appendices and a guide to running the reproduction programs.
 Only `main.tex` is deposited; Hexagon generates the PDF, and code and data
 remain in the cited repository. The earlier oversized version-2 package was
 [canceled](../release/hexagon_2611_01070_v2/cancellation-status.json).
-The website paper PDF is rebuilt from the current manuscript source when
-the documentation is deployed.
+Run `make paper-search` from the repository root to rebuild the PDF beside
+its LaTeX source. The manuscript index links the two theory papers and
+their reproduction instructions. [Manuscript index](../manuscripts/README.md)
 
 ## Results
 
@@ -201,9 +202,10 @@ and eight-family admission, and the separate order-885924 rank comparison.
 The comparison uses NumPy for exact arithmetic modulo 3. The later paired
 known-order controls have their own exact replay in `paired_completed_orders`.
 
-The [current revision package](../release/hexagon_2611_01070_manuscript/README.md)
-contains the manuscript; the code, data and proof replays remain in this
-repository, cited in the paper. The earlier submitted archive retains its
+The [version 4 package](../release/hexagon_2611_01070_v4/README.md)
+records the submitted construction manuscript and its verification.
+The paper cites this repository for its code, data and proof replays.
+The earlier submitted archive retains its
 original 18-order, six-family scope. Replay
 that historical package in a fresh temporary directory with:
 
@@ -292,10 +294,10 @@ dependency setup and exact scope.
 
 | Location | Contents |
 |---|---|
-| [`manuscript/`](manuscript) | Mathematical source of the paper |
+| [Manuscripts](../manuscripts/README.md) | Current LaTeX sources, PDFs and build instructions for all three papers |
 | [`formal/ButsonTowers/`](../formal/ButsonTowers) | Lean constructions, finite witnesses and endpoint theorems |
 | [`artifacts/hadamard-7572/`](../artifacts/hadamard-7572) | Original order 7572 matrix, recipe and independent audits |
-| [`release/hexagon_2611_01070_manuscript/`](../release/hexagon_2611_01070_manuscript) | Submitted manuscript-only version 3, build record and receipt; under review |
+| [`release/hexagon_2611_01070_manuscript/`](../release/hexagon_2611_01070_manuscript) | Version 3 manuscript, build record and submission receipt |
 | [`release/hexagon_2611_01070_v2/`](../release/hexagon_2611_01070_v2) | Canceled oversized version-2 package and cancellation record |
 | [`release/butson_towers_v3/`](../release/butson_towers_v3) | Original submitted PDF, source package and verification records |
 | [`search/docs/`](docs) | Construction proofs, literature checks and research notes |

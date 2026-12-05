@@ -238,7 +238,7 @@ Uniform weights supply the required law.
 At every sufficiently large \(4\mid n\), the short-interval theorem
 supplies a Hadamard order \(N=n+g\) with \(0<g\le 2^{C3^{\log^*n}}\)
 for an absolute constant \(C\).
-[Short-interval theorem](../manuscript/friable_orders.tex)
+[Short-interval theorem](../../manuscripts/hadamard_orders_in_short_intervals.tex)
 Keep any \(n\) columns and give the \(N\) restricted rows equal mass.
 They are isotropic. Their distinct inner products have magnitude at
 most \(g\), since they cancel the correlations on the omitted columns.

@@ -499,7 +499,7 @@ the row and the column side. Every other off-diagonal inner product
 is divisible by sixteen and has magnitude at most
 $O_\epsilon(\sqrt n(\log n)^{1/2+\epsilon})$.
 
-Write $m=2^v h$ with $h$ odd. The [short-interval theorem](../manuscript/friable_orders.tex)
+Write $m=2^v h$ with $h$ odd. The [short-interval theorem](../../manuscripts/hadamard_orders_in_short_intervals.tex)
 already supplies a full matrix when $v+2\ge C3^{\log^*h}$.
 Otherwise $2^v=O_\epsilon((\log(2h))^{\epsilon})$ for every fixed
 $\epsilon>0$, and $h$ tends to infinity in this range. Keep just the

@@ -256,7 +256,7 @@ mutually orthogonal \(S\)-rows of width \(m\), together with a full
 residue array satisfying the required Gram. For odd \(m\), let \(Q\)
 be a power of two such that every multiple of \(Q\) through \(m\)
 is an ordinary Hadamard order. The
-[short-interval theorem](../manuscript/friable_orders.tex) permits
+[short-interval theorem](../../manuscripts/hadamard_orders_in_short_intervals.tex) permits
 \(4\le Q=(\log m)^{o(1)}\). We may assume \(0<\epsilon<1/4\).
 Set \(h=m^{7/12+\epsilon}\). There is a prime \(q\equiv 2m-1\bmod 2Q\)
 between \(m-2h\) and \(m-h\). Indeed this is a reduced residue class

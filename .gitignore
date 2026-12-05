@@ -14,7 +14,6 @@ dist/
 .venv/
 .native-env/
 .micromamba/
-search/manuscript/build/
 search/docs/_build/
 runs/
 .DS_Store
@@ -69,3 +68,11 @@ runs/
 !/artifacts/partial-fifth-descent/
 /artifacts/partial-fifth-descent/*
 !/artifacts/partial-fifth-descent/*.npz
+
+# These two archived PDFs are listed by hash in the original draft manifests.
+!/archive/theory-local-v1-20261129/theory/manuscript/build/
+/archive/theory-local-v1-20261129/theory/manuscript/build/*
+!/archive/theory-local-v1-20261129/theory/manuscript/build/main.pdf
+!/archive/theory-before-editorial-20261129/theory/manuscript/build/
+/archive/theory-before-editorial-20261129/theory/manuscript/build/*
+!/archive/theory-before-editorial-20261129/theory/manuscript/build/main.pdf

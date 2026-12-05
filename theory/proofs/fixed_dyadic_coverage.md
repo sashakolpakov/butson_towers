@@ -36,7 +36,7 @@ on $S$. The manuscript verifies the source bound for the Paley orders,
 the plain Turyn–Spence family, the two fixed-design families at $t=631$
 and any fixed finite set of completed orders. Here $a$ is the full
 integer $n/4$, including any factors of two. [Source families and product
-rules](../manuscript/main.tex)
+rules](../../manuscripts/new_hadamard_orders_via_multiplicative_functions.tex)
 
 ### How many inputs fit at valuation $v$?
 
@@ -87,7 +87,7 @@ therefore preserves the order in any subsequent product tree. The same
 reasoning works for a fixed finite list of verified designs after
 including their single-input source families. Allowing new design
 multipliers or new quadruple sources requires checking the source bound
-again. [Williamson-type product and fixed-design substitutions](../manuscript/main.tex)
+again. [Williamson-type product and fixed-design substitutions](../../manuscripts/new_hadamard_orders_via_multiplicative_functions.tex)
 
 ### Counting distinct Paley products
 

@@ -501,7 +501,7 @@ would suffice for all sufficiently large multiples of four. Indeed
 write the desired order as \(4\cdot2^a u\) with \(u\) odd. When \(u\)
 is above the cutoff, tensor the resulting order-\(4u\) matrix with
 the Walsh matrix of order \(2^a\). There are only finitely many
-smaller odd \(u\); the [dyadic existence theorem](../manuscript/friable_orders.tex)
+smaller odd \(u\); the [dyadic existence theorem](../../manuscripts/hadamard_orders_in_short_intervals.tex)
 already covers them once \(a\) exceeds the largest of their required
 exponents. The same tensor operation on the present partial result
 multiplies each remaining row dot product by \(2^a\) and adds only

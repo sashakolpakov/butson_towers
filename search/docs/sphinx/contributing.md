@@ -59,11 +59,14 @@ installs the pinned frontend, builds HTML, executes the small examples,
 builds the PDF and publishes only `search/docs/_build/html`. The PDF is copied into
 that directory for download. Sphinx's build caches stay outside the site.
 
-The same workflow checks the manuscript's literal finite inputs and builds
-the current LaTeX source with `latexmk -pdf`. It publishes that PDF as
-`butson-towers-paper.pdf`, alongside the manual. Changes to `search/manuscript/`
-also trigger publication. The submitted PDFs and their versioned source
-packages remain historical records with their original hashes.
+The workflow also checks the construction paper's literal finite inputs and
+builds all three manuscripts. To run the same builds from the repository
+root, use `make paper-search paper-theory paper-theory-intervals`.
+Each paper has a matching `.tex` source and `.pdf` under `manuscripts/`,
+both named for the paper. The website serves copies as
+`butson-towers-paper.pdf`, `multiplicative-functions.pdf`
+and `hadamard-orders-in-short-intervals.pdf`.
+{repo-file}`Manuscript index and reproduction instructions <manuscripts/README.md>`
 
 Deployment uses the repository's `github-pages` environment and GitHub's
 short-lived workflow token. It needs no repository API secret or local

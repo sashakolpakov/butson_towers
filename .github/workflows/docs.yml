@@ -6,7 +6,7 @@ on:
     paths:
       - '.github/workflows/docs.yml'
       - 'search/docs/**'
-      - 'search/manuscript/**'
+      - 'manuscripts/**'
       - 'search/code/**'
       - 'theory/**'
       - 'src/**'
@@ -67,14 +67,14 @@ jobs:
           python scripts/replay_historical.py experiments.scalar_lift.known_order_comparisons --check certificates/scalar-lift/known-order-paley-comparison.json
           python release/additional_source_verification/source/verify.py --check-only
       - name: Build all three manuscripts
-        run: make paper-search paper-theory paper-theory-intervals
+        run: make papers
       - name: Build HTML, run examples and build the manual PDF
         run: |
           ./scripts/build_docs.sh all
           cp search/docs/_build/latex/butson-towers-manual.pdf search/docs/_build/html/
-          cp search/manuscript/build/main.pdf search/docs/_build/html/butson-towers-paper.pdf
-          cp theory/manuscript/build/main.pdf search/docs/_build/html/multiplicative-functions.pdf
-          cp theory/manuscript/build/friable_orders.pdf search/docs/_build/html/hadamard-orders-in-short-intervals.pdf
+          cp manuscripts/butson_towers_and_high_rank_hadamard_matrices.pdf search/docs/_build/html/butson-towers-paper.pdf
+          cp manuscripts/new_hadamard_orders_via_multiplicative_functions.pdf search/docs/_build/html/multiplicative-functions.pdf
+          cp manuscripts/hadamard_orders_in_short_intervals.pdf search/docs/_build/html/hadamard-orders-in-short-intervals.pdf
       - name: Upload the documentation site
         uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
