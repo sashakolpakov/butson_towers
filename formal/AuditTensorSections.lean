@@ -1,4 +1,10 @@
+import ButsonTowers.TensorRowAsymptotics
+import ButsonTowers.TensorRowEntropy
+import ButsonTowers.TensorConditionedDonors
+import ButsonTowers.TensorSectionClasses
 import ButsonTowers.TensorSectionCounts
+import ButsonTowers.TensorSectionNorm
+import ButsonTowers.TensorRowSections
 import ButsonTowers.TensorSignSections
 import ButsonTowers.TensorSectionObstruction
 
@@ -14,3 +20,29 @@ import ButsonTowers.TensorSectionObstruction
 #print axioms ButsonTowers.TensorCharacterSections.sign_character_order
 #print axioms ButsonTowers.TensorSignSections.section_gram_charpoly
 #print axioms ButsonTowers.TensorCharacterSections.singular_of_non_binary_order
+
+#print axioms ButsonTowers.TensorSectionNorm.schur_mask_sq
+#print axioms ButsonTowers.TensorSectionNorm.sign_mask_sq
+#print axioms ButsonTowers.TensorSectionNorm.sign_mask_size
+#print axioms ButsonTowers.TensorSectionNorm.sign_mask_gain
+#print axioms ButsonTowers.TensorRowSections.cyclicMask_rows
+#print axioms ButsonTowers.TensorRowSections.cyclicMask_columns
+#print axioms ButsonTowers.TensorRowSections.cyclic_perturbation
+#print axioms ButsonTowers.TensorRowSections.cyclic_gain
+
+#print axioms ButsonTowers.TensorSectionSwitches.switched_range_card
+#print axioms ButsonTowers.TensorSectionSwitches.switched_in_orbit_le
+#print axioms ButsonTowers.TensorSectionSwitches.switched_classes_lower
+#print axioms ButsonTowers.TensorSectionSwitches.switched_classes_log_lower
+
+#print axioms ButsonTowers.TensorSectionSwitches.switched_classes_upper
+#print axioms ButsonTowers.TensorSectionSwitches.quarterWidth_over_sqrt
+#print axioms ButsonTowers.TensorSectionSwitches.quarter_class_entropy
+#print axioms ButsonTowers.TensorSectionSwitches.quarter_sections
+
+#print axioms ButsonTowers.TensorRowSections.nearGain_switched
+#print axioms ButsonTowers.TensorRowSections.uniform_row_sections
+
+#print axioms ButsonTowers.TensorConditionedDonors.sign_column_size
+#print axioms ButsonTowers.TensorConditionedDonors.nearGain_of_conditioned
+#print axioms ButsonTowers.TensorConditionedDonors.conditioned_quarter_sections

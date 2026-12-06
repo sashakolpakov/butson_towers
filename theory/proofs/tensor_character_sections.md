@@ -4,6 +4,8 @@ Fix all but two coordinates of a sign tensor. The remaining square array is
 a *coordinate section*. A tensor built from multiplication in a binary field
 lets us count its Hadamard sections exactly.
 
+A different way of choosing a section gives each row its own control. At every sufficiently large width this produces many inequivalent, nearly orthogonal sign matrices, and every combination of row choices works. [Independent row sections](independent_row_sections.md)
+
 ## The binary-field construction
 
 Let \(F=\mathbb F_{2^r}\) have order \(n\), where \(r\ge1\). Choose any

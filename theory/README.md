@@ -10,6 +10,8 @@ text through page 11. [PDF](../manuscripts/new_hadamard_orders_via_multiplicativ
 Hadamard order. [PDF](../manuscripts/hadamard_orders_in_short_intervals.pdf) ·
 [LaTeX source](../manuscripts/hadamard_orders_in_short_intervals.tex)
 
+Giving each row its own control produces \(2^{(1+o(1))n^{5/4}}\) inequivalent square sign matrices at every sufficiently large width. Every section has condition number tending to one. The finite proof uses only a bound on how many adjustable entries meet each row and column. [Independent row sections](proofs/independent_row_sections.md)
+
 [Choosing a tensor section](proofs/tensor_character_sections.md) gives an exact probability for sign matrices at binary field widths and an elementary approximation in every dimension. The note specifies which parts Lean checks.
 
 In every dimension \(n\), one can encode and recover signals with exactly
