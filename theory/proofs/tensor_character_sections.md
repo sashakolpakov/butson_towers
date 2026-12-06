@@ -90,7 +90,7 @@ only at a power of two. In fact, multiplicativity in the free **row**
 coordinate alone forces this. The row indexed by the square of any group
 element consists of ones, as does the identity row. Orthogonality makes
 the two row labels equal. Thus every element has square one, and the
-finite row group has order a power of two. The binary-field construction attains the bound
+finite row group has order a power of two. At every other order the two equal rows force determinant zero, ruling out even a well-conditioned section in this model. The binary-field construction attains the bound
 at every such order. Finite-field multiplication is the classical source
 here. Its relation to nondegenerate three-coordinate tensors extends to
 semifields. [Knuth, *Finite semifields and projective planes*](https://doi.org/10.1016/0021-8693(65)90018-9)

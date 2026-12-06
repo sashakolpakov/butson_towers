@@ -13,3 +13,4 @@ import ButsonTowers.TensorSectionObstruction
 #print axioms ButsonTowers.TensorCharacterSections.row_group_exponent_two
 #print axioms ButsonTowers.TensorCharacterSections.sign_character_order
 #print axioms ButsonTowers.TensorSignSections.section_gram_charpoly
+#print axioms ButsonTowers.TensorCharacterSections.singular_of_non_binary_order
