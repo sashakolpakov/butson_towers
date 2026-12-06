@@ -1,4 +1,5 @@
 import ButsonTowers.Data.NearWilliamson.Core
+import ButsonTowers.Data.PackedCorr
 
 /-! Literal width-69 source. Primary data: https://zenodo.org/records/1195693/files/williamson-69.txt?download=1
 Raw data SHA256: bfc68b4172d52e881fcd417d97b4a9b779b2dca57767fa54276fff0173f9f9f3.
@@ -27,7 +28,10 @@ theorem nearWilliamson69_symmetric_checked :
     checkQuadSymmetric 69 nearWilliamson69Row = true := by decide +kernel
 
 theorem nearWilliamson69_norm_checked :
-    checkQuadCorr 69 nearWilliamson69Row 276 = true := by decide +kernel
+    checkQuadCorr 69 nearWilliamson69Row 276 = true := by
+    let fast := packedRow ![0x1f5921d952a6e126be, 0xa6de26ad591ed940, 0x67c2f3bad773d0f98, 0x67c2f3bad773d0f98]
+    rw [checkQuadCorr_congr (p:=69) (by decide) nearWilliamson69Row fast (by decide +kernel)]
+    decide +kernel
 
 def nearWilliamson69 : Fin 4 → Matrix (ZMod 69) (ZMod 69) ℚ :=
   rowMatrices 69 nearWilliamson69Row

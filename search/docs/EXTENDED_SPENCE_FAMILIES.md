@@ -31,7 +31,11 @@ Together with the previously retained eight Spence families and one cubic
 family, this gives seventeen explicit families. Their existence proof covers
 every stage; it does not assert priority or novelty of every member. In
 particular some first expanded orders have classical independent constructions.
-The existing Lean verification remains scoped to the original nine families.
+The frozen Lean archive covers the original nine families. The current
+checkout also verifies the general quadratic-character starter and its
+iteration over every finite field of the stated size.
+[Prime-power proof](../../formal/ButsonTowers/FieldSpence.lean)
+· [Current proof inventory](FORMALIZATION.md)
 
 ## Strong source proof
 

@@ -1,4 +1,5 @@
 import ButsonTowers.Data.NearWilliamson.Core
+import ButsonTowers.Data.PackedCorr
 
 /-! Literal width-67 source. Primary data: https://www.cs.uleth.ca/~zaitsevv/nw/NW67.txt
 Raw data SHA256: 429c347b25e2f4eaf0924b5761fff114ce489794ee86da2f30cf5e322e1733a2.
@@ -27,7 +28,10 @@ theorem nearWilliamson67_symmetric_checked :
     checkQuadSymmetric 67 (tailRows nearWilliamson67Row) = true := by decide +kernel
 
 theorem nearWilliamson67_norm_checked :
-    checkQuadCorr 67 nearWilliamson67Row 268 = true := by decide +kernel
+    checkQuadCorr 67 nearWilliamson67Row 268 = true := by
+    let fast := packedRow ![0x75306af6965e37652, 0x6c604fbbfddf20636, 0x33a3cab79ed53c5cc, 0x53f077ac935ee0fca]
+    rw [checkQuadCorr_congr (p:=67) (by decide) nearWilliamson67Row fast (by decide +kernel)]
+    decide +kernel
 
 def nearWilliamson67 : Fin 4 → Matrix (ZMod 67) (ZMod 67) ℚ :=
   nearMatrices 67 nearWilliamson67Row

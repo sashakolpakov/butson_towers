@@ -176,11 +176,7 @@ $K+K^{\mathsf T}=2I$ gives $h\leq2\operatorname{rank}K$.
 Its rank is therefore exactly $h/2$. Paley I has a skew representative,
 so at $h=885924$ its rank is 442962.
 
-This comparison has a mathematical proof and an exact executable finite
-certificate. It is separate from the existing Lean existence proofs;
-no Lean formalization of the finite-field rank comparison is claimed.
-The full argument appears in the manuscript's section on recovered known
-orders.
+The construction manuscript gives the proof in its section on recovered orders. Lean checks the saved matrix, the Paley matrix and both exact ternary ranks. The executable certificate below independently replays the smaller rank calculation. See the {repo-file}`exact rank calculation <formal/ButsonTowers/UnrealRankExact.lean>` and the {repo-file}`two matrices <formal/ButsonTowers/UnrealRankPaley.lean>`.
 
 Replay both records from the repository root, after installing the project
 dependencies:

@@ -1,4 +1,5 @@
 import ButsonTowers.Data.NearWilliamson.Core
+import ButsonTowers.Data.PackedCorr
 
 /-! Literal width-79 source. Primary data: https://www.cs.uleth.ca/~zaitsevv/nw/NW79.txt
 Raw data SHA256: 7538d5a1ad9b3595e17f6752313ef533721e39bbd94e4459efaaa66e23601ecc.
@@ -27,7 +28,10 @@ theorem nearWilliamson79_symmetric_checked :
     checkQuadSymmetric 79 (tailRows nearWilliamson79Row) = true := by decide +kernel
 
 theorem nearWilliamson79_norm_checked :
-    checkQuadCorr 79 nearWilliamson79Row 316 = true := by decide +kernel
+    checkQuadCorr 79 nearWilliamson79Row 316 = true := by
+    let fast := packedRow ![0xc3d82deff89beef9b8e, 0x4c6d7c0b6246d03eb632, 0x3a4464aa5ffa5526225c, 0x2dce55070db0e0aa73b4]
+    rw [checkQuadCorr_congr (p:=79) (by decide) nearWilliamson79Row fast (by decide +kernel)]
+    decide +kernel
 
 def nearWilliamson79 : Fin 4 → Matrix (ZMod 79) (ZMod 79) ℚ :=
   nearMatrices 79 nearWilliamson79Row

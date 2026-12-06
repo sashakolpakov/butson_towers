@@ -124,8 +124,7 @@ orders**; the new periodic T127 ingredient is counted separately.
 The conditional paired-design construction adds twelve new finite orders,
 to the best of the author's knowledge after dated primary-source checks,
 and recovers three known orders. Their compact exact Gram and sign proofs have
-independent executable replay. They do not yet have Lean proofs; the
-existing 34-order, nine-family formal package retains its scope.
+independent executable replay. Lean constructs the necessary paired inputs and proves all fifteen orders. [Paired-design proof](../../formal/ButsonTowers/PairedEndpoints.lean)
 
 The [source inventory](SOURCE_INVENTORY.md) adds twelve new orders from
 19 published symmetric amicable inputs, including noncyclic scalar actions
@@ -136,15 +135,12 @@ finite orders and three known orders. The manuscript now states seventeen
 selected families: sixteen Spence specializations and one cubic family.
 Nineteen fixed-q Spence recurrences are verified, with three retained as
 construction controls. The uniform theorem gives `H(1262(q+1)q^r)` for every
-prime power `q=1 mod4` and integer `r>=0`. The original nine selected families
-have kernel-checked proofs; the eight added families have mathematical
-induction proofs and independent exact executable verification.
+prime power `q=1 mod4` and integer `r>=0`. Lean proves all seventeen selected families. [Formal inventory](FORMALIZATION.md)
 
 The [known-order table and comparison](sphinx/known-orders.md) records positive
 prior constructions for all 37 recovered orders. At order 885924, our
 sixth-root representative and the standard Paley matrix have different
-ranks over `F_3`, proving inequivalence. That finite-field comparison has
-a separate executable certificate and is outside the Lean existence proofs.
+ranks over `F_3`, proving inequivalence. Lean proves both ranks for the saved and Paley representatives. The executable certificate replays the calculation independently. [Formal witnesses](../../formal/ButsonTowers/UnrealRankPaley.lean)
 
 The [lower-order campaign](LOW_ORDER_SEARCH.md) seeks further periodic
 T-matrices, starting with length 223 and Hadamard order 2676. Length 167

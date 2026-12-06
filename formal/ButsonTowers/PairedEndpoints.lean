@@ -57,4 +57,8 @@ theorem fifteen_orders (n : ℕ) (hn : n ∈ listedOrders) : HadamardExists n :=
   obtain ⟨hp,hm,hq⟩ := arithmetic r hr
   exact family hp hm hq
 
+/-- The separate order also claimed by Pender, outside both counted lists. -/
+theorem hadamard_41368 : HadamardExists 41368 :=
+  family (r:=1033) (by norm_num) (by decide) (by norm_num)
+
 end ButsonTowers.PairedEndpoints

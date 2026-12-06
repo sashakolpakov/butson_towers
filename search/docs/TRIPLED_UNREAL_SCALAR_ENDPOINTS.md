@@ -25,8 +25,7 @@ At the known order 885924, the specific sixth-root representative is
 inequivalent to the standard Paley matrix and to every skew Hadamard matrix
 of that order: its rank over `F_3` is 246090, whereas a skew representative
 has rank 442962. The [comparison proof and replay](sphinx/known-orders.md)
-use a separate exact finite-field certificate. The order remains in the
-known-order count; the comparison is outside the Lean existence proofs.
+use an exact finite-field certificate. Lean independently proves both ranks for the actual matrices. The order belongs to the known-order count. [Formal witnesses](../../formal/ButsonTowers/UnrealRankPaley.lean)
 
 The registered next source at order 1053 would give H2657772, which is
 already known by Paley I with prime parameter 2657771. The

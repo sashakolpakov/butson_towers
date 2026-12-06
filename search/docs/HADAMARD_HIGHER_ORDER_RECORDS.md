@@ -288,8 +288,7 @@ Alpöge and retained primary-source checks. The other three, **54968, 88568
 and 91928**, are known by Seberry--Yamada with Turyn Williamson inputs; the
 prime pairs are (6871,6869), (11071,11069) and (11491,11489).
 The manuscript prints every source
-parameter and final order. These finite results add no claimed infinite
-family and have not yet been formalized in Lean.
+parameter and final order. Lean proves existence at each of the fifteen finite orders. [Paired-design proof](../../formal/ButsonTowers/PairedEndpoints.lean)
 
 The [pilot and priority evidence](../../certificates/scalar-lift/paired-od-pilot-20261128/README.md)
 keep the exact existence proofs, prior-construction checks and matrix-comparison

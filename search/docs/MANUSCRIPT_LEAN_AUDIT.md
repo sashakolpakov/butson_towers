@@ -5,17 +5,7 @@ its mathematical proof. The review checked the actual endpoint dependencies,
 not only the presence of similarly named lemmas. No incorrect construction,
 unproved endpoint assumption or finite-input mismatch was found.
 
-The current paper states forty-nine author-knowledge new finite orders and
-seventeen selected all-parameter families. This Lean correspondence audit covers
-the original thirty-four finite results and original nine families. The later
-paired-design orders, eight added Spence families and six extended-family first
-expansions have mathematical proofs and independent exact executable replay;
-no additional Lean theorem is claimed. Nineteen fixed-q Spence recurrences
-are verified computationally, while eleven remain in the Lean development.
-The uniform prime-power theorem uses the cited classical Turyn input theorem
-and mathematical induction. Literature novelty is recorded separately.
-The trace interpretation and the alternative sixth-root representatives have
-the precise formal scope described below.
+This record follows the proof modules in the frozen 34-order, nine-family verification package. The construction paper lists 49 author-knowledge new finite orders and 17 selected families. The current [proof inventory](FORMALIZATION.md) also tracks subsequent Lean proofs and the two theory manuscripts. The trace interpretation and alternate sixth-root representatives have the scope described below.
 
 ## Ordered proof correspondence
 
@@ -29,6 +19,7 @@ the precise formal scope described below.
 | Amicable substitution and order | `OrthogonalSubstitution.lean`: `tensor_substitute_gram`, `tensor_substitute_hadamard`; `Construction.exists_from_t` | Requires signs, pairwise A_i A_jᵀ=A_j A_iᵀ and the summed Gram. No extra symmetry/commutation assumption is hidden. The scale/cardinality equality is explicit. |
 | Group-algebra scalar interpretation | `FiniteGroupAlgebra.lean`: `regularAlgHom`, `regularAlgHom_injective`, `regular_star`, `regularAlgHom_trace`, `regularAlgHom_normalized_trace`, `group_algebra_identity_trace_metric` | Faithful unital rational action; inverse-group basis; inversion becomes transpose; normalized trace gives metric I. No field cancellation or cyclotomic decomposition is assumed. |
 | Trace metric and row Gram | `TraceTowers.trace_metric_adjoint`, `inverse_trace_metric_adjoint`, `weighted_trace_gram_transport`; `ScalarFrame.weighted_gram_block` | The row Gram uses the inverse metric on the correct side. Invertibility is supplied explicitly by the two inverse identities. |
+| Arbitrary incoming Hermitian form | [HermitianRestriction.lean](../../formal/ButsonTowers/HermitianRestriction.lean), especially `coordinate_pairing`, `full_trace_gram` and `tower_entries` | Restricting the full matrix preserves the Hermitian form and its Gram identity. Direct and iterated restriction agree in the product basis. |
 | Successive restrictions | `finite_free_trace_transitivity`, `tower_action_coordinates`, `tower_trace_metric`, `basis_gram_congruence` | Actual product-basis coordinates and traces are proved. Pair-index ordering is stated explicitly; swapping the pair coordinates is an indexing permutation. |
 | Rational sixth-root pair algebra | `SixthRootPair.lean`: `transpose_mul_of_mul_transpose`, `action_mul_transpose`, `action_add_transpose`, `action_transpose`, `action_polynomial`, `action_mul_left`, `imaginaryAction_transpose`, `imaginaryAction_square`, `coordinateAction_mul`, `coordinateAction_conjugate` | Derives the ten matrix identities from precisely the paired-matrix hypotheses and nonzero scale. |
 | Final scalar entry test | `ScalarFrame.frame_gram_block`, `framed_matrix_flat`, `framed_matrix_gram`, `framed_matrix_hadamard` | The scalar representation's adjoint property, frame norm, actual sign-entry test and final scale equality are separate hypotheses. |
@@ -75,42 +66,34 @@ It does not need, or claim, a general formal quadratic-character theorem.
 The orbit encoding in the paper is likewise expanded into literal inputs;
 Lean verifies every shift rather than assuming the encoding's covariance.
 
-The formal rank7572 endpoint uses the printed order3 Williamson quadruple.
-The cubic endpoint uses the printed real quadruple (A_r,B_r,B_r,B_r).
-The paper proves these same routes, then separately explains their scalar
-interpretations. The group-algebra interpretation is formally justified,
-but endpoint proofs use its equivalent concrete tensor formulas directly.
-They do not require an unproved decomposition of a group algebra into fields.
+The frozen proof of order 7572 uses the printed order-3 Williamson quadruple.
+Its cubic family uses the real quadruple $(A_r,B_r,B_r,B_r)$. The current
+proof also constructs the sixth-root representatives. It checks the sign
+frame from the T631 source, the four scalar images, and the Gram of each
+cubically iterated source. The scalar matrix at order 7572 and every cubic
+iterate satisfy the real Hadamard identity. The proofs of both constructions
+give no equivalence classification. [Sixth-root representatives](../../formal/ButsonTowers/SixthRootRepresentatives.lean)
 
-The paper's particular sixth-root field embedding, faithful module-dimension
-calculation and explicit Hermitian form are mathematical proofs in the text.
-The original formal development contains the general scalar-frame theorem;
-it does not construct that particular field or Hermitian form. The added
-`SixthRootPair.lean` proves the rational matrix identities underlying that
-illustration. The paragraph transferring an arbitrary incoming Hermitian matrix is proved
-in the manuscript; the existing formal trace module proves scalar trace
-metrics, their coordinate changes and tower identities, rather than that
-full matrix-valued statement as a named theorem. This generality is not a
-premise of any endpoint proof.
-
-This scope distinction does not weaken any of the thirty-four
-formal existence statements or original nine all-parameter theorems.
+The concrete field is the quadratic algebra with generator $\xi^2=-3$ and
+complex embedding $\xi\mapsto i\sqrt3$. Its action on the 2524 rational
+coordinates has field dimension 1262. Lean checks the particular positive
+Hermitian form, the equality of its field trace with the rational dot product,
+and the regular trace matrix in the basis $(1,\zeta)$. The separate general
+transfer also carries arbitrary incoming Hermitian matrices, including
+off-diagonal entries. [Sixth-root field and form](../../formal/ButsonTowers/SixthRootField.lean) · [General Hermitian transfer](../../formal/ButsonTowers/HermitianRestriction.lean)
 
 ## Separate comparison at a known order
 
 The manuscript's new proposition at order 885924 concerns the specific
 sixth-root representative, rather than only existence at that order.
 Its rank over the field with three elements is 246090, whereas every skew
-Hadamard matrix at the same order has rank 442962. The frame-module proof
-is given in the manuscript; the rank-195 calculation on the order-702
+Hadamard matrix at the same order has rank 442962. Lean identifies each entry of the archived integer matrix with the corresponding
+field block in the third iterate. The rank-195 calculation on the order-702
 source action has a separate exact factorization certificate in
 `certificates/scalar-lift/known-order-paley-comparison.json`, replayed by
 `search/code/known_order_comparisons.py`.
 
-This comparison and the prior-construction table of 37 known orders are
-outside the current Lean formalization. They do not add an axiom or a
-dependency to the existing 34-order/nine-family existence proof. No
-equivalence classification of the other thirty-six recovered orders is asserted.
+The frozen 34-order package predates this comparison. The current development checks both exact ranks, the two representative matrices and existence at all 37 table orders. The other thirty-six recovered orders have no equivalence classification here. [Formal witnesses](../../formal/ButsonTowers/UnrealRankPaley.lean) · [Current inventory](FORMALIZATION.md)
 
 ## Finite input checks
 

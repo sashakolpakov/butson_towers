@@ -5,8 +5,7 @@ finite exclusions, positive knownness gates and a verified external T463
 ingredient. Its conditional paired-design construction and bounded continuation
 add twelve real Hadamard orders, **new to the best of the author's knowledge**
 after dated primary-source checks, and recover three known orders. Their exact structural Gram proofs have
-independent executable replay; dense final replay and new Lean proofs are
-not claimed. The separately verified order 41368 representative has Pender's
+independent executable replay. The [Lean inventory](FORMALIZATION.md) tracks the formal proofs of the underlying constructions. The separately verified order 41368 representative has Pender's
 earlier existence claim and remains outside the counted inventory pending
 recovery of its old recipe and a matrix-equivalence comparison.
 
@@ -26,8 +25,7 @@ The [eight-family extension](EXTENDED_SPENCE_FAMILIES.md) adds six completed
 first expansions: three author-knowledge new orders and three known orders.
 The two largest parameters have exact verified starters and core identities,
 with implicit entry recipes and mathematical induction for all r; their first
-expanded sources are not materialized. The original 34 finite and nine-family
-Lean scope remains unchanged.
+expanded sources are not materialized. The frozen Lean package covers the original 34 finite results and nine families. The [current Lean inventory](FORMALIZATION.md) tracks the subsequent proofs.
 
 - [Complete source inventory](SOURCE_INVENTORY.md)
 - [All recovered known orders and matrix comparisons](sphinx/known-orders.md)
@@ -47,9 +45,8 @@ separately identified in their certificates.
 At the known order 885924, a separate exact rank calculation over
 `F_3` proves that our sixth-root representative is inequivalent to the
 standard Paley matrix and to every skew Hadamard representative of that
-order. This comparison does not classify the other known-order outputs
-and is outside the current Lean existence proofs. Its proof, certificate
-and replay command are in the [known-order comparison](sphinx/known-orders.md).
+order. Lean checks both ranks and the Hadamard identities of the two
+representatives. The other thirty-six known-order outputs have no equivalence classification here. [Formal witnesses](../../formal/ButsonTowers/UnrealRankPaley.lean) · [Certificate and replay](sphinx/known-orders.md)
 
 The finite Butson-Hadamard and generalized-weighing classifications remain
 in the original `hadamard` repository. Shared arithmetic support was copied

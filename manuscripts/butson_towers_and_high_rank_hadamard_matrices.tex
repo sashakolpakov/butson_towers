@@ -840,13 +840,14 @@ give the finite data, expanded calculations and verification programs.
 The source identities allow the largest matrices to be verified without
 storing them in full.
 
-Lean proofs cover the original thirty-four finite existence statements
-and nine families. The fifteen paired-design orders and the eight added
-Spence families, including their six individually checked first
-expansions, have mathematical proofs supported by independent exact
-computations;
-they have not been formalized in Lean. The matrix-inequivalence proof
-is also outside the Lean development. Appendix~\ref{app:verification-details}
+Lean proofs in the repository cover the 49 orders and seventeen families
+of Theorem~\ref{thm:main}, the 37 known orders in the comparison table,
+and the uniform prime-power construction. For the additional Spence
+and paired-design orders, the formal proof uses a quadratic-character
+model of the starter. The printed representatives have their own integer
+checks. For the inequivalence result at order $885924$, Lean verifies
+the two representative matrices and their different ranks over $\F_3$.
+Appendix~\ref{app:verification-details}
 records the precise formalization scope, software versions and
 reproduction instructions.
 
@@ -1237,7 +1238,10 @@ of the form obtained by direct restriction in the product basis.
 For products of number fields, perform these calculations in each
 component and sum with the specified trace weights. The formulas
 are linear in the trace, so the same argument carries the full form
-through the Butson towers defined in the introduction.
+through the Butson towers defined in the introduction. The Lean proof
+checks the coordinate pairing, the identity
+$\widehat T^*\widehat E\widehat T=w\widehat E$, and the equality of
+the two forms in the product basis.
 
 To obtain a sign matrix, we also need an entry condition at the last
 step. The next lemma allows any rational representation, including a
@@ -2420,8 +2424,8 @@ conditions without forming the final matrices. For $q=10301,30757$,
 we checked the finite starters independently but did not compute their
 first-step coefficient rows. Those first steps are therefore omitted from
 the finite list above, although Theorem~\ref{thm:uniform-spence} proves
-existence at every step. These eight families and six finite examples
-have not been formalized in Lean.
+existence at every step. The uniform Lean theorem specializes to all
+eight families and the six listed examples.
 
 
 \subsection{Integer check for the additional Spence sources}
@@ -2857,9 +2861,9 @@ $B_rB_r^{\mathsf T}$. Hence
  \widetilde H_r=X_0\otimes A_r+(X_1+X_2+X_3)\otimes B_r
 \]
 is a real Hadamard matrix of order $2524n_r=32812\cdot3^r$.
-The Lean existence proof formalizes this construction.
-We can obtain matrices of the same orders from sixth-root sources,
-although the two constructions need not give the same matrices.
+The Lean proof verifies this construction for every $r$. It also verifies
+the sixth-root realization below, which gives another explicit matrix
+at each of the same orders.
 
 For the scalar interpretation of $A_r,B_r$, put
 \[
@@ -3031,7 +3035,8 @@ the earlier constructions in Section~\ref{sec:known-orders}. The Gram and sign
 identities prove the result without forming the final matrices.
 Independent programs in the repository check every cyclic Gram
 coefficient of the inputs, the finite Paley identities and the transfer
-identities. These fifteen cases have not been formalized in Lean.
+identities. The Lean proof constructs a paired input at each of these
+fifteen orders and checks the transfer to a real Hadamard matrix.
 
 \subsection{Integer check for the paired-design inputs}\label{app:paired-integer}
 
@@ -3627,10 +3632,10 @@ repository checkout,
 audits directly.
 
 This frozen package proves the original 34 finite existence statements
-and nine families. The current repository supplies exact source and construction checks
-for the later paired constructions and eight added Spence families.
-Their existence proofs are given in the main text; these extensions
-are outside the frozen Lean package's scope. The next subsection lists the formal statements and their assumptions.
+and nine families. The repository's current Lean development also proves
+the paired constructions and the uniform prime-power theorem. Run
+\texttt{./scripts/check\_formal.sh} from the repository root to build
+the proof and audit it against the lists printed in this paper.
 
 \subsection{Verification and availability}\label{sec:verification}
 
@@ -3654,26 +3659,28 @@ functions, not on the search that found them.
 
 The formal development uses Lean~4.32.0. Its pinned mathlib revision is
 \begin{center}\small\texttt{81a5d257c8e410db227a6665ed08f64fea08e997}.\end{center}
-It proves the original thirty-four existence statements and nine
-families for every nonnegative integer parameter, from explicit finite
-witnesses. The finite inputs include T127 and T631, $27$ Williamson
+The frozen package proves the original thirty-four existence statements
+and nine families for every nonnegative integer parameter. Its finite
+inputs include T127 and T631, $27$ Williamson
 quadruples, twelve additional symmetric amicable quadruples, eight
 strong starters and the order-$13$ pair. The proofs establish
 the Gram identities and sign entries.
 
-The fifteen paired-design orders are proved in Section~\ref{sec:paired-design}
-and independently checked by exact computation. The six later finite
-Spence examples and eight additional families follow from the finite
-calculations and induction in Section~\ref{sec:uniform-spence}.
-These extensions have not been formalized in Lean. The formal proofs
-establish existence, not novelty in the literature.
-Proposition~\ref{prop:inequivalent-paley} also lies outside the Lean
-development; it uses the separate finite-field rank certificate.
-The Lean existence proof does not identify its matrix with the particular
-saved matrix, which has the independent integer verification described
-above.
+The current development proves existence for all 86 orders in the two
+lists and for every member of the seventeen selected families. In the
+additional Spence cases it builds a repeated-member starter directly
+from a finite field. In the paired cases it combines that starter with
+the order-$20$ coefficient arrays and proves the bordered transfer.
+These proofs allow a different basis for the starter. The integer
+replay checks the particular representatives used in this paper,
+including the rank calculation in Proposition~\ref{prop:inequivalent-paley}.
+Lean also checks the saved matrix using its own reversal convention
+$u+v=-1$. It derives its ternary rank $1262\cdot195=246090$ and proves
+rank $442962$ for every skew Hadamard matrix of this order, including
+the Paley representative.
+The priority statements rest on the literature checks in Section~1.
 
-The Lean development uses the reversal $u+v=0$. Its convention lemmas
+The general Goethals--Seidel proof uses the reversal $u+v=0$. Its convention lemmas
 recover the reversal $u+v=-1$ used here by simultaneous row and column
 translation by $316$ modulo $631$, or $64$ modulo $127$.
 It verifies the character matrices from their explicit integer
@@ -3690,8 +3697,13 @@ recurrence statements. The sources compiled successfully after extraction
 into a fresh directory. Each audited statement uses only Lean's standard
 axioms \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound};
 the audit lists these dependencies for each statement. The ten rational
-matrix identities assume the proved $P,Q$ identities and $d\ne0$;
-they do not formalize the particular cyclotomic field or Hermitian form.
+matrix identities use the proved $P,Q$ identities and $d\ne0$.
+The current repository also checks the quadratic field, its Hermitian form
+on the $2524$ rational coordinates, the sixth-root construction at order
+$7572$, and the cubic representatives of \eqref{eq:cubic-representative-main}
+at every iteration. For the third iterate it identifies each field block
+with the stored representative used in the ternary-rank comparison.
+The general transfer for an arbitrary incoming Hermitian matrix is proved in \path{HermitianRestriction.lean}.
 The repository gives instructions for repeating the build and axiom check
 and preserves the earlier proof and construction records unchanged.
 

@@ -218,8 +218,7 @@ source checks from the all-parameter recurrence proof.
 ## Extended Spence families
 
 Eight fixed-q recurrences, complete nondense starter/core checks, bounded
-first-stage replay and implicit entry access. Their all-parameter mathematical
-proof does not extend the original Lean scope.
+first-stage replay and implicit entry access. The uniform finite-field proof in Lean covers every stage of these eight families.
 
 ```{eval-rst}
 .. automodule:: search.code.extended_spence_families
