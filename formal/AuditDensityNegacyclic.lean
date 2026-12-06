@@ -1,0 +1,24 @@
+import ButsonTowers.PaleyFourBlocks
+import ButsonTowers.DensityNegacyclicWords
+
+#print axioms ButsonTowers.DensityNegacyclic.shift_orthogonal
+#print axioms ButsonTowers.DensityNegacyclic.shift_reverse
+#print axioms ButsonTowers.DensityNegacyclic.parity_polynomial
+#print axioms ButsonTowers.DensityNegacyclic.four_blocks
+#print axioms ButsonTowers.DensityNegacyclic.transpose_in_range
+#print axioms ButsonTowers.DensityNegacyclic.twoN_of_pair
+#print axioms ButsonTowers.DensityNegacyclic.four_blocks_of_NG
+#print axioms ButsonTowers.DensityNegacyclic.G_t_of_pair
+#print axioms ButsonTowers.DensityNegacyclic.G_t
+
+#print axioms ButsonTowers.DensityNegacyclic.eq_aeval_first_row
+#print axioms ButsonTowers.DensityNegacyclic.NGWords.toPair
+#print axioms ButsonTowers.DensityNegacyclic.G_t_from_words
+#print axioms ButsonTowers.DensityNegacyclic.sixLetterPair
+#print axioms ButsonTowers.DensityNegacyclic.twelve_times_t
+#print axioms ButsonTowers.SkewPaleyField.hadamard
+#print axioms ButsonTowers.DensityNegacyclic.ConferenceNormalForm.two_periodic
+#print axioms ButsonTowers.DensityNegacyclic.ConferenceNormalForm.transformed_entry
+#print axioms ButsonTowers.DensityNegacyclic.ConferenceNormalForm.sixteen_polynomials
+#print axioms ButsonTowers.DensityNegacyclic.paley_four_blocks
+#print axioms ButsonTowers.DensityNegacyclic.G_t_from_paley

@@ -1,0 +1,24 @@
+import ButsonTowers.BlockBootstrapOrders
+import ButsonTowers.CombinedDensitySeeds
+import ButsonTowers.MultiplicativeSeeds
+import ButsonTowers.DensityNegaperiodic631
+
+#print axioms ButsonTowers.MultiplicativeOrders.design_seed
+#print axioms ButsonTowers.MultiplicativeOrders.two_design_shifted_prime_orders
+#print axioms ButsonTowers.MultiplicativeOrders.first_design_order
+#print axioms ButsonTowers.MultiplicativeOrders.first_design_count
+#print axioms ButsonTowers.MultiplicativeOrders.doubled_first_design_count
+#print axioms ButsonTowers.MultiplicativeOrders.fixed_design_list_orders
+#print axioms ButsonTowers.DensityNegacyclic.G_631
+
+#print axioms ButsonTowers.MultiplicativeOrders.combined_design_orders
+#print axioms ButsonTowers.MultiplicativeOrders.combined_design_counts
+
+#print axioms ButsonTowers.MultiplicativeOrders.two_source_design_orders
+
+#print axioms ButsonTowers.UnrealRank.savedSeed_rank
+#print axioms ButsonTowers.UnrealRank.paleySeed_rank
+#print axioms ButsonTowers.BlockBootstrap.block_ranks
+#print axioms ButsonTowers.BlockBootstrap.inequivalent_doublings
+
+#print axioms ButsonTowers.MultiplicativeOrders.structured_design_631

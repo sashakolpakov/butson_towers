@@ -1,0 +1,93 @@
+import ButsonTowers.NamedSourceClosure
+import ButsonTowers.WilliamsonFamilyProduct
+import ButsonTowers.WilliamsonFamilyInputs
+import ButsonTowers.DensityZeroClosure
+import ButsonTowers.TwoSourceDensity
+import ButsonTowers.FordCounting
+import ButsonTowers.MultiplicativeTheorems
+import ButsonTowers.SpenceListProducts
+import ButsonTowers.CombinedPrimeDoublings
+import ButsonTowers.PaleyPairedCore
+import ButsonTowers.PeriodicBlockSubstitution
+import ButsonTowers.PeriodicBlockPolynomials
+import ButsonTowers.DensityNegaperiodicFamily
+
+
+#print axioms ButsonTowers.OrthogonalProducts.pair_of_hadamards
+#print axioms ButsonTowers.OrthogonalProducts.binary
+#print axioms ButsonTowers.OrthogonalProducts.four
+#print axioms ButsonTowers.MultiplicativeOrders.least_product_cost
+#print axioms ButsonTowers.MultiplicativeOrders.graft_cost
+#print axioms ButsonTowers.MultiplicativeOrders.optimal_hadamard_product
+#print axioms ButsonTowers.MultiplicativeOrders.firstFamily_error_bound
+#print axioms ButsonTowers.MultiplicativeOrders.firstPrimeCore_bin
+#print axioms ButsonTowers.MultiplicativeOrders.firstFamily_interval_estimate
+#print axioms ButsonTowers.MultiplicativeOrders.firstPrimeCore_asymptotic
+#print axioms ButsonTowers.MultiplicativeOrders.firstFamily_asymptotic
+#print axioms ButsonTowers.MultiplicativeOrders.shiftedProduct_iff_fordValue
+#print axioms ButsonTowers.PaleyOrders.odd_prime
+#print axioms ButsonTowers.PaleyPairedCore.field_core
+#print axioms ButsonTowers.MultiplicativeOrders.ford_squareFull_summable
+#print axioms ButsonTowers.MultiplicativeOrders.fordValue_satisfies_inputs
+#print axioms ButsonTowers.MultiplicativeOrders.ford_interval_from_general_estimates
+#print axioms ButsonTowers.MultiplicativeOrders.shifted_prime_hadamard_orders
+#print axioms ButsonTowers.MultiplicativeOrders.fixed_seed_orders
+#print axioms ButsonTowers.MultiplicativeOrders.fixed_seed_ford
+
+#print axioms ButsonTowers.PeriodicBlockSubstitution.extract_gram
+#print axioms ButsonTowers.PeriodicBlockSubstitution.blocksOfPolynomials
+#print axioms ButsonTowers.PeriodicBlockSubstitution.from_t
+
+#print axioms ButsonTowers.MultiplicativeOrders.one_design_binary
+#print axioms ButsonTowers.MultiplicativeOrders.one_design_optimal
+#print axioms ButsonTowers.MultiplicativeOrders.SpenceChoice.bare
+#print axioms ButsonTowers.MultiplicativeOrders.spence_design_list
+#print axioms ButsonTowers.MultiplicativeOrders.optimized_order_identity
+
+#print axioms ButsonTowers.DensityNegacyclic.G_t_of_pair
+#print axioms ButsonTowers.DensityNegacyclic.G_t
+
+#print axioms ButsonTowers.MultiplicativeOrders.firstFamily_layers_disjoint
+#print axioms ButsonTowers.MultiplicativeOrders.firstFamily_doublings_count
+#print axioms ButsonTowers.MultiplicativeOrders.dyadic_bin_majorant
+#print axioms ButsonTowers.MultiplicativeOrders.sum_dyadic_bins
+#print axioms ButsonTowers.MultiplicativeOrders.firstFamily_doubling_orders
+#print axioms ButsonTowers.MultiplicativeOrders.firstFamily_doublings_asymptotic
+
+#print axioms ButsonTowers.MultiplicativeOrders.secondFamily_error_bound
+#print axioms ButsonTowers.MultiplicativeOrders.primeOutput_closed_asymptotic
+#print axioms ButsonTowers.MultiplicativeOrders.secondFamily_asymptotic
+#print axioms ButsonTowers.MultiplicativeOrders.primeOutput_overlap
+#print axioms ButsonTowers.MultiplicativeOrders.combinedFamily_asymptotic
+#print axioms ButsonTowers.MultiplicativeOrders.combinedFamily_overlap
+#print axioms ButsonTowers.MultiplicativeOrders.disjointed_bin_density
+#print axioms ButsonTowers.MultiplicativeOrders.combinedDoublings_asymptotic
+
+#print axioms ButsonTowers.MultiplicativeOrders.shifted_prime_reciprocals_unbounded
+#print axioms ButsonTowers.MultiplicativeOrders.twoSource_orders
+#print axioms ButsonTowers.MultiplicativeOrders.twoSource_valuation
+#print axioms ButsonTowers.MultiplicativeOrders.twoSource_asymptotic
+
+#print axioms ButsonTowers.MultiplicativeOrders.sourceClosure_budget
+#print axioms ButsonTowers.MultiplicativeOrders.sourceReciprocal_le
+#print axioms ButsonTowers.MultiplicativeOrders.fixedProducts_largest
+#print axioms ButsonTowers.MultiplicativeOrders.fixedProducts_count
+#print axioms ButsonTowers.MultiplicativeOrders.fixedProducts_sparse
+#print axioms ButsonTowers.MultiplicativeOrders.sourceClosure_density_zero
+#print axioms ButsonTowers.MultiplicativeOrders.sourceClosure_admissible_proportion
+
+#print axioms ButsonTowers.WilliamsonProduct.Quad.transport
+#print axioms ButsonTowers.WilliamsonProduct.spenceQuad
+#print axioms ButsonTowers.MultiplicativeOrders.SpenceChoice.quad
+
+#print axioms ButsonTowers.MultiplicativeOrders.sourceClosure_valuation_budget
+#print axioms ButsonTowers.WilliamsonProduct.combine
+#print axioms ButsonTowers.MultiplicativeOrders.structured_spence_list
+#print axioms ButsonTowers.MultiplicativeOrders.structured_spence_design
+#print axioms ButsonTowers.MultiplicativeOrders.firstFamily_thin
+#print axioms ButsonTowers.MultiplicativeOrders.secondFamily_thin
+#print axioms ButsonTowers.MultiplicativeOrders.paleyOrders_thin
+#print axioms ButsonTowers.MultiplicativeOrders.thin_geometric
+#print axioms ButsonTowers.MultiplicativeOrders.manuscriptSources_thin
+#print axioms ButsonTowers.MultiplicativeOrders.manuscriptSources_include_one
+#print axioms ButsonTowers.MultiplicativeOrders.manuscriptClosure_density_zero

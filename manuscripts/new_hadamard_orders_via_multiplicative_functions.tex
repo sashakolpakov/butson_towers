@@ -1291,6 +1291,21 @@ with other published representatives is a separate question.
 
 \section{Reproduction and proof scope}\label{app:scope}
 
+The repository also contains Lean proofs of the matrix constructions
+and counts of distinct orders, including the fixed-seed bound from
+Ford's estimates and the density-zero theorem for the stated product rules.
+Lean also verifies both ranks at order $885924$ and the resulting count
+of inequivalent matrices at every doubling. The analytic inputs include
+Ford's estimates, the prime number theorem in the two odd classes
+modulo four, and an upper-bound sieve for two linear forms.
+The proof inventory in \texttt{formal/MULTIPLICATIVE\_ORDERS\_VERIFICATION.md}
+gives the statements and their other classical inputs. For the particular
+Paley matrix, Lean starts from Delsarte, Goethals and Seidel's negacyclic
+conference form~\cite[Corollary~7.2]{dgs} and checks the equivalence
+to the sixteen blocks of Lemma~\ref{lem:Paleyfourblocks}. From a repository
+checkout, \texttt{./scripts/check\_formal.sh} builds the proofs and checks
+their dependencies.
+
 The source package accompanying this article includes a self-contained
 finite replay bundle in \texttt{anc/replay/}. After extracting the package,
 use Python~3.11 or later and run
@@ -1435,5 +1450,10 @@ existence of Hadamard matrices}, aiXiv/Hexagon 2611.00465v1,
 \url{https://aixiv.online/abs/2611.00465v1}.
 Author repository, checked at
 \href{https://github.com/L-iet/HadamardBound/tree/971eea9a79de3e3977f03c9c4dabea01532e83c8}{commit \texttt{971eea9}}.
+\bibitem{dgs}
+P.~Delsarte, J.~M.~Goethals and J.~J.~Seidel,
+Orthogonal matrices with zero diagonal.~II,
+\emph{Canad. J. Math.} \textbf{23} (1971), 816--832.
+
 \end{thebibliography}
 \end{document}
