@@ -1,5 +1,6 @@
 import ButsonTowers.TensorSectionCounts
 import ButsonTowers.TensorSignSections
+import ButsonTowers.TensorSectionObstruction
 
 #print axioms ButsonTowers.TensorCharacterSections.character_is_sign
 #print axioms ButsonTowers.TensorCharacterSections.section_gram_entry
@@ -9,3 +10,6 @@ import ButsonTowers.TensorSignSections
 #print axioms ButsonTowers.TensorCharacterSections.binary_field_section_count
 #print axioms ButsonTowers.TensorSignSections.section_switching
 #print axioms ButsonTowers.TensorSignSections.switching_gram
+#print axioms ButsonTowers.TensorCharacterSections.row_group_exponent_two
+#print axioms ButsonTowers.TensorCharacterSections.sign_character_order
+#print axioms ButsonTowers.TensorSignSections.section_gram_charpoly

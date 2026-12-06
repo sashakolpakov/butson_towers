@@ -86,7 +86,11 @@ multiplicities, hence zero. The full section is the Kronecker product of
 these local tables. \(\square\)
 
 In particular a sign-valued multicharacter can have a Hadamard section
-only at a power of two. The binary-field construction attains the bound
+only at a power of two. In fact, multiplicativity in the free **row**
+coordinate alone forces this. The row indexed by the square of any group
+element consists of ones, as does the identity row. Orthogonality makes
+the two row labels equal. Thus every element has square one, and the
+finite row group has order a power of two. The binary-field construction attains the bound
 at every such order. Finite-field multiplication is the classical source
 here. Its relation to nondegenerate three-coordinate tensors extends to
 semifields. [Knuth, *Finite semifields and projective planes*](https://doi.org/10.1016/0021-8693(65)90018-9)
@@ -150,7 +154,7 @@ Gram estimate using just orders 2 and 12.
 [Alexeev, Jasper and Mixon](https://arxiv.org/abs/2511.14653)
 · [Donor estimate and hypotheses](near_binary_signal_transforms.md#how-the-donor-distance-controls-binary-rounding)
 
-**Corollary.** For every \(n\) there are sign tensors of width \(n\) on
+**Corollary.** For every \(n\ge2\) there are sign tensors of width \(n\) on
 any number \(d\ge2\) of axes such that, as \(n\to\infty\), every
 two-coordinate section \(S\) satisfies
 \[
@@ -204,16 +208,17 @@ Gram error per row after normalization tends to zero along such orders.
 
 Lean constructs a nontrivial rational sign character, computes every row
 inner product, and counts exactly \((2^r-1)^k\) successful choices of \(k\)
-fixed coordinates. A second proof shows that each section of the product
+fixed coordinates. Lean also proves the power-of-two obstruction for a multiplicative row coordinate. A separate proof shows that each section of the product
 over pairs is obtained from the donor by row and column signs. The complex
 optimality result and the all-width asymptotic estimates above have written
 proofs. [Character calculation](../../formal/ButsonTowers/TensorCharacterSections.lean)
 · [Exact count](../../formal/ButsonTowers/TensorSectionCounts.lean)
-· [Switching identity](../../formal/ButsonTowers/TensorSignSections.lean)
+· [Obstruction](../../formal/ButsonTowers/TensorSectionObstruction.lean)
+· [Switching identity and Gram polynomial](../../formal/ButsonTowers/TensorSignSections.lean)
 
 From `formal/` run
 
 ```sh
-lake build ButsonTowers.TensorSectionCounts ButsonTowers.TensorSignSections
+lake build ButsonTowers.TensorSectionCounts ButsonTowers.TensorSectionObstruction ButsonTowers.TensorSignSections
 lake env lean AuditTensorSections.lean
 ```

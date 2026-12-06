@@ -1,5 +1,6 @@
 import ButsonTowers.ScalarFrame
 import Mathlib.Tactic.Ring
+import Mathlib.LinearAlgebra.Matrix.Charpoly.Basic
 
 /-! Every coordinate section of the product over pairs has the donor's Gram
 matrix up to switching row signs. This applies to arbitrary square sign donors. -/
@@ -74,5 +75,29 @@ theorem switching_gram {α : Type*} [Fintype α] (H S : Matrix α α ℚ) (l r :
   apply Finset.sum_congr rfl
   intro t _
   rcases hr t with h | h <;> rw [h] <;> ring
+
+/-- The squared singular values, including multiplicities and zeros, agree
+for every coordinate section. We express this over the rationals by the
+characteristic polynomial of its row Gram. -/
+theorem section_gram_charpoly {α : Type*} [Fintype α] [DecidableEq α] {d : ℕ}
+    (H : Matrix α α ℚ) (hH : IsSignMatrix H) (z : Fin d → α)
+    (i j : Fin d) (hij : i < j) :
+    let S : Matrix α α ℚ := fun x y => pairProduct H (fill z i j x y)
+    (S * S.transpose).charpoly = (H * H.transpose).charpoly := by
+  let S : Matrix α α ℚ := fun x y => pairProduct H (fill z i j x y)
+  obtain ⟨l, r, hl, hr, hs⟩ := section_switching H hH z i j hij
+  let D := Matrix.diagonal l
+  have hD : D * D = 1 := by
+    rw [Matrix.diagonal_mul_diagonal, ← Matrix.diagonal_one]
+    congr 1
+    funext x
+    rcases hl x with e | e <;> simp [e]
+  have heq : S * S.transpose = D * (H * H.transpose * D) := by
+    ext x y
+    rw [switching_gram H S l r hr hs]
+    simp only [D, Matrix.diagonal_mul, Matrix.mul_diagonal]
+    ring
+  change (S * S.transpose).charpoly = _
+  rw [heq, Matrix.charpoly_mul_comm D, Matrix.mul_assoc, hD, Matrix.mul_one]
 
 end ButsonTowers.TensorSignSections
