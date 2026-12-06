@@ -10,6 +10,8 @@ text through page 11. [PDF](../manuscripts/new_hadamard_orders_via_multiplicativ
 Hadamard order. [PDF](../manuscripts/hadamard_orders_in_short_intervals.pdf) ·
 [LaTeX source](../manuscripts/hadamard_orders_in_short_intervals.tex)
 
+[Choosing a tensor section](proofs/tensor_character_sections.md) gives an exact probability for sign matrices at binary field widths and an elementary approximation in every dimension. The note specifies which parts Lean checks.
+
 In every dimension \(n\), one can encode and recover signals with exactly
 Hadamard gain using a real square matrix whose coefficients differ in
 magnitude from one by at most \(n^{-1/2+o(1)}\). For square binary

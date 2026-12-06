@@ -1,0 +1,11 @@
+import ButsonTowers.TensorSectionCounts
+import ButsonTowers.TensorSignSections
+
+#print axioms ButsonTowers.TensorCharacterSections.character_is_sign
+#print axioms ButsonTowers.TensorCharacterSections.section_gram_entry
+#print axioms ButsonTowers.TensorCharacterSections.fixed_coordinates_iff
+#print axioms ButsonTowers.TensorCharacterSections.exists_binary_character
+#print axioms ButsonTowers.TensorCharacterSections.count_sections
+#print axioms ButsonTowers.TensorCharacterSections.binary_field_section_count
+#print axioms ButsonTowers.TensorSignSections.section_switching
+#print axioms ButsonTowers.TensorSignSections.switching_gram
