@@ -1,0 +1,80 @@
+import ButsonTowers.ShortIntervalSymmetricPairs
+import ButsonTowers.ShortIntervalMultiplicity
+import ButsonTowers.ShortIntervalSymmetricPacket
+import ButsonTowers.ShortIntervalIteratedLogs
+import ButsonTowers.ShortIntervalCount
+
+#print axioms ButsonTowers.ShortIntervals.product_order
+#print axioms ButsonTowers.ShortIntervals.dyadic_multiple
+#print axioms ButsonTowers.ShortIntervals.short_interval
+#print axioms ButsonTowers.ShortIntervals.grid_count
+#print axioms ButsonTowers.ShortIntervals.width_recurrences
+#print axioms ButsonTowers.ShortIntervalDigits.lift_block
+#print axioms ButsonTowers.ShortIntervalDigits.matching_product
+#print axioms ButsonTowers.ShortIntervalDigits.remove_block
+#print axioms ButsonTowers.ShortIntervalPacket.periodize
+#print axioms ButsonTowers.ShortIntervalPacket.spread
+#print axioms ButsonTowers.ShortIntervalPacket.Certificate.order
+#print axioms ButsonTowers.ShortIntervalPacket.interval_from_packets
+#print axioms ButsonTowers.ShortIntervalPacket.productTap_colours
+#print axioms ButsonTowers.ShortIntervalPacket.delayed_product_gram
+#print axioms ButsonTowers.ShortIntervalPacket.reversed_block_gram
+#print axioms ButsonTowers.ShortIntervalLengths.pack_three
+#print axioms ButsonTowers.ShortIntervalLengths.chain_packet
+#print axioms ButsonTowers.ShortIntervalLengths.reduce_excess
+#print axioms ButsonTowers.ShortIntervalLengths.restore_exact
+#print axioms ButsonTowers.ShortIntervalPacket.widen_certificate
+#print axioms ButsonTowers.ShortIntervalLengths.group_factors
+#print axioms ButsonTowers.ShortIntervalLengths.summand_budget
+#print axioms ButsonTowers.ShortIntervalLengths.weak_step_from_smooth
+#print axioms ButsonTowers.ShortIntervalBound.uniform_base
+#print axioms ButsonTowers.ShortIntervalBound.logarithmic_excess
+#print axioms ButsonTowers.ShortIntervalBound.exact_step
+#print axioms ButsonTowers.ShortIntervalBound.interval_of_weak_steps
+#print axioms ButsonTowers.ShortIntervalBound.packetAt_unit
+#print axioms ButsonTowers.ShortIntervalBound.packetAt_widen
+#print axioms ButsonTowers.ShortIntervalBound.short_interval_from_smooth
+#print axioms ButsonTowers.ShortIntervalPacket.eval_product
+#print axioms ButsonTowers.ShortIntervalPacket.series_gram_of_lags
+#print axioms ButsonTowers.ShortIntervalPacket.certificate_of_series_gram
+#print axioms ButsonTowers.ShortIntervalPacket.product_certificate
+#print axioms ButsonTowers.ShortIntervalBound.packetAt_product
+#print axioms ButsonTowers.ShortIntervalBound.short_interval_from_smooth_and_insertion
+#print axioms ButsonTowers.ShortIntervalPacket.reverse_laurent_gram
+#print axioms ButsonTowers.ShortIntervalPacket.insertion_block_gram
+#print axioms ButsonTowers.ShortIntervalPacket.insertion_word_gram
+#print axioms ButsonTowers.ShortIntervalPacket.exterior_gram
+#print axioms ButsonTowers.ShortIntervalPacket.middle_gram
+#print axioms ButsonTowers.ShortIntervalPacket.insertion_certificate
+#print axioms ButsonTowers.ShortIntervalBound.packetAt_insert
+#print axioms ButsonTowers.ShortIntervalLengths.primeSmooth_of_logSmooth
+#print axioms ButsonTowers.ShortIntervalLengths.threeSmooth_of_primeSmooth
+#print axioms ButsonTowers.ShortIntervalBound.hadamard_orders_in_short_intervals
+#print axioms ButsonTowers.ShortIntervalBound.dyadic_multiples_of_prescribed_order
+#print axioms ButsonTowers.ShortIntervalBound.hadamard_orders_in_fixed_ratio_intervals
+#print axioms ButsonTowers.ShortIntervalBound.iterated_log_gap
+
+#print axioms ButsonTowers.ShortIntervalClifford.families
+#print axioms ButsonTowers.ShortIntervalSymmetric.packetWords
+#print axioms ButsonTowers.ShortIntervalSymmetric.assemble
+#print axioms ButsonTowers.ShortIntervalSymmetric.fromWords
+#print axioms ButsonTowers.ShortIntervalSymmetric.symmetric_from_packetAt
+#print axioms ButsonTowers.ShortIntervalSymmetric.symmetric_dyadic_order_of_odd_part
+#print axioms ButsonTowers.ShortIntervalSymmetric.all_larger_symmetric_exponents
+
+#print axioms ButsonTowers.ShortIntervalMultiplicity.normalize_hadamard
+#print axioms ButsonTowers.ShortIntervalMultiplicity.design_of_hadamard
+#print axioms ButsonTowers.ShortIntervalMultiplicity.Design.core_parameters
+#print axioms ButsonTowers.ShortIntervalMultiplicity.Design.hadamard
+#print axioms ButsonTowers.ShortIntervalMultiplicity.select_classes
+#print axioms ButsonTowers.ShortIntervalMultiplicity.family_le_class_count
+#print axioms ButsonTowers.ShortIntervalMultiplicity.merchant_matrix_count
+#print axioms ButsonTowers.ShortIntervalMultiplicity.inequivalent_matrices_in_short_intervals
+
+#print axioms ButsonTowers.ShortIntervalClifford.tensorWord_swap
+#print axioms ButsonTowers.ShortIntervalPairs.cyclic_correlations
+#print axioms ButsonTowers.ShortIntervalPairs.cycle_cases
+#print axioms ButsonTowers.ShortIntervalPairs.stored_gram
+#print axioms ButsonTowers.ShortIntervalPairs.occupied
+#print axioms ButsonTowers.ShortIntervalSymmetric.finite_bound_of_reflection
+#print axioms ButsonTowers.ShortIntervalSymmetric.symmetric_from_word_pairs
