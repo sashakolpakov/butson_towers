@@ -1,6 +1,6 @@
 # Butson Towers
 
-The three papers are in [manuscripts/](manuscripts/README.md). Each PDF sits beside its title-named LaTeX source. The index gives the build commands, proof and reproduction guides, and Hexagon editions.
+The three papers are in [manuscripts/](manuscripts/README.md). Each PDF sits beside its title-named LaTeX source. The index gives the build commands, proof and reproduction guides, and Hexagon editions. The [Lean inventory](search/docs/FORMALIZATION.md) records which theorems have been checked and which still require external results.
 
 | Paper | PDF | LaTeX source |
 |---|---|---|
@@ -12,10 +12,9 @@ The [search guide](search/README.md) covers explicit matrices, source families a
 
 The constructive ledger contains 86 completed orders: 49 new to the best of
 the author's knowledge and 37 with earlier existence constructions. Its
-manuscript gives seventeen selected infinite families. The original Lean
-formalization covers 34 orders and nine families; the theory work adds no
-Lean claims. [Exact scopes and qualifications](search/docs/RESULTS_SCOPE.md)
-remain part of the result statements.
+manuscript gives seventeen selected infinite families. The [construction ledger](search/docs/RESULTS_SCOPE.md)
+gives the source and novelty status of each claim. The [proof inventory](search/docs/FORMALIZATION.md)
+describes the current Lean coverage of all three papers.
 
 At every signal dimension \(n\), a real square transform can give
 exactly the gain of a Hadamard matrix at the same total energy. Every
@@ -34,6 +33,8 @@ With a fresh random assignment of input signs and labels at each scan,
 the comparison extends to the entire decoded signal.
 [Fixed binary transform for prescribed outputs](theory/proofs/square_sign_gaussian_law.md#a-fixed-binary-transform-for-prescribed-outputs) ·
 [Full-output Gaussian comparison](theory/proofs/square_sign_gaussian_law.md)
+
+At every sufficiently large width, each row can choose its signs independently on \(\lfloor n^{1/4}\rfloor\) prescribed positions while all the resulting matrices stay nearly orthogonal. The sections represent \(2^{(1+o(1))n^{5/4}}\) equivalence classes. [Tensor construction and proof](theory/proofs/independent_row_sections.md)
 
 The theory area separates proven existence formulas, asymptotic counting
 arguments and finite computational replays. Its source families, mixed products and classical shifted-prime products

@@ -63,21 +63,16 @@ Use `search/docs/RESULTS_SCOPE.md` for the precise scope of a completed result.
 
 # Formalization status
 
-- The original thirty-four announced orders and nine output families (eight Spence-source
-  families and the cubic family) have complete Lean existence proofs from
-  literal finite witnesses. See
-  `search/docs/FORMALIZATION.md` and the portable verification package for their
-  precise scope. The current paired-design extension adds twelve author-knowledge
-  new orders and three recovered known orders with exact executable proofs;
-  no additional Lean existence proofs are claimed. The current inventory has
-  86 distinct completed orders (49 author-knowledge new and 37 known) and
-  seventeen selected families (sixteen Spence specializations and one cubic).
-  The eight added Spence families have mathematical induction proofs and
-  independent exact executable replay; they do not expand the original
-  34-order/nine-family Lean scope. Nineteen fixed-q Spence recurrences are
-  verified; the uniform prime-power theorem is not counted as another family.
-  Keep executable exact verification and proof-assistant verification separately
-  identified.
+- Use [the current Lean inventory](search/docs/FORMALIZATION.md) for the
+  construction paper and both theory papers. The frozen published Lean
+  package covers the original thirty-four announced orders and nine families.
+  Preserve it as a separate historical proof record.
+- The construction ledger has 86 distinct completed orders (49 author-knowledge
+  new and 37 known), seventeen selected families, and nineteen fixed-q Spence
+  recurrences, including controls. The uniform prime-power theorem subsumes
+  the Spence families. Report existence proofs, literal representative
+  comparisons and literature priority separately. For both theory papers
+  report the explicit external hypotheses of each checked theorem.
 - Claim a theorem as kernel checked only after its actual successful
   check. Record the theorem, file, command and result, and retain the
   scope of any imported assumptions.

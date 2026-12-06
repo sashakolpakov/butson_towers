@@ -134,7 +134,8 @@ coefficients and no dense core; the large first sources are not expanded.
 The all-r claims use the mathematical induction and uniform Turyn input
 theorem, not extrapolation from those bounded computations. These additions
 bring the project to nineteen verified fixed-q recurrences and seventeen
-selected output sequences; the eleven recurrences in Lean remain unchanged.
+selected output sequences. The current Lean development proves the uniform
+prime-power theorem and every selected sequence.
 See the {repo-file}`audit packet <certificates/scalar-lift/extended-spence-families-20261128/README.md>`.
 The current `python -m search.code.extended_family_inventory`
 replays the 86-order finite union, the eight-family admissions and the three
@@ -147,8 +148,7 @@ The {ref}`known-order comparison <known-orders>` uses an exact rank
 certificate over $\mathbb F_3$ to distinguish our order-885924 scalar
 representative from the standard Paley matrix. Its largest matrix has order
 702; an algebraic frame decomposition gives the rank of the full endpoint.
-This finite-field comparison is a separate executable check and mathematical
-proof, outside the current Lean formalization. The other thirty-six known-order
+Lean proves that the saved scalar representative is Hadamard and computes its ternary rank as $1262\cdot195=246090$. It also proves rank 442962 for the Paley matrix and for every skew matrix of this order. See the {repo-file}`exact rank proof <formal/ButsonTowers/UnrealRankExact.lean>` and the {repo-file}`two witnesses <formal/ButsonTowers/UnrealRankPaley.lean>`. The other thirty-six known-order
 outputs have no equivalence classification asserted.
 
 ## What the Lean project proves
@@ -162,11 +162,13 @@ The additional orders and recurrences are in
 {repo-file}`NearWilliamsonEndpoints.lean <formal/ButsonTowers/NearWilliamsonEndpoints.lean>`
 and {repo-file}`AdditionalSpenceFamilies.lean <formal/ButsonTowers/AdditionalSpenceFamilies.lean>`.
 Together they prove the original 34 announced orders and nine families.
-The fifteen later paired-design orders, eight added Spence families and six
-extended-family first expansions have mathematical proofs and independent exact
-executable replay, without additional Lean claims.
-In particular the family parameters are universally quantified natural
-numbers.
+The current {repo-file}`manuscript inventory <formal/ButsonTowers/ManuscriptOrders.lean>`
+covers all 86 finite orders and every nonnegative stage of the seventeen
+selected families. The {repo-file}`uniform field construction <formal/ButsonTowers/UniformSpence.lean>`
+gives the eight added families, and the
+{repo-file}`paired construction <formal/ButsonTowers/PairedEndpoints.lean>`
+proves the fifteen paired orders. The independent integer replay checks
+the printed representatives.
 
 The dependency chain connects:
 
@@ -188,13 +190,12 @@ residual is a mathematical hypothesis of these endpoint proofs.
 The regular group-algebra action, its faithfulness, involution and
 normalized trace metric are proved in
 {repo-file}`FiniteGroupAlgebra.lean <formal/ButsonTowers/FiniteGroupAlgebra.lean>`.
-The endpoint proofs use concrete tensor substitution; they do not depend
-on a general cyclotomic decomposition theorem. The trace and inverse-metric
-identities have their own scope in
+The endpoint proofs use concrete tensor substitution. The trace and
+inverse-metric identities are proved in
 {repo-file}`TraceTowers.lean <formal/ButsonTowers/TraceTowers.lean>` and
 {repo-file}`ScalarFrame.lean <formal/ButsonTowers/ScalarFrame.lean>`.
 
-### The 143 selected axiom reports
+### The original 143 axiom reports and the current audit
 
 Run the current repository audit with
 
@@ -202,14 +203,13 @@ Run the current repository audit with
 ./scripts/check_formal.sh
 ```
 
-The script builds the project and checks three exact lists: 85 statements
+The script also checks the historical audit lists. There are 85 statements
 in {repo-file}`AuditAxioms.lean <formal/AuditAxioms.lean>` and ten additional
 rational sixth-root matrix identities in
 {repo-file}`AuditSixthRootPair.lean <formal/AuditSixthRootPair.lean>`.
 A further 48 statements are checked by
 {repo-file}`AuditAdditionalSources.lean <formal/AuditAdditionalSources.lean>`.
-These are **143 selected axiom reports**, not a count of every theorem in
-the project. The lists include the original thirty-four announced orders and original nine
+These are the **143 historical axiom reports**. The {repo-file}`proof inventory <search/docs/FORMALIZATION.md>` records the current audit lists for the three papers and the tensor theorem. The lists include the original thirty-four announced orders and original nine
 all-iteration families. Only `propext`, `Classical.choice` and `Quot.sound`
 are permitted; missing, repeated or unexpected reports are rejected.
 
@@ -236,12 +236,15 @@ H7572 representative.
 The ten-statement
 {repo-file}`SixthRootPair.lean <formal/ButsonTowers/SixthRootPair.lean>`
 supplement derives the rational action identities from the paired-matrix
-hypotheses. It does not instantiate a cyclotomic field or the manuscript's
-particular Hermitian form. The full transfer of an arbitrary incoming
-Hermitian matrix is proved in the manuscript; the existing formal trace
-module has the narrower named trace-metric and tower statements described
-in the correspondence audit. None of these distinctions leaves an
-assumption missing from an announced endpoint theorem.
+hypotheses. The current proof also embeds the quadratic field in the complex
+numbers, verifies the Hermitian form on the 2524 rational coordinates, and
+constructs the four-letter sixth-root representatives at order 7572 and
+all cubic-family orders. See {repo-file}`SixthRootField.lean <formal/ButsonTowers/SixthRootField.lean>` and
+{repo-file}`SixthRootRepresentatives.lean <formal/ButsonTowers/SixthRootRepresentatives.lean>`.
+For any incoming Hermitian form and a chosen
+finite basis, Lean proves the coordinate pairing, the transferred Gram
+identity, and equality of direct and iterated restrictions in the product
+basis. See {repo-file}`HermitianRestriction.lean <formal/ButsonTowers/HermitianRestriction.lean>`.
 
 ## Releases, checksums and reproducible runs
 
@@ -261,10 +264,10 @@ the files and receipts from their respective submissions.
 | {repo-file}`Original submitted source archive <release/butson_towers_v3/source.zip>` | Original literal data, reconstruction recipes, finite source/trace replays and manuscript |
 | {repo-file}`Submission manifest <release/butson_towers_v3/submission-manifest.json>` | Archive-member sizes and hashes |
 | {repo-file}`Build record <release/butson_towers_v3/build.json>` | The reference PDF and exact TeX source |
-| {repo-file}`Current complete Lean source packet <release/additional_source_verification/README.md>` | All current proof dependencies, literal bindings and all three audit sets (143 reports) |
+| {repo-file}`Frozen 34-order Lean source packet <release/additional_source_verification/README.md>` | Proof dependencies, literal bindings and all three audit sets for that edition (143 reports) |
 | {repo-file}`Original Lean source packet <release/lean_verification/README.md>` | Earlier 18-order, six-family snapshot and its original 85-report verifier |
 | {repo-file}`Sixth-root supplement <release/lean_sixth_root_pair/README.md>` | The additional ten matrix identities and their separate verifier |
-| {repo-file}`Manuscript/Lean audit <search/docs/MANUSCRIPT_LEAN_AUDIT.md>` | Current interpretation of the exact theorem lists and their mathematical scope |
+| {repo-file}`Manuscript/Lean audit <search/docs/MANUSCRIPT_LEAN_AUDIT.md>` | Correspondence audit for the frozen 34-order proof package |
 
 The older Lean packet's narrative says “five Spence families”; its exact
 audited list also includes `unreal_cubic_family`. The certified total is

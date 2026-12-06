@@ -8,6 +8,8 @@ Each current paper has a LaTeX source and a PDF with the same title-based filena
 | New Hadamard orders via multiplicative functions | [20-page PDF](new_hadamard_orders_via_multiplicative_functions.pdf) | [LaTeX](new_hadamard_orders_via_multiplicative_functions.tex) | [2611.01381v1, published](../release/hexagon_theory_20261129/README.md) |
 | Butson towers and high-rank Hadamard matrices | [45-page PDF](butson_towers_and_high_rank_hadamard_matrices.pdf) | [LaTeX](butson_towers_and_high_rank_hadamard_matrices.tex) | [2611.01070v4, published](../release/hexagon_2611_01070_v4/README.md) |
 
+The [Lean proof inventory](../search/docs/FORMALIZATION.md) identifies the results checked for each paper, the hypotheses of the theory theorems, and the commands that reproduce the checks.
+
 Run `make papers` at the repository root to build all three PDFs with `latexmk`. The individual targets are listed below. The [release index](../release/README.md) distinguishes Hexagon versions from earlier local revisions. The 4 December [project history](../theory/docs/PROJECT_STATUS_20261204.md) records the publication checks. The [short-interval submission log](../release/hexagon_short_intervals_20261204/README.md) records Hexagon's compilation hold.
 
 ## Hadamard orders in short intervals
