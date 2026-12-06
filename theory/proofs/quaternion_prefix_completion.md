@@ -11,7 +11,9 @@ missing**, both can be filled exactly if and only if the column
 minus-count parities are not all equal. Here one counts minus signs
 among the four coefficients of every entry in the column. Any full
 choice of admissible residue colors then lifts, completing eight
-real rows in the prescribed quaternion form.
+real rows in the prescribed quaternion form. With three rows missing
+at odd width at least five, any ordinary completion of the underlying
+twelve real rows also admits a completion in quaternion blocks.
 
 The four-coordinate blocks in the [integer frame](integral_frames_every_line.md)
 also come from quaternion multiplication. Its exceptional blocks still
@@ -192,6 +194,168 @@ The [implementation](../code/quaternion_prefix_completion.py) first
 checks the column parities. When both occur, the two-pivot interpolation
 above recovers the missing rows using at most 32 choices, independent of
 \(m\). All calculations use integers in doubled coordinates.
+
+## Twelve missing real rows at odd quaternion width
+
+Let \(B\) have \(m-3\) rows over \(S\), where \(m\ge5\) is odd and
+\(BB^*=mI_{m-3}\). Write \(P\) for its \(4m-12\) real sign rows.
+**If \(P\) has any ordinary Hadamard completion, it has one that fills
+all twelve rows in quaternion blocks.** One can decide whether a
+completion exists by interpolating at most 64 candidates for one
+quaternion row and applying the two-row theorem above.
+
+Split any real sign row into the same blocks of four used for \(P\).
+The four signs \((s_0,s_1,s_2,s_3)\) are the first row of \(2L(z)\)
+for exactly one half-unit, namely \(z=(s_0-s_1i-s_2j-s_3k)/2\).
+If this real row is perpendicular to all four rows coming from a
+quaternion row \(b\), the four dot products form the first row of
+\(4L(\sum_j z_j\bar b_j)\). Thus \(\sum_j z_j\bar b_j=0\). Each of the
+four rows of \(b\) packs as a common left multiple of \(b\) by a signed
+basis unit. All four therefore give the same residue word. Packing
+adds one modulo two to the minus-count parity in every four-sign block.
+
+In an ordinary Hadamard matrix of order \(n=4m\) with \(m\) odd, the
+differences of the block-parity words span all even words of length
+\(m\). To prove this, change row and column signs until the first row
+and column are positive. A column switch translates all parity words
+by the same vector. A row switch preserves parity within every block.
+Encode the minus signs by ones. The \(n-1\) nonzero binary rows have
+weight \(2m\), and each pair has intersection \(m\). Their binary Gram
+is \(I+J\), of rank \(n-2\). They lie in the \((n-2)\)-dimensional space
+of even words with first coordinate zero, so they span it. Taking
+parities block by block maps this space onto all even words of length
+\(m\). One may put a single bit in a nonfirst position of each block
+where the desired word has a one.
+
+More generally, take any positive number \(r<m\) of prescribed
+quaternion rows as above. Their normalized binary words \(y_i\) are
+orthonormal. Put \(W=\langle y_1,\ldots,y_r\rangle^\perp\). Each
+remaining row of a full real completion packs into an exact quaternion
+row perpendicular to the prefix. Its inner products with the prefix
+give the same parity \(p\), so its normalized word is an odd vector in
+\(W\). Packing and normalization translate all block-parity words by
+the same vector. Their differences still span the even words, and the
+words themselves are odd. Hence the words from the entire matrix span
+\(\mathbb F_2^m\). The prescribed words span a nondegenerate summand,
+so the remaining words span all of \(W\).
+
+When three rows are missing, \(W\) has an orthonormal basis
+\(e_1,e_2,e_3\) by the odd-codimension residue theorem. Its odd
+vectors are the three basis vectors and \(c=e_1+e_2+e_3\). The
+perpendicular plane to \(c\) is alternating, since every \(v\in W\)
+satisfies \(v\cdot v=v\cdot c\). Each of the other three odd vectors
+leaves a plane with an orthonormal basis. The words from a real
+completion span \(W\), so at least one differs from \(c\). Append the
+quaternion row with that word. The other two residue rows can now be
+filled, and the two-row theorem lifts them exactly. This proves the
+assertion about ordinary completion.
+
+There is only one unordered orthonormal basis of this binary
+three-space. A quaternion completion must therefore supply all three
+basis words. Fix any one of them. Three pivot entries determine a
+candidate row by the interpolation formula above. Each pivot has
+eight entries of the prescribed residue. A common left factor from
+\(Q_8\) sets the first one to a chosen representative, leaving at most
+\(8^2=64\) trials. Check that every interpolated entry belongs to
+\(S\) and has the required residue. Every successful trial leaves two
+completable rows. The bound counts pivot assignments, while the cost
+of reading and verifying the prefix grows with \(m\).
+
+## A determinant criterion for growing deficiency
+
+Let \(B\) have \(m-d>0\) rows over \(S\), with \(BB^*=mI\) and
+\(1\le d<m\). Call an \(S\)-row *eligible* if it is perpendicular to
+every row of \(B\). We identify rows on the same left quaternionic
+line. Set \(K=mI-B^*B\), choose \(d\) independent quaternion columns
+of \(K\) with label set \(I\), and write \(H=K_{II}\). Let \(D_I\)
+be the product of the \(d\) positive quaternionic eigenvalues of
+\(H\), counted with their quaternionic multiplicities. This is a
+positive integer and satisfies \(D_I\le d^d\).
+
+**Theorem.** Choose any nonempty collection of these pivot sets. If
+\(m\) and their determinants \(D_I\) have greatest common divisor
+one, distinct eligible quaternionic lines are perpendicular. Under
+this condition any ordinary Hadamard completion of the \(4(m-d)\)
+prescribed real rows gives a completion in quaternion blocks.
+Already \(d-1\) distinct eligible quaternionic lines suffice.
+
+The criterion applies, in particular, when the least prime divisor of
+\(m\) exceeds \(d^d\). Thus for prime \(m\) it applies throughout
+\[
+                  d\le (1-\epsilon)\frac{\log m}{\log\log m}
+\]
+for fixed \(0<\epsilon<1\) and sufficiently large \(m\). There are
+\(4d\) missing real rows here. The analogous bound for an arbitrary
+real prefix reaches \((2-\epsilon)\log m/\log\log m\) missing real
+rows. [Real determinant criterion](theta_lattice_completion.md#when-the-prime-factors-of-the-order-force-eligible-rows-to-be-perpendicular)
+
+To prove the theorem, regard left multiplication by \(H\) on quaternion
+columns as a real linear operator of dimension \(4d\). It preserves the
+lattice \(\mathcal O^d\), since \(K\) has entries in the Hurwitz order.
+Its characteristic polynomial therefore belongs to \(\mathbb Z[T]\).
+The operator is symmetric and each real eigenspace is closed under
+right quaternion multiplication. Hence its characteristic polynomial is
+\(p(T)^4\), where \(p(T)\) is monic of degree \(d\). Comparing
+coefficients from the leading term down shows that \(p\) has rational
+coefficients. Its roots are algebraic integers, so its coefficients
+are integers. In particular \(D_I=(-1)^d p(0)\) is an integer.
+The diagonal entries of \(H\) are \(d\), so the sum of the roots
+of \(p\) is \(d^2\). The arithmetic–geometric mean inequality
+gives \(D_I\le d^d\). Diagonalizing the operator gives \(p(H)=0\),
+whence \(D_I H^{-1}\) is an integer polynomial in \(H\) and has
+entries in \(\mathcal O\).
+
+For eligible rows \(u,v\), let \(\theta=uv^*/m\). The pivot
+interpolation formula above and \(Kv^*=mv^*\) give
+\[
+                   \theta=u_I H^{-1}v_I^*.
+\]
+Thus \(D_I\theta\in\mathcal O\) for every chosen pivot set. Also
+\(m\theta=uv^*\in\mathcal O\). Bézout's identity puts \(\theta\)
+itself in \(\mathcal O\) under the gcd hypothesis. Both rows have
+squared norm \(m\), so
+\[
+                 \|u-\theta v\|^2=m(1-|\theta|^2).
+\]
+A nonzero Hurwitz integer has squared norm at least one. Consequently
+either \(uv^*=0\) or \(u=\theta v\).
+
+Now pack the \(4d\) missing rows of an ordinary completion into
+eligible quaternion rows by the four-sign rule in the preceding
+section. They span a real space of dimension \(4d\). Each of their
+distinct quaternionic lines has real dimension four, and the lines
+are pairwise perpendicular. There must therefore be exactly \(d\)
+of them. One eligible representative from each line gives the
+required quaternion completion. If only \(d-1\) eligible lines are
+given, append one row from each and use the last-row theorem.
+At odd \(m\), each eligible row uses both nonzero residue colours
+allowed in \(S\), by orthogonality to any prescribed row. Two
+eligible representatives on one line differ by a Hurwitz unit, as
+one sees from a single coordinate. To preserve both colours that
+unit must belong to \(Q_8\). The \(16^d/8\) pivot assignments up to
+\(Q_8\) therefore enumerate the eligible lines in one pass.
+
+For an exact control at \(m=11\), take four symmetric circulants
+with first rows
+
+```text
++----++----
+++--+--+--+
++--++++++--
++-+-++++-+-
+```
+
+Use their four signs in the listed order as the doubled quaternion
+coordinates, with circulant entry \((i,j)\) indexed by \(j-i\)
+modulo eleven. The full quaternion array has Gram \(11I\).
+Keep its first seven rows. For the first four pivot columns,
+\[
+                 p(T)=T^4-16T^3+74T^2-92T+8.
+\]
+Here \(\gcd(11,8)=1\), even though \(11<4^4\). Interpolating all
+\(2^{16}\) assignments of real signs on the pivots gives 32 signed
+eligible rows. Up to sign their Gram is \(44I_{16}\), and the 16
+real lines form four quaternionic lines.
 
 ## Choosing the quaternion entries up to their signs
 

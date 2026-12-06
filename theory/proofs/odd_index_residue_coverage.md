@@ -602,6 +602,172 @@ After the eight exclusions, at most \(O(\sqrt X\log X)\) remaining
 exceptional seed indices through \(2X\) need removal. This is smaller
 than (5). [Alweiss and Luo, Theorem 2.3](https://arxiv.org/pdf/1707.05437#page=8)
 
+## Every odd residue for every modulus up to a small power
+
+Fix \(32/37<\alpha\le1\). There is an \(\eta=\eta(\alpha)>0\) such
+that for all sufficiently large \(X\), every even \(2\le D\le X^\eta\)
+and every odd \(a\bmod D\) have the following property. In every
+interval \(I=(U,U+H]\subset[X,2X]\) of length \(H\ge X^\alpha\),
+there are at least
+\[
+   \gg_\alpha \frac{H}
+        {\varphi(D)D^{1/2}(\log(2D))^{44}\log X}
+\]
+distinct odd indices \(m\equiv a\bmod D\) for which \(H(4m)\) exists
+outside the earlier fixed-design product closure at 631. For example,
+\(\alpha=9/10\) gives one absolute positive exponent \(\eta\) with
+no exceptional moduli or residue classes. For fixed \(0<\delta<1/2\)
+one can replace the denominator factor \(D^{1/2}(\log(2D))^{44}\)
+by \(D^\delta(\log(2D))^{40+8\delta}\). The implied constant in
+this last estimate can depend ineffectively on \(\delta\).
+
+Put \(L=\log(2D)\). The [small multiplier lemma](#a-small-multiplier-for-every-odd-residue)
+gives \(b=s^2\ll L^{32}\), with \(s\) prime and \(s\equiv3\bmod8\),
+and \(k=2\) or 4 for which \((b,kD)=(ka-b,D)=1\). Prescribe
+\(q\equiv kab^{-1}-1\bmod kD\). This is a reduced class, and
+\(m=b(q+1)/k\) is an odd integer in the desired class for every
+prime \(q\) in it. The [two matrix constructions](#the-two-constructions)
+give \(H(4m)\). For each \((j,t)\in\{2,4\}\times\{1,631\}\), impose
+two further prime congruences on \(q\) as in the
+[fixed-source exclusion](#placing-the-index-and-excluding-the-fixed-sources).
+The eight auxiliary primes are distinct, coprime to \(kD\), and
+\(\ll L\). These congruences force two distinct prime factors of
+\(jm/t-1\) whenever \(t\mid m\). Together they give one reduced class
+\(u\bmod R\) with
+\[
+           kD\mid R,\qquad R\ll DL^8,\qquad
+           \varphi(R)\ll\varphi(D)L^8 .
+\]
+The other fixed-source indices left to remove number
+\(O(\sqrt X\log X)\) through \(2X\).
+
+The prime variable runs over \((x-h,x]\), where
+\[
+    x=k(U+H)/b-1,\qquad h=kH/b,\qquad x\asymp X/b .
+\]
+In particular \(4\le h\le x\) and \(\log x\sim\log X\) uniformly.
+If there is an exceptional real zero \(\beta_1\) for the modulus
+\(R\), write \(\chi_1\) for its real character and put
+\[
+    \lambda=\frac{1}{h}\int_{x-h}^{x}
+                   (1-\chi_1(u)t^{\beta_1-1})\,dt,\qquad
+    \theta=32/37 .
+\]
+In its absence put \(\lambda=1\) and \(\theta=7/12\).
+Thorner and Zaman's inequalities (1.2) and (1.7) give
+\(\lambda\gg\min(1,(1-\beta_1)\log x)\gg R^{-1/2}\)
+in the exceptional case, with an effective constant. Thus in both cases
+\[
+     \frac{\lambda h}{\varphi(R)}
+       \gg \frac{H}{\varphi(D)D^{1/2}L^{44}}
+       \gg X^{\alpha-3\eta/2-o(1)} .
+\]
+[Thorner and Zaman, Theorem 1.1 and (1.2), (1.7)](https://arxiv.org/pdf/2108.10878#page=2)
+
+To check the relative error as well as the size of the main term,
+fix \(\epsilon=(\alpha-32/37)/4\). First choose \(\eta>0\)
+small enough that \(\alpha-3\eta/2>32/37+2\epsilon\).
+Then \(\lambda h/\varphi(R)\ge x^{\theta+\epsilon}\), the hypothesis
+of Theorem 1.1. Its error relative to \(\lambda h/\varphi(R)\) is
+bounded by
+\[
+ C_\epsilon\exp\!\left(
+ \frac{-c_\epsilon\log x}{
+  \log R+(\log(x/h))^{2/3}(\log^+\!\log(x/h))^{1/3}
+        +(\log x)^{2/5}(\log\log x)^{1/5}}\right).
+\]
+Here \(x/h\ll X/H\), so the last two terms in the denominator are
+\(o(\log X)\) uniformly, while \(\log R\le(\eta+o(1))\log X\).
+Decrease \(\eta\) if needed to make
+\(C_\epsilon\exp(-c_\epsilon/(2\eta))<1/2\). The sum of \(\log q\)
+over the primes in this reduced class is therefore at least
+\(\lambda h/(2\varphi(R))\). Division by \(\log x\) gives the
+claimed number of primes, and each gives a distinct index \(m\).
+The bound exceeds \(X^{32/37+\epsilon}/\log X\) up to a constant,
+so deleting the remaining \(O(\sqrt X\log X)\) indices preserves it.
+For the stated \(\delta\)-variant, (1.2) gives instead
+\(\lambda\gg_\delta R^{-\delta}\). The effective estimate already
+checked the hypotheses of Theorem 1.1.
+
+This extends the modulus range in which every class is covered. It
+counts orders at exact two-adic valuation two in each progression.
+The estimate does not establish existence at a prescribed index.
+
+### The expected scale in most classes of each prime modulus
+
+Fix \(32/37<\alpha\le1\) and \(0<\rho<1\). For all large \(X\) and
+**every** odd prime \(\ell\le X^{\eta(\alpha)}\), at least
+\((1-\rho)\ell\) residues \(a\bmod\ell\) have the following property.
+Every \(I\subset[X,2X]\) of length \(H\ge X^\alpha\) contains
+\[
+                         \gg_{\alpha,\rho}\frac{H}{\ell\log X}
+\]
+distinct odd \(m\equiv a\bmod\ell\) giving \(H(4m)\) outside the
+fixed-design closure at 631. The same classes work for all the
+intervals. The bound on their counts has no exceptional-zero factor.
+
+Choose a fixed \(J>2/\rho\) and distinct primes \(s_i\equiv3\bmod8\)
+for \(1\le i\le J\). Set \(b_i=s_i^2\) and use \(k=4\) throughout.
+For each \((j,t)\in\{2,4\}\times\{1,631\}\), choose two distinct
+auxiliary primes outside the divisors of every
+\(2b_it(jb_i-4t)\), taking eight different primes in all. Their
+product \(C\) is fixed. For now let \(\ell\) be large enough to
+avoid \(8C\), all \(b_i\) and the differences \(b_i-b_j\) for
+\(i\ne j\). The prime variable \(q\) has one common modulus
+\(R=8C\ell\). In branch \(i\), prescribe \(q\equiv3\bmod8\), the
+eight fixed-source exclusion congruences for \(b_i\) at the divisors
+of \(C\), and
+\[
+                         q\equiv 4ab_i^{-1}-1\bmod\ell .
+\]
+The class \(u_i\bmod R\) is reduced unless \(a=d_i=b_i/4\bmod\ell\).
+Apart from these \(J\) distinct residues, all branches are available.
+
+If \(R\) has no exceptional zero, every available branch has
+\(\lambda=1\). Otherwise its exceptional real character \(\chi_1\)
+has nontrivial component at \(\ell\) once \(\ell\) is sufficiently
+large in terms of \(C\). A character trivial there is induced by a
+character of conductor dividing \(8C\). The finitely many nonprincipal
+primitive \(L\)-functions of those conductors are all nonzero at one,
+and the omitted Euler factors have no zeros of positive real part.
+None can have a real zero in the defining interval
+\([1-1/(13\log(3R)),1)\) for large \(\ell\).
+Hence the component at \(\ell\) is its quadratic character \(\chi\).
+The residue at \(8C\) is fixed by CRT in each branch, so the sign
+\(\sigma_i\) contributed there can depend on \(\chi_1\) and \(i\),
+but is independent of \(a\). Since \(4/b_i\) is a nonzero square
+modulo \(\ell\),
+\[
+                      \chi_1(u_i)=\sigma_i\chi(a-d_i).
+\]
+Whenever one of these signs is negative, its branch has
+\(\lambda\ge1\) in every interval.
+
+Extend \(\chi\) by zero at zero and put
+\(T(a)=\sum_i\sigma_i\chi(a-d_i)\). For \(i\ne j\) one has
+\(\sum_a\chi(a-d_i)\chi(a-d_j)=-1\): away from \(d_j\) the quotient
+\((a-d_i)/(a-d_j)\) runs through all residues except one, namely
+the value 1. Squaring and summing therefore gives
+\[
+        \sum_{a\bmod\ell}T(a)^2
+          =J\ell-\Bigl(\sum_i\sigma_i\Bigr)^2\le J\ell .
+\]
+Outside the \(d_i\), failure of every branch requires \(T(a)=J\).
+At most \(\ell/J+J\) residues must therefore be discarded. For all
+large \(\ell\) this is at most \(\rho\ell\).
+
+For each remaining \(a\), apply Theorem 1.1 in one branch with
+\(\lambda\ge1\). Here \(b_i\) and \(C\) are fixed in terms of \(\rho\),
+\(\log R\le(\eta+o(1))\log X\), and the prime interval has length
+\(4H/b_i\). The same choice of \(\eta(\alpha)\) as above gives
+relative error less than \(1/2\) for large \(X\). The prime count is
+\(\gg_{\alpha,\rho}H/(\ell\log X)\); the map \(q\mapsto b_i(q+1)/4\)
+is injective. The remaining \(O(\sqrt X\log X)\) old seed indices
+are negligible. For the finitely many smaller \(\ell\), apply (5)
+at \(D=2\ell\) to the unique odd lift of each \(a\). Taking the
+minimum of these finitely many constants gives the stated bound
+for every class of those primes.
+
 ## Every odd residue for almost all larger moduli
 
 Fix \(A,B>0\) and \(0<\eta<1/2\). For each

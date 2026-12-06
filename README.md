@@ -17,6 +17,24 @@ formalization covers 34 orders and nine families; the theory work adds no
 Lean claims. [Exact scopes and qualifications](search/docs/RESULTS_SCOPE.md)
 remain part of the result statements.
 
+At every signal dimension \(n\), a real square transform can give
+exactly the gain of a Hadamard matrix at the same total energy. Every
+coefficient has magnitude within \(n^{-1/2+o(1)}\) of one. In white
+Gaussian noise the decoded signal then has exactly the ideal law.
+The short-interval construction takes \(O(n\log n)\) arithmetic
+operations per signal after setup.
+[Every-order signal transforms](theory/proofs/near_binary_signal_transforms.md) ·
+[Finite coefficient precision](theory/proofs/near_binary_signal_transforms.md#how-many-calibrated-coefficient-levels-suffice)
+
+If all coefficients must be signs, a fixed assignment of the inputs
+can serve a prescribed bank of filters. For any fixed \(0<\epsilon<1\),
+the joint outputs of up to \(n^{1-\epsilon}\) independent filters
+approach the ideal Gaussian law at the same energy and noise level.
+With a fresh random assignment of input signs and labels at each scan,
+the comparison extends to the entire decoded signal.
+[Fixed binary transform for prescribed outputs](theory/proofs/square_sign_gaussian_law.md#a-fixed-binary-transform-for-prescribed-outputs) ·
+[Full-output Gaussian comparison](theory/proofs/square_sign_gaussian_law.md)
+
 The theory area separates proven existence formulas, asymptotic counting
 arguments and finite computational replays. Its source families, mixed products and classical shifted-prime products
 supply stronger interval counts. A separate block construction bootstraps

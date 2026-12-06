@@ -121,3 +121,152 @@ Here \(t/m\le1/64\) gives the last lower bound. Also \(4\mid d,\ell\),
 \(\ell\le a\) because \(a-\ell=d-K+u\), and
 \(n=ta+4b=(t-1)mK+\ell\). In particular \(m,t,K\asymp n^{1/3}\)
 and \(a,d,\ell\asymp n^{2/3}\).
+
+## A one-sided shrinking window
+
+The deleted width can be tuned to a specified dyadic fraction of \(mK\).
+Keep \(x=n^{1/3}\), choose any power of two \(64x\le K\le128x\), and
+let \(v\) be the least power of two at least \(\log n\), with natural
+logarithm. For every sufficiently large \(4\mid n\), there are distinct
+primes \(p,r\equiv3\bmod4\) and widths \(m,t,a,u,b,d\) as above such that
+\[
+ \begin{gathered}
+ m\asymp x\sqrt v,\qquad t\asymp x/\sqrt v,\qquad
+ d_0=mK/v\asymp n^{2/3}/\sqrt v,\\
+ 0\le d-d_0\ll n^{2/3-1/96},\qquad
+ \frac{d-d_0}{d}+\frac uK\ll n^{-1/96},\qquad
+ 0\le\frac bK\ll v^{-1/2}.
+ \end{gathered}
+\]
+The implied constants are uniform in \(K\). In particular the excess
+\(d-d_0\) is a nonnegative integer since \(v\mid K\).
+
+Set \(P=(vn/K)^{1/4}\), \(\eta=P^{-1/16}\), \(N=\eta P=P^{15/16}\)
+and \(I=[(1-2\eta)P,(1-\eta)P]\). The number \(L\) of primes congruent
+to three modulo four in \(I\) is asymptotic to \(N/(2\log P)\). The
+short-interval prime number theorem applies at the upper endpoint
+\((1-\eta)P\) with modulus four and length \(N\); in particular \(N\)
+exceeds \(P^{7/12+1/10}\log P\). [Thorner and Zaman, Theorem 1.1,
+Remark 1.2 and the short-interval corollary on p. 3](https://arxiv.org/pdf/2108.10878#page=3)
+
+Use the earlier dyadic grid \(Q=x^{o(1)}\). Choose the two primes
+independently and uniformly from these \(L\) primes. We claim that
+\[
+ \Pr\!\left(0\le Y<\delta\right)=(1+o(1))\delta,\qquad
+ Y=\left\{\frac{z}{(p+1)(r+1)-1}\right\},\quad
+ z=\frac{P^4}{vQ},\quad \delta=\frac{\eta}{10vQ}.
+\]
+Notice that \(vQ=P^{o(1)}\). Shrinking the prime interval and the target
+interval simultaneously requires a bound on the normalized exponential
+sums. Put \(J=\lfloor P^{1/7}\rfloor\) and \(H=\lfloor P^{1/3}\rfloor\).
+For \(1\le j<J\) use the Cauchy–Schwarz bound (2) with these primes
+and the interval \(I\). For two primes \(r,r'\) in that bound let
+\(\Delta=|r-r'|\). There are \(O(LP^{1/2})\) ordered pairs with
+\(\Delta\le P^{1/2}\). Each inner sum there has magnitude at most
+\(N+1\).
+
+For the other pairs write \(f(s)=jz[G(s,r)-G(s,r')]\), with the same
+reciprocal function \(G\) as in (2). The mixed derivative computed
+above gives \(|f'''(s)|\asymp jz\Delta P^{-6}\), with constant sign
+on \(I\), since every argument is comparable to \(P\).
+For \(1\le h<H\), the shifted phase \(f(s+h)-f(s)\) on the overlap
+of the intervals consequently has second derivative of magnitude
+comparable to
+\[
+ \lambda_h=\frac{hj\Delta}{vQP^2},\qquad
+ hP^{-3/2-o(1)}\le\lambda_h\le
+ P^{1/3+1/7+15/16-2}=P^{-197/336}.
+\]
+The second-derivative estimate bounds the shifted sum, divided by \(N\),
+by \(O(\sqrt{\lambda_h}+1/(N\sqrt{\lambda_h}))\).
+In averaging over \(h\), use \(H^{-1}\sum_{h<H}h^{-1/2}=O(H^{-1/2})\).
+The two terms give \(O(P^{-197/672})\) and
+\(P^{3/4+o(1)}/(N\sqrt H)=P^{-17/48+o(1)}\), respectively.
+The squared original inner sum divided by \(N^2\) is bounded by a
+constant times \(H^{-1}\) plus this average. This follows by averaging
+\(H\) translates of the sequence extended by zero and applying
+Cauchy–Schwarz; the weight of each nonzero shift is at most \(2/H\)
+after normalization, since \(H\le N\). Thus the original inner sum is
+at most \(N P^{-197/1344+o(1)}\).
+[Second-derivative and differencing estimates with proofs](crt_pair_spectral_concentration.md#choosing-the-number-of-classes)
+
+After division of (2) by \(L^4\), the close-pair contribution is
+\(O(P^{1/2}N/L^2)\) and the other pairs contribute at most
+\((N/L)P^{-197/1344+o(1)}\). Taking square roots gives the uniform bound
+\[
+             |\mathbb E e(jY)|\le P^{-197/2688+o(1)}
+                     \qquad (1\le j<J).
+\]
+Here \(197/2688>1/16\), and conjugation covers the negative frequencies.
+
+For completeness, smooth the target interval with the Fejér kernel
+\(F_J\) defined above. For any interval \(B\) of the unit circle the
+expected value of \(\int_B F_J(Y-w)\,dw\) differs from \(|B|\) by at
+most \(O(P^{-197/2688+o(1)}\log J)=o(\delta)\). Indeed the nonzero
+Fourier coefficients of the interval indicator have magnitude at most
+\(1/(\pi |j|)\), and those of the kernel have magnitude at most one.
+Take \(\xi=\delta/\log P\). The kernel mass outside distance \(\xi\)
+is \(O(1/(J\xi))=o(\delta)\), since \(1/7>2/16\). For the lower bound
+integrate over \([\xi,\delta-\xi]\): a point outside the target contributes
+at most that tail, while any point contributes at most one. For the upper
+bound integrate over \([-\xi,\delta+\xi]\): each point in the target
+contributes at least one minus the tail. Both intervals have length
+\((1+o(1))\delta\). This proves the claimed probability. Equal primes
+have probability \(1/L=o(\delta)\), so a successful distinct pair exists.
+
+Choose such a pair and put \(m=(p+1)(r+1)\). For large \(P\) the placement
+of \(I\) gives \(1-4\eta\le m/P^2\le1-\eta\), including the two shifts
+by one. Set \(t_*=n/[K(m-1)]\) and \(t=Q\lfloor z/(m-1)\rfloor\).
+Then \(0\le\alpha=t_*-t<\eta/(10v)\), while
+\(vt_*/m=P^4/[m(m-1)]\) lies between \(1+2\eta\) and \(1+12\eta\).
+After subtracting \(v\alpha/m\) this gives, for all sufficiently large \(n\),
+\[
+                      1+\tfrac32\eta\le vt/m\le1+12\eta .
+\]
+In particular \(t\asymp x/\sqrt v\) is positive and at most \(x\),
+so the grid provides a symmetric Hadamard matrix at \(t\).
+
+Finally take \(a=2\lfloor n/(2t)\rfloor\), \(u=a-(m-1)K\),
+\(b=(n-ta)/4\), \(E=n-t(m-1)K=\alpha(m-1)K\), and \(d=tmK-n\).
+The integer identities above give \(0\le u/K\le E/(tK)<\eta/10\)
+and \(0\le b<t/2\). Most importantly the subtraction has the correct
+direction:
+\[
+ \frac{d}{d_0}=\frac{vt}{m}\left(1-\frac{E}{tK}\right)
+       \ \in\ \big[(1+\tfrac32\eta)(1-\eta/10),\,1+12\eta\big].
+\]
+Its lower endpoint exceeds one. Since \(P\asymp n^{1/6}v^{1/4}\),
+we have \(\eta=O(n^{-1/96})\), which proves all the stated bounds.
+
+## A polynomial choice of the dyadic fraction
+
+The same construction works with \(v\) the least power of two at least
+\(n^{1/1000}\). For every sufficiently large multiple of four and every
+allowed \(K\), distinct primes in the same interval give \(m\asymp
+n^{1/3}\sqrt v\), \(t\asymp n^{1/3}/\sqrt v\), and
+\[
+ d_0=mK/v\asymp n^{2/3-1/2000},\qquad
+ 0\le d-d_0\ll d_0 n^{-2003/192000},\qquad
+ 0\le u/K\ll n^{-2003/192000},\qquad 0\le b/K\ll n^{-1/2000}.
+\]
+
+Indeed, \(P=(vn/K)^{1/4}\asymp n^{2003/12000}\). Write
+\(\rho=12/2003\), so \(vQ=P^{\rho+o(1)}\) and
+\(\delta=P^{-(1/16+\rho)+o(1)}\). The short-interval prime count still
+uses length \(P^{15/16}\). In the differencing estimate the lower bound
+on \(\lambda_h\) becomes \(hP^{-3/2-\rho-o(1)}\), while its upper bound
+\(P^{-197/336}\) still holds. Thus the averaged inverse-square-root term
+is at most \(P^{-17/48+\rho/2+o(1)}\). Since
+\(17/48-\rho/2>197/672\), the Fourier bound remains
+\(P^{-197/2688+o(1)}\). Both error estimates in the interval count are
+still \(o(\delta)\), because
+\[
+ 1/16+\rho<197/2688,\qquad 2(1/16+\rho)<1/7.
+\]
+The first inequality absorbs the Fourier error times \(\log J\). The
+second gives \(J\delta^2/\log P\to\infty\), as required for the kernel
+tail. Equal primes have probability \(O(P^{-15/16}\log P)=o(\delta)\).
+The one-sided bounds on \(d/d_0\) therefore apply with
+\(\eta=P^{-1/16}\asymp n^{-2003/192000}\), and \(b<t/2\) gives the last
+bound. The dyadic divisibility \(v\mid K\) and the grid condition
+\(0<t\le n^{1/3}\) both hold for all sufficiently large \(n\).

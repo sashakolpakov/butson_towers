@@ -1,4 +1,4 @@
-"""Indexed signs for exact-length packet certificates, in the dense replay's ordering.
+"""Indexed signs for packet certificates, in the dense replay's ordering.
 
 All colours are binary linear forms whose masks contain bit zero. Each pair
 (2j, 2j+1) therefore contains both colours and has rank j within either class.
@@ -7,6 +7,10 @@ Neither packet widths nor polynomial lengths are used as allocation sizes.
 
 from dataclasses import dataclass
 from operator import index as integer_index
+
+from theory.code.complementary_matrix_lengths import ExactLengthPlan, PacketPlan
+from theory.code.friable_packet_lengths import FactoredExterior, FriableLengthPlan
+from theory.code.low_bit_packets import LowBitPacket
 
 
 def _parity(value):
@@ -45,44 +49,117 @@ def _wrap(edges, centre):
                  mask, edges, centre)
 
 
+def _packet_wrap(outer, centre):
+    constant = _aligned(_seed(0, outer.bits), outer.mask)
+    return _wrap(_product(constant, outer), centre)
+
+
+def _pad(node, bits):
+    # Match the dense planner's direct sum of identical *completed* packets.
+    if bits == node.bits:
+        return node
+    return _Node("pad", node.length, bits, node.mask, node)
+
+
+def _double_length(node, exponent):
+    if exponent == 0:
+        return node
+    return _product(node, _seed(exponent-1, node.bits))
+
+
+def _children(plan):
+    if isinstance(plan, ExactLengthPlan):
+        return plan.pieces
+    if isinstance(plan, PacketPlan):
+        return tuple(step.middle for step in plan.multipliers)
+    if isinstance(plan, LowBitPacket):
+        return tuple(step.coefficient for step in plan.factors)
+    if isinstance(plan, FriableLengthPlan):
+        return (plan.centre, *plan.exteriors)
+    if isinstance(plan, FactoredExterior):
+        if not plan.chunks or plan.shift < len(plan.chunks):
+            raise ValueError("insufficient shift or missing chunks in factored exterior")
+        return plan.chunks
+    raise TypeError(f"unsupported packet plan: {type(plan).__name__}")
+
+
+def _postorder(root, children, key):
+    # The planners can share subplans. Visit each requested version once.
+    done = set()
+    pending = [(root, False)]
+    while pending:
+        item, ready = pending.pop()
+        identity = key(item)
+        if identity in done:
+            continue
+        if ready:
+            done.add(identity)
+            yield item
+        else:
+            pending.append((item, True))
+            pending.extend((child, False) for child in children(item))
+
+
 def _compile(plan):
-    # First determine the least width of every arithmetic subtree, then build
-    # each required padded version from the leaves up. The traversal is iterative.
-    order = []
-    pending = list(plan.pieces)
-    while pending:
-        p = pending.pop()
-        order.append(p)
-        pending.extend(step.middle for step in p.multipliers)
     widths = {}
-    for p in reversed(order):
-        widths[id(p)] = max((2+widths[id(s.middle)] for s in p.multipliers), default=1)
+    for piece in _postorder(plan, _children, id):
+        child_widths = [widths[id(child)] for child in _children(piece)]
+        if isinstance(piece, (PacketPlan, LowBitPacket)):
+            bits = max((w+2 for w in child_widths), default=1)
+        elif isinstance(piece, ExactLengthPlan):
+            bits = 1 + sum(w+1 for w in child_widths)
+        elif isinstance(piece, FriableLengthPlan):
+            bits = child_widths[0] + sum(w+1 for w in child_widths[1:])
+        else:
+            bits = max(child_widths)
+        widths[id(piece)] = bits
 
-    visits = []
-    pending = [(p, widths[id(p)]) for p in plan.pieces]
-    while pending:
-        p, bits = pending.pop()
-        visits.append((p, bits))
-        pending.extend((step.middle, bits-2) for step in p.multipliers)
+    def requests(item):
+        piece, bits = item
+        # These two base grammars build their multiplier children at the
+        # selected width. A factored exterior instead pads native packets.
+        if isinstance(piece, (PacketPlan, LowBitPacket)):
+            return [(child, bits-2) for child in _children(piece)]
+        return [(child, widths[id(child)]) for child in _children(piece)]
+
+    def key(item):
+        piece, bits = item
+        return id(piece), bits
+
+    root = plan, widths[id(plan)]
     nodes = {}
-    for p, bits in reversed(visits):
-        node = _seed(p.seed_exponent, bits)
-        for step in p.multipliers:
-            edges = _Node("golay_edges", 2 << step.exterior_exponent, 1, 1)
-            middle = nodes[id(step.middle), bits-2]
-            node = _product(node, _wrap(edges, middle))
-        nodes[id(p), bits] = node
-
-    if plan.centre not in (1, 2):
-        raise ValueError("expected a one- or two-tap centre")
-    result = _seed(plan.centre-1, 1)
-    for p in plan.pieces:
-        outer = nodes[id(p), widths[id(p)]]
-        constant = _aligned(_seed(0, outer.bits), outer.mask)
-        result = _wrap(_product(constant, outer), result)
-    if result.length != plan.length:
-        raise ValueError("certificate length disagrees with its constituent packets")
-    return result
+    for item in _postorder(root, requests, key):
+        piece, bits = item
+        children = [nodes[key(child)] for child in requests(item)]
+        if isinstance(piece, PacketPlan):
+            result = _seed(piece.seed_exponent, bits)
+            for step, middle in zip(piece.multipliers, children):
+                edges = _Node("golay_edges", 2 << step.exterior_exponent, 1, 1)
+                result = _product(result, _wrap(edges, middle))
+        elif isinstance(piece, LowBitPacket):
+            result = _seed(0, bits)
+            for step, outer in zip(piece.factors, children):
+                outer = _double_length(outer, step.exterior_doublings)
+                result = _product(result, _packet_wrap(outer, _seed(0, 1)))
+        elif isinstance(piece, FactoredExterior):
+            first, *others = children
+            result = _pad(first, bits)
+            for other in others:
+                result = _product(result, _pad(other, bits))
+            result = _double_length(result, piece.shift-len(children))
+        else:
+            if isinstance(piece, ExactLengthPlan):
+                if piece.centre not in (1, 2):
+                    raise ValueError("expected a one- or two-tap centre")
+                result, exteriors = _seed(piece.centre-1, 1), children
+            else:
+                result, *exteriors = children
+            for outer in exteriors:
+                result = _packet_wrap(outer, result)
+            if isinstance(piece, ExactLengthPlan) and result.length != piece.length:
+                raise ValueError("certificate length disagrees with its constituent packets")
+        nodes[key(item)] = result
+    return nodes[key(root)]
 
 
 def _golay_sign(length, time, second):
@@ -119,6 +196,11 @@ def _step(node, time, index, colour, transpose):
         return (index & ~1) | colour, sign
 
     left, right = node.left, node.right
+    if node.kind == "pad":
+        copy, offset = divmod(index, 1 << left.bits)
+        other, sign = yield left, time, offset, colour, transpose
+        return (copy << left.bits) | other, sign
+
     if node.kind == "align":
         different_bits = node.mask ^ left.mask
         old_index = index ^ _parity(index & different_bits)
@@ -159,6 +241,8 @@ def _step(node, time, index, colour, transpose):
 class IndexedHadamard:
     """Evaluate the same signs as the dense cyclic shift of spread_packet(plan.packet()).
 
+    Accepts the exact and weak certificates returned by the doubling-block
+    planner, as well as their constituent packets at their native widths.
     A tap query visits both children of a product and one child of a wrap.
     Its number of arithmetic operations is linear in the expanded certificate
     tree size. Label and time arithmetic uses arbitrary-precision integers.

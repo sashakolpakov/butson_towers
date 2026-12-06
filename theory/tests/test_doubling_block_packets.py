@@ -1,10 +1,12 @@
 import json
+from math import prod
+from random import Random
 
 import pytest
 
 from theory.code.complementary_matrix_packets import check_grams, spread_packet
 from theory.code.doubling_block_packets import (
-    doubling_block_centre, exact_plan, main, normalized_odd_plan, weak_allowance,
+    SmoothTripleSearch, doubling_block_centre, exact_plan, main, normalized_odd_plan, weak_allowance,
     weak_packet, weak_sum_plan,
 )
 from theory.code.friable_packet_lengths import certificate_plan
@@ -161,3 +163,36 @@ def test_cli_accepts_large_supplied_factors_without_a_sieve(tmp_path, capsys, mo
     data = json.loads(capsys.readouterr().out)
     assert data["extra_exponent"] == 2 and data["length"] == n << 2
     assert data["order"] == n << 7 and data["verified"] is False
+
+
+def test_sampled_witness_replays_an_exact_length(tmp_path, capsys, monkeypatch):
+    quotient = (1 << 48) + 21
+    length = 1 + ((1 + (quotient << 16)) << 8)
+    file = tmp_path / "sample.json"
+    cli = ["packet", str(length), "--max-quotient", "2"]
+    monkeypatch.setattr("sys.argv", cli + ["--sample-witnesses", str(file), "--seed", "13",
+                                          "--factor-bound", "65536", "--trials", "30000"])
+    main()
+    sampled = json.loads(capsys.readouterr().out)
+    data = json.loads(file.read_text())
+    assert list(data) == [str(quotient)]
+    assert sum(map(prod, data[str(quotient)])) == quotient
+    assert sampled["length"] == length and sampled["extra_exponent"] == 0
+    monkeypatch.setattr("sys.argv", cli + ["--witnesses", str(file)])
+    main()
+    assert json.loads(capsys.readouterr().out) == sampled
+
+
+def test_failed_sampling_keeps_previous_replay(tmp_path, monkeypatch):
+    file = tmp_path / "previous.json"
+    file.write_text("{}\n")
+    monkeypatch.setattr("sys.argv", ["packet", str((1 << 48) + 21), "--weak", "--seed", "13",
+                                    "--factor-bound", "2", "--trials", "1",
+                                    "--sample-witnesses", str(file)])
+    with pytest.raises(SystemExit) as error:
+        main()
+    assert error.value.code == 2 and file.read_text() == "{}\n"
+    search = SmoothTripleSearch(7, 10, Random(3))
+    assert search._factor(1) == []
+    assert search._factor(2*5*7**3) == [2, 5, 7, 7, 7]
+    assert search._factor(3*11) is None

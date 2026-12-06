@@ -808,3 +808,79 @@ Since \(d=o(\sqrt n)\), absorb the last term into the lower bound on
 \(\|Z\|_F^2=O(d^2+\|D\|_F^2)\). Finally the expected trace decrease
 equals \(\mathbb E\|W\|_F^2\) by the martingale property. It is at most
 \(O(d^2+\zeta)=O(d^2)\) by Frobenius orthogonality of \(Z\) and \(D\).
+
+## Rescaling the crop over the rationals
+
+Let \(A\) be an \(n\)-square crop of a Hadamard matrix of order
+\(N=n+d\), with \(4\mid n\) and \(d>0\). Write \(C\) for the \(d\)
+omitted rows on the retained columns. Then
+\(A^{\mathsf T}A=NI-C^{\mathsf T}C\). The scalar
+\(\alpha=\sqrt{n/N}\) gives the right norm on \(\ker C\).
+If \(\alpha\) is irrational, every rational square \(Y\) satisfying
+\(Y^{\mathsf T}Y=nI\) obeys
+\[
+             \operatorname{rank}(Y-\alpha A)
+                      \ge \tfrac12(n+\operatorname{rank} C).
+\]
+Indeed, conjugation gives equal ranks for \(Y-\alpha A\) and
+\(Y+\alpha A\). Their real kernels meet trivially since \(Y\) is
+invertible. Both lie in \(\ker C\) by taking norms.
+When \(d^2<N\), the omitted corner \(D\) gives
+\(CC^{\mathsf T}=NI-DD^{\mathsf T}\succ0\), so the bound is \(N/2\).
+When \(d<2\sqrt n+1\), irrationality holds automatically. A rational
+ratio of the square roots would give \(n=gu^2,\ N=gv^2\) for integers
+\(g\ge1,\ v>u\), forcing \(d\ge g(2u+1)\ge2\sqrt n+1\).
+
+**A rational correction of rank at most \(d\).** Let \(T\) be any
+rational square with \(T^{\mathsf T}T=(n/N)I\). Such a \(T\) can act
+on successive groups of four coordinates separately. Write \(nN\)
+as four integer squares and divide the resulting quaternion by \(N\).
+Left multiplication by this quaternion has the required Gram on each
+group. On \(K=\ker(CT)\), the map \(AT\) is an isometry from the
+rational form \(nI\) to \(I\). The full forms are rationally
+isometric by the same four-square argument applied to \(n\).
+Witt's extension theorem now supplies a rational square
+\(Y^{\mathsf T}Y=nI\) agreeing with \(AT\) on \(K\). Thus
+\(\operatorname{rank}(Y-AT)\le d\).
+
+**When can that correction have an integral endpoint?** Suppose an
+integral square \(Y\) satisfies \(\operatorname{rank}(Y-AT)\le r\).
+Choose \(r+1\) columns of \(T\) whose supports are pairwise disjoint,
+and let \(k\) be the size of their union. For \(kd<N\), one must have
+\[
+             \sqrt{N/\gcd(N,n)}\ \le\ k^{k/2}.                 \tag{*}
+\]
+There is no Gram condition on \(Y\) in this bound.
+
+Set \(b=N/\gcd(N,n)\) and
+\(L=\prod_{p\mid b}p^{\lceil v_p(b)/2\rceil}\).
+Write each selected column in lowest terms as \(q_j/h_j\) with
+\(h_j>0\). Its squared norm \(n/N\) gives \(b\mid h_j^2\), so
+\(L\mid h_j\) for every \(j\). Let \(S\) be the union of the
+supports. The \(k\) columns \(A_S\) are linearly independent because
+\(A_S^{\mathsf T}A_S=NI-C_S^{\mathsf T}C_S\succeq(N-kd)I\).
+Choose any \(k\) rows on which their determinant \(\delta\) is nonzero.
+Restrict \(Y-AT\) to these rows and the selected \(r+1\) columns,
+clear the denominators column by column, and left multiply by the
+adjugate of the chosen minor of \(A\). The result has rank at most
+\(r\) and has columns \(h_j z_j-\delta\,q_j|_S\) for integral \(z_j\).
+
+Fix \(p\mid L\). Each \(q_j\) has a coordinate prime to \(p\).
+Choose one such coordinate per column. On these \(r+1\) distinct
+coordinates the restricted \(q_j\)'s form a diagonal matrix of
+units modulo \(p\). If \(v_p(\delta)<v_p(L)\), dividing all entries
+of the restricted matrix by \(p^{v_p(\delta)}\) therefore gives an
+invertible matrix modulo \(p\), contradicting the rank bound.
+Consequently \(L\mid\delta\). Hadamard's determinant inequality gives
+\(\sqrt b\le L\le|\delta|\le k^{k/2}\), proving \((*)\).
+
+For independent four-coordinate blocks and \(r=d\), take one column
+from each of \(d+1\) blocks. Then \(k\le4(d+1)\). Along any sequence
+with \(n\to\infty\) and \(d=o(\log n/\log\log n)\), such blocks exist,
+\(kd<N\), and \(\gcd(N,n)\le d\). The left side of \((*)\) is at least
+\(\sqrt{N/d}\), while its right side is \(n^{o(1)}\). Thus the
+rank-\(d\) rational repair above cannot end at an integral matrix
+for these locally acting twists, even when every block is chosen
+independently. This obstruction concerns the specified comparison
+with \(AT\). The existence of a sign square at the target order
+remains open in general.

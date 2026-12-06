@@ -127,6 +127,11 @@ def exact_length_plan(length, depth=None):
 
 def order_above(bound, depth=None):
     """Return a certified order strictly above a positive integer, its plan and Walsh padding."""
+    return dyadic_order_above(bound, lambda q: exact_length_plan(q, depth))
+
+
+def dyadic_order_above(bound, exact):
+    """Scan the distinct dyadic roundings and test the exact plan of each odd part."""
     if not isinstance(bound, int) or bound < 1:
         raise ValueError("the lower bound must be a positive integer")
     previous = None
@@ -136,7 +141,7 @@ def order_above(bound, depth=None):
             continue
         previous = order
         valuation = (order & -order).bit_length() - 1
-        plan = exact_length_plan(order >> valuation, depth)
+        plan = exact(order >> valuation)
         if valuation >= plan.width_exponent:
             return order, plan, valuation - plan.width_exponent
     raise AssertionError("the next power of two must supply a Walsh order")

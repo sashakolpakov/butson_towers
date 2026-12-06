@@ -10,6 +10,28 @@ text through page 11. [PDF](../manuscripts/new_hadamard_orders_via_multiplicativ
 Hadamard order. [PDF](../manuscripts/hadamard_orders_in_short_intervals.pdf) ·
 [LaTeX source](../manuscripts/hadamard_orders_in_short_intervals.tex)
 
+In every dimension \(n\), one can encode and recover signals with exactly
+Hadamard gain using a real square matrix whose coefficients differ in
+magnitude from one by at most \(n^{-1/2+o(1)}\). For square binary
+measurements in white noise, a separate construction brings the average
+variance within a factor \(1+n^{-1+o(1)}\) of the ideal. Its exponent
+is optimal over odd widths. In white Gaussian noise the same square
+binary design, with freshly randomized input signs and labels, also
+matches the ideal risk asymptotically for every bounded-loss decision
+on the full decoded signal. [Joint Gaussian comparison](proofs/square_sign_gaussian_law.md) ·
+[A noise level shared by all channels in a scan](proofs/square_sign_gaussian_law.md#when-the-noise-level-varies-between-scans) ·
+[Every-order signal transforms](proofs/near_binary_signal_transforms.md)
+· [Quantization at the original width and bit budget](proofs/near_binary_signal_transforms.md#quantizing-a-signal-at-its-original-width)
+· [One fixed binary transform for a prescribed bank of filters](proofs/square_sign_gaussian_law.md#a-fixed-binary-transform-for-prescribed-outputs)
+· [Fixed finite-level transform with fast decoding](proofs/near_binary_signal_transforms.md#how-many-calibrated-coefficient-levels-suffice)
+· [Power penalty for a fixed binary transform](proofs/near_binary_signal_transforms.md#how-much-signal-to-noise-ratio-does-a-fixed-binary-design-cost)
+· [Guaranteed noise tolerance for a fixed binary transform](proofs/near_binary_signal_transforms.md#how-much-bounded-noise-can-a-fixed-binary-transform-tolerate)
+· [Finite worst-case decision loss at equal noise](proofs/near_binary_signal_transforms.md#what-is-the-largest-loss-for-a-decision-at-the-same-noise-level)
+· [Effect of donor distance on binary conditioning](proofs/near_binary_signal_transforms.md#how-the-donor-distance-controls-binary-rounding)
+· [Stable processing with a fixed binary transform](proofs/short_border_signal_variance.md#stable-signal-processing-with-one-fixed-binary-transform)
+· [Binary variance bound](proofs/short_border_signal_variance.md) ·
+[Full-scan imaging example](proofs/full_scan_imaging.md)
+
 The [manuscript index](../manuscripts/README.md) gives the build and
 reproduction instructions for each paper. The theory [code](code/) and
 [tests](tests/) are in this directory.
@@ -100,6 +122,623 @@ Existence at \(4q\) for all sufficiently large odd \(q\) remains open.
 [Finite replay](code/doubling_block_packets.py) ·
 [Separate note on orders outside the earlier product construction](proofs/interval_coverage.md#a-power-saving-for-the-completed-matrix-products)
 
+At a prescribed odd index \(m>1\), a tower of complete entrywise
+Butson morphisms from a smaller nontrivial source can reach order
+\(4m\) precisely when a quaternary Hadamard matrix of order \(2m\)
+exists. For every sufficiently large odd \(m\) we can construct
+\(m-O(m^{21/40})\) mutually orthogonal rows of that exact width.
+A construction with a real second panel is uncompletable for almost
+every odd \(m\) when its two panel sizes differ by \(o(\sqrt m)\).
+A different choice builds four phases into the second panel. For
+every two rows, their entrywise ratios then have an imaginary value
+in \(m/2+o(m)\) positions. No pair can acquire the single imaginary
+entries used in the conference argument by changing row and column
+phases. Their imaginary supports can be extended to meet all the
+row-pair parity conditions. The integer equations
+for extending them to \(2m\) orthogonal rows remain open.
+[Quaternary sources and the prescribed-width construction](proofs/quaternary_sources_at_odd_indices.md) ·
+[Sign choices and completion equations](proofs/quaternary_sign_lifts.md) ·
+[Gap in the number of imaginary entries](proofs/imaginary_entries_in_quaternary_sources.md).
+
+Higher-dimensional sign tensors can have orthogonal hyperplanes in
+every direction and real rank at most two on every coordinate plane,
+at every even side length greater than two. Choosing the hidden
+indices separately for each row leads to an exact resampling criterion.
+For the quaternary prefix above, uniformly sampling the remaining
+signs subject to their parities succeeds with probability at most
+\(\exp(-cN^{21/20})\) at width \(N=2m\) for the stated prime interval.
+[Sections of sign tensors](proofs/sections_of_sign_tensors.md) ·
+[Probability bound for the prescribed rows](proofs/quaternary_sign_lifts.md#sampling-all-the-free-signs)
+
+A paired scalar-group construction gives \(N-N/(\log H)^A\) orthogonal
+fourth-root rows for all but \(O_{A,E}(H/(\log H)^E)\) even widths
+in every sufficiently long interval of length \(H\). The remaining
+rows still have to satisfy the integer Gram equations. In a different
+construction, individually selectable rows can be appended to a
+conference frame at every sufficiently large odd index. On a positive
+proportion of indices the two panel sizes can differ by as little as
+\(O_\gamma(N^{1/2+\gamma})\) for any fixed \(0<\gamma\le 1/10\).
+[Near-full frames](proofs/quaternary_scalar_group_frames.md) ·
+[Every-width extensions](proofs/real_tail_conference_extensions.md) ·
+[Smaller panel gap](proofs/narrow_quaternary_frame_extensions.md)
+
+The grouped frame can retain two quaternion symmetries on every set of
+four real rows. A separate choice of the group assignments gives an
+additional quaternary row while preserving every row of the lifted
+donor. At almost every odd index the two quaternion symmetries also
+give two families of further quaternary rows on one fixed frame.
+Every choice from one family is perpendicular to every choice from
+the other. Once three quaternary rows are missing at width \(2m\) for odd
+\(m\ge3\), the completion is unique up to phases and row order.
+[Quaternion frames in intervals](proofs/quaternion_scalar_group_frames.md) ·
+[Extending a grouped frame](proofs/quaternary_scalar_group_extra_row.md) ·
+[Two further complex rows in one frame](proofs/quaternion_scalar_group_extra_row.md) ·
+[Unique terminal rows](proofs/quaternary_terminal_row_pools.md)
+
+With five rows missing, two distinct eligible lines suffice to certify
+completion, even if they conflict with each other. Reserving a pool
+of alternatives gives a shorter resampling test. A separate algorithm
+finds the largest orthogonal set drawn from two prescribed frames by
+bipartite matching.
+[Completion with a reserved pool](proofs/quaternary_terminal_row_pools.md#leaving-one-pool-out-of-the-resampling) ·
+[Mixing two frames](proofs/quaternary_terminal_row_pools.md#mixing-rows-from-two-orthogonal-frames)
+
+Any prescribed triple of orthogonal fourth-root rows extends to a
+fourth row at its original width. At every sufficiently large even width
+\(N\), we can keep those three rows and add at least
+\(2N/7-O_\epsilon(N^{11/20+\epsilon})\) more for every fixed
+\(\epsilon>0\). Each new position has sixteen choices up to
+phase, and every combination gives mutually perpendicular rows.
+The proof starts by dividing the three given rows into pieces of
+widths four, six and eight. A second family of columns lets each new
+row change phase on part of its length.
+A separate construction describes near-half frames using just ten
+fixed banks of four-column words.
+[Every prescribed triple extends](proofs/quaternary_matching_row_extensions.md#every-prescribed-triple-extends) ·
+[Constructing the independent positions from three rows](proofs/quarter_width_from_a_quaternary_triple.md) ·
+[Local four-column banks](proofs/quaternary_rows_from_local_banks.md)
+
+When the initial rows can be chosen, every sufficiently large width
+\(N=2m\) with odd \(m\) admits \(N/3-O(N^{21/40})\) mutually
+perpendicular positions with sixteen independent choices per position.
+The coefficient \(1/3\) is sharp for zero conflicts. The same construction
+gives full sign squares with at most two row conflicts per row at every
+sufficiently large multiple of four.
+[Independent choices and the remaining column conflicts](proofs/independent_quaternary_panel_phases.md)
+
+### Where the row-selection argument stops
+
+The goal was to reach \(2m-3\) perpendicular fourth-root rows at every
+sufficiently large odd \(m\). The final three rows would then give a
+square and hence a real Hadamard matrix of order \(4m\). The resampling
+theorem works once each candidate family has at most \(1/4\) expected
+conflicts with all the others combined. Constructing enough such
+families remains open. [Resampling theorem](proofs/sections_of_sign_tensors.md#when-a-row-dependent-section-works) ·
+[Final three rows](proofs/quaternary_adjacent_column_completion.md)
+
+In the real mixed conference construction the beginning of each missing
+row comes from a known list of \(2h\) sign patterns, each required
+once. They occur in pairs with a prescribed sum. Its exact real
+\(\ell^1\) norm rules out a square for both of the proposed donor
+alignments at all sufficiently large widths. They do supply
+\(c\log m\) additional positions with independent choices on a
+frame below half-height. Further resampling of either alignment
+cannot give the required square. The pair test and the exhaustive
+decoder remain available for other donors. [Partner-sum obstruction](proofs/paired_rows_in_mixed_conference_frames.md#a-conference-column-cannot-supply-the-upper-signs-of-a-head) ·
+[Partial families and their exclusion](proofs/anchored_rows_in_mixed_conference_frames.md#why-neither-anchored-donor-can-complete) ·
+[Exact row search](proofs/decoding_mixed_conference_rows.md) ·
+[Matching a perpendicular pair](proofs/matching_opposed_rows_by_scores.md)
+
+Allowing complex phases in the second half of the donor changes the
+problem. A full square then needs equal numbers of two kinds of rows,
+distinguished by the parity of their imaginary entries in that half.
+The phase test is necessary. At width 14 some nonconstant phase choices
+give a verified square. At general widths the partial construction
+supplies rows of the first kind and gives no supply of compatible
+rows of the second kind. That is the unresolved step at which this
+investigation was paused. No new full Hadamard order resulted from
+this line. [Phase test and exact finite control](proofs/two_head_types_in_phase_modified_frames.md)
+
+### Extending a square by four
+
+Another construction increases the width by four. In a successful
+step the unused rows of four local square donors supply all columns
+on one side. On the other side, entries for just two groups, totaling
+\(N/2+1\) rows, can determine the entire square. The recovered entries
+must pass a Gaussian-integer congruence. A continuation to the next
+width also requires local completions of the new groups. Two consecutive
+steps have been checked at widths six, ten and fourteen. Allowing arbitrary
+column permutations and phases in each new donor gives at most four times
+the square of its width in candidate column lines. Three missing columns
+suffice for a square, and one missing column suffices to retain all four
+donors when the selected lines respect their multiplicities.
+The exact weight equations also certify a reusable step from a feasible
+solution on at most two more lines than missing columns. At every
+sufficiently large donor width, three extra lines still suffice for a
+reusable step and four suffice for a square with the given prefix.
+A separate test on the graph of nonorthogonal lines rules out columns
+that cannot have fractional weight. If the positive
+lines split into orthogonal pieces of dimension at most three, every
+feasible solution is integral at \(3\nmid m\). A rank test over
+\(\mathbb F_9\) and a test on triples of candidate columns apply at the
+remaining odd indices.
+[Bounds with a few extra columns](proofs/few_extra_donor_columns.md) ·
+[Solving a sparse catalogue](proofs/quaternary_sparse_catalogue.md) ·
+[Proof of the component tests](proofs/quaternary_small_components.md#rounding-all-the-components-of-a-prescribed-complement) ·
+[Generating and resampling the column families](proofs/quaternary_donor_column_pools.md) ·
+[Recovering donor row assignments from anchors](proofs/quaternary_donor_anchors.md) ·
+[Choosing the unused donor rows for the next width](proofs/quaternary_donor_lookahead.md) ·
+[Local completions with repeated donor columns](proofs/quaternary_donor_column_types.md) ·
+[Four-bank transfer](proofs/quaternary_donor_banks_on_one_panel.md#an-exact-four-column-increase-from-completed-local-banks) ·
+[Half-panel calculation](proofs/gluing_quaternary_panels.md#leaving-two-of-the-four-groups-blank) ·
+[Testing candidate banks in pairs](proofs/quaternary_donor_banks_on_one_panel.md#testing-candidate-banks-in-pairs)
+
+At the other end of the construction, a quarter-conflict certificate
+for uniform projective pools with \(d\) rows missing can have at most
+\(47d\) positions with more than one choice. Positions with a line
+of mass at least one half can be settled together while preserving
+a continuation, using an explicit rule for ties. At \(d=3\) at most
+45 uniform positions still need a search.
+[Dimension bound and deterministic selection](proofs/sections_of_sign_tensors.md#which-choices-must-be-settled-near-the-last-three-rows)
+
+At complex width \(N=2m\), \(m\) odd, a shared pool of group labels
+gives \(k\asymp\epsilon^2N\) independent row samples above a fixed
+frame. Each pair conflicts with probability exactly \(1/(5k)\).
+Redrawing the two conflicting rows costs fewer than \(k/6\) pair
+redraws on average. The fixed height is at least \((1/2-\epsilon)N\)
+at every sufficiently large width, and \((1-\epsilon)N\) outside a
+sparse exceptional set in every long interval. A separate construction
+preserves independent choices of additional blocks introduced at
+successive scales. [Shared-label row families](proofs/quaternary_rows_with_shared_group_choices.md) ·
+[Independent choices across scales](proofs/independent_quaternion_extensions_across_scales.md) ·
+[Simultaneous donor rows and the remaining bulk condition](proofs/quaternion_simultaneous_donor_rows.md)
+
+The choice of physical groups can decide whether a given prefix has
+any continuation at all. An even set of perpendicular sign rows
+with constant coordinatewise product at real width \(4\bmod8\)
+prevents every further sign row. The grouped model also gives exact
+linear constraints for rows that vary within a group, and explicit
+examples realize all physical contrast ranks in the stated regimes.
+[Maximal placements and the tail test](proofs/group_scores_mod_eight.md) ·
+[Physical contrast equations](proofs/quaternary_group_contrasts.md) ·
+[Sign patterns realizing the joint moment](proofs/quaternary_group_contrasts.md#sign-patterns-realizing-the-physical-moment) ·
+[Compatible tail and contrast columns at density-one widths](proofs/quaternary_scalar_group_frames.md#choosing-the-tail-and-a-frame-for-the-missing-contrasts) ·
+[Choices of varying physical entries](proofs/quaternary_group_contrast_choices.md)
+
+At every sufficiently large odd index a maximal frame can be built with
+a genuine exchange. Any designated group of rows can be moved to give
+one more row while retaining every other group. For a fixed accuracy
+the group size is bounded independently of the width. The initial
+height can be near half at every width and near full at almost every
+width in each long interval. The gains can also be amplified through
+successive widths. A separate construction permits many successive
+single-row exchanges at every sufficiently large odd index.
+[Moving one group](proofs/moving_one_group_of_hadamard_rows.md) ·
+[Two independent new rows](proofs/quaternion_scalar_group_extra_row.md#two-independent-repairs-after-releasing-two-packets) ·
+[Several single-row exchanges](proofs/repairing_one_row_of_a_maximal_frame.md) ·
+[Descendants of an extra quaternion row](proofs/linear_descendants_of_an_extra_quaternion_row.md)
+
+When the complement has small dimension, pairs of columns of the
+residual Gram matrix can give explicit missing rows. A direct argument
+completes any fourth-root prefix at even width with at most three rows
+missing. One can also recognize a class of five-row completions from the
+magnitudes of its residual entries.
+[Forced rows and the three-row proof](proofs/quaternary_adjacent_column_completion.md) ·
+[Recognition from column directions](proofs/quaternary_simplex_completion.md) ·
+[Integral score equations and row recovery](proofs/quaternary_projected_lattice_deletions.md)
+
+For uniform random row and column labels in a finite abelian character
+table, the probability of reaching \(N-3\) quaternary rows is at most
+the independent-entry probability under the specified prefix. A
+separate generator lists every actual next row on a specified admissible
+mask and computes the exact independent pair-conflict probabilities.
+[Character sections](proofs/quaternary_character_sections.md#the-chance-that-a-random-character-section-completes-prescribed-rows) ·
+[Row pools](code/quaternary_row_pools.py)
+
+At width \(N=2m\), \(m\) sufficiently large and odd, each of
+\(\asymp N/a\) positions can accept an arbitrary prescribed fourth-root
+head of length \(a\), provided a quaternary Hadamard matrix of order \(a\)
+is supplied and \(a\le N/64\). Choose distinct positions and all the
+resulting rows are orthogonal. Choose positions independently and uniformly
+and two rows conflict exactly when their positions coincide. For fixed \(a\)
+this gives pair failure of order \(1/N\). A rank bound shows why a whole
+Walsh block must be broken on the way to \(N-3\) rows.
+[The construction, probability and rank bound](proofs/walsh_blocks_for_prescribed_heads.md) ·
+[Exact replay](tests/test_walsh_block_sections.py) ·
+[Why a single sampling law cannot meet the resampling threshold](proofs/sections_of_sign_tensors.md#drawing-every-row-from-the-same-distribution)
+
+The same count \(\asymp N/a\) of independent positions is possible
+for sign heads when each fixed row must have just one imaginary entry.
+It holds at every sufficiently large \(N\equiv2\bmod4\), for a supplied
+symmetric conference head of size \(6\le a\le N/1024\) with
+\(a\equiv N\bmod8\). Sizes six and ten together cover every such
+width. At \(a\asymp\log N\) it gives \(\asymp N/\log N\) positions.
+[Active diagonal changes and exact replay](proofs/active_markers_for_sign_heads.md)
+
+In the nearly half-height conference construction with
+\(b-a=O(N^{21/40})\), choosing donor rows uniformly and signing them
+independently relative to the conference panel admits even one
+additional quaternary row with probability at most
+\(\exp(-\Omega(N^{17/40}))\). This bound holds at every sufficiently
+large prescribed width, including known Hadamard orders. Two integer
+tests can certify that a particular choice has no extra row.
+[Coherence and pivot tests](proofs/quaternary_sources_at_odd_indices.md#what-happens-when-the-real-donor-rows-are-chosen-uniformly) ·
+[Bound for random relative signs](proofs/quaternary_sources_at_odd_indices.md#random-relative-signs-at-every-prescribed-width) ·
+[Exact recovery by linear programming](proofs/quaternary_tail_lp.md)
+
+Given proposed rows, their inner products with the two panels determine
+exactly which signed donor assignments work. Grouping equal score
+vectors gives both a witness and the exact assignment count. In the
+opposite direction, a bound on the donor's column inner products lets
+two rounds of integer arithmetic recover or exclude the tail of a
+prescribed head. For real frames satisfying both the singleton and
+rounding bounds, checking the donor columns as heads exhausts every
+possible next row up to phase.
+[Choosing compatible assignments](proofs/quaternary_tail_lp.md#choosing-the-native-signs-and-row-pairing-for-proposed-rows) ·
+[Two-round recovery](proofs/quaternary_tail_lp.md#two-nearest-root-rounds-can-replace-the-linear-program)
+
+In a separate construction starting with nearly \(N/2\) fixed rows,
+one common column marker and repairs on whole tensor fibers give
+\(\gg N^{1/5}\) additional positions with specified heads. Every choice
+of one row at each of these positions extends the frame. The resulting
+height remains below \(N/2\).
+[Prescribing sign heads](proofs/quaternary_tails_for_prescribed_sign_heads.md#keeping-the-conference-panel-and-a-real-tail) ·
+[Coordinating tails for a prescribed list](proofs/quaternary_tails_for_prescribed_sign_heads.md#equal-weights-give-a-square-root-number-of-prescribed-heads) ·
+[How much a late repair has to change](proofs/sections_of_sign_tensors.md#how-many-entries-a-late-repair-must-touch) ·
+[Extending the near-half frame](proofs/quaternary_fiber_replacements.md) ·
+[A restriction on reciprocal heads](proofs/reciprocal_heads_of_tensor_frames.md) ·
+[Recovering a tail with repeated column blocks](proofs/recovering_quaternary_tail_blocks.md)
+
+At height \(N-3\), fixing the imaginary masks and the sign parities
+against the retained masks leaves exactly four sign changes per
+nonfirst row. The four sets of columns on which they act all have odd
+size. Their Gram sums give an exact selector with a binary linear
+step and branching only on the remaining forbidden differences.
+The rank of the masks over the binary field also gives lower bounds
+on the size of a character table containing such a frame.
+[Four choices at three missing rows](proofs/quaternary_sign_lifts.md#deciding-a-sign-section-at-three-missing-rows) ·
+[Character and Walsh donors](proofs/quaternary_character_sections.md)
+
+At every sufficiently large odd \(m\), an appropriate choice of the two
+panels at width \(N=2m\) supplies \(c\log N\) additional row positions.
+Each new row may choose its own set of columns to change, and every
+combination preserves orthogonality. With a symmetric arrangement
+the corresponding columns also have fourth-root entries and the
+required Gram. The remaining square block has a complex Gram completion.
+Requiring its entries to be fourth roots is still open. The enlarged
+frame has fewer than half the rows of a square. At the other end of the construction,
+\(N-4\) exact rows suffice if their dephased imaginary masks extend to
+an admissible square support.
+[Row families and exact replay](proofs/quaternary_tensor_row_families.md) ·
+[A construction with only dyadic tail factors in its order modulus](proofs/quaternary_quarter_turn_extensions.md) ·
+[Coordinating two choices per row](proofs/sections_of_sign_tensors.md#when-two-choices-per-row-are-enough) ·
+[Four-row completion test](proofs/quaternary_sign_lifts.md#four-missing-rows-and-the-choice-of-signs)
+
+A separate coding argument gives \(4n/3-O(n^{21/40})\) sign words
+at every sufficiently large admissible width \(n\), with pairwise
+Hamming distances at least \(n/2\). The two-panel construction
+has a sharp ceiling of \(4n/3\). A code of size \(2n-8\) at that
+distance would suffice for a full matrix.
+[Binary codes at a prescribed width](proofs/binary_codes_at_prescribed_width.md)
+
+For every odd input \(q\), a randomized algorithm finds an exact recipe
+at the same exponent bound in expected
+\(\exp(O(\sqrt{\log q\,\log\log q}))\) bit operations. Both storage and
+the work needed to read one matrix entry are polynomial in the bit length
+of \(q\). The planner accepts an odd part or an interval endpoint and
+can save the resulting matrix recipe for independent replay.
+[Algorithm, proof and commands](proofs/constructing_short_interval_orders.md)
+
+There is a separate consequence at orders with just two factors of two.
+Fix a run length \(r\). Every sufficiently large interval
+\((X,X+X^{21/40}]\) contains \(r\) consecutive primes
+\(p\) such that every order \(4p\) in the run admits a real Hadamard
+matrix. The run can span less than any fixed iterated logarithm of
+\(X\) for sufficiently large \(X\). The proof combines the short-interval
+construction at \(p-1\), Miyamoto's theorem and a prime-cluster sieve.
+In the same interval there are also \(r\) pairwise coprime odd composite
+indices \(m\), each giving \(H(4m)\), within a span bounded independently
+of \(X\). Each index can be required to have at least \(s\) distinct prime
+factors, for any fixed \(s\). Both results allow exclusion of the earlier
+multiplicative manuscript's stated seeds and products. The interval
+length can be divided by any fixed power of \(\log X\), using the
+prime distribution estimate of Alweiss and Luo.
+[Proof and scope](proofs/clusters_of_hadamard_orders.md)
+
+For an odd prime power \(q\), write \(q-1=2^v t\) with \(t\) odd.
+If the paper's packet construction reaches length \(t\) at width
+\(2^w\), a bordered matrix gives order \(4q\,2^{\max(0,w-v)}\).
+Every factor of two in \(q-1\) thus offsets one bit of packet width.
+The proof also combines several prime powers in one matrix. For
+\(m=\prod_{i=1}^r q_i\) the resulting order is \(2^{r+1+g}m\),
+where \(g\) is the largest excess \(\max(0,w_i-v_i)\) among the
+factors. The product applies in particular to squarefree \(m\).
+[Proof, product, and iteration](proofs/dyadic_miyamoto_lift.md) ·
+[Exact matrix checks](tests/test_dyadic_miyamoto_lift.py)
+
+For sufficiently large prime powers \(q\equiv3\bmod4\), a different
+border gives a sign square at order \(4q\) with at least \(2q+6\)
+squared singular values exactly \(4q\). Splitting a pair of field
+sequences keeps one Fourier sector exact. In the other sector we
+attain the required integer sums and can repair any prescribed
+\(\lfloor\log_2((q-1)/2)/32\rfloor\) displacements simultaneously.
+The remaining correlations determine whether the matrix is Hadamard.
+For primes \(q\equiv19\bmod24\), a parity equation rules out completion
+on these supports. Splitting both field words changes the supports. For
+any fixed odd \(d\mid(q-1)/2\) and all sufficiently large such \(q\),
+the new sign square satisfies every power equation on the quotient
+of order \(d\), as well as the entire first sector. This includes
+the previously obstructed quotient of order three.
+[Construction and remaining error](proofs/split_szekeres_border.md) ·
+[Both Gram matrices checked directly](tests/test_split_szekeres_border.py)
+
+At every sufficiently large odd \(q\), the quaternary Legendre
+equations can be met on any chosen cyclic quotient of \(C_{q-1}\)
+of order at most \(q^{1/4}/4\). At prime cycle length \(p\), another
+construction can prescribe the first \(\lfloor c\sqrt p\rfloor\)
+coefficients of each binary word at \(X=1\) modulo \(p\), for fixed
+\(c<1\). Exact completion from these coefficients still requires
+control of the number of failed displacements in the same words.
+[Quaternary quotient equations](proofs/quaternary_legendre_projections.md) ·
+[Binary word moments and recovery](proofs/cyclic_prime_moments.md)
+
+At every sufficiently large multiple of four \(n\), a largest
+absolute-determinant \(n\)-minor of a suitably chosen Hadamard
+donor admits a linear number of strictly determinant-increasing
+single-sign flips. Coordinated changes in several rectangles can
+improve the initial determinant by a factor of at least
+\((1-o(1))e^{-d}\sqrt{d!}\), where the donor has order \(n+d\)
+and \(d\sim(\log_2 n)/10\). A further construction edits every row
+and column, with a full-rank change, and still gains a factor of
+\(\exp(\tfrac12d\log d-O(d))\). Its total of \(O(nd)\) edits falls
+below the proved distance from this crop to any exact endpoint.
+[Single flips and coordinated changes](proofs/cubic_sign_decoder.md#a-linear-sequence-of-determinant-increases-from-a-maximum-minor)
+
+At every sufficiently large multiple of four \(n\), another crop has
+a Hadamard corner of order \(d=(\log n)^{o(1)}\), with \(d\to\infty\).
+Repairing its \(d\) deficient directions by the prescribed quaternion
+map costs \((L/2+o(1))n^{3/2}\) sign changes, where \(1\le L\le2\).
+Following the specified orthogonal map on the remaining directions to
+operator error \(n^{1/3}\) costs
+\((1/\sqrt{2\pi}+o(1))n^{3/2}\sqrt d\) changes. A sign matrix at the
+latter cost attains error \(n^{1/4+o(1)}\). Orthogonality on the
+remaining directions is open. Over all sign matrices the smallest
+operator distance to this particular real orthogonal target, scaled
+to have squared singular values \(n\), has order \((nd)^{1/4}\).
+[Exact repair of the panels](proofs/sparse_panel_transport.md) ·
+[Distance to the orthogonal map](proofs/panel_tracking_distance.md)
+
+For a rectangular hole with orthogonal exterior rows and columns, the
+original prime-by-prime test recovers the unique sign corner when one
+panel has full rank and the two finite-field kernels rule out every
+candidate denominator. The corank-one extension gives a finite test
+even when two real completions remain. [Original test](proofs/exterior_denominator_test.md) ·
+[Recovery code](code/exterior_denominator_test.py) ·
+[Corank-one extension](proofs/two_panel_denominators.md#finite-tests-including-one-undetermined-direction) ·
+[Exact reconstructions](tests/test_two_panel_denominators.py)
+
+At every sufficiently large order \(n=4m\), explicit rational matrices
+with odd numerators and Gram \(nI\) admit a sequence of
+\(\Theta(\log n)\) simultaneous changes of their row and column bases.
+Every step divides the common denominator by three and lowers the
+sum of the denominator exponents in Smith normal form. At the end
+only four Smith factors have denominators. All four still have height
+of order \(\sqrt n\). An integral endpoint would have entries \(\pm1\).
+The trace and symmetric part exclude such an endpoint under further
+orthogonal conjugations of these frames. A signed column permutation
+leaves that orbit and preserves the entire denominator profile.
+[Two-sided descent](proofs/ternary_frame_descent.md) ·
+[Which denominators decrease](proofs/ternary_denominator_profile.md) ·
+[Exact checks](tests/test_ternary_denominator_profile.py)
+
+There is also a symmetric starting matrix at each sufficiently large
+multiple of four. It has trace zero and square \(nI\), so its positive
+and negative eigenvalues have equal multiplicity. Its real orthogonal
+conjugacy class contains every symmetric Hadamard matrix of order \(n\)
+with trace zero, if one exists. The construction admits a logarithmic
+number of denominator reductions within that class. A proof that the
+class contains a sign matrix at each such order is still missing.
+Using the nearby symmetric orders from the short-interval manuscript,
+one can reach a rational conjugate whose entries all lie within
+\(n^{-1/2+o(1)}\) of a sign. The signs recovered by rounding form a
+principal submatrix of the larger Hadamard matrix. If \(d\) coordinates
+were deleted, its squared Frobenius distance from the real orbit is
+\((1+o(1))nd\).
+[Symmetric construction](proofs/symmetric_ternary_frames.md) ·
+[Uniform approximation at each order](proofs/symmetric_ternary_frames.md#approximating-all-the-entries-at-a-prescribed-order)
+
+At every sufficiently large \(4\mid n\), a symmetric donor can
+be chosen with a prescribed principal Hadamard corner of size
+\(d\sim c\log_2 n\) for any fixed \(0<c<1/8\). Upon deleting the
+corner, exactly \(d\) eigenvalues drop in magnitude to \(\sqrt d\).
+There is a symmetric sign repair that restores all \(d\) magnitudes
+to \(\sqrt n\), keeps trace zero, and leaves the others within
+\(O(n^{1/4}\log n)\) of \(\sqrt n\). Whether the remaining directions
+can all be repaired in the same square is open.
+[Principal corner](proofs/symmetric_prescribed_corner.md) ·
+[Repair theorem and rounding algorithm](proofs/symmetric_panel_repair.md)
+
+An entrywise error at most \(c/n\) from a real square with Gram \(nI\)
+certifies its nearest signs at sufficiently large orders for every
+fixed \(c<2\). The leading constant is sharp for unrestricted frames.
+For the panel-repaired squares the congruences of their Gram defects
+give a larger guarantee for every fixed \(c<4\).
+[Unrestricted rounding and bounded repairs](proofs/entrywise_orthogonal_rounding.md) ·
+[Improved test after panel repair](proofs/symmetric_panel_repair.md#a-larger-entrywise-stopping-radius-after-panel-repair)
+
+If the symmetric Gram defect has row sum zero, every row has at most
+two nonorthogonal partners, and fewer than \(3n/4\) rows have a
+partner, all remaining failures occur in four-cycles. A repair that
+keeps every already-correct direction fixed then reduces exactly to
+signing a smaller prescribed support as a weighing matrix.
+[Four-cycle repair criterion](proofs/symmetric_cycle_repair.md)
+
+For any fixed \(\gamma<3\sqrt2\) and all sufficiently large
+admissible \(n\), a sign square with Gram defect of rank at most
+two and fewer than \(n+\gamma\sqrt n\) nonorthogonal row and column
+pairs yields an exact Hadamard matrix after testing at most four
+rectangle flips. The hypotheses concern the same square.
+[Rank-two repair theorem](proofs/rank_two_rectangle_gap.md) ·
+[Finite controls](tests/test_rank_two_rectangle_gap.py)
+
+Squarefree odd parts preserve the order of magnitude of the
+fixed-valuation count. At each fixed \(v\ge3\) the same lower bound
+holds in every fixed residue class that contains odd squarefree
+integers, even if the class forces a prime divisor. In intervals
+\((X,X+D]\) with \(X^{17/30+\epsilon}\le D\le X\) the lower bound
+is a constant times
+\(D(\log\log X)^{\lfloor11(v-2)/7\rfloor}/\log X\).
+[Counting proof and precise conditions at \(v=2\)](proofs/fixed_dyadic_coverage.md#squarefree-odd-parts-in-prescribed-residue-classes)
+
+For every odd prime \(p\) outside the class \(-1\bmod16\), order
+\(64p^{2j}\) has a Hadamard matrix for every \(j\ge1\). More generally,
+at multiplier \(2^{2^s-2}\) the construction covers all but one of the
+\(2^s\) odd classes modulo \(2^{s+1}\), for every \(s\ge2\).
+Consequently any integer exponent \(E(p)\) tending to infinity, however
+slowly, suffices at orders \(2^{E(p)}p^{2j}\) for a set of primes of
+relative density one, simultaneously for all \(j\). The proof uses the
+cyclotomic difference families of Leung, Ma and Schmidt.
+[Construction and density estimate](proofs/cyclotomic_prime_square_multipliers.md) ·
+[Exact matrix tests](tests/test_cyclotomic_prime_square_multipliers.py)
+
+If \(a\) is any fixed odd integer, a single power of two also suffices
+for every odd part \(au^4\). A packet of width \(k\ge8\) and exact length
+\(a\) supplies a four-variable orthogonal design of order \(ka\).
+Substituting the four matrices obtained from the Muzychuk–Xiang
+difference set gives order \(k a u^4\) for every odd \(u\).
+For a seed with a fixed-point-free involution on both axes, a separate
+construction preserves the involution under the same multiplication.
+[Packet construction and proof](proofs/packet_order_multipliers.md) ·
+[Involution and complementary pairs](proofs/involution_golay_multiplier.md)
+
+At every multiple of four \(n\ge536\), we can decide whether a given
+\((n-7)\)-by-\((n-7)\) square \(A\) of signs belongs to a Hadamard
+matrix of order \(n\). It does exactly when \(nI-AA^{\mathsf T}\) has
+rational rank at most seven. The criterion allows both borders to be
+missing and keeps every supplied entry. Its proof first recovers seven
+sign columns from the Gram matrix, then completes the seven remaining
+rows by Verheiden's theorem. If the largest singular value of \(A\) is
+at most \(\sqrt n\), either five or seven suffices as the modulus for
+the rank test. An exact
+solver reconstructs an order-548 matrix from a shuffled corner and
+checks every pair of rows. Producing a corner with the required rank
+at each sufficiently large order remains open.
+[Completion criterion](proofs/sign_core_border_completion.md) ·
+[Proof for six and seven columns](proofs/six_column_sign_factor.md) ·
+[Rank modulo seven](proofs/seven_column_modular_rank.md) ·
+[Rank modulo five](proofs/seven_column_rank_modulo_five.md) ·
+[Solver](code/sign_core_border_completion.py) ·
+[Independent Hamming-distance check](tests/test_sign_core_border_completion.py)
+
+For every sufficiently large multiple of four \(n\), the short-interval
+theorem also supplies a sign square \(Y\) with both Gram matrices
+congruent to \(nI\) modulo seven. There is a Hadamard order \(h=n-g\)
+with \(0\le g\le2^{O(3^{\log^*n})}\) for which at least \(n-2g\)
+singular values of \(Y\) equal \(\sqrt h\). Every corner formed by
+deleting seven rows and seven columns passes the rank test modulo
+seven. When the construction enlarges the donor, all of these corners
+retain a pair of rows too close in Hamming distance for completion.
+[Construction and lower bound on the number of edits](proofs/nearby_modular_sign_corners.md) ·
+[Exact verification](tests/test_nearby_modular_sign_corners.py)
+
+For a density-one set of integers \(m\), a different construction at
+\(n=4m\) gives a sign square with squared operator norm \(n+\Delta\),
+where \(0<\Delta\le 2^{C3^{\log^*n}}\). Every off-diagonal row or
+column inner product has magnitude at most \(\Delta\), and the fraction
+of nonorthogonal pairs tends to zero on both axes. The same square
+passes the seven-column modular rank test after any seven rows and
+columns are deleted, using a prime divisor of \(m\). The real norm
+excess persists under every such deletion. This identifies what the
+pair probability and modular tests still leave uncontrolled.
+[Density-one theorem and explicit pair bound](proofs/modular_corners_density_one.md)
+
+At every sufficiently large multiple of four \(n\), there is a square
+of signs \(H\) with \(H+H^{\mathsf T}=2I\) and at least
+\(c n^{2/3}\) rows each perpendicular to every
+other row. The columns with those same indices are each perpendicular
+to every other column. Their common principal block is a skew Hadamard
+matrix. With \(k\) indices chosen this way, the square has at least
+\(2k\) singular values equal to \(\sqrt n\). Orthogonality on the
+remaining \(n-2k\) dimensions is the condition still needed for a
+Hadamard matrix at the prescribed order. A second version allows
+the arrows of any tournament on up to \(c'n^{1/3}\) vertices to be
+specified in advance. A separate symmetric construction gives
+\(c n/\log n\) globally orthogonal indices at the same orders.
+[Skew construction](proofs/skew_orthogonal_stars.md) ·
+[Finite replay](code/skew_orthogonal_stars.py) ·
+[Symmetric construction](proofs/multiscale_anchors.md)
+
+For any fixed \(\eta>0\), every sufficiently large multiple of four
+also admits a symmetric sign square with order
+\(n/(\log n)^{1+\eta}\) rows perpendicular to every other row and
+with **all** singular values within relative error
+\(O_\eta((\log n)^{-\eta/4})\) of \(\sqrt n\). The corresponding
+columns are perpendicular to every other column. This controls the
+spectrum of the same square in which the rows are exact. Orthogonality
+among all the remaining rows is open. An exact test on the class sums
+shows why repeating the last rounding step with the same margins
+cannot produce full orthogonality. There is even a distribution with
+the same prescribed rows in every draw and \(\mathbb E[Z^2]=nI\)
+exactly for which **every** draw has positive Gram error. These
+first-moment and spectral estimates therefore allow success probability
+zero.
+[Construction and proof](proofs/conditioned_symmetric_clean_rows.md)
+
+At every order \(n=4m\), there is an invertible sign square \(H\)
+with a prescribed pairing of **all** its columns such that
+\(H^{\mathsf T}H(e_u+e_v)=n(e_u+e_v)\) for each pair \(\{u,v\}\).
+The two columns in a pair are orthogonal, and their sum is perpendicular
+to every column outside the pair. The same holds for every pair of
+an independently prescribed row matching on that same square.
+At all sufficiently large orders one can make at least
+\(2n/3-n^{1/2+o(1)}\) singular values equal to \(\sqrt n\) exactly.
+In a separate symmetric construction
+at every sufficiently large order, all but \(n^{1/2+o(1)}\) sites
+can be paired with this property. The remaining sites also split into
+classes whose indicators satisfy the same Gram equation.
+[Complete column matching](proofs/exact_packet_subspace.md#a-complete-matching-of-exact-column-pair-directions) ·
+[Two-sided construction and count](proofs/exact_packet_subspace.md#at-least-two-thirds-of-the-singular-values-up-to-a-square-root-error) ·
+[Symmetric construction](proofs/exact_packet_subspace.md#exact-pair-directions-on-all-but-a-square-root-scale-of-sites)
+
+For freely chosen directions, the cubic construction gives an
+invertible sign square at every sufficiently large multiple of four
+with at most \(O(n^{2/3})\) singular values different from
+\(\sqrt n\). A construction from weighing matrices gives at most
+\(n^{3/4+o(1)}\) exceptions while keeping the largest singular value
+at most \((1+o(1))\sqrt n\). Its symmetric variant gives at least
+\(n/2-n^{4/5+o(1)}\) eigenvalues of each sign \(+\sqrt n,-\sqrt n\).
+[Cubic construction](proofs/exact_bulk_cubic_balance.md) ·
+[Ordinary weighing construction](proofs/paley_gram_defect.md) ·
+[Symmetric weighing construction](proofs/low_rank_gram_completion.md)
+
+The weighing matrix has order \(n+d\) and squared row length exactly
+\(n\). Choosing one sign for all the zeros in each retained row
+cannot give a Hadamard matrix at the deletion sizes used here.
+Allowing each zero its own sign still places strong restrictions on
+which rows can be deleted. A deterministic choice groups most
+deletions into complete layers and uses the deleted columns themselves
+to sign the holes. This restores every singular value to relative
+error \(o(1)\) at order \(n+e\), where \(e=o(d)\). At order \(n\)
+the leading Gram error comes from the final \(e\) columns. Exact
+completion at the prescribed order remains open.
+[Obstructions and the sharp deletion scale](proofs/weighing_crop_completion.md) ·
+[Repair of complete layers](proofs/repairing_deleted_layers.md) ·
+[Symmetric reduction to a smaller equation](proofs/aligned_weighing_crop.md)
+
+After the first matching is exact, the sums from a second matching
+that links the pairs in a single cycle determine the entire remaining
+Gram error. Achieving their required lengths and inner products on
+the same square would prove full Hadamard existence at its order.
+[Two matchings and the reconstruction formula](proofs/exact_packet_subspace.md#two-matchings-and-an-exact-finishing-test)
+
+With \(c''\sqrt n\) marked indices, one can also choose a distribution
+on completions of the prescribed rows and columns. They stay perpendicular
+to every other row and column on their respective axes in every draw.
+The mean row and column Gram matrices both equal \(nI\). Individual
+inner products between unmarked rows can have either sign, so this
+mean does not determine the probability of a Hadamard matrix.
+[Mean Gram with prescribed rows and columns](proofs/triangle_tournament_completion.md#the-conditional-mean-gram-with-prescribed-stars)
+
 At every sufficiently large prescribed multiple \(n\) of four, there
 is an integer matrix with both Grams exactly \(nI_n\) and at most
 \(n\,2^{C3^{\log^* n}}\) entries outside \(\{-1,1\}\). The construction
@@ -188,6 +827,17 @@ whole arithmetic progressions of any fixed length, prescribing the
 residues of both the first index and the common difference. The
 difference can vary within its prescribed class.
 [Proof for odd indices and progressions](proofs/odd_index_residue_coverage.md)
+
+For intervals of length \(X^{9/10}\) the modulus may grow as a small
+power of \(X\). There is an absolute \(\eta>0\) such that for every
+even \(D\le X^\eta\), each such interval inside \([X,2X]\) contains
+certified indices \(m\) in every odd class modulo \(D\). Their orders
+\(4m\) lie outside the earlier fixed-631 product closure. This includes
+classes whose members share a divisor with \(D\). For every odd prime
+\(\ell\le X^\eta\) and fixed \(0<\rho<1\), at least \((1-\rho)\ell\)
+classes modulo \(\ell\) each contain \(\gg_\rho X^{9/10}/(\ell\log X)\)
+such indices in every one of these intervals.
+[Uniform lower count for every modulus](proofs/odd_index_residue_coverage.md#every-odd-residue-for-every-modulus-up-to-a-small-power)
 
 After excluding the prime-square construction in that note and the
 orders obtained from the earlier manuscript's fixed designs and
@@ -321,17 +971,26 @@ a full quartet, conditional on the sums, is at most \(\exp(-c' m)\).
 [Sampling estimate](proofs/symmetric_cyclic_correlations.md#prescribing-the-next-bit-on-a-positive-fraction-of-the-shifts) ·
 [Physical replay](code/symmetric_mod16.py)
 
-If eight rows are missing from an otherwise orthogonal sign matrix
-whose width \(n\) is divisible by four, a finite congruence decides
-whether it completes. It suffices to find an all-odd vector \(x\)
-in the exact integer kernel of the rows with
-\(x\cdot x\equiv n\bmod 2^{1+v_2(n)}\). For nine to eleven missing
-rows one can always extend the given rows until eight are missing.
-At any deficiency the same congruence characterizes orthogonal
-completion in odd rationals with denominators powers of a prescribed
-odd prime.
-[Sign completion and sharp cases](proofs/theta_lattice_completion.md#eight-to-eleven-missing-rows) ·
+Eight missing ordinary rows can be completed exactly when the
+integer nullspace of the prescribed rows contains a vector with
+every coordinate odd. For a prefix \(P\), this amounts to deciding
+whether \(Pz=P\mathbf1/2\) has an integer solution. With nine to
+eleven missing rows one can first extend the prefix until eight
+are missing. A separate norm congruence characterizes completion
+in odd rationals with denominators powers of a prescribed odd prime.
+[Eight-row criterion](proofs/eight_row_completion.md) ·
+[Integer decision procedure](code/eight_row_completion.py) ·
+[Reduction from nine to eleven rows](proofs/theta_lattice_completion.md#eight-to-eleven-missing-rows) ·
 [Rational completion](proofs/theta_lattice_completion.md#rational-completion-at-a-prescribed-prime)
+
+For mutually orthogonal rows with entries in \(\{1,i,-1,-i\}\) and
+even width \(N\), every prefix with at most three missing rows
+completes in that alphabet. With four or five missing rows, such a
+completion exists precisely when the paired real rows can be
+completed to a real Hadamard matrix of order \(2N\). At five missing
+rows the first new row has at most 256 candidate pivot assignments.
+[Quaternary completion theorem](proofs/quaternary_prefix_completion.md) ·
+[Exact algorithm](code/quaternary_prefix_completion.py)
 
 When \(c\ge8\) rows are missing at order \(4m\), consider the sign
 directions perpendicular to all the retained rows. Any two distinct
@@ -594,9 +1253,12 @@ of length \(n\). There are now two uniform estimates.
 * At every order \(n\) divisible by \(2^s\) for sufficiently large \(s\),
   one normalized sign square has exact design margins and sets of at least
   \((1-\epsilon_s)n\) mutually perpendicular rows and columns on their
-  respective axes, where \(\epsilon_s=\exp(-\exp(c s^{1/3}))\).
-  Either axis has pair failure probability at most \(2\epsilon_s\),
-  uniformly in the odd part. [Proof](proofs/scalar_group_dyadic_rows.md)
+  respective axes. Given any desired missing fraction \(0<\eta<1/2\),
+  \(s=\lceil C3^{\log^*(1/\eta)}\rceil\) suffices for
+  \(\epsilon_s\le\eta\), independently of the odd part. A uniform
+  pair of distinct rows, or of distinct columns, fails orthogonality
+  with probability at most \(2\epsilon_s\).
+  [Proof and counts in intervals](proofs/scalar_group_dyadic_rows.md)
 * For any fixed \(A,E>0\), in every interval of length \(H\) on
   the positive axis, all but \(O_{A,E}(H/(\log H)^E)\) admissible
   orders have \(r(n)\ge n(1-(\log H)^{-A})\) for large \(H\).
@@ -928,6 +1590,95 @@ permitted amicable signings.
 [Construction and border equations](proofs/exact_bulk_cubic_balance.md) ·
 [Uniform choice of widths](proofs/reciprocal_paley_product_tuning.md)
 
+A different signing and border control the sizes of the exceptional
+singular values. At every sufficiently large multiple of four one
+invertible sign square has all but \(O(n^{2/3}\sqrt{\log n})\)
+singular values exactly \(\sqrt n\). At most \(O(n^{21/32})\) fall
+outside a relative error of \(O((\log n)^{-1/2})\); the upper bound
+holds for every singular value. The border uses the Hadamard columns
+perpendicular to the directions already supplied by the chosen signs.
+The last crop still has small singular values.
+[Construction and estimates](proofs/cubic_border_singular_values.md) ·
+[One-sided width estimate](proofs/reciprocal_paley_product_tuning.md#a-one-sided-shrinking-window)
+
+Choosing the border at its final width also controls the smallest
+singular value. At every sufficiently large \(n=4m\) there is a sign
+matrix for which every singular value is within relative error
+\(O(n^{-1/4096})\) of \(\sqrt n\), and all but
+\(O(n^{2/3+1/2000})\) equal \(\sqrt n\) exactly. In the same matrix,
+\(\asymp n^{1/3-1/2000}\) rows are each orthogonal to every other row,
+and as many columns have that property. Normalizing one of each gives
+a binary core with every row and column sum equal to \(2m-1\).
+To get a Hadamard matrix the remaining intersections of distinct core
+rows would all have to equal \(m-1\). This last step remains open.
+[Construction at the prescribed width](proofs/cubic_full_spectrum.md) ·
+[Exact margins and the power bound](proofs/cubic_fixed_margins.md) ·
+[Direct Gram checks](tests/test_cubic_full_spectrum.py)
+
+For exact completion there is a choice of the native signs that reduces
+the two Gram conditions to **one equation**. Given the widths at any
+sufficiently large \(n=4m\), seek a skew integer matrix \(S\) and a
+rectangular sign matrix \(B\) such that
+\((n-1)I+S^2=TBB^{\mathsf T}\). An explicit congruence modulo \(2T\)
+then forces all the prescribed native signs, and a lattice test on \(B\)
+forces the signs in the remaining corner. At every such order one can
+choose \(B\) passing the lattice test and solve the equation with a
+rational skew \(S\). Finding an integral solution in the prescribed
+residue class remains open. With the original ordering of the tensor-product
+donor, every exact sign border would require at least order \(gK\) changes
+to the donor, where \(g\) is its height and \(K\) is the block size at one
+conference site. The small perturbation used for the rational construction
+cannot meet the integer condition in that ordering. For a replacement
+border, the equations between sites determine all native blocks from one
+reference block. At order 28 the original test recovers a known matrix.
+[Border distance and the reference-block test](proofs/cubic_skew_wing.md#how-far-an-exact-border-must-be-from-the-product-donor) ·
+[Common quaternion symmetries](proofs/cubic_skew_rational_completion.md#the-same-quaternion-action-on-the-native-signs-and-the-rational-completion) ·
+[Single equation and residue class](proofs/cubic_skew_wing.md) ·
+[Rational solution at all large orders](proofs/cubic_skew_rational_completion.md) ·
+[Lattice criterion](proofs/skew_corner_lattice.md) ·
+[Exact order-28 replay](tests/test_cubic_skew_wing.py)
+
+The choice of symmetry matters for this equation. At \(n\equiv4\bmod8\),
+repeating the same skew block on four conference sites forces four
+singular values of any exact border to be small compared with \(\sqrt g\).
+Using sites in pairs instead gives an approximation at every sufficiently
+large multiple of four. A single sign matrix attains the polynomial
+singular-value bounds above, uses one border and its negative transpose,
+and satisfies the lattice test. Its top rows split into groups of
+\(2T\) mutually orthogonal rows, as do the corresponding columns.
+The native equation holds on the diagonal
+and modulo \(4T\) in every entry. Any nonzero residual then has an
+eigenvalue at least \(4T\) and one at most \(-4T\). The available bound
+does not force that residual to vanish.
+[Four-site obstruction](proofs/cubic_skew_wing.md#why-four-identical-conference-sites-exclude-a-well-conditioned-border) ·
+[Paired sign construction](proofs/cubic_skew_rational_completion.md#a-paired-native-signing-with-the-prescribed-number-of-large-modes) ·
+[Precision needed for exact completion](proofs/cubic_skew_rational_completion.md#how-close-would-force-an-exact-completion)
+
+The four-site choice also admits a different rational solution. Cropping
+two frequency bands of a tensor-product Hadamard matrix differently gives
+a sign border whose small singular values fit the required multiplicities.
+This border retains the strict norm bound needed for rational completion.
+The integer equations coupling distinct conference sites remain open for
+it. [Four-site border with prescribed small singular values](proofs/cubic_quaternion_residue_wing.md#a-saturated-wing-with-prescribed-small-singular-values)
+
+Two related constructions give different forms of partial orthogonality.
+In one sign square at every sufficiently large admissible order,
+at least \(c n^{2/3}/\log n\) rows are each orthogonal to every other
+row, as are that many columns, with at least \(n-O(n^{2/3})\) singular
+values exactly \(\sqrt n\). A separate construction achieves exact
+rational orthogonality with denominators that are powers of two and
+retains literal signs on all but \(O(n^{5/3}(\log n)^4)\) entries.
+Its choice of diagonal blocks forces some entries away from the sign
+alphabet. [Many exact rows and columns](proofs/cubic_many_clean_fibres.md) ·
+[Dyadic completion and its diagonal restriction](proofs/cubic_rational_kernel.md)
+
+There is a separate choice of signs for which native pairs with
+different conference labels are exactly orthogonal on both axes.
+It bounds the proportion of failed pairs by \(O(n^{-1/3+1/1000})\)
+and the squared Frobenius norm of the Gram defect by
+\(O(n^{8/3-1/1000})\). This choice still leaves some small singular
+values. [Physical pair counts and spectral estimates](proofs/cubic_spectral_pair_balance.md)
+
 The earlier [crop construction](proofs/exact_bulk_singular_values.md)
 loses at most \(n^{3/4+o(1)}\) exact singular directions. With its original
 widths every crop has pair failure at least \((1-o(1))t/n\) on each axis,
@@ -1057,6 +1808,17 @@ result by doubling and the odd-part theorem.
 [Derivation](proofs/quaternion_colour_completion.md) ·
 [Exact signing and verification](code/quaternion_colour_completion.py)
 
+At every sufficiently large multiple of four \(n\), a symmetric sign
+matrix has \(H^2\equiv nI\pmod K\) for a power of two
+\(K\ge n^{1/400}\). At least \(n^{1/3}-O(n^{1/4})\) of its rows are
+mutually orthogonal over the integers, as are the corresponding
+columns. The construction starts at a nearby Paley order and uses
+elliptic curves to select columns that can be copied while preserving
+the marked inner products. Two rows introduced in the last enlargement
+have inner product at least \(n-o(n)\).
+[Proof and limitation of the construction](proofs/paley_cubic_banks.md) ·
+[Exact finite-field replay](tests/test_paley_cubic_banks.py)
+
 At odd width \(m\), there is an exact test when two quaternion rows
 are missing. Suppose the prescribed \(m-2\) rows have half-unit entries
 and Gram \(mI_{m-2}\). For each column count the minus signs in all
@@ -1064,8 +1826,21 @@ four coordinates of its entries. Both missing rows can be filled if
 and only if the counts include an even number and an odd number.
 This completes eight real sign rows and preserves every given entry.
 With one quaternion row missing, completion always succeeds.
+With three missing at odd \(m\ge5\), existence of an ordinary completion
+of the twelve missing real rows is equivalent to completion in quaternion
+blocks. At most 64 three-pivot assignments need to be tried for the
+first missing quaternion row.
+[Twelve-row proof](proofs/quaternion_prefix_completion.md#twelve-missing-real-rows-at-odd-quaternion-width) ·
 [Proof](proofs/quaternion_prefix_completion.md#two-missing-rows-at-odd-width) ·
 [Exact completion algorithm](code/quaternion_prefix_completion.py)
+
+The equivalence between ordinary and quaternion completion also holds
+with \(d\) quaternion rows missing when the least prime factor of the
+width \(m\) exceeds \(d^d\). In this range, two eligible quaternion
+rows on distinct quaternionic lines are necessarily perpendicular.
+The proof gives a finer test using the determinants of the residual
+Gram matrix on pivot columns.
+[Determinant criterion](proofs/quaternion_prefix_completion.md#a-determinant-criterion-for-growing-deficiency)
 
 At every sufficiently large width \(m\), a construction gives at least
 \(m/2-O_\epsilon(m^{7/12+\epsilon})\) exact quaternion rows, for each
@@ -1073,6 +1848,12 @@ fixed \(\epsilon>0\). It extends to the whole square modulo twice the
 Hurwitz order. At odd width the bank taken from a real Hadamard matrix
 prevents full exact completion if those entries stay fixed.
 [Construction and obstruction](proofs/quaternion_prefix_completion.md#an-exact-starting-prefix-at-every-sufficiently-large-width)
+
+Within the quaternion alphabet, a different construction gives both
+full Gram congruences modulo a power of two at least \(m^\delta\) for
+an absolute \(\delta>0\), together with a growing set of mutually
+orthogonal quaternion rows, at every sufficiently large width \(m\).
+[Bounds on the modulus and the number of rows](proofs/quaternion_congruence_frames.md)
 
 Even when four fixed sign blocks have exactly the required sum of
 row Grams, there are examples at every sufficiently large odd block

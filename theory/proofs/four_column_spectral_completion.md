@@ -264,3 +264,246 @@ contributes \(b_j^2\). Thus
 Since \(n=7t+s\), it follows that \(s\le t\) and \(s\le n/8\).
 The singleton indices are exactly the rows orthogonal to every other
 row. This proves the claim, including the transposed version.
+
+## A skew conference border from four missing coordinates
+
+Let \(s\ge4\) be divisible by four. A skew sign core is an \(s\)-square
+matrix \(S\) with \(S^{\mathsf T}=-S\) and every off-diagonal entry in
+\(\{-1,1\}\). It occurs as a principal submatrix of a skew conference
+matrix of order \(s+4\) if and only if
+\[
+             G=(s+3)I+S^2\succeq0,\qquad \operatorname{rank}G\le4.
+                                                               \tag{1}
+\]
+In particular the original core is preserved, with the four additional
+rows determined by skew symmetry once the four columns have been found.
+Adding the identity to the completed conference matrix gives a real
+Hadamard matrix of order \(s+4\).
+
+For necessity, let \(X\) be the upper right border. Squaring the
+conference matrix gives \(G=XX^{\mathsf T}\). Conversely, under (1)
+the rank is four. The eigenvalues of \(S\) occur in conjugate pairs,
+so the rank of \(G\) is even. Rank at most two would force
+\(4s=\operatorname{tr}G\le 2(s+3)\). Apply the four-sign-column
+Gram factorization above to \(I+S\), whose deficit at scale \(s+4\)
+is exactly \(G\). The proof of that factorization also applies at
+\(s=4\). This produces a sign matrix \(X\) with \(XX^{\mathsf T}=G\).
+
+Since \(SG=GS\), the image of \(X\) is invariant under \(S\).
+There is a unique real square \(D\) of side four with \(SX=-XD\).
+Commutation and \(S^{\mathsf T}=-S\) give
+\(X(D+D^{\mathsf T})X^{\mathsf T}=0\), so \(D\) is skew.
+Applying \(G=(s+3)I+S^2\) to \(X\) yields
+\[
+                      X^{\mathsf T}X-D^2=(s+3)I_4 .
+\]
+Thus each row of \(D\) has three off-diagonal entries with squares
+summing to three. Choose any four independent rows of \(X\). Their
+determinant is divisible by eight by subtracting the first row from
+the others, and has absolute value at most sixteen by Hadamard's
+inequality. Their inverse is therefore dyadic, as is \(D\) by
+\(SX=-XD\). If a dyadic triple of squared norm three needs a positive
+power of two in its denominator, clearing it gives three integer
+squares with sum divisible by four. Each must be even by reduction
+modulo four, contradicting lowest terms. Thus each row of \(D\) has
+all three off-diagonal entries in \(\{-1,1\}\). Direct multiplication
+now gives the skew conference matrix
+\[
+                 \begin{pmatrix}S&X\\-X^{\mathsf T}&D\end{pmatrix}.
+\]
+This construction works for every four-column sign factor of \(G\).
+
+**A spectral characterization.** The real quasi-orthogonality index of
+\(S\) is the fewest coordinates one must adjoin to \(S\) as a principal
+submatrix to obtain a real skew matrix whose Gram is scalar. If
+\(\rho=\|S\|_{\rm op}\), the index equals \(s-2\mu\), where \(\mu\)
+is the multiplicity of \(i\rho\). Earlier spectral characterizations
+cover indices up to three and the skew conference submatrices obtained
+by deleting one, two or three vertices.
+[Boussaïri, Chergui, Sarir and Zouagui, Theorems 3.1 and 4.1](https://arxiv.org/abs/2410.19594) · [Greaves and Suda, Theorem 4.1](https://arxiv.org/abs/1601.02769)
+
+At \(s\ge12\), a skew sign core has real index four if and only if
+it extends to a skew conference matrix of order \(s+4\). Equivalently,
+its characteristic polynomial is
+\[
+       (x^2+s+3)^{(s-4)/2}\,f(x),\qquad
+       f(x)=(x^2+3)^2\quad\hbox{or}\quad f(x)=x^4+6x^2+1 .
+                                                               \tag{2}
+\]
+Indeed, for index four the monic polynomial with roots the \(s/2\)
+squared singular values, counted once per conjugate pair, is integral
+by the even characteristic polynomial of \(S\). The root \(\rho^2\)
+has multiplicity \((s-4)/2>2\) and only two other roots remain.
+All algebraic conjugates have the same multiplicity, so \(\rho^2\)
+is an integer. It is odd, since modulo two \(S\) equals \(J-I\),
+which is invertible for even \(s\). The trace of \(SS^{\mathsf T}\)
+is \(s(s-1)\). Its other four eigenvalues are positive and strictly
+smaller than \(\rho^2\), hence
+\[
+               s-1<\rho^2<s+3+\frac{12}{s-4}.
+\]
+The only odd possibilities are \(s+1\) and \(s+3\). In the first
+case the positive semidefinite matrix \((s+1)I+S^2\) has rank four
+and diagonal two. Within each weight parity of \(I+S\), its
+off-diagonal entries are divisible by four, hence zero by positivity.
+There can be at most four such mutually perpendicular vectors of
+positive norm in each parity. This contradicts \(s\ge12\). Thus
+\(\rho^2=s+3\), proving (1).
+
+Conversely, for a completed border, \(S\) acts on \(\operatorname{im}X\)
+by a matrix similar to \(-D\), while \(S^2=-(s+3)I\) on its
+orthogonal complement. The characteristic polynomial of \(D\) is
+\(x^4+6x^2+\operatorname{Pf}(D)^2\). Its Pfaffian is a sum of three
+signs, giving the two possibilities in (2). Every root of either
+quartic has squared modulus at most \(3+2\sqrt2<s+3\), so (2)
+also implies index four.
+
+**What the operator norm alone forces.** Suppose
+\(\|S\|_{\rm op}^2\le s+3\). If \(I+S\) has rows of both weight
+parities, the four-column factorization above already gives (1).
+Otherwise \(G/4\) is the Gram of unit vectors with pairwise products
+in \(\{0,\pm1\}\). Simultaneous signed permutation of the rows and
+columns makes \(G/4=\operatorname{diag}(J_{t_1},\ldots,J_{t_c})\)
+and preserves skew symmetry of \(S\). Commuting with \(G\) makes the
+row sums and column sums of each block of \(S\) all equal. In a
+diagonal block this common value is zero by skew symmetry, so its
+size \(t_i\) is odd. In a rectangular block, unequal side sizes would
+force the common value to be zero, which is impossible with an odd
+number of signs. Thus all classes have the same odd size \(t\mid s\).
+If \(s=4p\) with \(p\) an odd prime, either \(t=1\) and \(S\) is
+already a skew conference matrix, or \(t=p\) and (1) gives a skew
+conference matrix of order \(s+4\). Applying the criterion at any
+prescribed width still requires a skew sign core meeting the norm
+or index hypothesis.
+
+## Five missing coordinates in a skew conference matrix
+
+Let \(s\equiv3\pmod4\), \(s\ge7\), and let \(S\) be a skew sign
+core of side \(s\). It is a principal submatrix of a skew conference
+matrix of order \(s+5\) if and only if
+\[
+                      G=(s+4)I+S^2\succeq0,\qquad
+                      \operatorname{rank}G\le5.                 \tag{3}
+\]
+Necessity again follows from the border Gram. In the converse
+direction the rank is five. It is odd because nonzero eigenvalues
+of \(S\) occur in conjugate pairs and \(s\) is odd. Rank at most
+three would give \(5s\le3(s+4)\). The five-column sign factorization
+applied to \(I+S\) gives \(G=XX^{\mathsf T}\), with \(X\) a sign
+matrix of side \(s\) by five.
+[Five-column sign factorization](sign_core_border_completion.md#five-columns)
+
+As in the four-column argument, \(SX=-XD\) determines a skew rational
+matrix \(D\) of side five and
+\(X^{\mathsf T}X-D^2=(s+4)I_5\). We first show that \(D\) is dyadic.
+Every nonzero five-row minor of \(X\) has determinant divisible by
+sixteen and of absolute value at most \(5^{5/2}<56\). The only
+possible odd denominator prime is three. In fact \(X\) has rank five
+modulo three. Otherwise a dependence modulo three uses \(k\) columns
+with coefficients in \(\{-1,1\}\). After changing their signs, their
+row sums are divisible by three. For \(k=1\) this is impossible.
+For \(k=2,4\) every such sum is zero, giving a rational dependence.
+For \(k=3\) each row consists of three equal signs, again giving a
+rational dependence. For \(k=5\) the sums are all \(\pm3\). The
+vector \(v\) of the five coefficient signs would then give
+\[
+          9s=\|Xv\|^2\le(s+4)\|v\|^2=5(s+4),
+\]
+contrary to \(s>5\). Here \(XX^{\mathsf T}=G\preceq(s+4)I\).
+A five-row minor invertible modulo three therefore has absolute
+determinant sixteen or thirty-two. Solving \(SX=-XD\) on those rows
+proves the dyadic claim.
+
+Each row of \(D\) has four off-diagonal entries whose squares sum
+to four. If these dyadic entries had a nontrivial denominator \(2^h\),
+clearing it would give four integer squares summing to \(4^{h+1}\).
+An even sum divisible by eight cannot have exactly two odd terms
+(reduce modulo four), or four odd terms (reduce modulo eight). All
+four entries would be even, contradicting lowest terms. Thus \(D\)
+is integral. Each row has either four entries of magnitude one or
+one of magnitude two. By skew symmetry the second possibility would
+isolate a pair of indices. No other row could then use four
+off-diagonal entries of magnitude one, so every index would have to
+belong to an isolated pair. Five is odd. Hence all off-diagonal
+entries are signs and the block construction in the preceding
+section yields the required skew conference matrix.
+
+For \(s\equiv3\pmod4\), \(s\ge15\), condition (3) is also equivalent
+to real quasi-orthogonality index five. For the forward direction
+the complementary five-dimensional action is similar to \(-D\).
+Since \(\|D\|_{\rm op}\le4\) by its absolute row and column sums,
+its squared singular values are strictly below \(s+4\). Thus
+\(\sqrt{s+4}\) has the required multiplicity as a singular value of
+\(S\), and the index formula gives five.
+
+Conversely suppose the index is five. The squared spectral radius
+\(\rho^2\) has multiplicity \((s-5)/2>2\) in the polynomial of the
+positive squared frequencies of \(S\), counted once per conjugate
+pair. Here \(S\) has nullity one: modulo two it equals \(J-I\) of
+rank \(s-1\). That frequency polynomial is integral, by expanding
+\(\det(xI-S)/x\) in \(x^2\). Its other two roots therefore cannot
+contain an algebraic conjugate of \(\rho^2\), so \(\rho^2\) is an
+integer. The constant term of \(\det(xI-S)/x\) is odd, being a sum
+of \(s\) odd principal determinants of even order. This makes
+\(\rho^2\) odd. Trace now gives
+\[
+             s-1<\rho^2<s+4+\frac{20}{s-5}.
+\]
+For the stated range, the candidates are \(s,s+2,s+4\). The Gram
+\(\rho^2 I+S^2\) has rank five. At \(\rho^2=s\) its diagonal is
+one and all off-diagonal entries are odd, which forces rank one.
+At \(\rho^2=s+2\) its diagonal is three. Orient the rows of \(I+S\)
+to a common weight parity, conjugating the Gram by the same sign
+changes. This is possible since \(s\) is odd. The off-diagonal
+entries now equal one modulo four, so they are either \(-3\) or \(1\).
+A pairing of \(-3\) would give opposite Gram vectors whose pairings
+with a third vector cannot both equal one modulo four. Thus the
+Gram equals \(2I+J\) of rank \(s>5\). The only remaining value is
+\(\rho^2=s+4\), which gives (3). This is a completion criterion
+for a given core. Constructing a core of index five at every
+sufficiently large such \(s\) remains a separate existence question.
+
+## Adding one vertex while preserving the spectral bound
+
+Let \(S\) be any real skew matrix, let \(q>0\), and suppose
+\(\|S\|_{\rm op}^2\le q\). For a real column \(x\), the exact test
+for adding one vertex is
+\[
+ \left\|\begin{pmatrix}S&x\\-x^{\mathsf T}&0\end{pmatrix}\right\|_{\rm op}^2
+        \le q
+ \quad\Longleftrightarrow\quad qI+S^2\succeq xx^{\mathsf T}.       \tag{4}
+\]
+Indeed the eigenvalues of \(iS\) are real and occur in opposite pairs,
+as do those of the bordered Hermitian matrix. Apply the Schur
+complement test to \(\sqrt q I\) minus the latter matrix, whose upper
+left block is \(\sqrt q I-iS\). For real \(x\), membership in the
+range of that block is equivalent to \(x\in\operatorname{im}(qI+S^2)\):
+orthogonality to its complex kernel gives orthogonality to the
+conjugate kernel as well. On this real range the inverse of
+\(\sqrt q I-iS\) acts as \((\sqrt q I+iS)(qI+S^2)^+\), where \(+\)
+denotes the Moore–Penrose inverse. The skew term vanishes in the
+quadratic form on \(x\). The scalar Schur condition is therefore
+\(x^{\mathsf T}(qI+S^2)^+x\le1\). Together with the range condition
+this is exactly the right-hand side of (4).
+
+Suppose \(s\equiv3\pmod4\) and \(S\) is a skew sign core of side
+\(s\) with \(\|S\|_{\rm op}^2\le s+4\). There is always a sign
+column \(x\) satisfying (4) with \(q=s+4\), regardless of the
+rank of \(G=qI+S^2\). To see this, orient its Gram vectors by the
+row sign products of \(I+S\), as in the five-column factorization.
+Write \(U\) for the matrix of oriented Gram vectors, of squared
+length five. If two have dot product \(-3\), their half-sum \(a\)
+is a unit vector and \(Ua\) is a sign column. Since
+\(I-aa^{\mathsf T}\succeq0\), its outer product is bounded above by
+\(UU^{\mathsf T}\). Otherwise distinct vectors have mutual product
+one. Grouping identical vectors gives
+\(UU^{\mathsf T}=J+4\operatorname{diag}(J_{t_1},\ldots,J_{t_c})\).
+Here the all-ones column suffices. Undo the row orientations to
+obtain \(x\) in the original coordinates.
+
+The resulting skew sign core of side \(s+1\) thus satisfies the
+four-missing-coordinate norm bound at that width. In particular,
+if \(s=4p-1\) with \(p\) an odd prime, such a starting core implies
+the existence of a skew conference matrix at \(4p\) or \(4p+4\)
+by the preceding norm dichotomy. The construction of the new vertex
+uses only \(S\) and never assumes a completed donor at either order.

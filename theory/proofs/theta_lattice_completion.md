@@ -416,6 +416,9 @@ units give mutually orthogonal sign rows perpendicular to \(R\).
 
 ## Eight to eleven missing rows
 
+At deficiency eight, the [odd-null-vector criterion](eight_row_completion.md)
+removes the squared-norm condition in the earlier test below.
+
 In ranks at most seven the only positive definite integral unimodular
 lattice is the standard one. In rank eight the possibilities are
 \(\mathbb Z^8\) and the even lattice \(E_8\). In ranks \(9\le c\le11\)

@@ -1,9 +1,10 @@
-from itertools import product
+from itertools import combinations, product
 
 import numpy as np
+import pytest
 
 from theory.code.quaternion_bridge_exact import hamilton, qconj
-from theory.code.quaternion_prefix_completion import complete_two_rows
+from theory.code.quaternion_prefix_completion import complete_three_rows, complete_two_rows
 
 
 # A quaternion is stored as its four doubled coordinates.
@@ -80,6 +81,56 @@ def test_two_missing_rows_after_independent_row_and_column_unit_changes():
         assert np.all(abs(result) == 1)
         assert np.array_equal(matrix_product(result, adjoint(result)), 7 * identity(7))
         assert np.array_equal(matrix_product(adjoint(result), result), 7 * identity(7))
+
+
+def test_three_missing_rows_after_column_permutation_and_unit_changes():
+    full = williamson_seven()[:, [3, 6, 4, 2, 0, 5, 1]].copy()
+    axes = 2 * np.eye(4, dtype=int)
+    for i, j in product(range(7), repeat=2):
+        full[i, j] = multiply(multiply(axes[i % 4], full[i, j]), axes[j % 4])
+    for omitted in combinations(range(7), 3):
+        prefix = np.delete(full, omitted, axis=0)
+        result = complete_three_rows(prefix)
+        assert result is not None
+        assert np.array_equal(result[:4], prefix)
+        assert np.all(abs(result) == 1)
+        assert np.array_equal(matrix_product(result, adjoint(result)), 7 * identity(7))
+        assert np.array_equal(matrix_product(adjoint(result), result), 7 * identity(7))
+
+
+def test_three_switched_columns_give_a_maximal_prefix():
+    full = williamson_seven()
+    phase = next(u for u in HALF_UNITS if residue(u) == residue(full[0, 1]))
+    for i, j in product(range(7), range(3)):
+        full[i, j] = multiply(full[i, j], phase)
+    missing, prefix = full[:3], full[3:]
+    assert np.all(abs(prefix) == 1)
+    assert np.array_equal(matrix_product(full, adjoint(full)), 7 * identity(7))
+    assert all({residue(x) for x in row} == {1, 2, 3} for row in missing)
+
+    # The first three columns generate a lattice of index 15². Their
+    # quaternion Gram has diagonal 3, two adjacent entries of norm 2
+    # and a zero corner, hence determinant 27 - 3(2 + 2) = 15.
+    gram = matrix_product(adjoint(missing[:, :3]), missing[:, :3])
+    assert np.array_equal(gram[np.arange(3), np.arange(3)], [[6, 0, 0, 0]] * 3)
+    assert not gram[0, 2].any()
+    assert gram[0, 1] @ gram[0, 1] == gram[1, 2] @ gram[1, 2] == 8
+    # All columns together span a lattice containing 7 O³. Coprimality
+    # forces equality with O³, so a missing half-unit row would be a
+    # unit multiple of one of the three rows using all three colours.
+    assert complete_three_rows(prefix) is None
+
+
+def test_three_row_completion_rejects_malformed_prefixes():
+    with pytest.raises(ValueError, match="four doubled coordinates"):
+        complete_three_rows(np.ones((2, 5)))
+    for shape in ((1, 3, 4), (3, 6, 4), (3, 5, 4)):
+        with pytest.raises(ValueError, match="m-3 rows at odd width"):
+            complete_three_rows(np.ones(shape))
+    with pytest.raises(ValueError, match="must be signs"):
+        complete_three_rows(np.zeros((2, 5, 4)))
+    with pytest.raises(ValueError, match="must be orthogonal"):
+        complete_three_rows(np.ones((2, 5, 4)))
 
 
 def test_all_orientations_of_last_row():

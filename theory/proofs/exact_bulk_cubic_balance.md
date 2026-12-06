@@ -266,3 +266,155 @@ Sum over an orthonormal basis of this intersection. Each changed sign
 contributes four to \(\|Y'-Y\|_F^2\), so an exact repair requires
 at least \(dn(1-1/\sqrt2)^2/4=\Omega(n^{5/3})\) changes inside the
 leading square.
+
+### Entire fibers retain many failed partners
+
+The trace bound also rules out a Gram defect of bounded maximum degree,
+even when the complementary signing \(Z\) and every border sign can be
+chosen freely. On each axis at least
+\[
+                  \left\lceil (d-K)/T\right\rceil
+\]
+entire native fibers consist of labels with at least \(T/2\) failed
+partners. For the explicit signing above at least \(d\) entire fibers
+have this property. Since \(Td\asymp n\), that gives a positive fraction
+of all labels on each axis.
+
+Two different native rows in one fiber have native inner product
+\(-\ell\), by the constant-fiber Gram formula and its diagonal.
+They become perpendicular precisely when their \(\ell\) added signs
+agree at every position. Thus a row of degree less than \(T/2\) has
+more than \(T/2\) rows in its fiber, including itself, with its border
+word. Choose one such low-degree row from each fiber that contains one.
+Any two chosen rows are perpendicular. Otherwise every copy of the
+second border word in its fiber would conflict with the first row,
+since the native inner product is constant across that pair of fibers.
+
+If \(k\) fibers supplied representatives, the Gram matrix of their
+border words is therefore the corresponding principal submatrix of
+\(I_m\otimes S_r\). It has trace \(k\ell\), rank at most \(\ell\), and
+largest eigenvalue at most \(\beta/T\). Hence \(k\le\beta/T
+=g-(d-K)/T\). For the explicit signing \(S_r\) is positive definite,
+so \(k\le\ell=g-d\) directly. Applying the same proof to columns gives
+the other axis. In particular, the maximum degree cannot be two for
+any of the complementary signings at these widths.
+[Exact sign-border checks at \(K=1,m=8,t=4\)](../tests/test_cubic_balance_border.py)
+
+## A border with small operator norm
+
+At every sufficiently large multiple of four \(n\), there is an invertible
+sign square \(X\) with
+\[
+ \operatorname{rank}(XX^{\mathsf T}-nI)\le n^{2/3+o(1)},\qquad
+ \|X\|_{\rm op}\le(1+o(1))\sqrt n,\qquad
+ \|XX^{\mathsf T}-nI\|_F^2=\Theta(n^{8/3}).
+\]
+For some \(d=\Theta(n^{2/3})\), the smallest \(d\) singular values
+are all \(o(\sqrt n)\), and every other singular value is
+\((1+o(1))\sqrt n\). Here we change both the widths and the border words.
+In the earlier square the repeated-word block alone had norm
+\(\sqrt{T\ell K}\asymp n^{2/3}\).
+
+Write \(x=n^{1/3}\). First fix a constant \(c\ge64\) and choose a dyadic
+\(K\in[cx,2cx]\). In the [two-prime argument](reciprocal_paley_product_tuning.md)
+use the interval constant \(\epsilon_c=1/(10^5 c)\).
+For this fixed \(c\) the phase parameter \(z\) still satisfies
+\(z\asymp_c (\sqrt x)^4/Q\), so the proof of (1) there gives the same
+exponents in the derivative bounds. The Fejér kernel
+detects an interval of length \(\epsilon_c/Q\). Thus one can choose
+the two primes so that \(x\le m-1\le5x\) and
+\(0\le n/((m-1)K)-t<\epsilon_c\).
+For all sufficiently large \(n\) in terms of \(c\),
+\[
+  x/(11c)\le t\le x/c,\qquad
+  0\le \frac{E_0}{tK}<55c\epsilon_c,\qquad E_0=n-t(m-1)K.
+\]
+The original integer allocation gives \(u\le E_0/t<K/32\) and
+\(b<t/2<K/32\), as required. In particular \(d=tK-E_0\asymp x^2\)
+with absolute comparison constants, since
+\(tK=n/(m-1)-O(\epsilon_c K)\). Also \(g=mK\asymp cx^2\) and
+\(\ell=g-d\). These comparison constants are independent of \(c\).
+
+Take \(B\) to consist of any \(\ell\) columns of a Hadamard matrix of
+order \(g\). One such matrix is the tensor product of the two Paley
+Hadamard matrices of orders \(p+1,r+1\) and a Walsh matrix of order \(K\).
+Use the same constant-on-fiber border arrangement as before, so its
+physical signs give \(\sqrt T B\) between the normalized constants and
+the added sites. For the corner \(F\) take an \(\ell\)-square submatrix
+of the next Walsh matrix of order at least \(\ell\).
+As \(L\) is invertible, the diagonal-sign argument above permits
+invertibility of \(X\) with \(\|F\|\le\sqrt{2\ell}+2\).
+
+The \((T-1)g\) contrast singular values still equal \(\sqrt n\). On the
+remaining space compare the actual square with
+\[
+        \begin{pmatrix}0&\sqrt T B\\ \sqrt T B^{\mathsf T}&0\end{pmatrix}.
+\]
+Since \(B^{\mathsf T}B=gI_\ell\), this matrix has \(2\ell\) singular
+values \(\sqrt{Tg}=\sqrt{n-\ell}\) and \(d\) zeros. The difference
+has norm \(\max(\|L\|,\|F\|)\). The bound proved above for the explicit
+complementary signing gives
+\(\|L\|\le\sqrt g+4.2T\sqrt K\). Dividing by \(\sqrt n\), both
+perturbation terms are \(O(c^{-1/2}+\sqrt{c/x})\), with an absolute
+constant. By the singular-value perturbation inequality, once \(n\)
+is large enough in terms of \(c\), each of the \(d\) small singular
+values is \(O(c^{-1/2}\sqrt n)\). The other \(2\ell\) singular values
+in this space differ from \(\sqrt n\) by \(O(c^{-1/2}\sqrt n)\).
+
+These bounds give the energy constants uniformly. Take \(c\) sufficiently
+large that the small values have square below \(n/2\). They contribute
+between \(n^2d/4\) and \(n^2d\) to the squared Gram error. The other
+\(2\ell=O(cx^2)\) values contribute \(O(n^2/c)\) each, and the contrasts
+contribute zero. Finally take \(c\) tending to infinity by fixed stages,
+passing the threshold for every bound just proved and requiring
+\(c\le\log n\) at each stage. Then \(g+\ell=O(cx^2)=n^{2/3+o(1)}\)
+and the relative singular-value error tends to zero. The lower and
+upper energy constants hold across all stages. The argument supplies no
+pair-failure estimate for these new border words.
+[Exact distinct-word border and fibre calculation](../tests/test_cubic_balance_border.py)
+
+### Can a product border restore the missing directions exactly?
+
+Suppose the native matrix keeps its conference off-diagonal blocks, while
+on the fiber constants its \(m\) diagonal blocks may be arbitrary real
+matrices \(L_i\) of order \(K\). No common signing or amicability is
+assumed here. An exact row Gram is impossible if \(K<d<g/2\) and \(B\)
+consists of any \(\ell=g-d\) columns of a product Hadamard \(U\otimes V\)
+of orders \(m,K\). Both cubic width choices above meet these inequalities
+at all sufficiently large orders.
+
+Indeed write \(\widehat B\) for the other \(d\) columns. Since the native
+contrast directions are already exact, the right border of an exact
+completion must be constant on each fiber. On the normalized constants
+its contribution is \(TBB^{\mathsf T}\), so the compressed native matrix
+\(L\) would satisfy
+\[
+  LL^{\mathsf T}=nI-TBB^{\mathsf T}
+                 =\ell I+T\widehat B\widehat B^{\mathsf T}.
+\]
+Its off-diagonal blocks are \(L_{ij}=-C_{ij}H_K\), where \(C=C_m\).
+Thus \((LL^{\mathsf T})_{ii}=(m-1)KI+L_iL_i^{\mathsf T}\), and for
+\(i\ne j\)
+\[
+  (LL^{\mathsf T})_{ij}
+          =C_{ij}(L_iH_K^{\mathsf T}-H_KL_j^{\mathsf T}).
+\]
+For each column label \(b\) of \(V\), let \(S_b\) be the column labels
+of \(U\) whose product with \(b\) occurs in \(\widehat B\). Set
+\(k_b=|S_b|\), \(v=V_{:,b}/\sqrt K\), and
+\(G_b=U_{:,S_b}U_{:,S_b}^{\mathsf T}\). Evaluating every block of the
+two Gram formulas on \(v\) gives \(G_b-k_bI=[D,C]=DC-CD\), where
+\(D\) is diagonal with \(D_{ii}=v^{\mathsf T}L_iH_K^{\mathsf T}v/(TK)\).
+For the off-diagonal entries this follows because the border contributes
+\(TK(G_b)_{ij}\); both centered diagonals vanish.
+
+Since \(C^2=-(m-1)I\), the commutator anticommutes with the invertible
+matrix \(C\). Its spectrum is symmetric about zero. If \(0<k_b<m\),
+the eigenvalues of \(G_b-k_b I\) are \(m-k_b\) and \(-k_b\), so
+\(k_b=m/2\). If \(k_b=0\), then \(v\) annihilates the omitted columns
+in every local block, and the prescribed local squared Gram on \(v\)
+is \(\ell<(m-1)K\), an impossibility. Thus each \(k_b\)
+is at least \(m/2\), forcing \(d=\sum_b k_b\ge mK/2\). This contradicts
+the width assumption, independently of all corner signs. An exact repair
+with these conference tiles requires a right border outside this product
+family.
