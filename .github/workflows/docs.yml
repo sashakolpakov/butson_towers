@@ -7,6 +7,8 @@ on:
       - '.github/workflows/docs.yml'
       - 'search/docs/**'
       - 'manuscripts/**'
+      - 'release/manuscript_sources/**'
+      - 'scripts/build_submission_sources.py'
       - 'search/code/**'
       - 'theory/**'
       - 'src/**'
@@ -57,7 +59,7 @@ jobs:
           sudo apt-get update
           sudo apt-get install --no-install-recommends -y \
             texlive-xetex texlive-latex-extra texlive-fonts-recommended \
-            latexmk fonts-lmodern fonts-dejavu-core cm-super
+            latexmk lmodern fonts-dejavu-core cm-super
       - name: Check the manuscript's finite inputs and Lean literal bindings
         run: |
           python scripts/verify_manuscript_data.py
@@ -66,8 +68,10 @@ jobs:
           python scripts/replay_historical.py scripts.audit_known_order_provenance --check
           python scripts/replay_historical.py experiments.scalar_lift.known_order_comparisons --check certificates/scalar-lift/known-order-paley-comparison.json
           python release/additional_source_verification/source/verify.py --check-only
-      - name: Build all three manuscripts
-        run: make papers
+      - name: Check the single-source submission ZIPs and build the manuscripts
+        run: |
+          python3 scripts/build_submission_sources.py --check
+          make papers
       - name: Build HTML, run examples and build the manual PDF
         run: |
           ./scripts/build_docs.sh all
@@ -75,6 +79,8 @@ jobs:
           cp manuscripts/butson_towers_and_high_rank_hadamard_matrices.pdf search/docs/_build/html/butson-towers-paper.pdf
           cp manuscripts/new_hadamard_orders_via_multiplicative_functions.pdf search/docs/_build/html/multiplicative-functions.pdf
           cp manuscripts/hadamard_orders_in_short_intervals.pdf search/docs/_build/html/hadamard-orders-in-short-intervals.pdf
+          cp manuscripts/butson_hadamard_matrices_of_order_8q_from_finite_fields.pdf search/docs/_build/html/butson-matrices-of-order-8q.pdf
+          cp manuscripts/hadamard_sections_of_paley_matrices.pdf search/docs/_build/html/hadamard-sections-of-paley-matrices.pdf
       - name: Upload the documentation site
         uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:

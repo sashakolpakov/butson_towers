@@ -12,6 +12,12 @@ The two theory papers ask how many distinct orders the constructions
 give and how close the next Hadamard order must be.
 [New Hadamard orders via multiplicative functions (PDF)](https://sashakolpakov.github.io/butson_towers/multiplicative-functions.pdf) ·
 [Hadamard orders in short intervals (PDF)](https://sashakolpakov.github.io/butson_towers/hadamard-orders-in-short-intervals.pdf).
+
+The finite-field papers construct Butson matrices of order $8q$ and determine
+which Paley matrices contain Hadamard sections of order twelve.
+[Butson Hadamard matrices of order 8q from finite fields (PDF)](https://sashakolpakov.github.io/butson_towers/butson-matrices-of-order-8q.pdf) ·
+[Hadamard sections of Paley matrices (PDF)](https://sashakolpakov.github.io/butson_towers/hadamard-sections-of-paley-matrices.pdf).
+
 The {repo-file}`manuscript index <manuscripts/README.md>` links each PDF
 to its LaTeX source and reproduction instructions.
 
