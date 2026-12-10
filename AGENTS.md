@@ -89,6 +89,20 @@ Use `search/docs/RESULTS_SCOPE.md` for the precise scope of a completed result.
 - Credentials stay separately in `hexagon_key.local`. Both local files
   remain private, excluded from Git, logs and submission/release archives.
   Do not print credentials or copy them into generated artifacts.
+- After each deposit, record the exact title, submission origin (browser
+  or API), and the path to the private receipt containing the draft ID
+  in the ignored `.local/hexagon-submission-origins.json` registry.
+  Use `scripts/record_hexagon_receipt.py` to import a completed receipt and
+  `scripts/prepare_hexagon_revision.py` to find it and prepare the verified upload.
+  For a new API deposit, use the project submission key and record only its path. Once published, record the public article
+  and version alongside that receipt.
+- For *Hadamard orders in short intervals*, show the folder containing
+  `main.tex` for manual upload and mention that the Hexagon API may not work.
+- For an API revision, use the same submission key and the private draft
+  ID for the published parent. For a browser deposit, or when the original
+  key is unavailable, sign in to the same account. Under **Account** →
+  **Your submissions**, find the published parent by its exact title and
+  choose **Submit new version**.
 - Saved preferences and local package preparation do not authorize a
   remote draft, submission or publication. Follow the current task's
   expressly authorized action scope.
