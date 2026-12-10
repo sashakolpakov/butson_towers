@@ -1,0 +1,8 @@
+{
+  "types": 2048,
+  "second_choices": 462,
+  "pair_extensions": 1440,
+  "anchored_bases": 60480,
+  "total_bases": 10321920,
+  "overlaps": [9678330, 571968, 62964, 7040, 1485, 0, 132, 0, 0, 0, 0, 0, 1]
+}

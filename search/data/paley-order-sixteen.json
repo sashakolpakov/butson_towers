@@ -1,0 +1,296 @@
+{
+  "representatives_url": "https://users.cecs.anu.edu.au/~bdm/data/hadamard/had16.txt",
+  "representatives_sha256": "67fb6f1a36f6893fca541a85754329812b9b8b454b3438ec9b6fd00005c2f170",
+  "scope": "All smaller eligible odd prime powers are exhausted. The positive run stops on its first witness. The projective infinity label is the field size.",
+  "runs": [
+    {
+      "p": 37,
+      "section_found": false,
+      "walsh_frames": 0,
+      "pairings": 0,
+      "max_extra_rows": 0,
+      "eight_clique_calls": 0
+    },
+    {
+      "p": 41,
+      "section_found": false,
+      "walsh_frames": 0,
+      "pairings": 0,
+      "max_extra_rows": 0,
+      "eight_clique_calls": 0
+    },
+    {
+      "p": 43,
+      "section_found": false,
+      "walsh_frames": 0,
+      "pairings": 0,
+      "max_extra_rows": 0,
+      "eight_clique_calls": 0
+    },
+    {
+      "p": 47,
+      "section_found": false,
+      "walsh_frames": 0,
+      "pairings": 0,
+      "max_extra_rows": 0,
+      "eight_clique_calls": 0
+    },
+    {
+      "p": 53,
+      "section_found": false,
+      "walsh_frames": 0,
+      "pairings": 0,
+      "max_extra_rows": 0,
+      "eight_clique_calls": 0
+    },
+    {
+      "p": 59,
+      "section_found": false,
+      "walsh_frames": 0,
+      "pairings": 0,
+      "max_extra_rows": 0,
+      "eight_clique_calls": 0
+    },
+    {
+      "p": 61,
+      "section_found": false,
+      "walsh_frames": 0,
+      "pairings": 0,
+      "max_extra_rows": 0,
+      "eight_clique_calls": 0
+    },
+    {
+      "p": 67,
+      "section_found": false,
+      "walsh_frames": 21,
+      "pairings": 21,
+      "max_extra_rows": 0,
+      "eight_clique_calls": 0
+    },
+    {
+      "p": 71,
+      "section_found": false,
+      "walsh_frames": 91,
+      "pairings": 91,
+      "max_extra_rows": 0,
+      "eight_clique_calls": 0
+    },
+    {
+      "p": 73,
+      "section_found": false,
+      "walsh_frames": 8,
+      "pairings": 8,
+      "max_extra_rows": 0,
+      "eight_clique_calls": 0
+    },
+    {
+      "p": 79,
+      "section_found": false,
+      "walsh_frames": 240,
+      "pairings": 464,
+      "max_extra_rows": 2,
+      "eight_clique_calls": 0
+    },
+    {
+      "p": 83,
+      "section_found": false,
+      "walsh_frames": 249,
+      "pairings": 249,
+      "max_extra_rows": 0,
+      "eight_clique_calls": 0
+    },
+    {
+      "p": 89,
+      "section_found": false,
+      "walsh_frames": 1150,
+      "pairings": 2846,
+      "max_extra_rows": 4,
+      "eight_clique_calls": 0
+    },
+    {
+      "p": 97,
+      "section_found": false,
+      "walsh_frames": 7573,
+      "pairings": 42517,
+      "max_extra_rows": 3,
+      "eight_clique_calls": 0
+    },
+    {
+      "p": 101,
+      "section_found": false,
+      "walsh_frames": 8758,
+      "pairings": 58389,
+      "max_extra_rows": 4,
+      "eight_clique_calls": 0
+    },
+    {
+      "p": 103,
+      "section_found": false,
+      "walsh_frames": 16393,
+      "pairings": 132073,
+      "max_extra_rows": 6,
+      "eight_clique_calls": 0
+    },
+    {
+      "p": 107,
+      "section_found": false,
+      "walsh_frames": 24934,
+      "pairings": 160850,
+      "max_extra_rows": 8,
+      "eight_clique_calls": 7
+    },
+    {
+      "p": 109,
+      "section_found": false,
+      "walsh_frames": 36742,
+      "pairings": 262697,
+      "max_extra_rows": 4,
+      "eight_clique_calls": 0
+    },
+    {
+      "p": 113,
+      "section_found": false,
+      "walsh_frames": 78349,
+      "pairings": 829294,
+      "max_extra_rows": 6,
+      "eight_clique_calls": 0
+    },
+    {
+      "p": 127,
+      "section_found": true,
+      "walsh_frames": 167816,
+      "pairings": 3213916,
+      "max_extra_rows": 8,
+      "eight_clique_calls": 1,
+      "projective_rows": [
+        127,
+        0,
+        1,
+        7,
+        11,
+        65,
+        93,
+        47,
+        2,
+        15,
+        27,
+        52,
+        67,
+        81,
+        102,
+        119
+      ],
+      "projective_columns": [
+        10,
+        18,
+        21,
+        22,
+        28,
+        32,
+        60,
+        63,
+        78,
+        85,
+        88,
+        91,
+        110,
+        113,
+        115,
+        125
+      ],
+      "affine_rows": [
+        0,
+        42,
+        63,
+        32,
+        16,
+        84,
+        24,
+        26,
+        126,
+        53,
+        90,
+        70,
+        2,
+        57,
+        68,
+        23
+      ],
+      "affine_columns": [
+        109,
+        17,
+        120,
+        107,
+        61,
+        92,
+        78,
+        36,
+        105,
+        79,
+        3,
+        13,
+        19,
+        112,
+        110,
+        76
+      ]
+    }
+  ],
+  "extension_runs": [
+    {
+      "q": 49,
+      "p": 7,
+      "modulus": [
+        1,
+        0,
+        1
+      ],
+      "walsh_frames": 0,
+      "pairings": 0,
+      "max_extra_rows": 0,
+      "eight_clique_calls": 0
+    },
+    {
+      "q": 81,
+      "p": 3,
+      "modulus": [
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "walsh_frames": 294,
+      "pairings": 364,
+      "max_extra_rows": 2,
+      "eight_clique_calls": 0
+    },
+    {
+      "q": 121,
+      "p": 11,
+      "modulus": [
+        1,
+        0,
+        1
+      ],
+      "walsh_frames": 296107,
+      "pairings": 5743792,
+      "max_extra_rows": 12,
+      "eight_clique_calls": 224
+    },
+    {
+      "q": 125,
+      "p": 5,
+      "modulus": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "walsh_frames": 535342,
+      "pairings": 14944812,
+      "max_extra_rows": 8,
+      "eight_clique_calls": 84
+    }
+  ]
+}
