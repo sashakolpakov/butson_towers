@@ -2,6 +2,8 @@
 
 Use the [manuscript index](../manuscripts/README.md) to read or edit a current paper. For the next upload, use the [current manuscript-only source packages](manuscript_sources/README.md). Each ZIP contains only its paper as `main.tex`. The directories below preserve the files and receipts for particular editions. An archived `main.tex` belongs to the edition named in its row.
 
+The [10 December 2026 submission record](hexagon_manuscripts_20261210/README.md) identifies the current manuscripts received by Hexagon and the source hash for each.
+
 | Paper | Submission receipt | Record |
 |---|---|---|
 | Hadamard orders in short intervals | 2612.00445v1 | [Nine-page submission, source and compilation history](hexagon_short_intervals_20261204/README.md) |

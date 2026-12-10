@@ -1,0 +1,84 @@
+[
+  {
+    "title": "Butson Hadamard matrices of order 8q from finite fields",
+    "type": "first submission",
+    "received_at_utc": "2026-12-10T01:49:20Z",
+    "observed_service_status": "under_review",
+    "status_checked_at_utc": "2026-12-10T01:50:36Z",
+    "source": {
+      "path": "manuscripts/butson_hadamard_matrices_of_order_8q_from_finite_fields.tex",
+      "git_revision": "13e4e59852ddc5c8b3406e808e65f68734f604d5",
+      "uploaded_as": "main.tex",
+      "bytes": 37789,
+      "sha256": "652f3143f4d8aa71488fe8054645cca1bf27684ed83d15f310ba25894cb887d8"
+    },
+    "preview": {
+      "server_status": "succeeded",
+      "pages": 11,
+      "normalized_page_text_matches_repository_pdf": true,
+      "repository_links_match": true
+    }
+  },
+  {
+    "title": "Hadamard sections of Paley matrices",
+    "type": "first submission",
+    "received_at_utc": "2026-12-10T01:49:24Z",
+    "observed_service_status": "under_review",
+    "status_checked_at_utc": "2026-12-10T01:50:35Z",
+    "source": {
+      "path": "manuscripts/hadamard_sections_of_paley_matrices.tex",
+      "git_revision": "13e4e59852ddc5c8b3406e808e65f68734f604d5",
+      "uploaded_as": "main.tex",
+      "bytes": 59459,
+      "sha256": "3540aa80b9961eaa11dd398a7795459c1fbcaaf1d63f92dfb9f07a7e405b658c"
+    },
+    "preview": {
+      "server_status": "succeeded",
+      "pages": 17,
+      "normalized_page_text_matches_repository_pdf": true,
+      "repository_links_match": true
+    }
+  },
+  {
+    "title": "New Hadamard orders via multiplicative functions",
+    "type": "revision",
+    "received_at_utc": "2026-12-10T01:49:49Z",
+    "observed_service_status": "under_review",
+    "status_checked_at_utc": "2026-12-10T01:50:35Z",
+    "source": {
+      "path": "manuscripts/new_hadamard_orders_via_multiplicative_functions.tex",
+      "git_revision": "13e4e59852ddc5c8b3406e808e65f68734f604d5",
+      "uploaded_as": "main.tex",
+      "bytes": 60799,
+      "sha256": "15a76fbff0328b655f7055715384ba63b82bc3fb0a4f338242bbedc26dc645eb"
+    },
+    "preview": {
+      "server_status": "succeeded",
+      "pages": 20,
+      "normalized_page_text_matches_repository_pdf": true,
+      "repository_links_match": true
+    },
+    "public_article_id": "2611.01381"
+  },
+  {
+    "title": "Butson towers and high-rank Hadamard matrices",
+    "type": "revision",
+    "received_at_utc": "2026-12-10T01:49:50Z",
+    "observed_service_status": "under_review",
+    "status_checked_at_utc": "2026-12-10T01:50:37Z",
+    "source": {
+      "path": "manuscripts/butson_towers_and_high_rank_hadamard_matrices.tex",
+      "git_revision": "13e4e59852ddc5c8b3406e808e65f68734f604d5",
+      "uploaded_as": "main.tex",
+      "bytes": 162823,
+      "sha256": "5137fc25aeb7d4b7826c6b298c07d6af724684eb9d8b6660ce83849d3f2a62a2"
+    },
+    "preview": {
+      "server_status": "succeeded",
+      "pages": 45,
+      "normalized_page_text_matches_repository_pdf": true,
+      "repository_links_match": true
+    },
+    "public_article_id": "2611.01070"
+  }
+]

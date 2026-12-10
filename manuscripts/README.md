@@ -1,14 +1,14 @@
 # Manuscripts
 
-Each current paper has a LaTeX source and a PDF with the same title-based filename. Edit the source here. Hexagon status was checked on 9 December 2026 against the [author catalogue](https://hexagonmath.org/users/user_8ffb4c55-5940-4e7c-a6c6-85262a3a11e5) and the available submission receipts.
+Each current paper has a LaTeX source and a PDF with the same title-based filename. Edit the source here. Hexagon status was checked on 10 December 2026 UTC against the [author catalogue](https://hexagonmath.org/users/user_8ffb4c55-5940-4e7c-a6c6-85262a3a11e5) and the [submission receipts](../release/hexagon_manuscripts_20261210/README.md).
 
 | Paper | Read | Edit | Hexagon edition |
 |---|---|---|---|
-| Butson Hadamard matrices of order 8q from finite fields | [11-page PDF](butson_hadamard_matrices_of_order_8q_from_finite_fields.pdf) | [LaTeX](butson_hadamard_matrices_of_order_8q_from_finite_fields.tex) | No submission on record |
-| Hadamard sections of Paley matrices | [17-page PDF](hadamard_sections_of_paley_matrices.pdf) | [LaTeX](hadamard_sections_of_paley_matrices.tex) | No submission on record |
-| Hadamard orders in short intervals | [9-page PDF](hadamard_orders_in_short_intervals.pdf) | [LaTeX](hadamard_orders_in_short_intervals.tex) | [2612.00445v2, published](https://hexagonmath.org/2612.00445v2) |
-| New Hadamard orders via multiplicative functions | [20-page PDF](new_hadamard_orders_via_multiplicative_functions.pdf) | [LaTeX](new_hadamard_orders_via_multiplicative_functions.tex) | [2611.01381v1, published](https://hexagonmath.org/2611.01381v1) |
-| Butson towers and high-rank Hadamard matrices | [45-page PDF](butson_towers_and_high_rank_hadamard_matrices.pdf) | [LaTeX](butson_towers_and_high_rank_hadamard_matrices.tex) | [2611.01070v3, published](https://hexagonmath.org/2611.01070v3) |
+| Butson Hadamard matrices of order 8q from finite fields | [11-page PDF](butson_hadamard_matrices_of_order_8q_from_finite_fields.pdf) | [LaTeX](butson_hadamard_matrices_of_order_8q_from_finite_fields.tex) | First submission under review |
+| Hadamard sections of Paley matrices | [17-page PDF](hadamard_sections_of_paley_matrices.pdf) | [LaTeX](hadamard_sections_of_paley_matrices.tex) | First submission under review |
+| Hadamard orders in short intervals | [9-page PDF](hadamard_orders_in_short_intervals.pdf) | [LaTeX](hadamard_orders_in_short_intervals.tex) | [2612.00445v2, published](https://hexagonmath.org/2612.00445v2) · Revision prepared |
+| New Hadamard orders via multiplicative functions | [20-page PDF](new_hadamard_orders_via_multiplicative_functions.pdf) | [LaTeX](new_hadamard_orders_via_multiplicative_functions.tex) | [2611.01381v1, published](https://hexagonmath.org/2611.01381v1) · Revision under review |
+| Butson towers and high-rank Hadamard matrices | [45-page PDF](butson_towers_and_high_rank_hadamard_matrices.pdf) | [LaTeX](butson_towers_and_high_rank_hadamard_matrices.tex) | [2611.01070v3, published](https://hexagonmath.org/2611.01070v3) · Revision under review |
 
 The [Lean proof inventory](../search/docs/FORMALIZATION.md) gives formalization details for the construction, multiplicative-functions and short-interval papers. The Paley-sections paper uses mathematical proofs and exact executable certificates.
 
