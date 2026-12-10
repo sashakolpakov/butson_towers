@@ -624,7 +624,9 @@ $0<n-x\le8\cdot 2^{C_1 3^{\log^*(x/8)}}\le 2^{C_4 3^{\log^*x}}$.
 
 \clearpage
 \paragraph{Formal verification.}
-The accompanying Lean proof takes the three-summand theorem of Drappeau
+The Lean proof in the
+\href{https://github.com/sashakolpakov/butson_towers}{Butson Towers repository}
+takes the three-summand theorem of Drappeau
 and Shao as its analytic input. It constructs the packets and verifies
 their signs and Gram matrices, then proves Theorem~\ref{thm:orders}
 and Corollaries~\ref{cor:gap} and~\ref{cor:count} for real Hadamard
@@ -632,9 +634,10 @@ orders, including the bound for every fixed iterate of the logarithm.
 It also proves Corollary~\ref{cor:symmetric}. The finite construction
 in Lemma~\ref{lem:symmetric} uses the odd-cover theorem of Buchanan
 et al., and the count of inequivalent matrices uses Merchant's design theorem.
-The proof inventory in
-\texttt{formal/SHORT\_INTERVAL\_VERIFICATION.md} lists the declarations.
-From a repository checkout, run \texttt{./scripts/check\_formal.sh}.
+The \href{https://github.com/sashakolpakov/butson_towers/blob/6e57f674312be145bea45dc99ca57f6bf7a66183/formal/SHORT_INTERVAL_VERIFICATION.md}{proof inventory at revision \texttt{6e57f67}}
+lists the Lean declarations and their hypotheses. From the repository
+root, run \texttt{./scripts/check\_formal.sh} to check the proofs and
+\texttt{make paper-theory-intervals} to build the paper.
 
 \begin{thebibliography}{99}
 \small

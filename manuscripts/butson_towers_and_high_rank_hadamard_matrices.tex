@@ -3632,10 +3632,17 @@ repository checkout,
 audits directly.
 
 This frozen package proves the original 34 finite existence statements
-and nine families. The repository's current Lean development also proves
-the paired constructions and the uniform prime-power theorem. Run
-\texttt{./scripts/check\_formal.sh} from the repository root to build
-the proof and audit it against the lists printed in this paper.
+and nine families. The
+\href{https://github.com/sashakolpakov/butson_towers/blob/6e57f674312be145bea45dc99ca57f6bf7a66183/search/docs/FORMALIZATION.md}{complete Lean inventory}
+also covers the paired constructions and the uniform prime-power theorem.
+To check all 86 orders and seventeen families, run the following commands
+from the root of the clone obtained above.
+\begin{verbatim}
+git worktree add --detach ../butson-lean-audit \
+  6e57f674312be145bea45dc99ca57f6bf7a66183
+cd ../butson-lean-audit
+./scripts/check_formal.sh
+\end{verbatim}
 
 \subsection{Verification and availability}\label{sec:verification}
 

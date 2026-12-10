@@ -1,9 +1,11 @@
 # Butson Towers
 
-The three papers are in [manuscripts/](manuscripts/README.md). Each PDF sits beside its title-named LaTeX source. The index gives the build commands, proof and reproduction guides, and Hexagon editions. The [Lean inventory](search/docs/FORMALIZATION.md) records which theorems have been checked and which still require external results.
+The papers are in [manuscripts/](manuscripts/README.md). Each PDF sits beside its title-named LaTeX source. The index gives the build commands, proof and reproduction guides, and current Hexagon editions. Each [submission ZIP](release/manuscript_sources/README.md) contains the complete paper as a single LaTeX file.
 
 | Paper | PDF | LaTeX source |
 |---|---|---|
+| Butson Hadamard matrices of order 8q from finite fields | [11 pages](manuscripts/butson_hadamard_matrices_of_order_8q_from_finite_fields.pdf) | [Source](manuscripts/butson_hadamard_matrices_of_order_8q_from_finite_fields.tex) |
+| Hadamard sections of Paley matrices | [17 pages](manuscripts/hadamard_sections_of_paley_matrices.pdf) | [Source](manuscripts/hadamard_sections_of_paley_matrices.tex) |
 | Hadamard orders in short intervals | [9 pages](manuscripts/hadamard_orders_in_short_intervals.pdf) | [Source](manuscripts/hadamard_orders_in_short_intervals.tex) |
 | New Hadamard orders via multiplicative functions | [20 pages](manuscripts/new_hadamard_orders_via_multiplicative_functions.pdf) | [Source](manuscripts/new_hadamard_orders_via_multiplicative_functions.tex) |
 | Butson towers and high-rank Hadamard matrices | [45 pages](manuscripts/butson_towers_and_high_rank_hadamard_matrices.pdf) | [Source](manuscripts/butson_towers_and_high_rank_hadamard_matrices.tex) |
@@ -14,7 +16,7 @@ The constructive ledger contains 86 completed orders: 49 new to the best of
 the author's knowledge and 37 with earlier existence constructions. Its
 manuscript gives seventeen selected infinite families. The [construction ledger](search/docs/RESULTS_SCOPE.md)
 gives the source and novelty status of each claim. The [proof inventory](search/docs/FORMALIZATION.md)
-describes the current Lean coverage of all three papers.
+describes the Lean coverage of the construction, multiplicative-functions and short-interval papers. The two finite-field papers have separate repository replays for [the index-eight construction](scripts/replay_index_eight.py) and [Paley sections](scripts/replay_paley_sections.py).
 
 At every signal dimension \(n\), a real square transform can give
 exactly the gain of a Hadamard matrix at the same total energy. Every
@@ -55,7 +57,7 @@ python -m pip install -e '.[dev,native,search]'
 ./scripts/run_tests.sh             # both areas
 make test-search                  # constructive tests
 make test-theory                  # existence and counting tests
-make papers                       # build the three PDFs with latexmk
+make papers                       # build the five PDFs with latexmk
 ```
 
 The [construction manual](search/docs/sphinx/index.md) explains the

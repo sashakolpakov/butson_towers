@@ -1,0 +1,1173 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,longtable,microtype}
+\usepackage{hyperref}
+\hypersetup{pdftitle={Hadamard sections of Paley matrices},pdfauthor={Alexander Kolpakov},
+ colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\F}{\mathbb F}
+\newcommand{\BH}{\mathrm{BH}}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\tr}{\operatorname{Tr}}
+\newcommand{\one}{\mathbf1}
+\title{Hadamard sections of Paley matrices}
+\author{Alexander Kolpakov}
+\date{8 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Over an odd finite field of size \(q\), the matrix of quadratic characters
+of differences contains a real Hadamard submatrix of order twelve exactly
+when \(q\ge47\) and \(q\ne49\). For prime fields this answers a question of
+Nuñez Ponasso and gives a Butson matrix of order \(12p\) over the \(p\)th
+roots of unity for every prime \(p\ge47\). The smallest odd field
+admitting an order-sixteen section has 127 elements.
+Any prescribed real Hadamard matrix of order \(h\ge2\) occurs up to signed
+permutations when \(q>(h-1)(2^{h-1}+1)\). We give finite certificates
+for the remaining order-twelve cases. A Fourier calculation explains
+how each section determines the entries of the larger square. For twelve
+fixed columns of independent random signs, the median height needed to
+find a Hadamard submatrix lies between 587 and 628 rows. At sixteen
+columns it lies between 4,682 and 4,841 rows.
+\end{abstract}
+
+\section{A question about twelve rows}
+
+Write down the nonzero squares modulo an odd prime \(p\). In a table with
+rows and columns numbered by the field elements, put \(+1\) at \((a,b)\)
+when \(a-b\) is on the list, \(-1\) when \(a-b\) is a nonsquare, and zero
+when \(a=b\). Can one select twelve rows and twelve columns so that every
+two selected rows agree in six places and disagree in the other six?
+This question matters because the twenty-four labels determine a much
+larger matrix. At \(p=47\), for instance, they specify all \(564^2\)
+entries of a square whose rows are mutually orthogonal.
+
+In the notation of Paley’s construction \cite{Paley}, the table is the \emph{Paley core} \(Q_q=(\chi(a-b))_{a,b\in\F_q}\), also
+called the Jacobsthal matrix. Here \(q\) can be any odd prime power and
+\(\chi\) is its quadratic character, with \(\chi(0)=0\).
+A \emph{Hadamard section of order \(h\)} means a choice of \(h\) row labels
+and \(h\) column labels for which the submatrix \(S\) has entries \(\pm1\)
+and \(SS^{\mathsf T}=hI\). The two sets of labels are necessarily disjoint.
+A \(\BH(n,k)\) is an \(n\)-square matrix of \(k\)th roots of unity satisfying
+\(HH^*=nI\), where \(H^*\) denotes the conjugate transpose.
+
+\begin{theorem}\label{th:main}
+For odd prime powers \(q\), the Paley core \(Q_q\) has a Hadamard section
+of order twelve if and only if \(q\ge47\) and \(q\ne49\).
+Among odd prime powers, the least \(q\) for which \(Q_q\) has a section of order sixteen is \(127\).
+\end{theorem}
+
+Nuñez Ponasso proved existence of \(\BH(12p,p)\) for primes \(p>197\)
+and asked which primes up to 197 have the twelve-row section
+\cite[Theorem 4.5.9 and Research Problem 11]{NP}. The answer is every
+prime from 47 through 197, starting with \(47,53,59,61\). His search also
+found order-sixteen sections at much larger primes. Our second assertion
+locates the first such section. It leaves open the full set of field sizes for
+order sixteen. Both assertions concern a specified field table.
+For example, a \(\BH(36,3)\) exists by taking the tensor square of a
+\(\BH(6,3)\) \cite{NP}, even though \(Q_3\) has only three rows.
+
+\begin{corollary}\label{cor:bh}
+If \(q=p^e\) satisfies the order-twelve condition in
+Theorem~\ref{th:main}, there is a \(\BH(12q,p)\).
+In particular there is a \(\BH(12p,p)\) at every prime \(p\ge47\).
+For example \(q=121,125,343\) gives
+\(\BH(1452,11),\BH(1500,5),\BH(4116,7)\), respectively.
+There is also a \(\BH(2032,127)\).
+\end{corollary}
+
+The passage from a section to a Butson matrix is due to de Launey and
+Dawson \cite{DD92,DD94}. Szöllősi explained its relation to Gauss sums and
+mutually unbiased bases \cite{Sz}, using a block construction of McNulty
+and Weigert \cite{MW}. We give the entry formula and two proofs in
+Section~\ref{sec:tensor}. Our contribution is finding or excluding the
+sections. An elementary sampling argument makes the large-field part
+short enough that we can check the whole remaining interval ourselves.
+Appendix~\ref{app:replay} gives the repository and commands for checking
+the coordinates and repeating the finite exclusions.
+
+\section{How a section gives a square of roots of unity}\label{sec:tensor}
+
+To choose a section, we specify which block rows and which block columns
+to keep. Inside each chosen block we keep every row and every
+column. We first carry this out over the field of five elements, where
+one can check the whole construction with the list of squares modulo five.
+
+\subsection{Four blocks giving ten orthogonal rows}\label{sec:ten}
+
+Write \(\zeta=\exp(2\pi i/5)\). All exponents in this example are read
+modulo five. For a coefficient \(c\), let \(B_c\) be the five-by-five
+matrix whose entry in row \(x\) and column \(y\) is
+\(\zeta^{c(x-y)^2}\), with \(x,y=0,1,2,3,4\).
+The outer table also has five rows and five columns, labeled \(a,b\).
+Its cell at \((a,b)\), for \(a\ne b\), holds the entire block
+\(B_{(a-b)^{-1}}\). The diagonal cells are unavailable because zero has no
+multiplicative inverse.
+
+Choose outer rows \(a=0,1\) and columns \(b=2,3\), in that order. Their
+four differences and the inverses of those differences are
+\[
+ (a-b)=\begin{pmatrix}3&2\\4&3\end{pmatrix},
+ \qquad ((a-b)^{-1})=\begin{pmatrix}2&3\\4&2\end{pmatrix}
+ \quad\text{in }\F_5.
+\]
+For example, \(0-2=3\) in this field and \(3\cdot2=1\). Also
+\(4\cdot4=1\). Our chosen square is therefore
+\[
+                 H=\begin{pmatrix}B_2&B_3\\ B_4&B_2\end{pmatrix}.
+\]
+The first five rows are labeled \((0,x)\), the next five \((1,x)\).
+Likewise the first five columns are \((2,y)\), the next five \((3,y)\).
+For instance the entry in row \((0,1)\) and column \((3,4)\) is in
+\(B_3\) and equals \(\zeta^{3(1-4)^2}=\zeta^2\).
+
+To take the inner product of two rows, multiply each entry of the first
+by the conjugate of the corresponding entry of the second. Thus we
+\emph{subtract} exponents, then sum the resulting powers of \(\zeta\).
+Start with rows \((0,0)\) and \((1,0)\). In the first five positions their
+exponents differ by \((2-4)y^2=3y^2\), and in the last five by
+\((3-2)y^2=y^2\). Listing the differences in column order gives
+\[
+\begin{array}{c|ccccc}
+ y&0&1&2&3&4\\ \hline
+ 3y^2&0&3&2&2&3\\
+ y^2 &0&1&4&4&1
+\end{array}
+\]
+Each residue occurs twice in the two lines together. The inner product
+is \(2(1+\zeta+\zeta^2+\zeta^3+\zeta^4)=0\), by the geometric sum
+formula.
+
+\begin{samepage}
+There are \(5\cdot5=25\) ways to take one row from each block row.
+Why does the same count work for \((0,x)\) and \((1,x')\)?
+Put \(\delta=x-x'\) and \(t=y-x'\). As \(y\) runs through the field, so
+does \(t\). In the two blocks the exponent differences are
+\[
+\begin{aligned}
+ 2(\delta-t)^2-4t^2 &= 3(t+\delta)^2-\delta^2,\\
+ 3(\delta-t)^2-2t^2 &=   (t+2\delta)^2-\delta^2 .
+\end{aligned}
+\]
+\end{samepage}
+Translating \(t\) permutes each line of the table. Both lines then
+subtract the \emph{same} residue \(\delta^2\) from every value. This
+permutes the names of the five residues in the combined list, so each
+still occurs twice.
+
+The other \(2\binom52=20\) pairs lie within a block row. For two distinct
+inner rows \(x,x'\) in a block \(B_c\) the difference is
+\[
+          c(x-y)^2-c(x'-y)^2=c(x-x')(x+x'-2y).
+\]
+This is linear in \(y\) with nonzero slope, so each residue occurs once
+in each block. These 20 pairs and the previous 25 account for every
+pair of distinct rows. Each row has ten entries of absolute value one,
+giving \(HH^*=10I\).
+
+There is a reason the two lines of the table complement each other.
+The quadratic character \(\chi\) takes the value \(+1\) on the nonzero
+squares \(1,4\) and \(-1\) on \(2,3\). Applied to the four differences
+\(a-b\), it gives the sign matrix
+\[
+                 S=\begin{pmatrix}-1&-1\\+1&-1\end{pmatrix}.
+\]
+In the first block column the two signs have product \(-1\), and the
+coefficient \(2-4=3\) of the exponent difference is a nonsquare. In the
+second their product is \(+1\), and \(3-2=1\) is a square. Multiplication
+by 3 sends the nonzero squares \(1,4\) to the two nonsquares \(3,2\).
+Thus each block supplies the two nonzero residues missed by the other.
+The small row dot product \((-1)(+1)+(-1)(-1)=0\) counts exactly this
+balance. We next derive the relation for any two outer rows.
+
+\subsection{Counting differences over an odd finite field}\label{sec:differences}
+
+Let \(q=p^e\) be odd and take disjoint lists of field elements
+\(A=(a_1,\ldots,a_h)\) and \(B=(b_1,\ldots,b_h)\). In the small
+matrix put \(S_{ij}=\chi(a_i-b_j)\), with \(\chi\) the quadratic
+character of \(\F_q\) and \(\chi(0)=0\). In the large matrix take
+\begin{equation}\label{eq:lift}
+ H_{(i,x),(j,y)}=\psi\!\left(\frac{(x-y)^2}{a_i-b_j}\right),
+ \qquad x,y\in\F_q .
+\end{equation}
+Here \(\psi(t)=\exp(2\pi i\,\tr(t)/p)\) converts field elements to
+\(p\)th roots of unity. The trace
+\(\tr(t)=t+t^p+\cdots+t^{p^{e-1}}\) is linear over \(\F_p\).
+Its polynomial is nonzero and has degree below \(q\), so the trace takes
+a nonzero value. Its image is all of \(\F_p\), and each value has
+\(q/p\) preimages. For a prime
+field the trace is just \(t\). Additivity gives
+\(\psi(u)\overline{\psi(v)}=\psi(u-v)\), so we may count differences
+in the field before taking their phases.
+
+For two distinct rows with the same outer label the linear calculation
+in Section~\ref{sec:ten} still works. For different outer labels put
+\(u=a_i-b_j\) and \(v=a_{i'}-b_j\) in block column \(j\). Completing
+the square in the exponent difference gives
+\[
+ \frac{(x-y)^2}{u}-\frac{(x'-y)^2}{v}
+  =\alpha_j(y-y_j)^2+d,\qquad
+ \alpha_j=\frac{v-u}{uv},\quad
+ y_j=\frac{vx-ux'}{v-u},\quad
+ d=\frac{(x-x')^2}{u-v}.
+\]
+The center \(y_j\) can change from one block column to another. The value
+\(d\) cannot, because \(u-v=a_i-a_{i'}\). This is the common output shift
+\(-\delta^2\) we saw modulo five. For any field element \(z\), the
+number of positions yielding \(z\) in this block is
+\(1+\chi(z-d)\chi(\alpha_j)\). Indeed \(y-y_j\) can be any square root
+of \((z-d)/\alpha_j\), and a field element \(s\) has \(1+\chi(s)\)
+square roots. By multiplicativity,
+\[
+ \chi(\alpha_j)=\chi(a_{i'}-a_i)\chi(a_i-b_j)\chi(a_{i'}-b_j)
+               =\chi(a_{i'}-a_i)S_{ij}S_{i'j}.
+\]
+Summing over \(j\), the total multiplicity of \(z\) is
+\[
+             h+\chi(z-d)\chi(a_{i'}-a_i)(SS^{\mathsf T})_{ii'}.
+\]
+If \(S\) is Hadamard the second term vanishes. Every field difference
+then occurs exactly \(h\) times for every pair of distinct rows. This
+makes the field exponents a generalized Hadamard matrix over the additive
+group of \(\F_q\). Each prime-field trace occurs \(hq/p\) times, so the row inner
+product is \(hq/p\) times the sum of all \(p\)th roots and hence zero. At order 564,
+for instance, every one of the \(158{,}766\) row pairs gives twelve copies
+of each residue modulo 47. The corresponding vanishing sum splits into
+regular \(p\)-gons. A single such polygon is irreducible because the
+minimal polynomial of a primitive \(p\)th root is \(1+X+\cdots+X^{p-1}\).
+
+\subsection{Why a character table occurs}\label{sec:bases}
+
+The difference count explains why the section works. A change of basis
+explains how one can arrive at its entry formula. The additive character
+table of \(\F_q\) has entries \(\psi(tx)\). The inner product of two
+distinct columns is \(\sum_t\psi(ut)\) for some \(u\ne0\).
+Multiplication by \(u\) permutes the field. Translating the sum by a
+point with nontrivial character multiplies it by a phase different from
+one while preserving its value, so it is zero. Taking a tensor product
+of a Hadamard section \(S\) with this table gives orthogonal rows.
+Its minus signs introduce phases outside the \(p\)th roots. To keep
+the smaller alphabet we use a different Fourier basis for each outer
+label. Put
+\[
+             U_a(t,x)=q^{-1/2}\psi(at^2+2xt).
+\]
+Its columns are normalized Fourier columns, relabeled by \(2x\), with
+each row multiplied by \(\psi(at^2)\). They form an orthonormal basis.
+For \(b\ne a\), the inner products between the bases at \(a\) and \(b\) are
+\[
+ (U_a^*U_b)_{x,y}
+   =\frac1q\sum_t\psi((b-a)t^2+2(y-x)t)
+   =\frac Gq\,\chi(b-a)\,
+       \psi\!\left(\frac{(x-y)^2}{a-b}\right),\qquad
+       G=\sum_t\psi(t^2).
+\]
+Indeed, writing \(c=b-a\) and \(u=y-x\), the exponent in the sum is
+\(c(t+u/c)^2-u^2/c\). Translation permutes the values of \(t\), leaving
+the constant term \(-u^2/c\) in the phase. For \(c\ne0\), counting the solutions of \(t^2=z\)
+gives \(\sum_t\psi(ct^2)=\sum_z(1+\chi(z))\psi(cz)=\chi(c)G\).
+Finally write \(|G|^2=\sum_{s,t}\psi(s^2-t^2)\) and change variables
+by \((u,v)=(s-t,s+t)\). This is a bijection in odd characteristic.
+The inner sum \(\sum_v\psi(uv)\) vanishes except when \(u=0\), when
+it is \(q\). Thus \(|G|=\sqrt q\) and each cross-basis inner product has magnitude
+\(q^{-1/2}\). Bases with this property are called mutually unbiased.
+
+For the general block construction of McNulty and Weigert \cite{MW,Sz},
+let \(W=(w_{ij})\) be an \(h\)-square matrix of unit phases, and give
+every block row and column a unitary basis \(U_i,V_j\) of dimension
+\(q\). Use the blocks \(L_{ij}=\sqrt q\,w_{ij}U_i^*V_j\).
+In the \((i,k)\) block of the row Gram, the same \(V_j\) occurs twice.
+Therefore
+\[
+ (LL^*)_{ik}
+   =q\sum_j w_{ij}\overline{w_{kj}}\,U_i^*V_jV_j^*U_k
+   =q(WW^*)_{ik}\, U_i^*U_k .
+\]
+This gives \(LL^*=hqI\) exactly when \(WW^*=hI\). Cross-basis
+unbiasedness makes the entries flat. In the prime-field example increasing
+\(x,y\) together preserves \(x-y\), so each row of a block is a cyclic
+shift of the previous one. Such a block is called circulant and can be
+specified by its first row. Over an extension field all additive
+translations still preserve the entries. The Gram calculation itself
+applies to arbitrary bases. The search for outer labels may likewise
+use any disjoint sets. Section~\ref{sec:twelve} explains how short
+orbits help in finding them.
+
+In our application take \(W=S\), \(U_i=U_{a_i}\) and \(V_j=U_{b_j}\).
+The sign \(S_{ij}\) and the sign \(\chi(b_j-a_i)\) in the basis change
+multiply to the common sign \(\chi(-1)\). Removing the common factor
+gives precisely \eqref{eq:lift}. In matrix form,
+\begin{equation}\label{eq:tensor}
+ H=\frac{q}{\chi(-1)G}\,
+       \operatorname{diag}(U_{a_i}^*)\,(S\otimes I_q)\,
+       \operatorname{diag}(U_{b_j}).
+\end{equation}
+The scalar has absolute value \(\sqrt q\) and the two block diagonal
+matrices are unitary. This proves Corollary~\ref{cor:bh} from the
+existence of the small sections. Appendix~\ref{app:whole} describes
+what the same bases give when we keep all the blocks and allow zeros.
+
+\section{Embedding a prescribed Hadamard matrix}\label{sec:bound}
+
+For large fields it pays to choose the rows as well as the columns.
+We use one extra point so that the first row is constant. Write
+\(P=\F_q\cup\{\infty\}\) for the projective line. Represent a finite
+point \(x\) by \(v_x=(x,1)\) and infinity by \(v_\infty=(1,0)\).
+The projective sign table has entry \(\chi(\det(v_a,v_b))\). Its finite
+part is \(Q_q\), and the infinity row is \(+1\) on all finite columns.
+
+An invertible two-by-two matrix acts on \(P\). Applying it to both
+arguments multiplies each determinant by a common factor, and returning
+the two vectors to the chosen representatives introduces one factor for
+each point. In the character table these become just row and column signs.
+In particular, when the chosen row and column sets leave a point unused,
+we may send that point to infinity and obtain a signed-equivalent affine
+section. Signed equivalence allows independent row and column signs and
+permutations. It preserves the Hadamard identity.
+
+\begin{theorem}\label{th:embedding}
+Let \(W\) be a real Hadamard matrix of order \(h\ge2\). For every odd
+prime power
+\[
+                     q>(h-1)(2^{h-1}+1)
+\]
+there is a submatrix of \(Q_q\) signed-equivalent to \(W\).
+\end{theorem}
+
+\begin{proof}
+Change column signs so that the first row of \(W\) is positive. Use the
+infinity row for it. For each of the remaining \(s=h-1\) rows, independently
+choose a uniform field point \(a\) and a uniform sign \(\epsilon\). Its entry
+at a finite column \(b\) is \(\epsilon\chi(a-b)\). Initially repetitions
+of \(a\) are allowed.
+
+Fix the last \(s\) signs of one target column. Let \(N\) be the number
+of finite columns agreeing with all of them. For each trial row and each
+column the probability of the requested sign is \(u=(q-1)/(2q)\).
+Thus \(\mu=\E N=qu^s\). For distinct columns \(b,c\), both must receive
+the same requested sign in a given trial row. The character identity
+\[
+                 \sum_a\chi((a-b)(a-c))=-1
+\]
+follows by substituting \(t=(a-b)/(a-c)\) for \(a\ne c\). These \(t\)
+run through all values except 1, and the missing squared factor
+\((a-c)^2\) has character 1. Of the \(q-2\) positions outside \(b,c\)
+exactly \((q-3)/2\) give equal signs. Half of the independent sign
+choices give the requested orientation. The joint probability in one
+row is therefore \(v=(q-3)/(4q)<u^2\).
+
+The indicators for the two columns have joint expectation \(v^s\).
+Their covariance is negative, so \(\operatorname{Var}N\le\mu\).
+By Cauchy--Schwarz,
+\(\Prob(N>0)\ge(\E N)^2/\E N^2\ge\mu/(1+\mu)\).
+Bernoulli's inequality gives
+\(\mu=q2^{-s}(1-1/q)^s\ge(q-s)/2^s>h-1\).
+A union bound over the \(h\) target columns now gives probability at most
+\(h/(1+\mu)<1\) that any target is missing.
+
+The target columns have different sign patterns, so we can take a distinct
+point for each of them. After fixing the oriented rows, collect all
+field points with the first
+target signature in one set, all those with the second in another, and
+so on. Once each set is nonempty, every choice of one point from each
+set gives the same small sign matrix. The chosen points still determine
+the exponents in the larger matrix through \eqref{eq:lift}.
+A chosen column cannot coincide with a chosen row,
+since their intersection would be zero. Two trial rows at the same field
+point would be proportional on these columns, whereas the target rows are
+orthogonal. Thus the rows, too, are distinct. The numerical hypothesis
+gives \(q+1>2h\). Send an unused point to infinity to finish.
+\end{proof}
+
+Theorem~\ref{th:embedding} gives an elementary sufficient bound of order
+\(h2^h\) when the row labels are free. For comparison, the explicit
+sufficient bound in de Launey and Dawson's asymptotic construction is
+\(q>((h-2)2^{h-2})^2\) \cite{DD94,NP}. General results on prescribed
+sign patterns in large Hadamard matrices go back at least to Frankl,
+Rödl and Wilson \cite{FRW}. Here the explicit bound makes a complete
+finite check practical. At \(h=12\) it leaves only \(q\le22{,}539\).
+
+The proof even specifies how to choose the rows deterministically.
+For target column \(j\) let \(N_j\) count its final matches and take
+\(L=1+\mu\). If a target is missing, \(\Phi=\sum_j(1-N_j/L)^2\ge1\).
+Initially \(\E\Phi\le h/(1+\mu)<1\).
+After a prefix of the rows has left \(b_j\) possible columns for target
+\(j\), with \(r\) further rows to choose, the conditional first and second
+moments of \(N_j\) are \(b_j u^r\) and
+\(b_j u^r+b_j(b_j-1)v^r\). These two numbers suffice to compute the
+conditional expectation of \(\Phi\). At each step choose one of the
+\(2q\) signed rows for which it is smallest. It never increases. The
+final value below one certifies that every target has a match.
+
+\section{The finite calculation at order twelve}\label{sec:twelve}
+
+\subsection{Finding sections}
+
+A positive certificate needs only two lists. The following one is at the
+lower endpoint of the theorem:
+\[
+\begin{split}
+ A&=(23,38,18,20,41,43,46,2,36,28,3,32),\\
+ B&=(6,26,39,34,13,37,21,44,30,42,5,14)\qquad (p=47).
+\end{split}
+\]
+The lists are disjoint. For each of the 66 pairs \(a,a'\in A\), exactly
+six \(b\in B\) satisfy \(\chi(a-b)=\chi(a'-b)\).
+Appendix~\ref{app:witnesses} supplies both lists for every prime in
+Research Problem 11 that has a section.
+
+We used two ways to find the lists. For the smallest primes we looked
+first at sets of rows and columns made of short orbits of a projective
+transformation. After fixing the rows, discard any column orbit with
+two nonorthogonal columns. Join two surviving orbits when every column
+of one is orthogonal to every column of the other. A clique whose orbits
+supply twelve columns gives a section. This restriction saves time in
+discovery. The positive certificates require only the integer Gram test.
+
+For larger primes, fix twelve trial rows and make their first entry in
+each column positive by signing that column. Each remaining column outside
+the chosen row points now has an eleven-bit signature. Store a column
+index for each signature present. Do the same for the columns of a
+dephased order-twelve Hadamard matrix. Flipping the signs of the last
+eleven trial rows adds the same binary word to all twelve target
+signatures. Testing for all twelve translated signatures is cheap.
+A permutation of the target rows gives another test on the same trial
+rows. When one succeeds, we already have the twelve field coordinates.
+
+The prime-field check covers all 2,846 primes from 47 through 25,999.
+We sieved the interval afresh, compared its primes with the certificate
+indices, and made \(2{,}846\binom{12}{2}=187{,}836\) integer inner-product
+checks. The overlap with Theorem~\ref{th:embedding} is intentional.
+For proper prime powers there are 50 moduli from 81 through 22,539.
+We give the irreducible field polynomial as well as the two point lists
+in each case. The verifier checks irreducibility, field arithmetic,
+disjointness, and all 3,300 row products. These computations make the
+positive part of the theorem independent of the earlier large-prime census.
+
+\subsection{Proving absence}
+
+For \(q<24\) the zero diagonal prevents two disjoint twelve-point sets.
+The prime cases left below 47 are \(29,31,37,41,43\). There are also three
+proper prime powers to test, namely \(25,27,49\). Arithmetic at \(49\)
+must be in the field of 49 elements. Reducing integers modulo 49 would
+give a different table.
+
+For the five primes our first algorithm enumerates row sets in the
+projective table. A projective change of coordinates sends any ordered
+triple of distinct points to \(\infty,0,1\), uniquely. For example, for
+finite distinct \(a,b,c\) the map taking that triple to the indicated
+one is \(x\mapsto (x-b)(c-a)/((x-a)(c-b))\).
+It suffices to consider row sets containing these three anchors.
+Given such a set \(R\), mark its equivalent anchored sets by applying
+the unique map for each ordered triple from \(R\). This marks precisely
+its orbit among anchored sets. If \(s_R\) of the maps return \(R\)
+itself, its full orbit has size \((q+1)q(q-1)/s_R\).
+The sum of the full orbit sizes must be \(\binom{q+1}{12}\).
+
+For each representative \(R\), make a graph on every point outside \(R\).
+An edge \(bc\) means the columns \(b,c\) differ at precisely six of the
+twelve rows. A complete graph on twelve vertices, or twelve-clique, is
+equivalent to a Hadamard section. To search it, take the first available
+vertex \(b\). A clique using \(b\) must continue among its remaining
+neighbors. After trying that branch, discard \(b\) and try the next
+vertex. Stop a branch when too few vertices remain.
+There is no assumed symmetry on the columns.
+
+\begin{center}
+\begin{tabular}{rrrr}
+\toprule
+\(p\)&Row-set orbits&Full row sets covered&States in second search\\
+\midrule
+29&3,732&86,493,225&7,590\\
+31&7,856&225,792,840&15,247\\
+37&54,241&2,707,475,148&61,410\\
+41&161,895&11,058,116,888&168,315\\
+43&267,176&21,090,682,613&277,315\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+None of these row sets supplied a
+twelve-clique. A second implementation works with the unique signed
+equivalence class of real Hadamard matrices of order twelve
+\cite{Cameron}. It fixes a particular dephased target, then sends the
+points for its first three labeled rows to \(\infty,0,1\).
+Since the physical infinity row and the target first row are positive,
+any column signs are all equal and can be absorbed into the row signs.
+Try every next unused row and each sign. After \(d\) rows, a target column
+prefix occurring \(k\) times needs at least \(k\) unused column points
+with that prefix. Different prefixes have disjoint pools. This condition
+is exact at depth twelve, where the columns are all distinct. The last
+column of the table counts the states visited, including the initial
+anchored infinity row. For the three extension fields the same prefix
+test, using field addition and quadratic characters, also exhausts the
+search without a section. The independent row-set search also found none,
+covering 692, 1,665 and 1,035,969 projective orbits at 25, 27 and 49,
+respectively. At 49 their sizes sum to \(\binom{50}{12}=121{,}399{,}651{,}100\).
+Together with the positive cases and
+Theorem~\ref{th:embedding}, this proves the first assertion of
+Theorem~\ref{th:main}.
+
+\section{The first section of order sixteen}\label{sec:sixteen}
+
+An order-sixteen target need not be equivalent to the Walsh matrix.
+Hall classified five signed equivalence classes \cite{Hall}. What they
+share is enough for a complete search. In each class, after possibly
+transposing, there are eight rows whose sixteen columns consist of two
+copies of each column of the eight-square Walsh character table
+\[
+                  W_{u,v}=(-1)^{u\cdot v},\qquad u,v\in\F_2^3 .
+\]
+To verify this with Hall's representatives, dephase the matrices in
+McKay's list \cite{McKay}, transposing the fifth first. In each, rows
+with indices \(1,2,4\) generate rows 0 through 7 by pointwise
+multiplication, with the bits of the row index specifying the factors.
+Each nonconstant product has sum zero by orthogonality to row zero.
+If \(n_v\) is the number of columns carrying generator signature \(v\),
+these row sums are \(Wn=(16,0,\ldots,0)^{\mathsf T}\), so every \(n_v=2\).
+The data file \path{search/data/mckay-hadamard-order16.txt} contains
+the five representatives. Transposing
+a section exchanges the row and column sets of the field table because
+\(Q_q^{\mathsf T}=\chi(-1)Q_q\). Thus it suffices to search for the eight
+specified rows in one orientation.
+
+Label the eight rows by their Walsh characters, starting with \(000\).
+As before send the points of three labeled rows \(000,001,010\) to
+\(\infty,0,1\). The common column signs disappear when the infinity row
+is positive. The point \(a\) for label \(011\) and the point \(b\) for
+\(100\) are still free. On the chosen columns the row at \(a\) must agree,
+up to one sign, with the product of the rows at 0 and 1. The three rows
+at \(0,1,b\) partition the available columns into eight sets according
+to their signs. For each of the remaining three labels try an unused
+row point and both possible signs. Keep only columns on which that row
+has the prescribed product of generator signs. Losing the second
+available column of any signature ends the branch.
+
+Two relabelings reduce the enumeration. The four labels in the plane
+\(000,001,010,011\) can be permuted arbitrarily because every permutation
+of \(\F_2^2\) is affine and extends to \(\F_2^3\). Affine relabeling of
+Walsh rows permutes and signs the Walsh columns. After sending the first
+three newly labeled points back to \(\infty,0,1\), we may take for \(a\)
+the least field label among the six possible cross ratios
+\[
+    a,\ a^{-1},\ 1-a,\ (1-a)^{-1},\ 1-a^{-1},\ 1-(1-a)^{-1}.
+\]
+On the other four labels, translation by a point of that plane extends
+to a linear map fixing the plane pointwise. We may put their least
+physical point at label \(100\). Both reductions only change how the
+eight chosen rows are named.
+
+For each surviving choice of rows, try every choice of two columns from
+each of the eight sets. To complete the square, let \(s_v\) denote the
+sum of a proposed new row on the pair of columns labeled \(v\). Its
+eight inner products with the Walsh rows vanish exactly when \(Ws=0\).
+Since \(W\) is invertible, the row must have opposite signs on each
+pair. Two such rows are orthogonal exactly when their signs on the eight
+first endpoints differ in four places. An eight-clique among the remaining
+eligible rows completes the matrix. This last test uses all remaining
+row points.
+
+\begin{center}
+\begin{tabular}{rrr@{\qquad}rrr}
+\toprule
+\(p\)&Eight-row choices&Column choices&\(p\)&Eight-row choices&Column choices\\
+\midrule
+37 & 0 & 0 & 79 & 240 & 464 \\
+41 & 0 & 0 & 83 & 249 & 249 \\
+43 & 0 & 0 & 89 & 1,150 & 2,846 \\
+47 & 0 & 0 & 97 & 7,573 & 42,517 \\
+53 & 0 & 0 & 101 & 8,758 & 58,389 \\
+59 & 0 & 0 & 103 & 16,393 & 132,073 \\
+61 & 0 & 0 & 107 & 24,934 & 160,850 \\
+67 & 21 & 21 & 109 & 36,742 & 262,697 \\
+71 & 91 & 91 & 113 & 78,349 & 829,294 \\
+73 & 8 & 8 &  &  &  \\
+\bottomrule
+\end{tabular}
+\end{center}
+The table counts choices after the two relabelings. Multiple choices may
+describe the same section. For \(p\le31\) there is no room for disjoint
+sets of size sixteen. Across the nineteen primes from 37 to 113, the
+search visited \(174{,}508\) eight-row choices and \(1{,}489{,}499\)
+choices of sixteen columns. Only seven of them admitted eight more
+rows individually, all at \(p=107\). Each of these seven sets contained
+two rows with nonzero inner product. Two implementations agreed on every prime. One
+tested inner products of length sixteen, the other used opposite signs
+on paired columns. Removing both relabeling reductions also gave the
+same exclusions.
+
+Four proper odd prime powers lie between 32 and 127. Both programs
+also searched these fields, using polynomial arithmetic for the cross
+ratios. At \(q=49\) there were no eight-row choices. At
+\(q=81,121,125\), respectively, the numbers of eight-row choices were
+\(294\), \(296{,}107\) and \(535{,}342\). They gave \(364\),
+\(5{,}743{,}792\) and \(14{,}944{,}812\) choices of columns. None
+admitted eight more mutually orthogonal rows.
+
+At \(p=127\) the following affine sets pass the full sign Gram test:
+\[
+\begin{split}
+ A&=(0,42,63,32,16,84,24,26,126,53,90,70,2,57,68,23),\\
+ B&=(109,17,120,107,61,92,78,36,105,79,3,13,19,112,110,76).
+\end{split}
+\]
+This proves the second assertion of Theorem~\ref{th:main}.
+For a full classification at size sixteen, Theorem~\ref{th:embedding}
+leaves the interval from 127 through \(15(2^{15}+1)=491{,}535\).
+Beyond it every odd field contains a section from each of the five classes.
+The gap between 127 and the prime sizes near 4000 at which earlier
+random trials succeeded illustrates a difficulty with interpreting such
+trials. A particular choice of rows can easily miss a small, structured
+section. The next section measures that effect in a model where the rows
+are genuinely independent.
+
+\section{How many random rows do we need?}\label{sec:random}
+
+Nuñez Ponasso's Research Problem 12 asks how tall a random sign rectangle
+must be before it is likely to contain a Hadamard square. Fix \(h\)
+columns, take all signs independently with equal probabilities, and
+let \(m_\alpha(h)\) be the first height at which the probability of
+containing \(h\) mutually orthogonal rows is at least \(\alpha\).
+We assume that a real Hadamard matrix of order \(h\) exists. The choice
+of columns is fixed throughout this model.
+
+\begin{proposition}\label{prop:median}
+For independent random signs on fixed columns, the median heights satisfy
+\[
+   587\le m_{1/2}(12)\le628,\qquad
+   4{,}682\le m_{1/2}(16)\le4{,}841 .
+\]
+\end{proposition}
+
+\subsection{The count at twelve columns}
+
+Identify a row with its negative by making its last sign positive.
+The \(D=2^{11}=2048\) possible row types are uniformly sampled with
+replacement. A \emph{basis} here is an unordered set of twelve
+orthogonal row types, with the columns still labeled. Success means
+the sample contains every type of at least one basis.
+
+There are \(T=10{,}321{,}920\) bases. One way to obtain this integer
+is to fix a first row type, then a second perpendicular type. For the
+constant first row there are \(\binom{12}{6}/2=462\) choices of the
+second. They are equivalent by coordinate permutation. Exactly 200
+types are orthogonal to both, since one must put three minus signs
+in each half and identify opposites. On these 200 types the distance-six
+graph has 1,440 cliques of size ten, by the clique recursion of
+Section~\ref{sec:twelve}. Thus \(T=2048\cdot462\cdot1440/(12\cdot11)\).
+Independently, the orbit of one Paley basis under coordinate sign changes
+and permutations reaches this same count. All bases therefore have the
+same intersection counts. The replay constructs the orbit by first
+translating each possible distinguished row to zero and closing under
+adjacent coordinate transpositions. Translating the resulting bases by
+all row types restores all origins, and counts each full basis twelve times.
+The numbers \(n_j\) of bases having exactly \(j\) types in common with one
+fixed basis are
+\[
+\begin{array}{c|rrrrrrr}
+j&0&1&2&3&4&6&12\\ \hline
+n_j&9{,}678{,}330&571{,}968&62{,}964&7{,}040&1{,}485&132&1 .
+\end{array}
+\]
+All other counts vanish. To compute them, translate each zero-containing
+basis through all \(2048\) origins, intersect it with the fixed basis,
+and divide the resulting counts by twelve.
+
+Let \(X\) count the bases fully present after \(m\) draws. By
+inclusion--exclusion the probability of seeing each of \(s\) specified
+types is \(f_s(m)=\sum_{i=0}^s(-1)^i\binom{s}{i}(1-i/D)^m\).
+Two bases meeting in \(j\) types require \(24-j\) types altogether.
+It follows that
+\[
+       \E X=T f_{12}(m),\qquad
+       \E X^2=T\sum_j n_j f_{24-j}(m).
+\]
+At \(m=582\), \(\Prob(X>0)\le\E X<0.498740\). For any integer
+\(r\ge1\) and any nonnegative integer \(X\),
+\(\one_{\{X>0\}}\ge((2r+1)X-X^2)/(r(r+1))\). Indeed at positive
+integers the difference has numerator \((X-r)(X-r-1)\ge0\).
+Taking \(r=2\) at \(m=628\) gives \(\Prob(X>0)>0.502448\).
+Both comparisons use integer arithmetic after clearing \(D^m\).
+
+The equation \(\E X=\log 2\) puts a Poisson estimate for the median
+near 601 rows. This estimate treats the completions as rare events
+and is heuristic. The proposition uses their measured overlaps.
+In particular it concerns a single random rectangle. Trying many sets
+of columns in a Paley core is a different experiment.
+
+\subsection{What happens at sixteen columns?}
+
+Nuñez Ponasso reported that his Paley search began finding sections
+regularly at primes near 4,000. In the independent model with sixteen
+fixed columns, the probability at 4,025 rows is between 6.15 and 6.39 percent.
+
+To see this, consider the group of signed permutations of the sixteen
+coordinates. It has order \(G=2^{16}16!\), and its five orbits on unordered
+orthogonal bases of antipodal row types correspond to Hall's five classes.
+In catalogue order the stabilizers have sizes
+\[
+        10{,}321{,}920,\quad294{,}912,\quad49{,}152,\quad86{,}016,\quad86{,}016 .
+\]
+We compute these orders as follows. In each representative choose
+one row as a reference and four others whose signs relative to it
+distinguish all sixteen columns. Try every ordered image of those
+five rows and all sixteen assignments of the four relative signs. The column labels
+then force the permutation, and choosing the sign of the reference row
+forces every column sign. Count a choice if it takes all sixteen rows
+back into the basis up to sign. Summing \(G\) divided by each stabilizer
+order gives \(T=64{,}561{,}751{,}654{,}400\) bases.
+
+Here \(D=2^{15}\) and the first moment is \(T f_{16}(m)\). To calculate
+the second moment, we need the number \(K_j\) of ordered pairs of bases
+sharing exactly \(j\) types. We can compute these numbers without listing
+the bases. Take all subsets of each of the five representatives, keeping
+the columns labeled. Group those subsets into orbits under signed column
+permutations. There are 184 orbits of nonempty subsets. If \(C\) is one
+such orbit, write \(a_{i,C}\) for the number of subsets of representative
+\(i\) lying in \(C\), and \(T_i\) for the number of bases in its class.
+Counting pairs consisting of a basis and one of its subsets shows that a
+given member of \(C\) belongs to exactly
+\[
+                  d_C=\frac{\sum_i T_i a_{i,C}}{|C|}
+\]
+bases. Thus the number of ordered pairs of bases together with a marked
+common subset of size \(t\) can be counted in two ways:
+\[
+       \sum_{j=t}^{16}\binom jt K_j
+        =\sum_{C\,\text{of subset size }t}|C|d_C^2 .
+\]
+At \(t=0\) the right side is \(T^2\). Starting at \(t=16\) and working
+down determines every \(K_j\). To find the orbits, represent each selected
+row and each column by a pair of vertices, one for each sign. Join the
+two vertices of each pair. Across the row and column parts, join the
+vertices with signs \(s,t\) exactly when their product equals the matrix
+entry. An isomorphism preserving the two parts permutes the pairs and
+may exchange their signs. These are precisely the allowed operations.
+Every signed column permutation stabilizing the row set forces the
+images and signs of its rows, since the rows are distinct up to sign.
+The graph automorphism count therefore gives the required stabilizer
+size. We obtained the 184 orbit records with nauty \cite{Nauty}.
+A second program checks them directly. It tries
+the images of successive rows, partitioning the columns by their signs
+relative to the first row. Corresponding parts must have the same size.
+Once all selected rows have been matched, permutations within these
+parts give all the remaining column choices.
+Now \(\E X^2=\sum_j K_j f_{32-j}(m)\). The same integer moment
+inequality as at width twelve gives \(\Prob(X>0)>0.061561\) at
+\(m=4{,}025\), where the first moment gives the upper bound \(0.063868\).
+At \(m=4{,}841\) the lower bound exceeds \(0.500031\).
+The heuristic \(\E X=\log 2\) predicts about \(4{,}720\) rows at this width.
+
+\subsection{A lower bound for the median height}
+
+Write \(P_m\) for the success probability at fixed height \(m\).
+Temporarily draw a Poisson number \(N\) of rows with mean \(\lambda\).
+The multinomial formula makes the counts of the \(D\) types independent
+Poisson variables of mean \(\lambda/D\). Each type is therefore present
+with probability \(u=1-e^{-\lambda/D}\), independently of the others.
+The event that a particular basis is missing at least one type has
+probability \(1-u^h\). These decreasing events are positively associated.
+Indeed, for two decreasing functions of independent bits, conditioning on
+the last bit leaves a nonnegative covariance by induction, and their two
+conditional means are decreasing functions of that bit. Applying this
+successively to the missing-basis events gives
+\(\E P_N\le1-(1-u^h)^T\).
+
+We can return to fixed height without assuming that Poissonization gives
+the same probabilities. On any successful sample of \(m\) rows, mark one
+witness row for each of the \(h\) types of a completed basis. A uniformly
+chosen subset of \(j<m\) rows retains all the marks with probability
+\((j)_h/(m)_h\), where \((j)_h=j(j-1)\cdots(j-h+1)\), taken as zero
+when \(j<h\). For \(j\ge m\) monotonicity gives \(P_j\ge P_m\).
+Consequently
+\[
+    P_m\le\frac{1-(1-u^h)^T}
+     {\Pr(N\ge m)+\lambda^h\Pr(N<m-h)/(m)_h}.
+\]
+The denominator follows by canceling \((j)_h\) against \(j!\) in the
+Poisson sum. At \((h,m,\lambda)=(12,586,567)\) the upper bound is below
+\(0.499191\). At \((16,4681,4636)\) it is below \(0.499822\).
+The replay bounds the exponentials by alternating Taylor polynomials
+and the Poisson tails by geometric series, using rational arithmetic.
+Together with the two upper endpoints from the second moment, these
+inequalities prove Proposition~\ref{prop:median}.
+
+\subsection{The transition at growing widths}
+
+There is also an asymptotic answer to the sharp-threshold part of
+Research Problem 12. We state its counting input explicitly. Let \(L_h\)
+be the number of \emph{labeled} \(h\)-square real Hadamard matrices.
+Orders through which \(h\) tends to infinity are understood to have
+\(L_h>0\).
+
+\begin{proposition}\label{prop:threshold}
+If \(\log L_h=o(h^2)\), then \(\log_2 m_{1/2}(h)=(1+o(1))h\).
+For every fixed \(0<\alpha<1/2\),
+\[
+  m_{1-\alpha}(h)-m_\alpha(h)=o(m_{1/2}(h)).
+\]
+With the bound \(\log L_h=O(h^2/\log h)\) in Blackthorn's recent
+preprint \cite[Theorem 2.2]{Blackthorn}, the relative width in this
+formula is \(O_\alpha(1/\log h)\) and
+\(\log_2 m_{1/2}(h)=h+O(h/\log h)\).
+\end{proposition}
+
+\begin{proof}
+Write \(D=2^{h-1}\). As above, choosing a Poisson number of rows with
+mean \(\lambda\) makes the occupied types independent bits of density
+\(u=1-e^{-\lambda/D}\). The event that the occupied types contain a
+Hadamard basis is increasing in the bits. It is transitive on the \(D\)
+types, since translating types corresponds to changing column signs.
+
+Let \(u_c\) denote its median density. There are at most \(L_h\) bases.
+A union bound gives \(u_c\ge(2L_h)^{-1/h}\).
+For an upper bound take translates of any one basis in the group of row
+types. Each translate meets at most \(h^2\) of the \(D\) choices of
+translation, so a greedy selection gives at least \(D/h^2\) pairwise
+disjoint translates. The probability that none is occupied is at most
+\(\exp(-Du^h/h^2)\). At \(u=3/5\) this tends to zero, so eventually
+\(u_c\le3/5\).
+
+The biased sharp-threshold theorem for transitive increasing events
+\cite[Theorem 10.29]{OD} places each fixed interior quantile within
+\(O_\alpha(u_c\log(1/u_c)/\log D)\) of \(u_c\) when \(u_c\le1/2\)
+and that relative error tends to zero. If \(u_c>1/2\), apply it to
+the complementary event on the empty types, whose critical density is
+\(1-u_c\ge2/5\). Under the counting assumption,
+\(\log(1/u_c)\le h^{-1}\log(2L_h)=o(h)\).
+Thus the occupancy quantiles have relative width \(o(1)\).
+The map \(u\mapsto-D\log(1-u)\) preserves this relative estimate in
+the range in question. Its median value \(\lambda_c\) has
+\(\log_2\lambda_c=(1+o(1))h\).
+Under the stronger counting bound the relative error is
+\(O_\alpha(1/\log h)\).
+
+Finally couple all fixed heights by revealing rows one at a time.
+At a Poissonized lower quantile of probability \(\alpha/2\) and mean
+\(\lambda\), the Poisson sample has at least
+\(\lfloor\lambda-\lambda^{2/3}\rfloor\) rows with probability \(1-o(1)\).
+The probability of success at that fixed height is at most
+\((\alpha/2)/(1-o(1))\). Applying the same argument to failure at the
+upper quantile and \(\lceil\lambda+\lambda^{2/3}\rceil\) gives the
+other endpoint. These perturbations are negligible at the exponential
+scale of \(\lambda_c\).
+\end{proof}
+
+The finite median bound and both Paley section results are independent
+of the asymptotic counting input. If only copies of a prescribed signed
+equivalence class are sought, the proof of Proposition~\ref{prop:threshold}
+uses at most \(2^{h-1}h!\) bases. In this case it gives relative width
+\(O_\alpha(\log h/h)\) directly.
+
+\section{A quadratic obstruction at index six}
+
+Research Problem 10 in \cite{NP} asks about asymptotic existence of
+\(\BH(6p,p)\). A real order-six Hadamard seed is impossible. Could the
+quadratic blocks themselves be chosen more freely? The zero Fourier
+frequency puts a precise limit on this approach. De Launey and Dawson
+already encountered a real Hadamard sign matrix in their equations for
+quadratic constructions \cite[p.~179]{DD92}.
+
+\begin{proposition}
+Let \(p\) be an odd prime and \(1<h<p\). Suppose an \(h\)-by-\(h\)
+array of \(p\)-square blocks is a \(\BH(hp,p)\), with block entries
+\(\zeta^{a_{ij}(x-y)^2+b_{ij}(x-y)+c_{ij}}\), where the three
+coefficients may be chosen independently in each block. Then every
+\(a_{ij}\) is nonzero, and \((\chi(a_{ij}))\) is a real Hadamard matrix.
+\end{proposition}
+
+\begin{proof}
+Fourier transformation in the coordinate \(x-y\) splits the array into
+\(p\) matrices of order \(h\), each with Gram \(hpI\). A quadratic
+block with \(a\ne0\) contributes squared modulus \(p\) in every
+frequency. A linear block contributes \(p^2\) in its one matching
+frequency and zero elsewhere. If a block row contains \(\ell\) linear
+blocks and \(k_t\) are active at frequency \(t\), its squared norm gives
+\((h-\ell)p+k_t p^2=hp\). Thus \(p\mid\ell\) and \(0\le\ell\le h<p\)
+forces \(\ell=0\).
+
+At frequency zero every entry divided by \(G\) is
+\(\chi(a_{ij})\zeta^{c_{ij}-b_{ij}^2/(4a_{ij})}\).
+For two different rows their inner product is a signed sum of \(h\)
+\(p\)th roots that vanishes. Group its signed coefficients by exponent
+modulo \(p\). The polynomial of degree at most \(p-1\) obtained in this
+way is divisible over the rationals by \(1+X+\cdots+X^{p-1}\), the
+minimal polynomial of \(\zeta\) (Eisenstein after translation by one).
+All coefficients are equal. Some residue is absent since \(h<p\), so
+they are all zero. Their sum is the dot product of the two sign rows.
+\end{proof}
+
+For \(h=6\) three perpendicular sign rows cannot exist. Sign the columns
+to make the first row positive. The second row splits the columns into
+two triples. The third row would have to sum to zero in each triple.
+Thus an approach to \(\BH(6p,p)\) for primes \(p>6\) must leave at
+least one of the block hypotheses of the proposition. The unrestricted
+existence problem remains open.
+
+\appendix
+\section{Certificates for Research Problem 11}\label{app:witnesses}
+
+Each line in Table~\ref{tab:witnesses} lists the twelve rows or the
+twelve columns of a section of \(Q_p\), in increasing order. The two
+lines for a prime form one certificate. Only the sets matter.
+To check a certificate by hand or in a few lines of code, form the set
+\(R_p=\{x^2\bmod p:1\le x\le(p-1)/2\}\). Check that all twenty-four
+labels are distinct, and for each two row labels count the columns on
+which either both differences lie in \(R_p\) or neither does.
+Each count must equal six.
+
+\begingroup\small
+\begin{longtable}{r@{\quad}l@{\quad}l}
+\caption{Affine certificates for the 31 positive primes up to 197.}
+\label{tab:witnesses}\\
+\toprule \(p\)&Set&Field elements\\\midrule\endfirsthead
+\toprule \(p\)&Set&Field elements\\\midrule\endhead
+\bottomrule\endfoot
+47 & \(A\) & 2, 3, 18, 20, 23, 28, 32, 36, 38, 41, 43, 46 \\*
+ & \(B\) & 5, 6, 13, 14, 21, 26, 30, 34, 37, 39, 42, 44 \\[2pt]
+53 & \(A\) & 0, 2, 10, 12, 14, 17, 26, 35, 37, 41, 51, 52 \\*
+ & \(B\) & 5, 7, 13, 21, 22, 25, 28, 31, 32, 43, 47, 49 \\[2pt]
+59 & \(A\) & 4, 11, 15, 18, 26, 31, 33, 35, 45, 47, 53, 58 \\*
+ & \(B\) & 1, 5, 13, 14, 17, 21, 23, 34, 46, 49, 52, 54 \\[2pt]
+61 & \(A\) & 1, 9, 13, 28, 31, 35, 37, 47, 54, 56, 57, 59 \\*
+ & \(B\) & 4, 5, 7, 18, 24, 27, 30, 46, 49, 51, 52, 53 \\[2pt]
+67 & \(A\) & 1, 4, 12, 13, 14, 29, 34, 37, 42, 48, 49, 52 \\*
+ & \(B\) & 2, 7, 10, 17, 22, 24, 26, 32, 35, 45, 57, 58 \\[2pt]
+71 & \(A\) & 2, 3, 4, 10, 11, 15, 41, 44, 52, 61, 62, 70 \\*
+ & \(B\) & 0, 5, 13, 18, 23, 24, 28, 29, 35, 37, 47, 64 \\[2pt]
+73 & \(A\) & 1, 4, 8, 21, 22, 30, 32, 37, 42, 44, 60, 64 \\*
+ & \(B\) & 5, 6, 19, 28, 34, 35, 40, 48, 50, 53, 59, 61 \\[2pt]
+79 & \(A\) & 1, 6, 14, 17, 23, 40, 51, 55, 59, 66, 67, 75 \\*
+ & \(B\) & 5, 22, 25, 30, 32, 36, 37, 38, 58, 60, 61, 70 \\[2pt]
+83 & \(A\) & 2, 24, 41, 43, 45, 56, 58, 63, 65, 69, 79, 82 \\*
+ & \(B\) & 3, 7, 9, 14, 16, 27, 29, 31, 48, 70, 73, 76 \\[2pt]
+89 & \(A\) & 2, 44, 55, 58, 62, 67, 68, 69, 71, 76, 78, 88 \\*
+ & \(B\) & 9, 11, 14, 28, 30, 32, 39, 48, 60, 63, 70, 77 \\[2pt]
+97 & \(A\) & 1, 6, 15, 16, 35, 40, 42, 46, 58, 61, 75, 90 \\*
+ & \(B\) & 2, 11, 13, 17, 23, 25, 29, 45, 67, 70, 89, 94 \\[2pt]
+101 & \(A\) & 3, 7, 28, 46, 51, 67, 80, 88, 94, 95, 97, 100 \\*
+ & \(B\) & 1, 5, 11, 13, 17, 20, 23, 27, 38, 45, 61, 75 \\[2pt]
+103 & \(A\) & 1, 5, 23, 24, 28, 31, 46, 52, 56, 74, 87, 88 \\*
+ & \(B\) & 8, 30, 32, 36, 41, 59, 60, 62, 64, 71, 73, 82 \\[2pt]
+107 & \(A\) & 7, 13, 36, 43, 49, 53, 54, 58, 86, 89, 97, 106 \\*
+ & \(B\) & 10, 12, 16, 20, 24, 31, 34, 44, 50, 67, 73, 92 \\[2pt]
+109 & \(A\) & 1, 5, 7, 11, 39, 45, 55, 59, 63, 77, 86, 97 \\*
+ & \(B\) & 9, 12, 22, 50, 57, 58, 70, 78, 98, 102, 103, 104 \\[2pt]
+113 & \(A\) & 2, 13, 22, 28, 49, 51, 66, 68, 87, 90, 94, 112 \\*
+ & \(B\) & 5, 23, 24, 55, 60, 69, 79, 80, 86, 89, 93, 101 \\[2pt]
+127 & \(A\) & 1, 19, 46, 51, 58, 80, 86, 96, 107, 110, 112, 123 \\*
+ & \(B\) & 4, 47, 52, 71, 76, 78, 79, 85, 91, 99, 103, 104 \\[2pt]
+131 & \(A\) & 18, 31, 33, 34, 65, 68, 69, 70, 87, 106, 122, 124 \\*
+ & \(B\) & 8, 29, 39, 66, 74, 78, 89, 95, 101, 107, 119, 130 \\[2pt]
+137 & \(A\) & 5, 16, 20, 27, 34, 44, 58, 61, 70, 104, 127, 136 \\*
+ & \(B\) & 6, 14, 38, 42, 53, 79, 88, 100, 103, 121, 125, 134 \\[2pt]
+139 & \(A\) & 1, 18, 42, 60, 61, 62, 65, 89, 96, 102, 114, 124 \\*
+ & \(B\) & 21, 24, 26, 31, 35, 48, 51, 57, 70, 80, 119, 133 \\[2pt]
+149 & \(A\) & 11, 30, 47, 48, 56, 69, 74, 94, 101, 108, 115, 148 \\*
+ & \(B\) & 5, 32, 50, 53, 63, 78, 83, 92, 100, 113, 130, 145 \\[2pt]
+151 & \(A\) & 1, 10, 18, 32, 35, 51, 53, 63, 118, 122, 123, 129 \\*
+ & \(B\) & 14, 26, 33, 48, 69, 77, 94, 119, 139, 142, 146, 150 \\[2pt]
+157 & \(A\) & 1, 5, 12, 19, 60, 63, 67, 71, 92, 123, 128, 144 \\*
+ & \(B\) & 32, 37, 55, 70, 77, 87, 98, 102, 125, 130, 139, 147 \\[2pt]
+163 & \(A\) & 1, 42, 58, 64, 78, 104, 123, 125, 126, 130, 136, 154 \\*
+ & \(B\) & 16, 26, 29, 34, 35, 41, 52, 54, 74, 82, 96, 113 \\[2pt]
+167 & \(A\) & 3, 27, 29, 46, 66, 83, 107, 123, 153, 155, 157, 166 \\*
+ & \(B\) & 1, 58, 63, 70, 95, 98, 116, 127, 137, 142, 151, 161 \\[2pt]
+173 & \(A\) & 23, 43, 46, 87, 91, 111, 120, 135, 159, 164, 166, 172 \\*
+ & \(B\) & 12, 56, 58, 115, 118, 141, 143, 149, 154, 155, 165, 168 \\[2pt]
+179 & \(A\) & 11, 15, 40, 47, 65, 99, 113, 119, 134, 139, 144, 178 \\*
+ & \(B\) & 14, 71, 73, 81, 82, 89, 90, 92, 112, 162, 165, 176 \\[2pt]
+181 & \(A\) & 1, 43, 48, 65, 73, 93, 104, 105, 120, 132, 149, 153 \\*
+ & \(B\) & 10, 14, 38, 53, 85, 98, 108, 116, 118, 129, 138, 179 \\[2pt]
+191 & \(A\) & 0, 1, 28, 32, 63, 78, 90, 106, 112, 142, 143, 190 \\*
+ & \(B\) & 3, 25, 46, 77, 82, 108, 109, 119, 121, 122, 148, 157 \\[2pt]
+193 & \(A\) & 1, 20, 25, 37, 39, 84, 108, 136, 159, 170, 188, 191 \\*
+ & \(B\) & 10, 26, 61, 68, 71, 98, 106, 115, 126, 141, 162, 174 \\[2pt]
+197 & \(A\) & 16, 59, 102, 121, 127, 136, 138, 144, 168, 192, 195, 196 \\*
+ & \(B\) & 9, 27, 29, 42, 44, 58, 67, 75, 84, 112, 124, 148 \\[2pt]
+\end{longtable}
+\endgroup
+
+\section{Keeping all the bases}\label{app:whole}
+
+The sections in \eqref{eq:lift} use disjoint sets of outer labels to
+avoid division by zero. There is also a natural matrix that holds all
+these sections at once. Keep every finite basis from
+Section~\ref{sec:bases}, add the standard coordinate basis
+\(U_\infty=I_q\), and place a zero block wherever a label meets itself.
+
+To see what the zeros do to the Gram matrix, put \(g=G/\sqrt q\).
+Define an outer square \(W\) on \(\F_q\cup\{\infty\}\) with zero
+diagonal, entries \(w_{ab}=\bar g\,\chi(b-a)\) for distinct finite
+labels, and ones in the remaining positions of the infinity row and
+column. Every row has squared norm \(q\). Two different finite rows
+have inner product
+\[
+             1+\sum_{b\in\F_q}\chi((b-a)(b-c))=1-1=0 ,
+\]
+by the character identity proved in Section~\ref{sec:bound}.
+The infinity row is orthogonal to each finite row because the quadratic
+character sums to zero. Hence \(WW^*=qI\).
+
+Now put \(K_{ab}=\sqrt q\,w_{ab}U_a^*U_b\). The cancellation of
+\(U_bU_b^*\) in the block Gram works also when an outer coefficient is zero,
+so \(KK^*=q^2I\). The choice of \(\bar g\) cancels the common Gauss phase
+in each finite off-diagonal block. Those entries are exactly
+\(\psi((x-y)^2/(a-b))\). The two blocks involving infinity have entries
+\[
+ K_{a\infty}(x,y)=\psi(-ay^2-2xy),\qquad
+ K_{\infty b}(x,y)=\psi(bx^2+2xy).
+\]
+Exchanging row and column negates each field exponent, including the one
+in a finite block. Thus \(K\) is Hermitian and \(K^2=q^2I\).
+Each row has \(q\) zero entries in its diagonal block and one \(p\)th
+root at each of its other \(q^2\) positions. This is a complex weighing
+matrix of order \(q(q+1)\) and weight \(q^2\).
+The four blocks of Section~\ref{sec:ten}, for example, can be read
+directly from this matrix at \(q=5\).
+
+There is a geometric consequence. Since \(K\) is Hermitian, its
+eigenvalues are \(+q\) and \(-q\). Its diagonal is zero, so its trace is
+zero and the two multiplicities are equal. Thus \(I+K/q\) is twice an
+orthogonal projection of rank \(r=q(q+1)/2\). Let the columns of
+\(V\) form an orthonormal basis of the range of that projection, and put
+\(X=\sqrt2\,V^*\). Then \(X^*X=I+K/q\) and \(XX^*=2I_r\).
+The diagonal of the first identity says that each column of \(X\) is a
+unit vector. The second says that the sum of the squared inner products
+with these vectors is \(2\|z\|^2\) for every \(z\in\mathbb C^r\).
+This is a tight frame. At \(q=5\) there are thirty unit vectors in
+dimension fifteen. Each group of five with the same outer label is
+orthonormal, and vectors from different groups have inner products
+of magnitude \(1/5\).
+
+\section{Reproducing the finite checks}\label{app:replay}
+
+The Butson Towers repository is at
+\url{https://github.com/sashakolpakov/butson_towers}.
+The coordinate lists and overlap census are in \path{search/data/},
+and the programs for both exclusion tests are in \path{search/code/}.
+To check the data and repeat the searches, run the following commands
+with Python 3.10 or later and a C++20 compiler supporting 128-bit integers.
+\begin{verbatim}
+git clone https://github.com/sashakolpakov/butson_towers.git
+cd butson_towers
+git checkout --detach 1b42adbc63a4162be951f5f4eb84203d863a0306
+python3 scripts/replay_paley_sections.py
+\end{verbatim}
+The script compiles its programs in a temporary directory and includes
+the projective orbit calculation over \(\F_{49}\). To inspect
+\eqref{eq:lift} at \(p=47\), the following command, also run at the
+repository root, constructs the entire square and counts the exponent
+differences of every pair of rows. It requires NumPy and SymPy.
+\begin{verbatim}
+python3 -m search.code.prime_phase_gauss_sections --expanded 564
+\end{verbatim}
+
+In \path{search/data/paley-twelve-primes-199-25999.csv}, each line lists
+a prime followed by twelve row and twelve column labels. Its SHA-256
+digest is
+\begin{center}\small\ttfamily
+3f10a8ac1ebf339e6b506867681695b545c9046e49c637dbc9cd88156453e0a3.
+\end{center}
+For a proper prime power the data specify a monic irreducible polynomial
+\(f\), with its constant coefficient first. The integer \(\sum_i c_i p^i\)
+represents the field element \(\sum_i c_i X^i\bmod f\).
+For example, the three negative calculations use \(X^2+2\) over
+\(\F_5\), \(X^3+2X+1\) over \(\F_3\) and \(X^2+1\) over \(\F_7\).
+The verifier checks the polynomials by trial division by monic
+polynomials of degree at most half their degree. It computes
+\((a-b)^{(q-1)/2}\) in the quotient field for every required character.
+
+All exclusion counts in the paper count the finite objects specified
+beside each table. To reproduce the row-set proof independently, one can
+use the following pseudocode, with no Hadamard-class catalogue as input.
+Here \(g_{abc}\) is the projectivity sending \(a,b,c\) to \(\infty,0,1\).
+\begin{verbatim}
+marked = empty set
+mass = 0
+for each h-set R containing infinity, 0, 1:
+    if R is marked: continue
+    build the column graph on the complement of R
+    if it has an h-clique: return the two point sets
+    s = 0
+    for each ordered triple of distinct a,b,c in R:
+        U = image of R under g_abc
+        mark U
+        if U == R: s = s+1
+    mass = mass + (q+1)*q*(q-1)/s
+check mass == binomial(q+1,h)
+return absence
+\end{verbatim}
+For order sixteen the catalogue replaces this row-set loop with the
+Walsh half described in Section~\ref{sec:sixteen}. The verifier checks
+the three generator identities on each of McKay's five input matrices.
+The random-rectangle calculation regenerates its basis counts
+and checks the partial row-set identifications without a graph library.
+It evaluates the two moments as rational numbers. None of these
+finite checks uses the asymptotic counting estimate in
+Proposition~\ref{prop:threshold}.
+
+\begin{thebibliography}{99}
+\bibitem{Blackthorn}
+B. Blackthorn, \emph{An upper bound of \(2^{O(n^2/\log n)}\) on the number
+of Hadamard matrices}, preprint, 29 November 2026.
+\href{https://doi.org/10.5281/zenodo.24643017}{doi:10.5281/zenodo.24643017}.
+\bibitem{Cameron}
+P. J. Cameron, \emph{Hadamard matrices}, The Encyclopaedia of Design
+Theory (2006).
+\href{https://webspace.maths.qmul.ac.uk/l.h.soicher/designtheory.org/library/encyc/topics/had.pdf}{Online article}.
+\bibitem{DD92}
+W. de Launey and J. E. Dawson, A note on the construction of
+\(\mathrm{GH}(4tq;\mathrm{EA}(q))\) for \(t=1,2\),
+\emph{Australas. J. Combin.} \textbf{6} (1992), 177--186.
+\href{https://ajc.maths.uq.edu.au/pdf/6/ocr-ajc-v6-p177.pdf}{Article}.
+\bibitem{DD94}
+W. de Launey and J. E. Dawson, An asymptotic result on the existence
+of generalised Hadamard matrices, \emph{J. Combin. Theory Ser. A}
+\textbf{65} (1994), 158--163.
+\href{https://doi.org/10.1016/0097-3165(94)90043-4}{doi:10.1016/0097-3165(94)90043-4}.
+\bibitem{FRW}
+P. Frankl, V. Rödl and R. M. Wilson, The number of submatrices of a
+given type in a Hadamard matrix and related results,
+\emph{J. Combin. Theory Ser. B} \textbf{44} (1988), 317--328.
+\href{https://www.renyi.hu/~pfrankl/j55.pdf}{Article}.
+\bibitem{Hall}
+M. Hall, Jr., Hadamard matrices of order 16, \emph{Jet Propulsion
+Laboratory Research Summary} \textbf{36-10}, vol.~I (1961), 21--26.
+\bibitem{McKay}
+B. D. McKay, \emph{Combinatorial data: Hadamard matrices}, order 16.
+\href{https://users.cecs.anu.edu.au/~bdm/data/hadamard.html}{Catalogue}.
+\bibitem{Nauty}
+B. D. McKay and A. Piperno, Practical graph isomorphism, II,
+\emph{J. Symbolic Comput.} \textbf{60} (2014), 94--112.
+\href{https://doi.org/10.1016/j.jsc.2013.09.003}{doi:10.1016/j.jsc.2013.09.003}.
+\bibitem{MW}
+D. McNulty and S. Weigert, Isolated Hadamard matrices from mutually
+unbiased product bases, \emph{J. Math. Phys.} \textbf{53} (2012), 122202.
+\href{https://doi.org/10.1063/1.4764884}{doi:10.1063/1.4764884}.
+\bibitem{NP}
+G. Nuñez Ponasso, \emph{Combinatorics of Complex Maximal Determinant
+Matrices}, Ph.D. thesis, Worcester Polytechnic Institute (2023),
+Chapter~4, in particular \S4.5.4. Revised 24 February 2026.
+\href{https://arxiv.org/abs/2404.09040v2}{arXiv:2404.09040v2}.
+\bibitem{OD}
+R. O'Donnell, \emph{Analysis of Boolean Functions}, Cambridge University
+Press (2014), Theorem~10.29.
+\href{https://www.cs.cmu.edu/~odonnell/papers/Analysis-of-Boolean-Functions-by-Ryan-ODonnell.pdf}{Author's edition}.
+\bibitem{Paley}
+R. E. A. C. Paley, On orthogonal matrices, \emph{Journal of Mathematics and Physics}
+\textbf{12} (1933), 311--320.
+\href{https://doi.org/10.1002/sapm1933121311}{doi:10.1002/sapm1933121311}.
+\bibitem{Sz}
+F. Szöllősi, Mutually unbiased bases, Gauss sums and the asymptotic
+existence of Butson Hadamard matrices, \emph{RIMS Kôkyûroku}
+\textbf{1872} (2014), 39--48.
+\href{https://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/pdf/1872-05.pdf}{Article}.
+\end{thebibliography}
+\end{document}

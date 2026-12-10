@@ -1,0 +1,823 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage{hyperref}
+\hypersetup{pdftitle={Butson Hadamard matrices of order 8q from finite fields},pdfauthor={Alexander Kolpakov},
+ colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}\newtheorem{remark}[theorem]{Remark}
+\newcommand{\F}{\mathbb F}
+\newcommand{\BH}{\mathrm{BH}}
+\newcommand{\GH}{\mathrm{GH}}
+\title{Butson Hadamard matrices of order \(8q\) from finite fields}
+\author{Alexander Kolpakov}
+\date{9 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+For every odd prime power \(q=p^e\ge7\), we construct a Butson Hadamard
+matrix of order \(8q\) with entries among the \(p\)th roots of unity.
+Its entries come from a generalized Hadamard array over \(\F_q\)
+in which each field element occurs eight times in every difference
+of distinct rows. For \(q\ge9\), four nonzero squares supply the
+column directions for a construction using three Walsh transforms.
+At \(q=7\) a single array on the affine group of \(\F_8\) gives two
+monomially inequivalent seven-phase matrices of order 56, exchanged
+by complex conjugation. These constructions settle four of the five
+cases in Nuñez Ponasso's Research Problem~9.
+The case \(\BH(40,5)\) remains open to the author's knowledge.
+\end{abstract}
+
+\section{From field elements to roots of unity}
+
+Can one write 56 mutually orthogonal rows of length 56 using only
+seventh roots of unity? Write each entry as \(\zeta^x\), where
+\(\zeta=\exp(2\pi i/7)\) and \(x\in\F_7\). The inner product of two
+rows is the sum of the roots whose exponents are their differences.
+If the differences contain each residue eight times, that sum is
+\(8(1+\zeta+\cdots+\zeta^6)=0\). We shall construct such an exponent
+array. Replacing \(\zeta\) by \(\zeta^{-1}\) in the same array gives a
+second matrix, and at order 56 the two are monomially inequivalent.
+
+A Butson Hadamard matrix in \(\BH(n,p)\) is an \(n\)-by-\(n\) matrix
+\(H\) of \(p\)th roots of unity satisfying \(HH^*=nI\). For \(p=2\)
+its entries are real signs. Two matrices are \emph{monomially
+equivalent} if one can be obtained from the other by independent row
+and column permutations and by multiplying rows and columns by scalars
+of modulus one.
+
+\begin{theorem}\label{thm:index-eight}
+For every odd prime power \(q=p^e\ge7\), there exists a Butson Hadamard
+matrix in \(\BH(8q,p)\). More precisely, there is an \(8q\)-by-\(8q\)
+array over \(\F_q\) in which every difference of distinct rows contains
+each field element eight times. Applying any nontrivial additive character
+to its entries gives a matrix in \(\BH(8q,p)\).
+At \(q=7\) there are at least two monomial equivalence classes,
+represented by a matrix and its complex conjugate.
+\end{theorem}
+
+De Launey and Dawson proved existence at every prime \(p>19\).
+They also treated extension fields and showed that their two proposed
+forms have no solution at \(q=17,19,27\)
+\cite[Theorem~1.2 and \S4]{deLauneyDawson}.
+Nuñez Ponasso's Research Problem~9 asks for the primes \(5,7,11,13,17\)
+\cite[p.~104]{NP}. The theorem gives orders \(56,88,104,136\) for the
+last four. Lampio's earlier table also records the order-56 question
+for seventh roots \cite[Table~3.1]{Lampio}.
+
+\subsection{What a character tells us about two rows}
+
+Let \(K=\F_q\) with \(q=p^e\), and write \(n=\lambda q\). A generalized
+Hadamard matrix over the additive group of \(K\) is an \(n\)-by-\(n\)
+array \(E\) in which each element of \(K\) occurs exactly \(\lambda\)
+times in the entrywise difference of any two distinct rows. The
+multiplicity \(\lambda\) is its \emph{index}. In the notation of de
+Launey and Dawson the array belongs to \(\GH(n;(K,+))\).
+
+An additive character is a map \(\psi\) from \(K\) to the unit circle
+with \(\psi(x+y)=\psi(x)\psi(y)\). It takes values among the \(p\)th
+roots because \(\psi(x)^p=\psi(px)=1\). A nontrivial character takes
+all \(p\) values, each on \(q/p\) field elements. Write \(\psi(E)\)
+for the complex matrix obtained by applying \(\psi\) to each entry.
+Schmidt gives the character criterion for any finite abelian group
+\cite[Proposition~2.5 and Corollary~2.6 in the author's version]{Schmidt}.
+We give the proof for the additive group of \(K\).
+
+\begin{proposition}\label{prop:characters}
+An array \(E\) over \(K\) belongs to \(\GH(n;(K,+))\) if and only if
+\(\psi(E)\) belongs to \(\BH(n,p)\) for every nontrivial additive
+character \(\psi\) of \(K\). If \(K=\F_p\), one nontrivial character
+suffices.
+\end{proposition}
+
+\begin{proof}
+Fix two distinct rows of \(E\), and let \(N_z\) count the columns
+where their difference is \(z\). Their inner product after applying
+\(\psi\) is
+\[
+              \sum_{z\in K}N_z\psi(z).
+\]
+If every \(N_z=\lambda\), each \(p\)th root occurs
+\(\lambda q/p=n/p\) times among the quotients of the two rows
+for every nontrivial \(\psi\). Their sum therefore vanishes.
+Each row has squared norm \(n\).
+
+Conversely, suppose all these inner products vanish. The trivial
+character gives the sum \(\sum_z N_z=n\). Choose an \(\F_p\)-basis
+of \(K\) and put \(\zeta_p=\exp(2\pi i/p)\). The \(q\) additive
+characters in these coordinates are \(\psi_a(z)=\zeta_p^{a\cdot z}\)
+for \(a\in\F_p^e\). Summing the geometric series in each coordinate
+gives \(\sum_a\psi_a(z-w)=q\) for \(z=w\) and zero otherwise.
+Consequently, for each \(w\in K\),
+\[
+ qN_w=\sum_a\psi_a(-w)\sum_z N_z\psi_a(z)=n .
+\]
+This recovers \(N_w=\lambda\) separately for every field element.
+
+Over \(\F_p\), fix any nontrivial character and put
+\(\xi=\psi(1)\), a primitive \(p\)th root of unity. A vanishing inner
+product says that the polynomial \(\sum_{j=0}^{p-1}N_jX^j\) vanishes
+at \(\xi\). Its degree is at most \(p-1\), so it is a multiple by a
+constant of the minimal polynomial \(1+X+\cdots+X^{p-1}\)
+(irreducible by Eisenstein after \(X\mapsto X+1\)). Its coefficients
+are therefore equal.
+\end{proof}
+
+Thus, after fixing a primitive \(p\)th root, taking the exponents of a
+\(\BH(n,p)\) recovers a generalized Hadamard array over \(\F_p\) of
+index \(n/p\). When we use a larger field to construct the exponents,
+a single character combines several field elements into each phase.
+For example, at \(q=9\) write a field element as
+\(a+bT\), with \(a,b\in\F_3\) and \(T^2=-1\). The character
+\(a+bT\mapsto\exp(2\pi i a/3)\) sees only \(a\). For rows of length
+72, orthogonality under this one character forces 24 differences for
+each value of \(a\), by the same minimal-polynomial argument. Our
+array has eight for each of the nine pairs \((a,b)\). Testing it
+under all characters recovers those nine counts. At \(q=3\) the
+prime-field case of Proposition~\ref{prop:characters} applies to the
+known \(\BH(24,3)\) \cite[Theorem~4.3.4]{NP}, so among odd field
+sizes only \(q=5\) remains open to the author's knowledge.
+
+\subsection{Choosing the field array}
+
+One way to build a matrix of order \(8q\) is to choose eight row
+labels and eight disjoint column labels in \(\F_q\) on which the
+quadratic characters of their differences form a real Hadamard
+matrix \cite{deLauneyDawson,Sz}. This requires sixteen distinct
+labels, already too many at \(q=7,9,11,13\). For \(q\ge9\) we use
+only four row directions and four column directions on the projective
+line. Three Walsh transforms turn their sign pattern into an array
+with eight blocks in each direction. We first derive its entries
+and then show that any four distinct nonzero squares can serve as the
+columns. At \(q=7\) the required pattern of four columns is impossible.
+There we use the multiplication table of the 56 affine maps of
+\(\F_8\) to construct the exponents directly.
+
+\section{Three Walsh transforms over an odd field}\label{sec:walsh}
+
+Let \(K=\F_q\) have odd characteristic \(p\). We construct an array
+\(E\) of field elements by first building a unitary matrix whose
+entries all have the same absolute value. After a common rescaling,
+its entries will be the phases \(\psi(E_{ij})\). We do this for
+every nontrivial additive character \(\psi\) using the same \(E\).
+This last point lets us recover the multiplicity of each field
+element in a row difference.
+
+Write a row label as \((i,x)\) and a column label as \((j,y)\), where
+\(i,j\in\{0,1\}^3\) and \(x,y\in K\). The three bits give us eight
+blocks in each direction. We mix one bit at a time with the matrix
+\[
+ W=\frac{1}{\sqrt2}\begin{pmatrix}1&1\\1&-1\end{pmatrix}.
+\]
+Between two successive changes of bit, we can act on the field
+coordinate by a unitary operator which depends on the three bits
+then visible. We label these operators by the \(2\)-by-\(2\)
+matrices of determinant one over \(K\), the group \(\mathrm{SL}_2(K)\).
+The operators form its Weil representation. We need their phases
+as well as their absolute values because for odd \(p\) a stray
+minus sign takes an entry outside the \(p\)th roots of unity.
+
+\subsection{The field operators}
+
+Fix a nontrivial additive character \(\psi\) of \(K\). The quadratic
+character \(\chi\) is \(1\) on nonzero squares, \(-1\) on nonsquares
+and \(0\) at zero. Put
+\[
+ \gamma_\psi=q^{-1/2}\sum_{z\in K}\psi(z^2/2).
+\]
+Each \(t\in K\) has \(1+\chi(t)\) square roots. Summing first over
+\(t=z^2\) and then replacing \(ut\) by \(t\) gives
+\(\sum_z\psi(uz^2/2)=\sqrt q\,\gamma_\psi\chi(u)\) for \(u\ne0\).
+Here the constant part of \(1+\chi(t)\) contributes zero because
+a nontrivial additive character sums to zero over \(K\).
+The squared modulus of the sum for \(u=1\) is
+\(\sum_{z,w}\psi((z-w)(z+w)/2)=q\). Indeed the two factors
+\(z-w,z+w\) are independent coordinates, and summing over the second
+gives zero unless the first is zero. Conjugating the sum takes \(u=1\)
+to \(u=-1\), so \(\gamma_\psi^2=\chi(-1)\).
+
+For \(g=\left(\begin{smallmatrix}\alpha&\beta\\\kappa&\delta\end{smallmatrix}\right)
+\in\mathrm{SL}_2(K)\), use the following operator in the coordinate
+basis indexed by \(K\).
+\begin{equation}\label{eq:field-kernel}
+ \rho_\psi(g)_{x,y}=
+ \begin{cases}
+ \displaystyle
+ \frac{\chi(\beta)}{\sqrt q\,\gamma_\psi}
+ \psi\!\left(\frac{\delta x^2-2xy+\alpha y^2}{2\beta}\right),
+       &\beta\ne0,\\[6pt]
+ \displaystyle
+ \chi(\alpha)\psi\!\left(\frac{\kappa x^2}{2\alpha}\right)
+ \mathbf 1_{\{y=x/\alpha\}},&\beta=0 .
+ \end{cases}
+\end{equation}
+When \(\beta\ne0\), the term \(\psi(-xy/\beta)/\sqrt q\) is a Fourier
+matrix with its columns permuted. The other factors multiply rows or
+columns by scalars of modulus one. When \(\beta=0\), there is one
+unit-modulus entry in each row and column. Both operators are unitary.
+For the relation between the Fourier normalization and the Weil
+representation, see \cite{WeilRep}.
+
+Appendix~\ref{app:kernel} verifies the multiplication law
+\(\rho_\psi(g)\rho_\psi(h)=\rho_\psi(gh)\), including the phase in
+\eqref{eq:field-kernel}. This lets us multiply two-by-two matrices
+when we follow an entry through the construction.
+
+\subsection{Reading a block from its two bit labels}
+
+Write \(i=(a,b,c)\) and \(j=(l,s,t)\). Choose four lists of eight
+matrices in \(\mathrm{SL}_2(K)\), denoted by \(A,B,C,D\) with
+three-bit subscripts. For fixed input \(j\) and output \(i\) there
+is just one sequence of intermediate bit labels. The first Walsh
+transform changes only the first bit, the second changes only the
+second, and the third changes only the third. The labels follow the path
+\[
+ (l,s,t)\ \xrightarrow{\,W_1\,}\ (a,s,t)\
+ \xrightarrow{\,W_2\,}\ (a,b,t)\
+ \xrightarrow{\,W_3\,}\ (a,b,c).
+\]
+At each of these four labels we also act on the field coordinate.
+In the order shown the operators are \(\rho_\psi(D_{lst})\),
+\(\rho_\psi(C_{ast})\), \(\rho_\psi(B_{abt})\) and
+\(\rho_\psi(A_{abc})\). At each stage they form a block diagonal
+unitary matrix, so the product of all seven operations is unitary.
+Since \(W_{u,v}=(-1)^{uv}/\sqrt 2\), the
+block in position \((i,j)\) of this unitary matrix is
+\begin{equation}\label{eq:eight-path}
+ 2^{-3/2}(-1)^{al+bs+ct}\rho_\psi(g_{ij}),\qquad
+ g_{ij}=A_{abc}B_{abt}C_{ast}D_{lst}.
+\end{equation}
+If the quadratic character in \eqref{eq:field-kernel} supplies the
+same sign, the two signs cancel in every entry of this block.
+
+\begin{proposition}\label{prop:walsh-kernel}
+Suppose that \(\chi((g_{ij})_{12})=(-1)^{al+bs+ct}\) for all \(i,j\).
+Writing \((\alpha_{ij},\beta_{ij})\) for the first row of \(g_{ij}\)
+and \(\delta_{ij}\) for its bottom-right entry, put
+\begin{equation}\label{eq:eight-exponent}
+ E_{(i,x),(j,y)}
+   =\frac{\delta_{ij}x^2-2xy+\alpha_{ij}y^2}{2\beta_{ij}} .
+\end{equation}
+Each element of \(K\) occurs eight times in the difference of every
+pair of distinct rows of \(E\). Applying a nontrivial additive
+character to its entries gives a \(\BH(8q,p)\).
+\end{proposition}
+\begin{proof}
+The sign condition makes every \(\beta_{ij}\) nonzero. Multiply
+\eqref{eq:eight-path} by \(\gamma_\psi\sqrt{8q}\) and use the first
+line of \eqref{eq:field-kernel}. Its entries become
+\(\psi(E_{(i,x),(j,y)})\), so the resulting Gram matrix is \(8qI\).
+The additive group of \(K\) has exponent \(p\), hence these entries
+are \(p\)th roots of unity.
+
+The matrices \(g_{ij}\) and the exponents in \eqref{eq:eight-exponent}
+are the same for every \(\psi\). Thus the calculation gives a Butson
+Hadamard matrix for every nontrivial character of \(K\).
+Proposition~\ref{prop:characters} now gives eight occurrences of each
+field element in every row difference.
+\end{proof}
+
+\section{Choosing the four lists of field matrices}\label{sec:field-sizes}
+
+For vectors \(r=(r_1,r_2),z=(z_1,z_2)\) in \(K^2\), write
+\([r,z]=r_1z_2-r_2z_1\). A point of the projective line is a nonzero
+vector up to multiplication by a nonzero scalar. Choose eight
+distinct projective points, four row directions \(r_{bc}\)
+and four column directions \(z_{sl}\), with
+\(b,c,s,l\in\{0,1\}\). We use the same letters for chosen vector
+representatives. Our local requirement is that signs \(R_{bc},S_{sl}\)
+can be chosen so that
+\begin{equation}\label{eq:eight-local}
+ R_{bc}S_{sl}\chi([r_{bc},z_{sl}])=(-1)^{bs}.
+\end{equation}
+Thus the four rows come in pairs indexed by \(b\) and the four
+columns in pairs indexed by \(s\). The cross signs are positive
+except where the second pair of rows meets the second pair of columns.
+
+\subsection{Four square columns}
+
+Represent a finite point \(x\) of the projective line by \((x,1)\)
+and the point at infinity by \((1,0)\). Against a column \(x\), a finite row \(u\)
+has determinant \(u-x\), and the row \(\infty\) has determinant one.
+We need two rows of constant sign on four columns. We also need two
+further rows that divide the columns into the same two pairs, up to
+reversing all the signs in a row.
+
+\begin{lemma}\label{lem:four-squares}
+In every odd field \(K\) of size \(q\ge9\), \emph{any} four distinct
+nonzero squares can serve as the column directions in
+\eqref{eq:eight-local}.
+\end{lemma}
+\begin{proof}
+Let \(T\) consist of four nonzero squares. The rows \(\infty\) and
+\(0\) already have constant signs on \(T\), namely \(1\) and
+\(\chi(-1)\). For a finite row \(u\) write
+\[
+                 S(u)=\sum_{x\in T}\chi(u-x).
+\]
+A row outside \(T\) has two signs of each kind exactly when \(S(u)=0\).
+To count how many such rows there must be, expand \(\sum_u S(u)^2\).
+For distinct \(x,y\),
+\begin{equation}\label{eq:quadratic-correlation}
+ \sum_{u\in K}\chi((u-x)(u-y))=-1 .
+\end{equation}
+Indeed \(u\mapsto(u-x)/(u-y)\) carries \(K\setminus\{y\}\)
+bijectively onto \(K\setminus\{1\}\), and \((u-y)^2\) is a nonzero
+square there. For \(x=y\) the sum is \(q-1\). The four diagonal terms
+and twelve ordered off-diagonal terms therefore give
+\[
+             \sum_{u\in K} S(u)^2=4(q-1)-12=4(q-4).
+\]
+At the four points of \(T\), the sum \(S(u)\) has three terms equal
+to signs and one zero, so each of these points contributes at least
+one. Among the other \(q-4\) rows, let \(B\) count those with two
+signs of each kind and \(C\) those with all four signs equal. The
+remaining rows have \(S(u)=\pm2\). Hence
+\[
+        4(q-4)\ \ge\ 4+16C+4(q-4-B-C),
+        \qquad B\ge 3C+1 .
+\]
+Row \(0\) is constant, so \(C\ge1\) and \(B\ge4\). There are only
+three ways to divide four columns into two unordered pairs. Two of
+these \(B\) rows must give the same division. Call them \(u,v\).
+Order the columns by their pairs and change the signs of rows as
+needed. The four rows \(\infty,0,u,v\) now have the pattern
+\[
+ \begin{pmatrix}
+ +&+&+&+\\ +&+&+&+\\ +&+&-&-\\ +&+&-&-
+ \end{pmatrix},
+\]
+where \(+\) and \(-\) denote \(1\) and \(-1\). This is
+\eqref{eq:eight-local}. The required four squares exist because
+\((q-1)/2\ge4\).
+\end{proof}
+
+For example, take \(K=\F_{11}\) and \(T=\{1,3,4,5\}\). In this
+column order the signs on rows \(7\) and \(10\) are
+\((-,+,+,-)\) and \((+,-,-,+)\). Both rows split off the pair
+\(\{3,4\}\). Use column order \(3,4,1,5\) and multiply rows
+\(0\) and \(10\) by \(-1\). With rows \(\infty,0,7,10\) this gives
+the displayed pattern.
+
+\subsection{From four directions on each side to eight blocks}
+
+\begin{lemma}\label{lem:local-table}
+One configuration satisfying \eqref{eq:eight-local} supplies all
+the matrices in Proposition~\ref{prop:walsh-kernel}.
+\end{lemma}
+\begin{proof}
+For fixed \(a,t\), the product in \eqref{eq:eight-path} uses first
+rows of \(A_{abc}B_{abt}\) and second columns of \(C_{ast}D_{lst}\).
+The matrices \(A_{abc}\) must work at both values of \(t\), and
+\(D_{lst}\) at both values of \(a\). Two ordered bases are related
+by a determinant-one matrix precisely when their determinants agree.
+We shall therefore arrange that each row-pair determinant is
+independent of \(t\), and each column-pair determinant independent of
+\(a\). In the original table these characters, with the chosen row
+and column signs, are
+\[
+ U_b=R_{b0}R_{b1}\chi([r_{b0},r_{b1}]),\qquad
+ V_s=S_{s0}S_{s1}\chi([z_{s0},z_{s1}]).
+\]
+Make a second table by applying \((x,y)\mapsto(hx,y)\) to all eight
+vectors, for a nonsquare \(h\), and negating all four column signs.
+The determinant character changes sign for every pair of vectors.
+Negating the column signs restores \eqref{eq:eight-local}. In the
+formula for \(V_s\) two column signs change together. Thus the new
+pair signs are \(-U_b,-V_s\).
+
+Use the first table if \(a=t\) and the second if \(a\ne t\).
+The symbols \(r,z,R,S\) in the remainder of the proof refer to the
+table chosen for \(a,t\). Scale its row vectors by elements
+\(\lambda_{bc}\) of character \(R_{bc}(-1)^{ct}\), and its column
+vectors by elements \(\mu_{sl}\) of character \(S_{sl}(-1)^{al}\).
+Then
+\[
+ \chi([\lambda_{bc}r_{bc},\mu_{sl}z_{sl}])=(-1)^{al+bs+ct}.
+\]
+The determinant of the two scaled rows with a given \(b\) has
+character \((-1)^{a+t}U_b(-1)^t=(-1)^aU_b\), independent of \(t\).
+The determinant of the two scaled columns with a given \(s\) has
+character \((-1)^{a+t}V_s(-1)^a=(-1)^tV_s\), independent of \(a\).
+
+We can now arrange equality of the determinants themselves. Choose
+\(k_{ab}\in K^\times\) of character \((-1)^aU_b\) and
+\(v_{st}\in K^\times\) of character \((-1)^tV_s\). Multiply the
+second member of each scaled row pair by \(k_{ab}\) divided by the
+current pair determinant. The quotient is a nonzero square, so
+all cross signs are preserved. In the same way fix each column-pair
+determinant to \(v_{st}\). Denote the resulting vectors by
+\(\widetilde r_{bc}\) and \(\widetilde z_{sl}\).
+
+For fixed \(a,b\) give \(A_{ab0},A_{ab1}\) first rows \((1,0)\)
+and \((0,k_{ab})\), respectively, and complete both matrices to
+determinant one. There is a determinant-one right action \(B_{abt}\)
+taking these first rows to \(\widetilde r_{b0},\widetilde r_{b1}\),
+since the two ordered bases have the same determinant \(k_{ab}\).
+For fixed \(s,t\), give \(D_{0st},D_{1st}\) second columns
+\((1,0)^{\mathsf T},(0,v_{st})^{\mathsf T}\) and complete both to
+determinant one. Write \(z^\perp=(z_2,-z_1)^{\mathsf T}\).
+The two columns \(\widetilde z_{s0}^\perp,\widetilde z_{s1}^\perp\)
+also have determinant \(v_{st}\), because \(z\mapsto z^\perp\)
+preserves determinants of pairs. A determinant-one left action
+\(C_{ast}\) therefore takes the two chosen input columns to these
+columns. The \((1,2)\) entry of \(A_{abc}B_{abt}C_{ast}D_{lst}\)
+is now \(\widetilde r_{bc}\widetilde z_{sl}^\perp=
+[\widetilde r_{bc},\widetilde z_{sl}]\). Its character is the
+required sign for every \(i,j\).
+\end{proof}
+
+Lemma~\ref{lem:four-squares} supplies the directions for every odd
+\(q\ge9\), and Lemma~\ref{lem:local-table} supplies the matrices in
+Proposition~\ref{prop:walsh-kernel}. That proposition gives the
+array and hence the Butson Hadamard matrices of
+Theorem~\ref{thm:index-eight} for \(q\ge9\).
+
+\paragraph{One entry at order 88.}
+Return to the four columns \(3,4,1,5\) over \(\F_{11}\), and follow
+the block with \(i=j=(0,1,0)\). The middle Walsh transform contributes
+a minus sign. Here \(a=t=0\), so we use the original table. For \(b=1\)
+its two row vectors, with the required signs, can be taken as
+\((7,1)\) and \(2(10,1)=(9,2)\), of determinant \(5\). For \(s=1\)
+the column directions are \((1,1),(5,1)\), of determinant \(7\).
+The basis changes in the proof can therefore be made with
+\[
+ A_{010}=I,\quad B_{010}=\begin{pmatrix}7&1\\4&7\end{pmatrix},
+ \quad C_{010}=\begin{pmatrix}1&8\\10&4\end{pmatrix},
+ \quad D_{010}=\begin{pmatrix}0&1\\-1&0\end{pmatrix}.
+\]
+The first row of \(B_{010}\) is \((7,1)\), and five times its second
+row is \((9,2)\), as required. Multiplying the four matrices gives
+\(\bigl(\begin{smallmatrix}6&6\\6&8\end{smallmatrix}\bigr)\).
+Its upper-right entry \(6\) is a nonsquare, so its character cancels
+the Walsh sign. At the inner coordinates \(x=y=1\), the exponent in
+\eqref{eq:eight-exponent} is \((8-2+6)/(2\cdot6)=1\) in \(\F_{11}\).
+For the character \(z\mapsto\exp(2\pi i z/11)\), this gives the entry
+\(\exp(2\pi i/11)\) in the order-88 matrix.
+
+\paragraph{Why the construction changes at seven.}
+The local sign condition \eqref{eq:eight-local} requires the first
+two row directions to have the same determinant signs, up to a fixed
+factor, on all four column directions. For distinct row directions
+\(r_0,r_1\), the ratio
+\[
+             z\longmapsto \frac{[r_0,z]}{[r_1,z]}
+\]
+takes each value of \(\F_q^\times\) once as \(z\) ranges over the
+projective line with \(r_0,r_1\) removed. Indeed the two determinants
+are independent linear coordinates for \(z\). Exactly \((q-1)/2\)
+of those ratios have either given quadratic character. At \(q=7\)
+there are only three choices of a column with the required sign.
+This rules out the four-direction construction at seven. To treat
+this field we turn to the affine group of order 56.
+
+\section{A seven-phase matrix on the affine group of order 56}\label{sec:affine}
+
+At $q=7$ we can write the entire matrix using a table of just 56
+exponents. The affine line over $\F_8$ has eight translations and
+seven nonzero multipliers, so its affine group $G$ has exactly the 56
+elements needed to index a row. Write $(a,b)$
+for the map $x\mapsto ax+b$, so that $a\ne0$ and
+\[
+    (a,b)(c,d)=(ac,ad+b).
+\]
+Use $\F_8=\F_2[X]/(X^3+X+1)$ and label $b_0+b_1X+b_2X^2$ by
+$b_0+2b_1+4b_2$. Thus addition of labels is bitwise exclusive-or,
+and the successive powers $X^0,\ldots,X^6$ have labels
+$1,2,4,3,6,7,5$. The row and column labels in the following table
+are elements of $\F_8$. Its entries belong to $\F_7$.
+\[
+\begin{array}{c|rrrrrrrr}
+f(a,b)&b=0&1&2&3&4&5&6&7\\ \hline
+a=1&0&0&1&1&4&4&2&2\\
+2&2&4&4&2&6&3&3&6\\
+3&1&4&1&4&6&5&6&5\\
+4&1&2&5&3&2&1&3&5\\
+5&4&2&3&6&4&2&3&6\\
+6&4&1&5&6&6&5&1&4\\
+7&2&1&5&3&5&3&2&1
+\end{array}
+\]
+
+For example, the group labels $g=(2,1)$ and $h=(4,3)$ give
+$gh=(3,7)$. Indeed $2\cdot4$ has label $3$, while $2\cdot3+1$
+has label $7$ in $\F_8$. The last entry of line $a=3$ is $5$,
+so row $g$, column $h$ of the complex matrix contains $\zeta^5$.
+
+\begin{proposition}\label{prop:affine56}
+The matrix $H_{g,h}=\zeta^{f(gh)}$
+for $g,h\in G$ belongs to $\BH(56,7)$. In the difference of any two
+distinct rows of its exponent matrix, each element of $\F_7$ occurs
+eight times.
+\end{proposition}
+
+\begin{proof}
+The row indexed by the identity reads off the table. Every other row
+reads the same table in a different order. To compare rows $g_1$ and
+$g_2$, put $k=g_1g_2^{-1}$ and change the column variable to $h'=g_2h$.
+Their exponent differences are the 56 values $f(kh')-f(h')$.
+For $k=(u,v)$, their multiplicities are therefore
+\[
+ n_{u,v}(r)=
+ \sum_{a\in\F_8^\times}\sum_{b\in\F_8}
+ \mathbf{1}\{f(ua,ub+v)-f(a,b)=r\},\qquad r\in\F_7 .
+\]
+Two symmetries shorten this calculation. The field Frobenius and
+conjugation by the translation $x\mapsto x+1$ induce the commuting
+automorphisms $S(a,b)=(a^2,b^2)$ and $J(a,b)=(a,b+1+a)$.
+The table gives $f(Sg)=4f(g)$ and $f(Jg)=f(g)$. Replacing $k$ by $Sk$
+thus permutes the seven multiplicities by $r\mapsto4r$, and replacing
+$k$ by $Jk$ preserves all seven. The following table lists one
+representative $(u,v)$ per nonidentity orbit. The last column is the
+result of the displayed sum for each listed representative.
+\[
+\begin{array}{c|l|c|c}
+ u&v&\text{size of each orbit}&(n_{u,v}(0),\ldots,n_{u,v}(6))\\ \hline
+ 1&1&1&(8,8,8,8,8,8,8)\\
+ 1&2,3&3&(8,8,8,8,8,8,8)\\
+ 2&0,1,4,5&6&(8,8,8,8,8,8,8)\\
+ 3&0,1,4,5&6&(8,8,8,8,8,8,8)
+\end{array}
+\]
+For example, $k=(1,1)$ exchanges adjacent entries within each line of
+the exponent table. The first line contributes eight zeros. The other
+six lines together contribute eight of each nonzero residue. The orbit
+sizes account for all $1+2\cdot3+8\cdot6=55$ choices of $k\ne1_G$.
+Each off-diagonal inner product is $8\sum_{r=0}^{6}\zeta^r=0$, and
+each row has squared norm 56.
+\end{proof}
+
+The translation case also explains how we found the table. We imposed
+the two symmetries $f(Sg)=4f(g)$ and $f(Jg)=f(g)$ and tested the
+nonidentity translations first. Translating the output of $x\mapsto
+ax+b$ leaves $a$ fixed, so each such test compares entries in the same
+line of the table. Only after these counts added to eight at every
+residue did we test the maps that compare different lines.
+
+\begin{proposition}\label{prop:affine56-classes}
+$H$ and its complex conjugate represent two distinct monomial
+equivalence classes in $\BH(56,7)$.
+\end{proposition}
+
+\begin{proof}
+Every pair of distinct rows gives the same seven difference counts.
+To distinguish the two matrices we keep track of two differences
+in the \emph{same} column. For an ordered triple of distinct rows,
+let $C(a,b)$ be the number of
+columns where the second exponent minus the first is $a$ and the third
+minus the first is $b$. Permuting columns or multiplying a column by a
+phase preserves these counts. Multiplying rows by phases translates the
+two arguments of $C$. This remains true for arbitrary unit complex
+multipliers. Whenever the new entries are seventh roots, the
+ratio of two row multipliers is a seventh root, as one sees by taking
+the quotient of the two entries in any one column.
+We compare the counts at $(a,b)$ and $(a+s,b)$. The sum of their
+products is unchanged when $s$ is reversed. Squaring the first
+factor lets the sum distinguish the two directions while preserving
+translation invariance. In particular,
+\[
+ U_s(C)=\sum_{a,b\in\F_7} C(a,b)^2 C(a+s,b)
+\]
+is invariant for the triple under these operations. Row permutations
+preserve the multiset of $U_s$ over all ordered triples. Conjugation
+replaces $C(a,b)$ by $C(-a,-b)$, so it interchanges the multisets for
+$s=1$ and $s=-1$.
+
+We distinguish them by counting the occurrences of 68. For this count
+the first row may be fixed at $1_G$, since the relabelling
+$(g,h)\mapsto(gr^{-1},rh)$ preserves the product $gh$ and carries any
+chosen first row $r$ to $1_G$. For the remaining ordered rows $u,v$,
+the entries of $C$ are given by
+\[
+C(a,b)=\#\{h\in G: f(uh)-f(h)=a,\quad f(vh)-f(h)=b\}.
+\]
+Of the $55\cdot54$ pairs $u,v$, the pairs giving $U_1(C)=68$ are
+\[
+\begin{array}{c|cccc}
+ u&(4,0)&(4,5)&(6,3)&(6,4)\\
+ v&(7,7)&(7,1)&(4,4)&(4,1)
+\end{array}.
+\]
+None gives $U_{-1}(C)=68$. For the first pair in the table the seven
+contributions to $U_1$, summed over $a$ at each successive $b$, are
+$8,9,7,12,11,14,7$. They sum to 68. The following loop reproduces
+the count, with differences and subscripts taken modulo seven.
+\begin{verbatim}
+for u,v distinct in G minus the identity, in both orders:
+    C = a 7 by 7 array of zeros
+    for h in G:
+        C[f(u*h)-f(h), f(v*h)-f(h)] += 1
+    for s in {1,-1}:
+        if sum(C[a,b]^2 * C[a+s,b] for all a,b) == 68:
+            record (s,u,v)
+\end{verbatim}
+Allowing all first rows multiplies both counts by 56, giving 224
+occurrences for $H$ and zero for its conjugate. Hence the two matrices
+are monomially inequivalent. Allowing Galois conjugation as an
+additional operation would identify this pair.
+\end{proof}
+
+Propositions~\ref{prop:affine56} and~\ref{prop:affine56-classes}
+give the order-56 case and complete the proof of
+Theorem~\ref{thm:index-eight}.
+
+\appendix
+\section{Multiplication of the field operators}\label{app:kernel}
+
+We check that \(\rho_\psi(g)\rho_\psi(h)=\rho_\psi(gh)\). Use primes
+on the entries of \(h\), and put
+\(b=(gh)_{12}=\alpha\beta'+\beta\delta'\). Suppose first that
+\(\beta\beta'b\ne0\). In the product kernel, the terms involving the
+intermediate coordinate \(z\) have exponent
+\[
+ \frac{b}{2\beta\beta'}z^2-
+ \left(\frac{x}{\beta}+\frac{y}{\beta'}\right)z .
+\]
+Completing the square gives the factor
+\(\sqrt q\,\gamma_\psi\chi(b/(\beta\beta'))\). The exponent left over is
+\[
+ \frac{\delta x^2}{2\beta}+\frac{\alpha' y^2}{2\beta'}
+ -\frac{\beta\beta'}{2b}\!
+  \left(\frac{x}{\beta}+\frac{y}{\beta'}\right)^2
+ =\frac{(gh)_{22}x^2-2xy+(gh)_{11}y^2}{2b},
+\]
+where the last equality uses \(\det g=\det h=1\).
+Multiplying the three scalar factors gives
+\(\chi(b)/(\sqrt q\,\gamma_\psi)\).
+
+If \(\beta\beta'\ne0\) and \(b=0\), the sum over \(z\) vanishes
+unless \(y=-\beta'x/\beta=x/(gh)_{11}\). There it contributes \(q\).
+Using \((gh)_{11}=-\beta/\beta'\) and \(\gamma_\psi^2=\chi(-1)\),
+the scalar becomes \(\chi((gh)_{11})\). Substitution of this \(y\)
+in the remaining exponent gives \((gh)_{21}x^2/(2(gh)_{11})\).
+If \(\beta=0\) the first kernel sets \(z=x/\alpha\), and if
+\(\beta'=0\) the second sets \(z=\alpha'y\). Substitution in
+\eqref{eq:field-kernel} gives the same multiplication law in these
+cases. Thus the phases in a product of field operators can be read
+from the product of the two-by-two matrices.
+
+\section{Prescribing the row directions and signs}\label{app:prescribed}
+
+The proof of Theorem~\ref{thm:index-eight} chooses the row directions
+after the columns. If the four rows and their signs are prescribed,
+Hasse's bound gives more information about the choice of columns.
+
+Use \((u,1)\) for the point \(u\in K\) and \((1,0)\) for infinity.
+Fix \(\alpha\notin\{0,1\}\) and take the rows in the order
+\(\infty,0,1,\alpha\). For \((e,f,g)\in\{1,-1\}^3\), put
+\[
+ X_{e,f,g}=\{x\in K\setminus\{0,1,\alpha\}:
+       (\chi(-x),\chi(1-x),\chi(\alpha-x))=(e,f,g)\}.
+\]
+Two columns in \(X_{e,f,g}\) and two in \(X_{e,-f,-g}\) suffice.
+Indeed the infinity row has determinant \(1\) against every finite
+column. The three other rows have signs \(e,f,g\) on the first pair
+and \(e,-f,-g\) on the second. With row signs \(1,e,f,g\) and all
+column signs positive, this is precisely \eqref{eq:eight-local}.
+The two sets of columns are disjoint.
+
+\begin{proposition}\label{prop:eight-large}
+For every odd prime power \(q\ge35\) and every \(\alpha\notin\{0,1\}\),
+each \(X_{e,f,g}\) contains at least two points.
+\end{proposition}
+\begin{proof}
+Eight times the size of \(X_{e,f,g}\) is the sum over the allowed
+points \(x\) of
+\[
+ (1+e\chi(-x))(1+f\chi(1-x))(1+g\chi(\alpha-x)).
+\]
+Sum first over the whole field. The constant term contributes \(q\),
+and each of the three linear character sums is zero. By
+\eqref{eq:quadratic-correlation}, each quadratic sum before its
+choice of sign is \(-1\). Together the three contribute at least
+\(-3\).
+
+The remaining sum is, up to sign, the quadratic character sum of
+\((-x)(1-x)(\alpha-x)\). This cubic has three distinct roots, so
+the absolute value of its sum is at most \(2\sqrt q\). This is the
+Hasse bound applied to the elliptic curve with affine equation
+\(Y^2=(-X)(1-X)(\alpha-X)\) and one point at infinity
+\cite[Theorem~7.3]{WeilBound}. Indeed the number of points, including
+the point at infinity, is \(q+1+\sum_x\chi((-x)(1-x)(\alpha-x))\).
+At each of \(0,1,\alpha\) one of the three factors
+in the displayed product is one and the others are at most two.
+Removing the three points costs at most twelve. Thus
+\[
+ |X_{e,f,g}|\ \ge\ \frac{q-15-2\sqrt q}{8}.
+\]
+This bound exceeds one for \(q\ge35\).
+\end{proof}
+
+
+\section{Explicit examples and the finite checks}\label{app:replay}
+
+Table~\ref{tab:small-local} gives explicit choices in the coordinates
+of Appendix~\ref{app:prescribed} for each odd field size from 9
+through 34. For an extension field use the base-\(p\) digits of the
+label as polynomial coefficients, constant term first. The moduli are
+\(T^2+1\) over \(\F_3\) for \(q=9\), \(T^2+3\) over \(\F_5\) for
+\(q=25\), and \(T^3+2T+1\) over \(\F_3\) for \(q=27\).
+For instance, at \(q=9\) the label 4 means \(1+T\).
+\begin{table}[htbp]
+\centering
+\begin{tabular}{r r c c c}
+\hline
+\(q\)&\(\alpha\)&\((e,f,g)\)&two in \(X_{e,f,g}\)&two in \(X_{e,-f,-g}\)\\
+\hline
+ 9&2&\((-,+,-)\)&\(4,7\)&\(5,8\)\\
+11&3&\((+,-,+)\)&\(2,10\)&\(7,8\)\\
+13&2&\((+,-,+)\)&\(3,12\)&\(4,10\)\\
+17&2&\((-,+,+)\)&\(3,10\)&\(7,12\)\\
+19&2&\((+,+,-)\)&\(3,13\)&\(10,12\)\\
+23&2&\((-,-,-)\)&\(3,4\)&\(12,16\)\\
+25&2&\((+,+,+)\)&\(3,4\)&\(9,12\)\\
+27&2&\((+,+,+)\)&\(3,4\)&\(10,14\)\\
+29&2&\((-,-,+)\)&\(3,11\)&\(10,14\)\\
+31&2&\((+,-,-)\)&\(3,6\)&\(13,23\)\\
+\hline
+\end{tabular}
+\caption{Examples with row directions \(\infty,0,1,\alpha\). Signs in
+the third column denote values of the quadratic character.}
+\label{tab:small-local}
+\end{table}
+
+
+One can also start directly with the four squares at \(q=9\). Their
+labels are \(1,2,3,6\). On these columns, rows \(4\) and \(8\) have
+signs \((+,-,+,-)\) and \((-,+,-,+)\). Order the columns as
+\(1,3,2,6\) and reverse the sign on row \(8\). Together with the
+constant rows \(\infty,0\) this gives \eqref{eq:eight-local} in
+the smallest field covered by Lemma~\ref{lem:four-squares}.
+
+The \href{https://github.com/sashakolpakov/butson_towers}{Butson
+Towers repository} contains the order-56 exponent table, the field
+coordinates and the programs used to check them. To repeat the
+calculations with Python 3.10 or later, check out the version used
+here and run the
+\href{https://github.com/sashakolpakov/butson_towers/blob/1b42adbc63a4162be951f5f4eb84203d863a0306/scripts/replay_index_eight.py}{verification script}.
+\begin{verbatim}
+git clone https://github.com/sashakolpakov/butson_towers.git
+cd butson_towers
+git checkout --detach 1b42adbc63a4162be951f5f4eb84203d863a0306
+python3 scripts/replay_index_eight.py
+\end{verbatim}
+The program checks the printed directions and also finds a second
+table in each field by starting from four nonzero squares as in
+Lemma~\ref{lem:four-squares}. At
+order 56 it constructs the exponent array, checks all 1,540 pairs
+of rows and all 1,540 pairs of columns, and computes the two
+row-triple counts of Proposition~\ref{prop:affine56-classes}.
+This check uses only the Python standard library.
+
+With NumPy and SymPy installed, running
+\begin{verbatim}
+python3 scripts/replay_index_eight.py --expanded
+\end{verbatim}
+also constructs the field-valued arrays from both sets of choices
+and checks every row difference directly. The ten fields account for
+149,776 unordered row pairs per construction, or 299,552 checks in
+all. In an extension field the
+program counts the differences as field elements before applying a
+trace to the prime field.
+
+\begin{thebibliography}{9}
+\bibitem{deLauneyDawson}
+W. de Launey and J. E. Dawson,
+A note on the construction of \(\mathrm{GH}(4tq;\mathrm{EA}(q))\)
+for \(t=1,2\), \emph{Australas. J. Combin.} \textbf{6} (1992), 177--186.
+\href{https://ajc.maths.uq.edu.au/pdf/6/ocr-ajc-v6-p177.pdf}{Article}.
+\bibitem{WeilRep}
+S. Gurevich, R. Hadani and R. Howe, Quadratic reciprocity and the sign
+of the Gauss sum via the finite Weil representation,
+\emph{Int. Math. Res. Not. IMRN} (2010), 3729--3745.
+\href{https://arxiv.org/abs/0808.2447}{arXiv:0808.2447}.
+\bibitem{Lampio}
+P. H. J. Lampio, \emph{Classification of difference matrices and complex
+Hadamard matrices}, doctoral dissertation, Aalto University, 2015.
+\href{https://urn.fi/URN:ISBN:978-952-60-6471-0}{Author's edition}.
+\bibitem{NP}
+G. Nuñez Ponasso, \emph{Combinatorics of Complex Maximal Determinant
+Matrices}, Ph.D. thesis, Worcester Polytechnic Institute, 2023.
+\href{https://arxiv.org/abs/2404.09040v2}{Revised edition, 2026}.
+\bibitem{Schmidt}
+B. Schmidt, A survey of group invariant Butson matrices and their
+relation to generalized bent functions and various other objects,
+in \emph{Combinatorics and Finite Fields}, De Gruyter, 2019, Chapter~12.
+\href{https://doi.org/10.1515/9783110642094-012}{Chapter}.
+\href{https://personal.ntu.edu.sg/bernhard/Publications/pub/BentSurvey.pdf\#page=7}{Author's version}.
+\bibitem{WeilBound}
+A. V. Sutherland, \emph{Elliptic Curves}, MIT 18.783, Fall 2025,
+Lecture 7, Hasse's theorem and point counting.
+\href{https://ocw.mit.edu/courses/18-783-elliptic-curves-fall-2025/mit18_783_f25_lec_full.pdf\#page=83}{Lecture notes}.
+\bibitem{Sz}
+F. Szöllősi, Mutually unbiased bases, Gauss sums and the asymptotic
+existence of Butson Hadamard matrices, \emph{RIMS Kôkyûroku}
+\textbf{1872} (2014), 39--48.
+\href{https://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/pdf/1872-05.pdf}{Article}.
+\end{thebibliography}
+\end{document}

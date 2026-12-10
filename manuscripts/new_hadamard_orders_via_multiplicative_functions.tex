@@ -1291,14 +1291,15 @@ with other published representatives is a separate question.
 
 \section{Reproduction and proof scope}\label{app:scope}
 
-The repository also contains Lean proofs of the matrix constructions
+The \href{https://github.com/sashakolpakov/butson_towers}{Butson Towers repository}
+contains Lean proofs of the matrix constructions
 and counts of distinct orders, including the fixed-seed bound from
 Ford's estimates and the density-zero theorem for the stated product rules.
 Lean also verifies both ranks at order $885924$ and the resulting count
 of inequivalent matrices at every doubling. The analytic inputs include
 Ford's estimates, the prime number theorem in the two odd classes
 modulo four, and an upper-bound sieve for two linear forms.
-The proof inventory in \texttt{formal/MULTIPLICATIVE\_ORDERS\_VERIFICATION.md}
+The \href{https://github.com/sashakolpakov/butson_towers/blob/6e57f674312be145bea45dc99ca57f6bf7a66183/formal/MULTIPLICATIVE_ORDERS_VERIFICATION.md}{proof inventory at revision \texttt{6e57f67}}
 gives the statements and their other classical inputs. For the particular
 Paley matrix, Lean starts from Delsarte, Goethals and Seidel's negacyclic
 conference form~\cite[Corollary~7.2]{dgs} and checks the equivalence
@@ -1306,16 +1307,16 @@ to the sixteen blocks of Lemma~\ref{lem:Paleyfourblocks}. From a repository
 checkout, \texttt{./scripts/check\_formal.sh} builds the proofs and checks
 their dependencies.
 
-The source package accompanying this article includes a self-contained
-finite replay bundle in \texttt{anc/replay/}. After extracting the package,
-use Python~3.11 or later and run
+To run the four finite checks, clone the repository and install its
+Python dependencies in a virtual environment. Use Python~3.11 or later.
 \begin{verbatim}
-cd anc/replay
-python -m pip install "numpy>=1.26" "sympy>=1.12" "pytest>=8"
-python run_replays.py --tests
+git clone https://github.com/sashakolpakov/butson_towers.git
+cd butson_towers
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install -e '.[dev]'
 \end{verbatim}
-The runner executes the four finite checks below and the theory tests.
-To run the arithmetic check separately, use
+From this directory, run the arithmetic check with
 
 \begin{verbatim}
 python -m theory.code.density_checks \
@@ -1326,14 +1327,10 @@ The default parameters are $t=631$ and maximum order $10^9$. The
 program counts distinct orders, records collisions, checks their exact
 powers of two, and independently verifies the leaf budget through 128
 and the minimum-cost formula through 256 leaves. Passing a different
-\texttt{--t} changes the conditional arithmetic family; it does not
-verify a design at that parameter. To compile the manuscript, return
-to the root of the extracted source package and run
-\begin{verbatim}
-latexmk -pdf -interaction=nonstopmode -halt-on-error main.tex
-\end{verbatim}
+\texttt{--t} changes the conditional arithmetic family. A new
+parameter requires its own design certificate.
 
-From \texttt{anc/replay/}, the other finite controls run with:
+The other three checks run from the same directory.
 \begin{verbatim}
 python -m theory.code.structured_sources \
   --output /tmp/structured-source-controls.json
@@ -1352,6 +1349,14 @@ and modular ranks for small examples, and derives the large block-family ranks
 from the exact order-$885924$ rank certificate. These commands use implicit
 entry formulas for large matrices and do not allocate their full arrays
 or repeat a dense rank calculation at that order.
+The following commands run the tests for these four programs and
+rebuild this manuscript.
+\begin{verbatim}
+python -m pytest -q theory/tests/test_density_checks.py \
+  theory/tests/test_structured_sources.py \
+  theory/tests/test_paley_t_product.py theory/tests/test_block_bootstrap.py
+make paper-theory
+\end{verbatim}
 
 The all-parameter induction and the analytic counting consequences are
 proved in the text, using the stated prime-counting, sieve and Ford

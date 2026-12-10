@@ -1,16 +1,32 @@
 # Manuscripts
 
-Each current paper has a LaTeX source and a PDF with the same title-based filename. Edit the source here. The Hexagon column links to the files and receipts for that particular submission.
+Each current paper has a LaTeX source and a PDF with the same title-based filename. Edit the source here. Hexagon status was checked on 9 December 2026 against the [author catalogue](https://hexagonmath.org/users/user_8ffb4c55-5940-4e7c-a6c6-85262a3a11e5) and the available submission receipts.
 
 | Paper | Read | Edit | Hexagon edition |
 |---|---|---|---|
-| Hadamard orders in short intervals | [9-page PDF](hadamard_orders_in_short_intervals.pdf) | [LaTeX](hadamard_orders_in_short_intervals.tex) | [2612.00445v1, submitted](../release/hexagon_short_intervals_20261204/README.md) |
-| New Hadamard orders via multiplicative functions | [20-page PDF](new_hadamard_orders_via_multiplicative_functions.pdf) | [LaTeX](new_hadamard_orders_via_multiplicative_functions.tex) | [2611.01381v1, published](../release/hexagon_theory_20261129/README.md) |
-| Butson towers and high-rank Hadamard matrices | [45-page PDF](butson_towers_and_high_rank_hadamard_matrices.pdf) | [LaTeX](butson_towers_and_high_rank_hadamard_matrices.tex) | [2611.01070v4, published](../release/hexagon_2611_01070_v4/README.md) |
+| Butson Hadamard matrices of order 8q from finite fields | [11-page PDF](butson_hadamard_matrices_of_order_8q_from_finite_fields.pdf) | [LaTeX](butson_hadamard_matrices_of_order_8q_from_finite_fields.tex) | No submission on record |
+| Hadamard sections of Paley matrices | [17-page PDF](hadamard_sections_of_paley_matrices.pdf) | [LaTeX](hadamard_sections_of_paley_matrices.tex) | No submission on record |
+| Hadamard orders in short intervals | [9-page PDF](hadamard_orders_in_short_intervals.pdf) | [LaTeX](hadamard_orders_in_short_intervals.tex) | [2612.00445v2, published](https://hexagonmath.org/2612.00445v2) |
+| New Hadamard orders via multiplicative functions | [20-page PDF](new_hadamard_orders_via_multiplicative_functions.pdf) | [LaTeX](new_hadamard_orders_via_multiplicative_functions.tex) | [2611.01381v1, published](https://hexagonmath.org/2611.01381v1) |
+| Butson towers and high-rank Hadamard matrices | [45-page PDF](butson_towers_and_high_rank_hadamard_matrices.pdf) | [LaTeX](butson_towers_and_high_rank_hadamard_matrices.tex) | [2611.01070v3, published](https://hexagonmath.org/2611.01070v3) |
 
-The [Lean proof inventory](../search/docs/FORMALIZATION.md) identifies the results checked for each paper, the hypotheses of the theory theorems, and the commands that reproduce the checks.
+The [Lean proof inventory](../search/docs/FORMALIZATION.md) gives formalization details for the construction, multiplicative-functions and short-interval papers. The Paley-sections paper uses mathematical proofs and exact executable certificates.
 
-Run `make papers` at the repository root to build all three PDFs with `latexmk`. The individual targets are listed below. The [release index](../release/README.md) distinguishes Hexagon versions from earlier local revisions. The 4 December [project history](../theory/docs/PROJECT_STATUS_20261204.md) records the publication checks. The [short-interval submission log](../release/hexagon_short_intervals_20261204/README.md) records Hexagon's compilation hold.
+The [current Hexagon source packages](../release/manuscript_sources/README.md) contain one file each, `main.tex`. The separately linked submission records preserve earlier editions.
+
+Run `make papers` at the repository root to build all five PDFs with `latexmk`. The individual targets are listed below. The [release index](../release/README.md) distinguishes Hexagon versions from earlier local revisions. The [4 December submission log](../release/hexagon_short_intervals_20261204/README.md) records the short-interval paper’s initial compilation hold. Hexagon published the same source as v2 on 5 December.
+
+## Butson Hadamard matrices of order 8q from finite fields
+
+For every odd prime power \(q=p^e\ge7\), this paper constructs a Butson matrix of order \(8q\) over the \(p\)th roots of unity. The construction starts with a field-valued array in which each difference between two rows contains every element exactly eight times. Applying any nontrivial additive character gives a Butson matrix. Conversely, orthogonality for all such characters recovers the eight occurrences. Over a prime field, one character suffices. At \(q=7\) the paper gives two monomially inequivalent matrices of order 56. Together the constructions answer four of the five cases in Nuñez Ponasso’s Research Problem 9.
+
+Build with `make paper-index-eight`. From the repository root run `python3 scripts/replay_index_eight.py`. The [version cited by the paper](https://github.com/sashakolpakov/butson_towers/blob/1b42adbc63a4162be951f5f4eb84203d863a0306/scripts/replay_index_eight.py) records the exact checks. The default check uses the Python 3.10+ standard library. With NumPy and SymPy installed, add `--expanded` to construct two arrays in each of ten fields and check all 299,552 row-pair distributions.
+
+## Hadamard sections of Paley matrices
+
+Which finite-field quadratic-character tables contain a real Hadamard matrix of order twelve? The answer is precisely the odd prime powers \(q\ge47\) other than 49. The paper gives the tensor construction, proves a general embedding bound, and finds the smallest odd field admitting an order-sixteen section. It also treats Nuñez Ponasso's question about independent random sign rows. The [repository replay](https://github.com/sashakolpakov/butson_towers/blob/1b42adbc63a4162be951f5f4eb84203d863a0306/scripts/replay_paley_sections.py) checks the coordinates, the exclusions and the random-row calculation.
+
+Build with `make paper-paley-sections`. Run `python3 scripts/replay_paley_sections.py` from the repository root. The replay requires Python 3.10 or later and a C++20 compiler with 128-bit integers.
 
 ## Hadamard orders in short intervals
 
@@ -38,4 +54,4 @@ Build this paper with `make paper-theory`. Run `make test-theory` for the reposi
 
 The construction paper gives 86 finite orders, including 49 new to the best of the author's knowledge, and seventeen selected infinite families. The main text takes ten pages. Eight appendices give the constructions, comparisons and verification details. [Construction ledger](../search/docs/RESULTS_SCOPE.md) · [Editorial audits](../archive/README.md)
 
-Build this paper with `make paper-search`. For a quick check of the printed data, run `python3 scripts/verify_manuscript_data.py`. The paper's appendix uses the v4 code tag and its original Python module names. The [construction guide](../search/README.md) gives the corresponding commands for the current checkout. The submission history includes [v1](../release/butson_towers_v3/submission-status.json), the [cancellation of v2](../release/hexagon_2611_01070_v2/cancellation-status.json), the [28-page v3](../release/hexagon_2611_01070_manuscript/README.md) and the [45-page v4](../release/hexagon_2611_01070_v4/README.md).
+Build this paper with `make paper-search`. For a quick check of the printed data, run `python3 scripts/verify_manuscript_data.py`. The paper's appendix uses the v4 code tag and its original Python module names. The [construction guide](../search/README.md) gives the corresponding commands for the current checkout. The submission receipts include [v1](../release/butson_towers_v3/submission-status.json), the [cancellation of v2](../release/hexagon_2611_01070_v2/cancellation-status.json), the [28-page v3](../release/hexagon_2611_01070_manuscript/README.md) and the [45-page submission labelled v4](../release/hexagon_2611_01070_v4/README.md). Hexagon publishes that last source as [2611.01070v3](https://hexagonmath.org/src/2611.01070v3/files).

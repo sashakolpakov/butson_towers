@@ -1,5 +1,7 @@
 # Hadamard existence, coverage and matrix production
 
+*Butson Hadamard matrices of order 8q from finite fields* constructs a Butson matrix of order \(8q\) over \(p\)th roots of unity for every odd field of size \(q=p^e\ge7\). Its entries come from applying an additive character to a generalized Hadamard array. At order 56 a table on the affine group gives two monomially inequivalent seven-phase matrices. [Paper](../manuscripts/butson_hadamard_matrices_of_order_8q_from_finite_fields.pdf) · [Exact replay](../scripts/replay_index_eight.py)
+
 *New Hadamard orders via multiplicative functions* counts orders obtained
 from fixed designs and their products. It has 20 pages, with the main
 text through page 11. [PDF](../manuscripts/new_hadamard_orders_via_multiplicative_functions.pdf) ·
@@ -9,6 +11,8 @@ text through page 11. [PDF](../manuscripts/new_hadamard_orders_via_multiplicativ
 *Hadamard orders in short intervals* bounds the distance to the next
 Hadamard order. [PDF](../manuscripts/hadamard_orders_in_short_intervals.pdf) ·
 [LaTeX source](../manuscripts/hadamard_orders_in_short_intervals.tex)
+
+*Hadamard sections of Paley matrices* determines exactly which odd finite fields contain a section of order twelve. For \(q=p^e\ge47\), except \(q=49\), the section gives a Butson matrix of order \(12q\) over \(p\)th roots of unity. The smallest odd field admitting an order-sixteen section has 127 elements. For independent random sign rows the median height lies in [587, 628] on twelve fixed columns and in [4,682, 4,841] on sixteen. [PDF](../manuscripts/hadamard_sections_of_paley_matrices.pdf) · [Repository replay](../scripts/replay_paley_sections.py)
 
 Giving each row its own control produces \(2^{(1+o(1))n^{5/4}}\) inequivalent square sign matrices at every sufficiently large width. Every section has condition number tending to one. The finite proof uses only a bound on how many adjustable entries meet each row and column. [Independent row sections](proofs/independent_row_sections.md)
 

@@ -1,4 +1,4 @@
-.PHONY: test test-search test-theory formal docs papers paper-search paper-theory paper-theory-intervals
+.PHONY: test test-search test-theory formal docs papers paper-search paper-theory paper-theory-intervals paper-paley-sections paper-index-eight index-eight-supplement
 
 test:
 	./scripts/run_tests.sh
@@ -16,7 +16,20 @@ test-theory:
 docs:
 	./scripts/build_docs.sh html
 
-papers: paper-search paper-theory paper-theory-intervals
+papers: paper-search paper-theory paper-theory-intervals paper-paley-sections paper-index-eight
+
+paper-index-eight: PAPER := butson_hadamard_matrices_of_order_8q_from_finite_fields
+paper-index-eight: export SOURCE_DATE_EPOCH ?= 1796774400
+
+index-eight-supplement:
+	python3 scripts/build_index_eight_supplement.py
+
+paper-paley-sections: PAPER := hadamard_sections_of_paley_matrices
+paper-paley-sections: export SOURCE_DATE_EPOCH ?= 1796688000
+
+.PHONY: paley-supplement
+paley-supplement:
+	python3 scripts/build_paley_supplement.py
 
 paper-search: PAPER := butson_towers_and_high_rank_hadamard_matrices
 paper-theory: PAPER := new_hadamard_orders_via_multiplicative_functions
@@ -27,6 +40,6 @@ paper-search: export SOURCE_DATE_EPOCH ?= 1795824000
 paper-theory: export SOURCE_DATE_EPOCH ?= 1795910400
 paper-theory-intervals: export SOURCE_DATE_EPOCH ?= 1796342400
 
-paper-search paper-theory paper-theory-intervals:
+paper-search paper-theory paper-theory-intervals paper-paley-sections paper-index-eight:
 	cd manuscripts && latexmk -pdf -interaction=nonstopmode -halt-on-error -outdir=build "$(PAPER).tex"
 	cd manuscripts && { cmp -s "build/$(PAPER).pdf" "$(PAPER).pdf" || cp "build/$(PAPER).pdf" "$(PAPER).pdf"; }
